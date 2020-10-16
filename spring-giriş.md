@@ -4,25 +4,23 @@ Spring, java uygulamalari/application gelistirmek icin kullanilan lightweight bi
 Spring in cikis noktasi ;
 [Expert-One-One-Design-Development](https://www.amazon.com/Expert-One-One-Design-Development/dp/0764543857)
 
-// lightweight -> class ya da projenin kucuk olmasi az kod olmasi degil , minimal impact.
-// yani bir degisiklik yapildiginda minimum etki olmasi ve minimum duzeyde kod yazma ihtiyaci.
+lightweight -> class ya da projenin küçük olması az kod olması değil , minimal impact yani bir değişiklik yapıldığında minimum etki olması ve minimum düzeyde kod yazma ihtiyacı.
 
 
-// https://spring.io/projects
-// Spring Framework kismi->
-// core kisim + mvc kismi + aop bu proje/framework bunyesinde yer almaktadir.
+https://spring.io/projects
+Spring Framework kismi->
+core kisim + mvc kismi + aop bu proje/framework bunyesinde yer almaktadir.
 
-// http://projects.spring.io/spring-framework/
+http://projects.spring.io/spring-framework/
 
-// Spring, Java EE icerisinde yer almaz.
-// JavaEE in bir alternatifi olarak dusunebilirz
+Spring, Java EE içerisinde yer almaz. JavaEE in bir alternatifi olarak düşünebiliriz.
 
 // IOC / inversion of control
-// IOC -> bagimliliklarin/dependencies/obje olusturulmasi/yonetilmesi isini developer'dan al , external olarak hallet.
+// IOC -> bağımlılıkların/dependencies/obje oluşturulması/yönetilmesi işini developer'dan al , external olarak hallet.
 
-// Dependency Injection -> dependency injection bir IOC teknigidir.
+// Dependency Injection -> dependency injection bir IOC tekniğidir.
 // DI IS-A IOC
-//ID teknigi IOC nin bir alt kumesidir.
+//ID teknigi IOC nin bir alt kümesidir.
 
 // bu kavram sadece Spring'e ozgu degildir.
 // ornegin jsfte -> @ManagedProperty annotationini vardir.
