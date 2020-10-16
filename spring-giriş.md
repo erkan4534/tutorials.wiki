@@ -33,6 +33,7 @@ code to interface prensibi
 servlet objelerini , servlet engine'in yönettiği gibi , springte de bir container yapısı yer almaktadır. DI mekanizmasını bu container sağlamaktadır.
 
 https://www.jcp.org/en/jsr/detail?id=330
+
 **DI tekniginin faydalari;**
 
 * reduced glue code/yapışık kodları azaltmak
