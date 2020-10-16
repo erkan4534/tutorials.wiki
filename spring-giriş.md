@@ -22,9 +22,7 @@ Dependency Injection -> dependency injection bir IOC tekniğidir.
 DI IS-A IOC
 DI tekniği IOC nin bir alt kümesidir.
 
-bu kavram sadece Spring'e özgü değildir.
-örneğin jsfte -> @ManagedProperty annotationini vardır.
-CDI -> @Inject annotationi vardır.
+Bu kavram sadece Spring'e özgü değildir.örneğin jsfte -> @ManagedProperty annotationini vardır.CDI -> @Inject annotationi vardır.
 
 IoC prensibi sadece Java ya özgü değildir.
 
@@ -43,20 +41,20 @@ https://www.jcp.org/en/jsr/detail?id=330
 * kaliteli uygulama geliştirmek için 
 
 
-// Spring Expression Language
-// Validation
-// JSR 303: Bean Validation
+Spring Expression Language
+Validation
+JSR 303: Bean Validation
 
-// Data
-// JDBC , Hibernate , JPA , JDO gibi yapilarla son derece uyumlu calismaktadir.
+Data
+JDBC , Hibernate , JPA , JDO gibi yapilarla son derece uyumlu calismaktadir.
 
-// Transaction support
-// spring, declarative programatic transaction yonetimi icin destek saglamaktadir.
+Transaction support
+spring, declarative programatic transaction yonetimi icin destek saglamaktadir.
 
-// mvc 
+mvc 
 
-// web service
-// jax-rs , jax-ws , hessian, jms
+web service
+jax-rs , jax-ws , hessian, jms
 
-// job scheduling
-// quartz
+job scheduling
+quartz
