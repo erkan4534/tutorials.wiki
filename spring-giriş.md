@@ -38,7 +38,14 @@ https://www.jcp.org/en/jsr/detail?id=330
 * kodların birbiriyle olan yapışıklık durumunu azaltmaktadır.
 * uygulama konfigurasyonunu basitleştirmek.
 * kodun test edilebilir özelliğine katkı sağlar.
-* kaliteli uygulama geliştirmek için 
+* kaliteli uygulama geliştirmek için
+
+
+
+IOC tekniğini ikiye ayırabiliriz
+1)Dependency Lookup --> Eksi bir yaklaşımdır. Mesela tomcat de JNDI örneği bir look up örneğidir.
+Tomcat look up yaklaşımı ile datasource oluşturmakta tomcat'a bırakılmaktadır.
+2)Dependency Injection
 
 
 Spring Expression Language
