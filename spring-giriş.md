@@ -15,33 +15,31 @@ http://projects.spring.io/spring-framework/
 
 Spring, Java EE içerisinde yer almaz. JavaEE in bir alternatifi olarak düşünebiliriz.
 
-// IOC / inversion of control
-// IOC -> bağımlılıkların/dependencies/obje oluşturulması/yönetilmesi işini developer'dan al , external olarak hallet.
+IOC / inversion of control
+IOC -> bağımlılıkların/dependencies/obje oluşturulması/yönetilmesi işini developer'dan al , external olarak hallet.
 
-// Dependency Injection -> dependency injection bir IOC tekniğidir.
-// DI IS-A IOC
-//ID teknigi IOC nin bir alt kümesidir.
+Dependency Injection -> dependency injection bir IOC tekniğidir.
+DI IS-A IOC
+DI tekniği IOC nin bir alt kümesidir.
 
-// bu kavram sadece Spring'e ozgu degildir.
-// ornegin jsfte -> @ManagedProperty annotationini vardir.
-// CDI -> @Inject annotationi vardir.
+bu kavram sadece Spring'e özgü değildir.
+örneğin jsfte -> @ManagedProperty annotationini vardır.
+CDI -> @Inject annotationi vardır.
 
-// IoC prensibi sadece Java ya ozgu degildir.
+IoC prensibi sadece Java ya özgü değildir.
 
-// code to interface prensibi
+code to interface prensibi
 
-//servlet objelerini , servlet engine'in yonettigi gibi , springte de bir container yapisi yer almaktadir.
-//di mekanizmasini bu container saglamaktadir.
+servlet objelerini , servlet engine'in yönettiği gibi , springte de bir container yapısı yer almaktadır. DI mekanizmasını bu container sağlamaktadır.
 
-// https://www.jcp.org/en/jsr/detail?id=330
+https://www.jcp.org/en/jsr/detail?id=330
+**DI tekniginin faydalari;**
 
-// DI tekniginin faydalari;
-
-// reduced glue code/yapisik kodlari azaltmak
-// kodlarin birbirilyle olan yapisiklik durumunu azaltmaktadir.
-// uygulama konfigurasyonunu basitlestirmek.
-// kodun test edilebilir ozelligine katki saglar.
-// kaliteli uygulama gelistirmek icin 
+* reduced glue code/yapışık kodları azaltmak
+* kodların birbiriyle olan yapışıklık durumunu azaltmaktadır.
+* uygulama konfigurasyonunu basitleştirmek.
+* kodun test edilebilir özelliğine katkı sağlar.
+* kaliteli uygulama geliştirmek için 
 
 
 // Spring Expression Language
