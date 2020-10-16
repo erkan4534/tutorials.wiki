@@ -1,6 +1,6 @@
 Spring coupled olan bir sistemi decoupled yapmaktadır. Örnekler aşağıdaki gibidir
 
-
+```
 package _01.coupled.model;
 
 public class Car {
@@ -11,14 +11,15 @@ public class Car {
     public Car() {
     	//coupled
     	tire = new Tire();
-	}
+    }
     
     public void go() {
     	tire.userTire();
     }
 }
+```
 
-
+```
 package _01.coupled.model;
 
 public class Tire {
@@ -28,19 +29,24 @@ public class Tire {
    }
 }
 
+```
+
+```
 package _01.coupled.test;
 
 import _01.coupled.model.Car;
 
 public class CoupledTest {
     
-	public static void main(String[] args) {
-		
-		Car car = new Car();
-		car.go();
-		
+       public static void main(String[] args) {
+	   Car car = new Car();
+	   car.go();
 	}
 }
+
+```
+
+
 
 
 output =drive....
