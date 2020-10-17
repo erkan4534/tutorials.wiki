@@ -70,4 +70,4 @@ jax-rs , jax-ws , hessian, jms
 job scheduling
 quartz
 
-#Real Cool Heading
+#real-cool-heading
