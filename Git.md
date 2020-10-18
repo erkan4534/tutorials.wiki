@@ -1,4 +1,3 @@
-# Git
 
 Git’i aşağıdaki siteden indirebilirsiniz.
 
