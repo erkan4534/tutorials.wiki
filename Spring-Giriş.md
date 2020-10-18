@@ -1,5 +1,5 @@
 
-[create an anchor](#Giriş)
+[Giriş](#Giriş)
 
 # Giriş
 
