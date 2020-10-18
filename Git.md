@@ -24,8 +24,13 @@ Git’i aşağıdaki siteden indirebilirsiniz.
 |git push -u origin |feature_branch_name	Remote da değişklikleri gönderir.|
 	
 	
-	
-	
+**cat>> .gitignore**  gitignore dosyası yaratır.
+
+**cat .gitignore**   dosya içersindekileri terminal ekranına yazar.
+ 
+**git clone** https://github.com/git/git
+
+
 
 
 	
