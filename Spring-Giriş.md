@@ -1,8 +1,4 @@
 
-[Spring giriş](# Deneme)
-
-https://github.com/erkan4534/spring_tutorial/wiki/Spring-Giri%C5%9F#Giriş
-
 [create an anchor](#Giriş)
 
 # Giriş
