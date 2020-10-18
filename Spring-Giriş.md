@@ -1,6 +1,6 @@
 
-[Giriş](#Giriş)
-[Coupled and Decoupled](#Coupled and Decoupled)
+* [Giriş](#Giriş)
+* [Coupled-and-Decoupled](#Coupled-and-Decoupled)
 
 
 # Giriş
@@ -72,10 +72,11 @@ jax-rs , jax-ws , hessian, jms
 job scheduling
 quartz
 
-# Coupled and Decoupled
+# Coupled-and-Decoupled
 
 Spring coupled olan bir sistemi decoupled yapmaktadır. Örnekler aşağıdaki gibidir
 
+```
 package _01.coupled.model;
 
 public class Car {
@@ -112,7 +113,7 @@ public class CoupledTest {
 	   car.go();
 	}
 }
-
+```
 output =drive....
 
 burada Car sınıfı Tire sınıfına direk bağlıdır böylelikle Tire sınıfından direk etkilenmektedir. Başka bir lastik markası mesela lassa gelse if ile kontrol edilmek sozundadır.
