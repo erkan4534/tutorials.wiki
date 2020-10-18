@@ -93,6 +93,8 @@ public class Car {
     	tire.userTire();
     }
 }
+```
+```
 package _01.coupled.model;
 
 public class Tire {
@@ -101,7 +103,8 @@ public class Tire {
       System.out.println("drive....");   
    }
 }
-
+```
+```
 package _01.coupled.test;
 
 import _01.coupled.model.Car;
