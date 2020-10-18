@@ -79,4 +79,14 @@ Open id_rsa.pub and copy the content and add a new key in your github account pr
 
 ![ssh_keys](https://github.com/erkan4534/image/blob/main/ssh_keys.png)
 
+Once the key is added, you can try to clone the repository again. And now you should be able to see the repository can be cloned successfully.  
+
+D:\Project\Playground\GitBisect>git clone git@github.com:bradleyboy/bisectercise.git  
+Cloning into 'bisectercise'...  
+remote: Enumerating objects: 304, done.  
+Receiving objects:  47% remote: Total 304 (delta 0), reused 0 (delta 0), pack-reused 304  
+Receiving objects: 100% (304/304), 29.88 KiB | 111.00 KiB/s, done.  
+Resolving deltas: 100% (97/97), done.  
+
+
 	
