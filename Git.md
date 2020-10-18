@@ -74,8 +74,9 @@ The key's randomart image is:
 +----[SHA256]-----+  
 You will see the RSA private and public are generated in .ssh folder.  
 
-![test](https://github.com/erkan4534/image/blob/main/id_rsa.png)  
+![id_rsa](https://github.com/erkan4534/image/blob/main/id_rsa.png)  
 Open id_rsa.pub and copy the content and add a new key in your github account profile setting.
 
+![ssh_keys](https://github.com/erkan4534/image/blob/main/ssh_keys.png)
 
 	
