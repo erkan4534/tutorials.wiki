@@ -1,9 +1,9 @@
 
 [Spring giriş](# Deneme)
 
-# Some heading <a href="#Spring giriş" id="some-heading">#</a>
+https://github.com/erkan4534/spring_tutorial/wiki/Spring-Giri%C5%9F/_edit#user-content-second-section
 
-# Spring giriş
+# user-content-second-section
 
 Spring, java uygulamalari/application gelistirmek icin kullanilan lightweight bir frameworktur.
 
