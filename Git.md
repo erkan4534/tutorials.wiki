@@ -51,6 +51,28 @@ generated and stored and associate them with your github account.
 If there is no key in .ssh folder, you can run below command to generate the key pairs.  
 
 
+D:\Project\Playground\GitBisect>ssh-keygen -t rsa -b 2048 -C "github_email_account"  
+Generating public/private rsa key pair.  
+Enter file in which to save the key (C:\Users\pike6/.ssh/id_rsa):  
+Enter passphrase (empty for no passphrase):  
+Enter same passphrase again:  
+Your identification has been saved in C:\Users\pike6/.ssh/id_rsa.  
+Your public key has been saved in C:\Users\pike6/.ssh/id_rsa.pub.  
+The key fingerprint is:  
+SHA256:mOCNcDb4Te+S+bCcKfreoH0Or7QMgRc1iXMFw2GwOeo github_email_account  
+The key's randomart image is:  
++---[RSA 2048]----+  
+|  .+B=.          |  
+|  o*+o           |  
+|  Bo= .          |  
+| o O B +         |  
+|o o + = S        |  
+|.. .   +         |  
+| E. + = .        |  
+|   *.B.B         |  
+|  o+B=O .        |  
++----[SHA256]-----+  
+You will see the RSA private and public are generated in .ssh folder.  
 
 
 	
