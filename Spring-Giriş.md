@@ -1,6 +1,6 @@
 
-# [Giriş](#Giriş)
-# [Coupled and Decoupled](#Coupled and Decoupled)
+[Giriş](#Giriş)
+[Coupled and Decoupled](#Coupled and Decoupled)
 
 
 # Giriş
