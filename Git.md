@@ -89,4 +89,12 @@ Receiving objects: 100% (304/304), 29.88 KiB | 111.00 KiB/s, done.
 Resolving deltas: 100% (97/97), done.  
 
 
+git remote rm origin = remote origini local git den silmek için kullanılmaktadır.
+
+git push -u origin master = remote makinaya puslamak için kullanılan komuttur.
+
+git clone git@github.com:erkan4534/myProject.git projeyi local bilgisayara indirmek için kullanılır
+
+
+
 	
