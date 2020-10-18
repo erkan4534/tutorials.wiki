@@ -98,9 +98,9 @@ Resolving deltas: 100% (97/97), done.
 
 # GIT Cheat Sheet
  
-init — Create an empty GIT repository in your development directory
-1.	Go to directory
-2.	git init
+**init** — Create an empty GIT repository in your development directory
+	1. Go to directory
+	1. git init
  
 status — Show the current state of the repository including un-added and un-committed files
 •	git status
