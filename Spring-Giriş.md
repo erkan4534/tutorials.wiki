@@ -1,9 +1,9 @@
 
 [Spring giriş](# Deneme)
 
-https://github.com/erkan4534/spring_tutorial/wiki/Spring-Giri%C5%9F/_edit#user-content-second-section
+https://github.com/erkan4534/spring_tutorial/wiki/Spring-Giri%C5%9F#user-content-second-section
 
-# user-content-second-section
+
 
 Spring, java uygulamalari/application gelistirmek icin kullanilan lightweight bir frameworktur.
 
@@ -72,6 +72,6 @@ jax-rs , jax-ws , hessian, jms
 job scheduling
 quartz
 
-# Deneme
+# user-content-second-section
 
 ewewe
