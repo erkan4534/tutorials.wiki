@@ -31,6 +31,26 @@ Git’i aşağıdaki siteden indirebilirsiniz.
 **git clone** https://github.com/git/git
 
 
+# github
+
+Github locak bilgisayarınıza bağlamak için aşağıdaki adımları izlemeniz gerekiyor.  
+
+Sometimes when clone a remote repository from github.com, you may see below error.  
+D:\Project\Playground\GitBisect>git clone git@github.com:bradleyboy/bisectercise.git  
+Cloning into 'bisectercise'...  
+git@github.com: Permission denied (publickey).  
+fatal: Could not read from remote repository.  
+
+Please make sure you have the correct access rights  
+and the repository exists.  
+
+The issue occurs when there is no key on your machine which is associated with your github account.  
+To fix the issue, please go to ~/.ssh and check  whether you have correct private and public key  
+generated and stored and associate them with your github account.  
+
+If there is no key in .ssh folder, you can run below command to generate the key pairs.  
+
+
 
 
 	
