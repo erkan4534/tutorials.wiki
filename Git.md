@@ -93,7 +93,7 @@ Resolving deltas: 100% (97/97), done.
 
 **git push -u origin master** = remote makinaya puslamak için kullanılan komuttur.
 
-**git clone git@github.com:erkan4534/myProject.git **projeyi local bilgisayara indirmek için kullanılır
+**git clone git@github.com:erkan4534/myProject.git ** = projeyi local bilgisayara indirmek için kullanılır
 
 
 
