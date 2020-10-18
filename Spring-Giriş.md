@@ -1,5 +1,5 @@
 
-[Sprig giriş](# Giriş)
+[Sprig giriş](# Spring giriş)
 
 # Spring giriş
 
