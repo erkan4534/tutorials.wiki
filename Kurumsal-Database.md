@@ -1,0 +1,29 @@
+
+
+Data bütünlüğünü koda yapmak tasarım anlamında en kötü davranıştır.
+
+Veri tabanında bir kolon ya nullable dır ya da nullable değildir. Bu yüzden müşteriler tüzel ve gerçek müşteri olarak iki atrı tabloda yapmalıyız çünkü tüzel müşterini ad ve soyad bilgileri null olacak fakat gerçek müşterin ad ve soyad vb. bilgileri not null olacak,  bu yüzde bu iki müşteri tipini
+ayırmalıyız. Eğer tek müşteri tablosu olursa ad ve soyad bilgileri tarzında alanlar null olmak zorunda olacak çünkü tüzel müşterinin ad ve soyadı yoktur zamanla data bütünlüğünü
+bozulacak bu alanlar kodda kontrol edilmeye çalışılacak ve kodda yapılan hatalar yüzünde
+ilerleyen zamanla ad bilgisi ve soyada bilgisi boş olan gerçek müşteriler tabloya eklenecek veya tüzel müşteriler için ad ve soyadı dolu olan müşteriler tabloya eklenecek, sonuç olarak data bütünlüğü bozulacak.
+
+Aynı sorun tcno ,vknno alanları içinde gererlidir. Tcno 11 karkterlidir ve her gerçek müşterinin tcno su vardır fakat 10 haneli vknno'su yoktur ancak her tüzel müşterinin vkno'su olmak zorundadır bu yüzde bu alanlarda ayrı tablolarda olmaktadır.
+
+Tablo tasarımını kodda oluduğu gibi inheritance mantığı ile yapmak lazım ve ayrıca open close mantığına uyması gerekir. Bu özelliğe göre yani bir müşteri tablosu eklendiğinde var olan yapı etkilenmemeli.
+
+Tablo isimleri çoğul olmalıdır ve tablo isimlerininin ilk harfi büyük olmalıdır.Her tablonun id'si olmalı ve id alanı primary key olmalıdır.Diğer alanlar primary key yapılmamalıdır örneği musterino alanı primary key yapılmamalıdır. Eğer müşterino primary key olunca söyle bir sorun çıkar bu alan diğer tablolarda foreign key olarak kullanılacak sonuç olarak yarın bir gün musterino bilgisi değiştirmek istenirse büyük sorunlara yol açacaktır çözüm olarak ilişkiler kaldırılacak ve data bütünlüğü bozulacaktır.
+
+Primary key tabloda foreign key tablo ile alakalım bir alan tutulmaz.
+
+Kolay sorgu yazayım diye veritabanı tasarımı yapılmaz veri kaçaklarını ne kadar engellersem iyi olur diye düşünerek tasarım yapılır.
+
+Tablolar yapılırken single responsibility düşünmek lazım yani bir tablo sadece örneğin müşteri bilgisini yani ad, soyad vb. bilgi tutmalı onun dışında adres bilgisini tutmamalı, adres bilgisi adres tablosunda olmalı.
+
+Primary key default clustered index olarak oluşur.
+
+**OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
+OLTP (online transactional processing) büyük miktarda kısa çevrimiçi (online) veri işlemleri için özelleştirilmiş sistemlerdir (INSERT, UPDATE, DELETE). OLTP. sistemleri ana noktası çoklu erişime sahip fiziksel ortamlarda veri bütünlüğünü koruyarak saniye başına çok sayıda işleme ve tanımlama gerçekleştirmeleridir. OLTP veritabanlarında detaylı ve anlık veriler tutulurlar, bu veriler genelde 3NF modeli normalleştirmeleriyle saklanırlar. (Database Normalization)
+
+OLAP (online analytical processing) ise OLTP’ye göre düşük sayıda işlem sayısı söz konusudur. Sorgular (queries) karmaşıktır ve veriler toplanmış veya özetlenmiş yapıdadır. OLAP sistemlerinde verimlilik ölçütü sorgulara tepki verme süresidir. OLAP uygulamalarında veri madenciliği tekniklerinin hakimdir. OLAP veritabanlarında birleştirilmiş, özetlenmiş, toplanmış geçmişten biriktirilmiş (historical data) verilerin çok boyutlu (multi-dimensional) şemalarda ki bu çoğunlukla yıldız şeması (star schema) ve türevleriyle saklandığı ambarlarıdır.
+
+
