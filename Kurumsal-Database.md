@@ -21,7 +21,7 @@ Tablolar yapılırken single responsibility düşünmek lazım yani bir tablo sa
 
 Primary key default clustered index olarak oluşur.
 
-![ssh_keys](https://github.com/erkan4534/tutorials/blob/main/kurumsal_database_mimari.JPG)
+(https://github.com/erkan4534/tutorials/blob/main/kurumsal_database_mimari.JPG)
 
 
 **OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
