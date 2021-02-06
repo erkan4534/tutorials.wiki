@@ -1,0 +1,1 @@
+Derlediğim notlar
