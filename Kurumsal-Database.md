@@ -21,6 +21,9 @@ Tablolar yapılırken single responsibility düşünmek lazım yani bir tablo sa
 
 Primary key default clustered index olarak oluşur.
 
+![ssh_keys](https://github.com/erkan4534/tutorials/blob/main/kurumsal_database_mimari.JPG)
+
+
 **OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
 
 **OLTP** (online transactional processing) büyük miktarda kısa çevrimiçi (online) veri işlemleri için özelleştirilmiş sistemlerdir (INSERT, UPDATE, DELETE). OLTP. sistemleri ana noktası çoklu erişime sahip fiziksel ortamlarda veri bütünlüğünü koruyarak saniye başına çok sayıda işleme ve tanımlama gerçekleştirmeleridir. OLTP veritabanlarında detaylı ve anlık veriler tutulurlar, bu veriler genelde 3NF modeli normalleştirmeleriyle saklanırlar. (Database Normalization)
