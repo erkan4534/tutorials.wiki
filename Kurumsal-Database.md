@@ -23,8 +23,8 @@ Primary key default clustered index olarak oluşur.
 
 **OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
 
-OLTP (online transactional processing) büyük miktarda kısa çevrimiçi (online) veri işlemleri için özelleştirilmiş sistemlerdir (INSERT, UPDATE, DELETE). OLTP. sistemleri ana noktası çoklu erişime sahip fiziksel ortamlarda veri bütünlüğünü koruyarak saniye başına çok sayıda işleme ve tanımlama gerçekleştirmeleridir. OLTP veritabanlarında detaylı ve anlık veriler tutulurlar, bu veriler genelde 3NF modeli normalleştirmeleriyle saklanırlar. (Database Normalization)
+**OLTP** (online transactional processing) büyük miktarda kısa çevrimiçi (online) veri işlemleri için özelleştirilmiş sistemlerdir (INSERT, UPDATE, DELETE). OLTP. sistemleri ana noktası çoklu erişime sahip fiziksel ortamlarda veri bütünlüğünü koruyarak saniye başına çok sayıda işleme ve tanımlama gerçekleştirmeleridir. OLTP veritabanlarında detaylı ve anlık veriler tutulurlar, bu veriler genelde 3NF modeli normalleştirmeleriyle saklanırlar. (Database Normalization)
 
-OLAP (online analytical processing) ise OLTP’ye göre düşük sayıda işlem sayısı söz konusudur. Sorgular (queries) karmaşıktır ve veriler toplanmış veya özetlenmiş yapıdadır. OLAP sistemlerinde verimlilik ölçütü sorgulara tepki verme süresidir. OLAP uygulamalarında veri madenciliği tekniklerinin hakimdir. OLAP veritabanlarında birleştirilmiş, özetlenmiş, toplanmış geçmişten biriktirilmiş (historical data) verilerin çok boyutlu (multi-dimensional) şemalarda ki bu çoğunlukla yıldız şeması (star schema) ve türevleriyle saklandığı ambarlarıdır.
+**OLAP** (online analytical processing) ise OLTP’ye göre düşük sayıda işlem sayısı söz konusudur. Sorgular (queries) karmaşıktır ve veriler toplanmış veya özetlenmiş yapıdadır. OLAP sistemlerinde verimlilik ölçütü sorgulara tepki verme süresidir. OLAP uygulamalarında veri madenciliği tekniklerinin hakimdir. OLAP veritabanlarında birleştirilmiş, özetlenmiş, toplanmış geçmişten biriktirilmiş (historical data) verilerin çok boyutlu (multi-dimensional) şemalarda ki bu çoğunlukla yıldız şeması (star schema) ve türevleriyle saklandığı ambarlarıdır.
 
 
