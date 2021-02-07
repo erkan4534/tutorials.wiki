@@ -149,3 +149,16 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
         mutliLine.operation(5,4);
 	
 ```
+
+***
+### Method References
+
+Java 8 ile beraber method referans çıkmıştır aslında lamdan ile aynı göreve görmektedir, tek farkı daha kolay kısa olmasıdır.
+Üç çeşit tipi vardır:
+
+1.Reference to a static method.
+2.Reference to an instance method.
+3.Reference to a constructor.
+
+
+
