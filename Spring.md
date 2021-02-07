@@ -1,9 +1,4 @@
-
-* [Giriş](#Giriş)
 * [Coupled-and-Decoupled](#Coupled-and-Decoupled)
-
-
-# Giriş
 
 Spring, java uygulamalari/application gelistirmek icin kullanilan lightweight bir frameworktur.
 
