@@ -188,7 +188,7 @@ public class MethodReferenceDemo {
         System.out.println(mi.isEvenNumber(20));//true
         
         
-        System.out.println("-------------------------------");//true
+        System.out.println("-------------------------------");
         
         MyFunctionalInterface mi2 = MethodReferenceDemo::myImplementation;
         
