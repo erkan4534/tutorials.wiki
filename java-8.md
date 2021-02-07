@@ -1,5 +1,6 @@
 
 [Lamda-expression](#lamda-expression)
+
 [Method-References](#Method-References)
 
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
