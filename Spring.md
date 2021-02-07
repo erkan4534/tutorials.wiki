@@ -71,7 +71,7 @@ quartz
 
 Spring coupled olan bir sistemi decoupled yapmaktadır. Örnekler aşağıdaki gibidir
 
-```
+```java
 package _01.coupled.model;
 
 public class Car {
@@ -89,7 +89,7 @@ public class Car {
     }
 }
 ```
-```
+```java
 package _01.coupled.model;
 
 public class Tire {
