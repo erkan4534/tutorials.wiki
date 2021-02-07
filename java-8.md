@@ -112,8 +112,19 @@ public class LamdaExample {
         Function<Integer, Integer> func2 = y -> y;
         Integer result = func1.andThen(func2).apply(10); //once birinci fonksiyon calisir son ikinci fonksiyon
          
-        System.out.println(result);
-	}
+        System.out.println(result);        
 }  
 
+```
+Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süslü parantezler arasında istediğimiz işlemleri yapabiliriz.
+
+```java
+        Matematics mutliLine = (a, b) -> {
+        System.out.println("First line…");
+        System.out.println("Result is: ");
+        System.out.println(a + b);
+        };
+        
+        mutliLine.operation(5,4);
+	
 ```
