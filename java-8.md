@@ -154,6 +154,7 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
 ### Method References
 
 Java 8 ile beraber method referans çıkmıştır aslında lamdan ile aynı göreve görmektedir, tek farkı daha kolay kısa olmasıdır.
+
 Üç çeşit tipi vardır:
 
 1. Reference to a static method.
