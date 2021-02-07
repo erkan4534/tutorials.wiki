@@ -99,7 +99,7 @@ public class Tire {
    }
 }
 ```
-```
+```java
 package _01.coupled.test;
 
 import _01.coupled.model.Car;
