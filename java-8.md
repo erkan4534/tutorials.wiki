@@ -158,7 +158,7 @@ Java 8 ile beraber method referans çıkmıştır aslında lamdan ile aynı gör
 Üç çeşit tipi vardır:
 
 **1.** Reference to a static method.
-**2.**Reference to an instance method.
+**2.** Reference to an instance method.
 **3.** Reference to a constructor.
 
 
