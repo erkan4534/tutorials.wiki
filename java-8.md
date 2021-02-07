@@ -270,4 +270,22 @@ public class ConstructorReference {
 
 5)   (someOtherString) -> someString.concat(someOtherString)   ---   someString::concat
 
+package java8;
+
+public class App {
+
+	public static void main(String[] args) {
+		System.out.println(process("Hello World!", String::toUpperCase));
+	}
+
+	private static String process(String str, Proccessor proccessor) {
+		return proccessor.process(str);
+	}
+}
+
+@FunctionalInterface
+interface Proccessor {
+	String process(String str);
+}
+
 ```
