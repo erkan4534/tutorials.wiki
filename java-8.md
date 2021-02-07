@@ -1,5 +1,6 @@
 
 [Lamda-expression](#lamda-expression)
+[Method-References](#Method-References)
 
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
 Functional interface’ler tanımlanırken, @FunctionalInterface anotasyonu kullanması zorunlu değildir. Bu anotasyon sadece validasyon yapma amacıyla kullanılır. Eğer anotasyon eklenirse ve birden fazla abstract metot eklenmeye çalışılırsa, bu durumda compile error verecektir.
@@ -151,7 +152,7 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
 ```
 
 ***
-### Method References
+### [Method-References]Method-References
 
 Java 8 ile beraber method referans çıkmıştır aslında lamdan ile aynı göreve görmektedir, tek farkı daha kolay kısa olmasıdır.
 
