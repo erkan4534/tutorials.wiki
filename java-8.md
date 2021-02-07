@@ -256,7 +256,7 @@ public class ConstructorReference {
 
 
 ```
-**Lamda vs Method referances for string**
+**Lamda vs Method referances for String**
 
 ```java
 
