@@ -73,6 +73,25 @@ interface Proccessor {
 Function ile @FunctionalInterface aynı işlevi görmektedir Function içerisine lamda yazarak da lamda expression yazılabilir aşağıdaki örneklerini göreceksiniz. Ayrıca aşağıda aynı şekilde hem lamda hemde anonymous class ile yapılan örnekleri inceleyerek lamda farkını görebilirsiniz.
 
 ```java
+package java8;
+
+import java.util.function.Function;
+
+public class App {
+
+	public static void main(String[] args) {
+
+		System.out.println(process("Hello World!", str -> str.toLowerCase()));
+	}
+
+	private static String process(String str, Function<String,String> proccessor) {
+		return proccessor.apply(str);
+	}
+}
+
+```
+
+```java
 
 package java8;
 
