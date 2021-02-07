@@ -67,7 +67,7 @@ jax-rs , jax-ws , hessian, jms
 job scheduling
 quartz
 
-# Coupled-and-Decoupled
+###  Coupled-and-Decoupled
 
 Spring coupled olan bir sistemi decoupled yapmaktadır. Örnekler aşağıdaki gibidir
 
