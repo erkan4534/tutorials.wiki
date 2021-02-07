@@ -69,3 +69,51 @@ interface Proccessor {
 	String process(String str);
 }
 ```
+
+Function ile @FunctionalInterface aynı işlevi görmektedir Function içerisine lamda yazarak da lamda expression yazılabilir aşağıdaki örneklerini göreceksiniz. Ayrıca aşağıda aynı şekilde hem lamda hemde anonymous class ile yapılan örnekleri inceleyerek lamda farkını görebilirsiniz.
+
+```java
+
+package java8;
+
+import java.util.function.Function;
+
+@FunctionalInterface
+interface Matematics {
+	void operation(int a, int b);
+}
+
+public class LamdaExample {
+
+    public static void main(String[] args) {
+
+	Matematics multiply1 = (int a, int b) -> System.out.println("Multiply1: " + (a * b));
+	multiply1.operation(10, 6);//60
+				
+	Matematics multiply2 = new Matematics() {
+	     @Override
+	     public void operation(int a, int b) {
+		 System.out.println("Multiply2: " + (a * b));//60				
+	     }
+	};
+	multiply2.operation(10, 6);	
+	
+		
+        Function<Integer, Integer> functionExample = (x) -> (x*x); 
+        System.out.println(functionExample.apply(10));//10
+		
+		
+	Function<Integer, Function<Integer, Integer>> multiply3 = x -> (y -> x * y); 
+        System.out.println(multiply3.apply(10).apply(6));//60
+        
+
+        Function<Integer, Integer> func1 = x -> x;
+
+        Function<Integer, Integer> func2 = y -> y;
+        Integer result = func1.andThen(func2).apply(10); //once birinci fonksiyon calisir son ikinci fonksiyon
+         
+        System.out.println(result);
+	}
+}  
+
+```
