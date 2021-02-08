@@ -292,3 +292,114 @@ interface Proccessor {
 }
 
 ```
+
+map() =Array'in tipini değiştirir.
+filter() :Data yı filtrelemek için kullanılır. findAny ve findFirst metotları filter ile kullanılır
+findAny() :Herhangi bir datayı çeken bir methoddur. FindAny ile birlikte orElse() kullanılması gerekir, orElse ilede bir data bulunmazsa geriye null veya başka bir obje dönülebilir
+findFirst() :findAny ile kullanımı aynı tek fark istenen kritere uygun ilk datayı çeker.
+
+```java
+
+import java.math.BigDecimal;
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+
+class Employee {
+
+	private String name;
+	private int age;
+	private BigDecimal salary;
+
+	public Employee(String name, int age, BigDecimal salary) {
+		this.name = name;
+		this.age = age;
+		this.salary = salary;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public int getAge() {
+		return age;
+	}
+
+	public BigDecimal getSalary() {
+		return salary;
+	}
+
+	@Override
+	public String toString() {
+		return "Employee [name=" + name + ", age=" + age + ", salary=" + salary + "]";
+	}
+
+}
+
+
+public class App {
+
+	public static void main(String[] args) {
+
+		List<Employee> employeeList = Arrays.asList(new Employee("ali", 30, new BigDecimal(10000)),
+				new Employee("kemal", 60, new BigDecimal(100000)), new Employee("kemal", 27, new BigDecimal(20000)),
+				new Employee("mahmut", 33, new BigDecimal(30000)), new Employee("kemal", 40, new BigDecimal(50000)));
+
+		List<String> nameList1 = employeeList.stream().map(x -> x.getName()).collect(Collectors.toList());
+		System.out.println(nameList1); // [ali, kemal, mahmut]
+
+		List<String> nameList2 = employeeList.stream().map(x -> x.getName()).map(String::toUpperCase)
+				.collect(Collectors.toList());
+		System.out.println(nameList2); // [ALİ, KEMAL, MAHMUT]
+
+		List<String> nameList3 = employeeList.stream().filter(x -> x.getName() != "ali").map(x -> x.getName())
+				.collect(Collectors.toList());
+		System.out.println(nameList3);// [kemal, mahmut]
+
+		Employee employee1 = employeeList.stream().filter(x -> x.getName().equals("kemal")).findAny().orElse(null);
+		System.out.println(employee1);// Employee [name=kemal, age=27, salary=20000]
+
+		Employee employee2 = employeeList.stream().filter(x -> x.getName().equals("kemal")).findFirst().orElse(null);
+		System.out.println(employee2);// Employee [name=kemal, age=27, salary=20000]
+
+		List<Employee> employeeList1 = employeeList.stream()
+				.filter(x -> x.getName().equals("kemal") && x.getSalary().equals(new BigDecimal(50000)))
+				.collect(Collectors.toList());
+		System.out.println(employeeList1);// [Employee [name=kemal, age=40, salary=50000]]
+
+		List<Employee> employeeList2 = employeeList.stream().filter(x -> {
+
+			if (x.getName().equals("kemal") && x.getSalary().equals(new BigDecimal(50000))) {
+				return true;
+			} else {
+				return false;
+			}
+		}).collect(Collectors.toList());
+		
+		System.out.println(employeeList2);//[Employee [name=kemal, age=40, salary=50000]]
+		
+		employeeList.stream().forEach(x->System.out.println(x.getName()));
+		/*
+		ali
+		kemal
+		kemal
+		mahmut
+		kemal
+		*/
+		
+		employeeList.stream().map(x->x.getName()).forEach(System.out::println);
+		
+		/*
+		ali
+		kemal
+		kemal
+		mahmut
+		kemal
+		*/
+		
+		
+	}
+}
+
+```
+
