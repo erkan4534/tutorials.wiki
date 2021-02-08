@@ -3,6 +3,8 @@
 
 [Method-References](#Method-References)
 
+[Stream](#Stream)
+
 ### Lamda-expression
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
 Functional interface’ler tanımlanırken, @FunctionalInterface anotasyonu kullanması zorunlu değildir. Bu anotasyon sadece validasyon yapma amacıyla kullanılır. Eğer anotasyon eklenirse ve birden fazla abstract metot eklenmeye çalışılırsa, bu durumda compile error verecektir.
@@ -294,6 +296,10 @@ interface Proccessor {
 ```
 
 ***
+
+### Stream
+
+Yığınsal verileri kolay işlemek açısından Stream API yeniliği getirilmiştir. Aşağıda bazı stream api methodlarının kullanım şekil ve örnekleri verilmiştir.
 
 **map() :** Array'in tipini değiştirir.
 
