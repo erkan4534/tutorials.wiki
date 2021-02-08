@@ -295,13 +295,13 @@ interface Proccessor {
 
 ***
 
-map() =Array'in tipini değiştirir.
+**map() :** Array'in tipini değiştirir.
 
-filter() :Data yı filtrelemek için kullanılır. findAny ve findFirst metotları filter ile kullanılır.
+**filter() :** Data yı filtrelemek için kullanılır. findAny ve findFirst metotları filter ile kullanılır.
 
-findAny() :Herhangi bir datayı çeken bir methoddur. FindAny ile birlikte orElse() kullanılması gerekir, orElse ilede bir data bulunmazsa geriye null veya başka bir obje dönülebilir.
+**findAny() :** Herhangi bir datayı çeken bir methoddur. FindAny ile birlikte orElse() kullanılması gerekir, orElse ilede bir data bulunmazsa geriye null veya başka bir obje dönülebilir.
 
-findFirst() :findAny ile kullanımı aynı tek fark istenen kritere uygun ilk datayı çeker.
+**findFirst() :** findAny ile kullanımı aynı tek fark istenen kritere uygun ilk datayı çeker.
 
 ```java
 
