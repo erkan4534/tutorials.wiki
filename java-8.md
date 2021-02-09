@@ -415,6 +415,18 @@ public class App {
 ```
 ### Optinal
 ```java
+Optinal özelliğinin üç çeşiti vardır:
+
+**empty**
+Boş bir optinal oluşturur.
+
+**of**
+Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul etmez.
+
+**ofNullable**
+
+Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul eder.
+
 
 
 
