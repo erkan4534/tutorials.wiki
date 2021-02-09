@@ -36,8 +36,14 @@ Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolo
 
 
 
+
+
 2)2N Kuralı
+
 Kavramsal olarak farklı olan datalar ayrı tablolarda tutulmalıdır.
+
+
+3)3N Kuralı
 
 
 
