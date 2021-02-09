@@ -32,10 +32,9 @@ Toplam 5 normal forma vardır. Her biri insert,update ve delete işlemlerimizi k
 
 1)1N Kuralı
 
-Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolonlara yazılmalıdır. Birden fazla bilgi tek sütunda(column) olmamalıdır.
+Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolonlara yazılmalıdır. Birden fazla bilgi tek sütunda(column) olmamalıdır.Örneğin ad soyad bilgisi ayrı ayrı kolonda olmalıdır
 
-
-
+![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/atomic.png)
 
 
 2)2N Kuralı
