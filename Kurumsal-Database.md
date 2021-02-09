@@ -30,19 +30,22 @@ Normalizasyon aslında veri tekrarını azaltmaktır. Veri tekrarının azalmas�
 
 Toplam 5 normal forma vardır. Her biri insert,update ve delete işlemlerimizi kolaylaştırmak için yapılmıştır.
 
-1)1N Kuralı
+**1)1N Kuralı**
 
 Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolonlara yazılmalıdır. Birden fazla bilgi tek sütunda(column) olmamalıdır.Örneğin ad soyad bilgisi ayrı ayrı kolonda olmalıdır
 
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/atomic.png)
 
+![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N1.png)
 
-2)2N Kuralı
+**2)2N Kuralı**
 
 Kavramsal olarak farklı olan datalar ayrı tablolarda tutulmalıdır.
 
+![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N2.png)
 
-3)3N Kuralı
+
+**3)3N Kuralı**
 
 
 
