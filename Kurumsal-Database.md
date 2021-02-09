@@ -24,6 +24,45 @@ Primary key default clustered index olarak oluşur.
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/kurumsal_database_mimari.JPG)
 
 
+### Normalizasyon kuralları
+
+Normalizasyon aslında veri tekrarını azaltmaktır. Veri tekrarının azalması demek memoriyden tasarruf edilmesi demektir. Normalizasyon, ilişkisel modelin bulucusu Edgar F. Codd (1970) tarafından tanıtılmıştır ve artık bir standart haline gelmiştir.
+
+Toplam 5 normal forma vardır. Her biri insert,update ve delete işlemlerimizi kolaylaştırmak için yapılmıştır.
+
+1)1N Kuralı
+
+Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolonlara yazılmalıdır. Birden fazla bilgi tek sütunda(column) olmamalıdır.
+
+
+
+2)2N Kuralı
+Kavramsal olarak farklı olan datalar ayrı tablolarda tutulmalıdır.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
 
 **OLTP** (online transactional processing) büyük miktarda kısa çevrimiçi (online) veri işlemleri için özelleştirilmiş sistemlerdir (INSERT, UPDATE, DELETE). OLTP. sistemleri ana noktası çoklu erişime sahip fiziksel ortamlarda veri bütünlüğünü koruyarak saniye başına çok sayıda işleme ve tanımlama gerçekleştirmeleridir. OLTP veritabanlarında detaylı ve anlık veriler tutulurlar, bu veriler genelde 3NF modeli normalleştirmeleriyle saklanırlar. (Database Normalization)
