@@ -51,6 +51,7 @@ Veri tekrarını azaltmak için tanım tabloları oluşturulur
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N3.png)
 
 **4N Kuralı**
+
 Veri tekrarını azaltamak için many to many ilişki yapmak için tablolar oluşturulur.
 
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N4_1.png)
@@ -58,26 +59,10 @@ Veri tekrarını azaltamak için many to many ilişki yapmak için tablolar olu�
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N4_2.png)
 
 **5N Kuralı**
+
 Null sorunun çözmek için ilişki tablolar yaratılma devam edilerek sorun çözülür.
 
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N5.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 **OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
