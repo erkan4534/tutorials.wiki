@@ -414,7 +414,7 @@ public class App {
 
 ```
 ### Optinal
-```java
+
 Optinal özelliğinin üç çeşiti vardır:
 
 **empty**
@@ -427,7 +427,7 @@ Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul etmez.
 
 Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul eder.
 
-
+```java
 
 
 ```
