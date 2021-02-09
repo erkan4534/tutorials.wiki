@@ -417,11 +417,11 @@ public class App {
 
 Optinal özelliğinin üç çeşiti vardır:
 
-**empty**:Boş bir optinal oluşturur.
+**empty** : Boş bir optinal oluşturur.
 
-**of**:Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul etmez.
+**of** : Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul etmez.
 
-**ofNullable**:Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul eder.
+**ofNullable** : Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul eder.
 
 ```java
 
