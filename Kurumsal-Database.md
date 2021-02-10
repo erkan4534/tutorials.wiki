@@ -21,6 +21,8 @@ Tablolar yapılırken single responsibility düşünmek lazım yani bir tablo sa
 
 Primary key default clustered index olarak oluşur.
 
+![database_question](https://github.com/erkan4534/tutorials/blob/main/database_question.png)
+
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/kurumsal_database_mimari.JPG)
 
 
