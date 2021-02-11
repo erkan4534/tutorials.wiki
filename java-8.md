@@ -502,7 +502,7 @@ public class HashMapUsing {
 ```
 ### Iterator
 
-For da loop yaparken herhangi bir elementi remove ederseniz eğer ConcurrentModificationException hatası alırsınız, remove işlemini external iterator ile yapmalısınız
+For da loop yaparken herhangi bir elementi remove ederseniz eğer _ConcurrentModificationException _hatası alırsınız, remove işlemini external iterator ile yapmalısınız
 
 ```java
 package java8;
