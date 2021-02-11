@@ -5,6 +5,8 @@
 
 [Stream](#Stream)
 
+[HashMap]#HashMap
+
 ### Lamda-expression
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
 Functional interface’ler tanımlanırken, @FunctionalInterface anotasyonu kullanması zorunlu değildir. Bu anotasyon sadece validasyon yapma amacıyla kullanılır. Eğer anotasyon eklenirse ve birden fazla abstract metot eklenmeye çalışılırsa, bu durumda compile error verecektir.
@@ -413,7 +415,7 @@ public class App {
 }
 
 ```
-Map
+### HashMap
 
 ```java
 package java8;
