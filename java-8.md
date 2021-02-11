@@ -7,6 +7,8 @@
 
 [HashMap](#HashMap)
 
+[Iterator](#Iterator)
+
 ### Lamda-expression
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
 Functional interface’ler tanımlanırken, @FunctionalInterface anotasyonu kullanması zorunlu değildir. Bu anotasyon sadece validasyon yapma amacıyla kullanılır. Eğer anotasyon eklenirse ve birden fazla abstract metot eklenmeye çalışılırsa, bu durumda compile error verecektir.
@@ -456,7 +458,6 @@ public class HashMapUsing {
 		44=Banana
 		*/
 
-
 		for (String resultValue : map.values()) {
 			System.out.println("Result: " + resultValue);
 		}
@@ -494,16 +495,54 @@ public class HashMapUsing {
 		Result: 11
 		Result: 44
 		*/
-
-	
-
-	
 		      
 	}
 
 }
+```
+### Iterator
+
+```java
+package java8;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+
+public class IteratorUsing {
+
+    public static void main(String[] args) {
+
+	List<String> words1 = new ArrayList<>(Arrays.asList("pen", "pencil","sky", "blue", "dog"));
+
+        for (String word: words1) {
+
+            if ("sky".equals(word)) {
+
+            	words1.remove(word); **/*ConcurrentModificationException*/**
+            }
+        }
+
+        List<String> words2 = new ArrayList<>(Arrays.asList("pen", "pencil","sky", "blue", "dog"));
+        
+        Iterator<String> iter = words2.iterator();
+
+        while (iter.hasNext()) {
+            String s = iter.next();
+
+            if ("sky".equals(s)) {
+                iter.remove();
+            }
+        }
+        
+        System.out.println(words2); /*[pen, pencil, blue, dog]*/
+        
+	}
+}
 
 ```
+
 
 ### Optinal
 
