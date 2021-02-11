@@ -412,6 +412,8 @@ public class App {
 	}
 }
 
+```
+Map
 
 ```java
 package java8;
@@ -499,12 +501,8 @@ public class HashMapUsing {
 
 }
 
-
-
 ```
 
-
-```
 ### Optinal
 
 Optinal özelliğinin üç çeşiti vardır:
