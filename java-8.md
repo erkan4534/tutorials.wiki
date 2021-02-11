@@ -3,7 +3,7 @@
 
 [Method-References](#Method-References)
 
-[Stream](#Stream)
+[Stream for List,filter,anyfirst,](#Stream)
 
 [HashMap](#HashMap)
 
