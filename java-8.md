@@ -5,7 +5,7 @@
 
 [Stream](#Stream)
 
-[HashMap]#HashMap
+[HashMap](#HashMap)
 
 ### Lamda-expression
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
