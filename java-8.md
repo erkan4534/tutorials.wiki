@@ -502,6 +502,8 @@ public class HashMapUsing {
 ```
 ### Iterator
 
+For da loop yaparken herhangi bir elementi remove ederseniz eğer ConcurrentModificationException hatası alırsınız, remove işlemini external iterator ile yapmalısınız
+
 ```java
 package java8;
 
@@ -520,7 +522,7 @@ public class IteratorUsing {
 
             if ("sky".equals(word)) {
 
-            	words1.remove(word); **/*ConcurrentModificationException*/**
+            	words1.remove(word); **ConcurrentModificationException**
             }
         }
 
