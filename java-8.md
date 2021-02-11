@@ -412,6 +412,98 @@ public class App {
 	}
 }
 
+
+```java
+package java8;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+import java.util.stream.Collectors;
+
+public class HashMapUsing {
+
+	public static void main(String[] args) {
+		Map<Integer, String> map = new HashMap<Integer, String>();
+		map.put(11, "Apple");
+		map.put(22, "Orange");
+		map.put(33, "Kiwi");
+		map.put(44, "Banana");
+
+		for (Entry<Integer, String> entrySet : map.entrySet()) {
+			if (entrySet.getKey().intValue() == 11 && entrySet.getValue().equals("Apple")) {
+				System.out.println(entrySet);
+			}
+		}
+		//11=Apple
+	
+		Map<Integer, String> entrySetStream = map.entrySet().stream()
+				.filter(m -> m.getKey().intValue() == 11 && m.getValue().equals("Apple"))
+				.collect(Collectors.toMap(m -> m.getKey(), m -> m.getValue()));
+
+		System.out.println("Result: " + entrySetStream); 
+		//Result: {11=Apple}
+		
+		map.entrySet().stream().forEach(x->System.out.println(x));
+		/*
+		33=Kiwi
+		22=Orange
+		11=Apple
+		44=Banana
+		*/
+
+
+		for (String resultValue : map.values()) {
+			System.out.println("Result: " + resultValue);
+		}
+		/*
+		Result: Kiwi
+		Result: Orange
+		Result: Apple
+		Result: Banana
+		*/
+		
+	    map.values().forEach(x -> System.out.println("Result: " + x));
+		
+		/*
+		Result: Kiwi
+		Result: Orange
+		Result: Apple
+		Result: Banana
+		*/
+		
+		for (Integer resultKeySet : map.keySet()) {
+			System.out.println("Result: " + resultKeySet);
+		}
+		
+		/*
+		Result: 33
+		Result: 22
+		Result: 11
+		Result: 44
+		*/
+		
+		map.keySet().forEach(x -> System.out.println(x));
+		/*
+		Result: 33
+		Result: 22
+		Result: 11
+		Result: 44
+		*/
+
+	
+
+	
+		      
+	}
+
+}
+
+
+
+```
+
+
 ```
 ### Optinal
 
