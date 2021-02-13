@@ -9,7 +9,7 @@
 
 [Iterator](#Iterator)
 
-[equals and hashcode](#equals and hashcode)
+[equals-and-hashcode](#equals-and-hashcode)
 
 ### Lamda-expression
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
@@ -547,7 +547,7 @@ public class IteratorUsing {
 
 ```
 
-### equals and hashcode
+### equals-and-hashcode
 
 Java da her sınıf object sınıfın miras almıştır.equals ve hashcode metotları object sınıfından gelmektedir böylelikle default olarak here sınıfta bulunmaktadır.Java da == işareti iki objenin referansını kontrol eder eğer equals ezilmemişse o da default olarak referans kontrol eder.Eğer sınıf içersinde quals ezilmişse mantıksal kontrol yapar eğer attributelerindeki değerler eşitse true olur değilse false olur.
 
