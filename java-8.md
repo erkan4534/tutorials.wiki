@@ -9,6 +9,8 @@
 
 [Iterator](#Iterator)
 
+[equals and hashcode](#equals and hashcode)
+
 ### Lamda-expression
 Functional interface’ler, lambda expression’ların kullanılabilmesi için tanımlanırlar.
 Functional interface’ler tanımlanırken, @FunctionalInterface anotasyonu kullanması zorunlu değildir. Bu anotasyon sadece validasyon yapma amacıyla kullanılır. Eğer anotasyon eklenirse ve birden fazla abstract metot eklenmeye çalışılırsa, bu durumda compile error verecektir.
@@ -545,6 +547,122 @@ public class IteratorUsing {
 
 ```
 
+### equals and hashcode
+
+Java da her sınıf object sınıfın miras almıştır.equals ve hashcode metotları object sınıfından gelmektedir böylelikle default olarak here sınıfta bulunmaktadır.Java da == işareti iki objenin referansını kontrol eder eğer equals ezilmemişse o da default olarak referans kontrol eder.Eğer sınıf içersinde quals ezilmişse mantıksal kontrol yapar eğer attributelerindeki değerler eşitse true olur değilse false olur.
+
+Java da bir sınıfın equal metodu ezilmişse hashcode da ezilmelidir,java bunu kendi doc'unda altını çizerek belirtimştir çünkü değerleri eşit olan iki sınıfın equals metodu ezilmiş ama hashcode'u ezilmemişse set ve map tarzındaki collectionlar da iki ayrı nesne görünür ezilmişse tek nesne görülür.
+
+Collectionlar hashCode'u index aramasında performans sağlamak için kullanmaktasır.Collection önce bucket'a bakar sonra equals'a bakar.Tüm neslerin eğer hashcode'e eşilenirse tüm objeler tek bucket da olur böyle performans düşer ama eğer farklı hashcode olursa farklı bucketlara nesneler gider ve nesler farklı farklı bucketlar olur buda performans artışına neden olur.
+
+
+```java
+package hashCode;
+
+import java.util.HashSet;
+import java.util.Set;
+
+class Account {
+
+	private int accountNumber;
+	private String holderName;
+
+	public Account(int accountNumber, String holderName) {
+		this.accountNumber = accountNumber;
+		this.holderName = holderName;
+	}
+
+	public String getHolderName() {
+		return holderName;
+	}
+
+	public void setHolderName(String holderName) {
+		this.holderName = holderName;
+	}
+
+	public int getAccountNumber() {
+		return accountNumber;
+	}
+
+	@Override
+	public int hashCode() {
+		final int prime = 31;
+		int result = 1;
+		result = prime * result + accountNumber;
+		result = prime * result + ((holderName == null) ? 0 : holderName.hashCode());
+		return result;
+	}
+
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Account other = (Account) obj;
+		if (accountNumber != other.accountNumber)
+			return false;
+		if (holderName == null) {
+			if (other.holderName != null)
+				return false;
+		} else if (!holderName.equals(other.holderName))
+			return false;
+		return true;
+	}
+
+}
+
+public class Test {
+
+	public static void main(String[] args) {
+
+		Account account1 = new Account(12, "isbankasi");
+
+		Account account2 = new Account(12, "isbankasi");
+
+		System.out.println(account1.equals(account2));// true anlamsal olarak
+														// esit
+
+		System.out.println(account1 == account2);// false çünkü referansları farklı
+
+		Set<Account> accountSet = new HashSet<Account>();
+
+		accountSet.add(account1);
+		accountSet.add(account2);
+
+		System.out.println(accountSet); tek nesen görünür çünkü hashcode ezilmiştir eğer ezilmeseydi iki nesne görünürdü.
+
+		String d1 = new String("12");
+		String d2 = new String("12");
+
+		System.out.println(d1.equals(d2));// true cunku equal metodu ezilmis durumda
+
+		System.out.println(d1 == d2);// false cunuku farkli referans gosterir
+
+		String d3 = "12";
+		String d4 = "12";
+
+		System.out.println(d3.equals(d4)); // true
+		System.out.println(d3 == d4); // true   string literal nesne alınmakta dolayısıyla aynı string aynı nesneyi gösterir
+
+		Set<String> stringSet1 = new HashSet<String>(); //tek nesne görünür çünkü equals ve hashcode ezilmiştir.
+		stringSet1.add(d3);
+		stringSet1.add(d4);
+
+		System.out.println(stringSet1);
+
+		Set<String> stringSet2 = new HashSet<String>();//tek nesne görünür çünkü equals ve hashcode ezilmiştir.
+		stringSet2.add(d1);
+		stringSet2.add(d2);
+
+		System.out.println(stringSet2);//tek nesne görünür
+
+	}
+
+}
+```
 
 ### Optinal
 
