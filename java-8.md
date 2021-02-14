@@ -5,6 +5,8 @@
 
 [Stream for List,filter,findAny,findFirst,map](#Stream)
 
+[Optinal](#Optinal)
+
 [HashMap](#HashMap)
 
 [Iterator](#Iterator)
@@ -674,7 +676,58 @@ Optinal özelliğinin üç çeşiti vardır:
 
 **ofNullable** : Bir nesneyi Optinal ile Wraplar. Parametre olarak null değer kabul eder.
 
+Option java 8 de null check kontrollü için kullanılmaktadır.Stream yapılarıda Option ile wraplanmıştır dolayısıyla streamlerde de Option özelliği kullanılmaktadır.
+
+ifPresent,orElseThrow,orElse,orElseGet kullanıları aşağdaki gibidir,açıklamalar ve console basılan değerler açıklamaların yanında yazmaktadır.
+
 ```java
+String text = null;
+Optional<String> checkNull = Optional.ofNullable(text);
+checkNull.ifPresent(x -> System.out.print(x));         //dolu ise if present çalışır
+
+Optional.ofNullable(text).orElseThrow(RuntimeException::new); //text alanı boşsa hata fırlatır.   
+Optional.ofNullable(text).orElseThrow(()->new RuntimeException("hata"));  //text alanı boşsa hata fırlatır.
+
+Optional<String> gender = Optional.ofNullable(text);
+System.out.println(gender.orElse("male"));    //test alanı bos olduğunda dolayı consola male yazar eğer text boş değilse text değerini yazar
+System.out.println(gender.orElseGet(() -> "male")); //test alanı bos olduğunda dolayı consola male yazar eğer text boş değilse text değerini yazar
+value.ifPresent(System.out::println);
+
+Optional<String> emptyGender = Optional.empty();
+System.out.println(emptyGender.orElse("male"));  //option boş olduğunda dolayı consola male yazar
+System.out.println(emptyGender.orElseGet(() -> "male"));//option boş olduğunda dolayı consola male yazar
 
 
+String text = "100";
+
+Optional<String> gender = Optional.ofNullable(text);
+System.out.println(gender.orElse("male"));  //text boş olmadığında consola 100 yazar
+System.out.println(gender.orElseGet(() -> "male")); //text boş olmadığında consola 100 yazar
+gender.ifPresent(System.out::println); //text boş olmadığında consola 100 yazar
+
+```
+
+Optional daki get() metodu ile değer alınabilir
+
+```java
+String[] str = new String[10];
+str[5] = "JAVA OPTIONAL CLASS EXAMPLE";
+Optional<String> checkNull = Optional.ofNullable(str[5]);
+
+if (checkNull.isPresent()) {
+	System.out.print(checkNull.get());
+} else {
+	System.out.println("String value is not present");
+}
+```
+
+```java
+String[] str = new String[10];
+str[5] = "JAVA OPTIONAL CLASS EXAMPLE";
+
+Optional<String> value = Optional.of(str[5]);
+
+System.out.println("Filtered value: " + value.filter((s) -> s.equals("Abc")).orElse("bulunamadi")); //Filtered value: bulunamadi
+
+System.out.println("Filtered value: " + value.filter((s) -> s.equals("JAVA OPTIONAL CLASS EXAMPLE")).orElse("bulunamadi")); //Filtered value: JAVA OPTIONAL CLASS EXAMPLE
 ```
