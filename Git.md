@@ -138,9 +138,13 @@ Or to force the delete:
 **rm -cache**
     •Removes cache from a specific file so that it can be added to the .gitignore
 
+**git reset --hard HEAD~1**
 
+Delete the most recent commit:
 
+**git reset --soft HEAD~1**
 
+Delete the most recent commit, without destroying the work you've done:
 
 
 
