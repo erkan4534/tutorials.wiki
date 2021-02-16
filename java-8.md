@@ -162,7 +162,7 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
         mutliLine.operation(5,4);
 	
 ```
-lamda example
+**example**
 
 ```java
 
