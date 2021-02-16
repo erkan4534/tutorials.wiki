@@ -162,6 +162,27 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
         mutliLine.operation(5,4);
 	
 ```
+lamda example
+
+```java
+
+	public static Integer reduce(List<Integer> numbers, Integer unit, BinaryOperator<Integer> operator) {
+		Integer result = unit;
+		for (Integer n : numbers) {
+			result = operator.apply(result, n);
+		}
+		return result;
+	}
+
+	public static Integer sum(List<Integer> numbers) {
+		return reduce(numbers, 0, (x, y) -> x + y);
+	}
+
+	public static Integer multiply(List<Integer> numbers) {
+		return reduce(numbers, 1, (x, y) -> x * y);
+	}
+
+```
 
 ***
 ### Method-References
