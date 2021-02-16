@@ -166,6 +166,22 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
 
 ```java
 
+package refactoring;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.function.BinaryOperator;
+
+public class Duplication {
+	public static void main(String[] args) {
+		List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
+		Integer product = Math.sum(numbers);
+		System.out.println(product);
+	}
+}
+
+class Math {
+
 	public static Integer reduce(List<Integer> numbers, Integer unit, BinaryOperator<Integer> operator) {
 		Integer result = unit;
 		for (Integer n : numbers) {
@@ -181,6 +197,7 @@ Eğer birden fazla satır olacaksa süslü parantezler arasına alınır. Süsl�
 	public static Integer multiply(List<Integer> numbers) {
 		return reduce(numbers, 1, (x, y) -> x * y);
 	}
+}
 
 ```
 
