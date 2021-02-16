@@ -43,6 +43,7 @@ public class Movie {
 }
 
 ```
+Movie class'ının Refactor edilmiş hali
 
 ```java
 package refactoring;
