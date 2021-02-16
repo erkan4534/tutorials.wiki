@@ -1,5 +1,5 @@
 
-Bir sistemde iç içe karışık if'lerde kurtulmak okuna birlirlik açısından önemlidir
+Bir sistemde iç içe karışık if'lerde kurtulmak okunabilirlik açısından önemlidir, ifleri parçalayarak daha okunur hale getirilebilir. Aşağıdaki Movie classında önce smell code hali sonrasında da düzenlenmiş halini görebilirsiniz. 
 
 ```java
 
