@@ -760,6 +760,51 @@ if (checkNull.isPresent()) {
 ```
 
 ```java
+public class CustomerWebService {
+
+    String country;
+
+    public CustomerWebService(String country) {
+        this.country = country;
+    }
+
+    public CustomerWebService() {
+
+    }
+
+
+    public CustomerWebService customerService(String str){
+
+        if(str.equalsIgnoreCase("tr")){
+            return new CustomerWebService("turkey");
+
+        }else if(str.equalsIgnoreCase("fr")){
+            return new CustomerWebService("france");
+        }
+
+        return null;
+
+    }
+
+
+
+    public static void main(String[] args) {
+
+        CustomerWebService customerWebService = new CustomerWebService();
+
+        Optional<CustomerWebService> checkNull = Optional.ofNullable(customerWebService.customerService("tgr"));
+
+        if(checkNull.isPresent()){
+            System.out.println(checkNull.get().country);
+        }
+
+
+
+    }
+}
+```
+
+```java
 String[] str = new String[10];
 str[5] = "JAVA OPTIONAL CLASS EXAMPLE";
 
