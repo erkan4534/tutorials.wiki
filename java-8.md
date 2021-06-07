@@ -759,6 +759,8 @@ if (checkNull.isPresent()) {
 }
 ```
 
+**Example**
+
 ```java
 public class CustomerWebService {
 
