@@ -1,5 +1,5 @@
 
-[Lamda-expression](#lamda-expression)g
+[Lamda-expression](#lamda-expression)
 
 [Method-References](#Method-References)
 
