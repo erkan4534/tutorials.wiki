@@ -1,5 +1,6 @@
 [IntelliJ-IDEA-keyboard-shortcuts](#IntelliJ-IDEA-keyboard-shortcuts)
 
+### IntelliJ-IDEA-keyboard-shortcuts
 * shit+F6 metod isimlerini degistirir
 * ctrl+D ile satır çoklanabilir
 * ctrl+alt+L kod formatlama
