@@ -1,7 +1,7 @@
 [IntelliJ-IDEA-keyboard-shortcuts](#IntelliJ-IDEA-keyboard-shortcuts)
 
-* shit+F6 metod isimlerini degistiri
-* ctrl+D ile satir coklanabilir
+* shit+F6 metod isimlerini degistirir
+* ctrl+D ile satır çoklanabilir
 * ctrl+alt+L kod formatlama
-* ctrl+P=constructor icin info verir
+* ctrl+P=constructor için info verir
 * ctrl+G=go to line
