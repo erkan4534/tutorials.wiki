@@ -71,5 +71,3 @@ Primitive Data Types larının büyüklükleri nedir?
 * Char data type is used to store any character
 
 ### Autoboxing-unboxing
-
-### markdown-header-header-number-two
