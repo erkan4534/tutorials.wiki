@@ -141,20 +141,17 @@ public class Test {
 }
 
 ```
-
 ***
-
 ###### Classloader 
 ### <b>`Classloader nedir`</b>
-
 ClassLoader Jvm contenti içersindeki classların bulmasına yarar. Sistem çalışırken java class’ını jvm’e yükler.Ayrı bunlar jvm’nin bir parçasıdır.Classloader’lar JVM’e paralel yükleme yapar.
 Üç tane class loader vardır:
 1-)System Class Loader = Kendi yazdığımız class’ları bulmak için kullanılar classLoader’dır.Kendi yazdığımız class’ları application class loader jvm’e atar.
 2-)Extension Class Loader =Dışarıdan yeni kütüphaneler eklendiyse  eğer bu classlar extension  classloader’a yüklenir.
 3-)Bootstrap Class Loader =Jdk class’lar bu classloader’a eklenir.Bootstrap diğer class loader’ların parent’ıdır.Boostrap ‘ın yüklendiği class’ları native olarak yükler ve developer bu class’ların içeriğini göremez.
 
-######Wrap
-
+***
+###### Wrap
 Integer.valueof(‘45’);   --- > büyük integer’a döndürür.Önce inçerde küçük int’a pars yapıyor sonra büyük integer’a sarıyor ve geriye yeni bir nesne veriyor.
 Ineger.parsInt(‘1’)  küçük integer’a dönüştürür yani primitiv’e döner.
 Caracter.Digit(‘C’)=-1 döner.
@@ -166,10 +163,10 @@ long value2 = value;
 
 Explicit casting = Büyük tipin küçük tipe cast edilmesi yalnız bu işlem otomatik değildir cast işlemini belirtmek gerekir.
 long value = 100;
-int  value2 = (int)value; 
+int  value2 = (int)value;
 
-String
-
+***
+###### String
    Javada bir string değişkenine değer atılınca heap deki string pool dan bir string alınır ,bu değişkene tekrardan bir değer setlenirse  pool dan başka bir string alınmış olur bu işleme string literal denir.
 Eğer string new’lenirse heap de string pool’un dışında yeni bir alan açılır.
 
@@ -178,10 +175,13 @@ Hashcode ve equals arasındaki fark
 Hashcode ve equals , obje class’nın birer metodu ve java da yazdığımız bütün sınıflar bu obje class’ından türer ve otomatik olarak bu metotları implemente eder.Equals’un anlamı obje referanslarını karşılaştırır = = ile aynı şeydir fakat wrapper class’lar da equals metodu ezilmiştir,karşılaitırılan iki objenin value’ları kontrol edilip ona göre value’lar eşitse true döner değilse false döner.İki obje equals metoduna göre eşitse hashcode’uda ayın interger’ı verir.
 Aynı class’ın farklı objeleri için farklı hashcode döner.
 Hashcode metodu native keyword’una sahipdir.Code’ları görünmez.
-15.	Clone
+
+***
+###### Clone
 Clone ile bir objenin içeriği kopyalanarak yeni bir instance yaratılır.Clone metodunu kullanabilmek için class’ı Cloneable interface’ine implemente edilmelidir eğer  implement edilmezse clone not supportted exception fırlatır.Bu kopyalama işlemine shallow copy denir.Clone metodu objenin içindedir. 
 
-16.	Marker interface
+***
+###### Marker interface
 İçersinde hiç bir metod ve field olmayan interface’lere  denir.Örnek Serializable, Cloneable,Remote.Bunları implement eden sınıfların jvm’in anlaması için işaretler.
 https://www.geeksforgeeks.org/marker-interface-java/
 
