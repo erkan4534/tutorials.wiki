@@ -1,9 +1,9 @@
 [Data Type](#Data-Type)
 
-[Autoboxing and unboxing nedir örnekler ile açıklayınız.](#Autoboxing-unboxing)
+[Autoboxing and unboxing nedir örnekler ile açıklayınız.](#Autoboxing and unboxing nedir örnekler ile açıklayınız.)
 
 
-### Autoboxing-unboxing
+### Autoboxing and unboxing nedir örnekler ile açıklayınız.
 
 ### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
