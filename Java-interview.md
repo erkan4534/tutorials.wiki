@@ -71,8 +71,7 @@ Primitive Data Types larının büyüklükleri nedir?
 * Char data type is used to store any character
 
 
-### Autoboxing-and-unboxing
-<pre>**Autoboxing and unboxing nedir örnekler ile açıklayınız**</pre>
+### Autoboxing-and-unboxing <pre>**Autoboxing and unboxing nedir örnekler ile açıklayınız**</pre>
 
 ```java
 
