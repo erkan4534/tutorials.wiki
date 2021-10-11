@@ -1,9 +1,7 @@
 [Data Type](#Data-Type)
 
+[Autoboxing and unboxing nedir örnekler ile açıklayınız.](#Autoboxing-unboxing).
 
-[Autoboxing and unboxing nedir örnekler ile açıklayınız.](full-URL-of-wiki-page).
-
-### Autoboxing and unboxing nedir örnekler ile açıklayınız.
 
 ### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
@@ -71,3 +69,7 @@ Primitive Data Types larının büyüklükleri nedir?
 * Minimum value is '\u0000' (or 0)
 * Maximum value is '\uffff' (or 65,535 inclusive)
 * Char data type is used to store any character
+
+### Autoboxing-unboxing
+
+
