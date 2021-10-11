@@ -103,9 +103,7 @@ UFT-16 da her karakter 2 byte’a karşılık geliyor ve tüm karakterleri karş
 ### <b>`Heap ve stack arasındaki farklar`</b>
 <p>Memory iki kısma ayrılır biri heap biri stack dir.Heap de objeler tutulur ,stack de ise metodlar,thread lerin izleri tutulur.</p>
 
-
-
-<input type="hidden">###### By-pass-value</input>
+###### By-pass-value
 ### <b>`Java by pass referance mı yoksa by pass  value mu?`</b>
 
 <p>
