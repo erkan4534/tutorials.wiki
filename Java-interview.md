@@ -1,5 +1,5 @@
- 
 [Data-Type](#Data-Type)
+
 
 ### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
