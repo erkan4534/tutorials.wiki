@@ -1,7 +1,7 @@
 [Data Type](#Data-Type)
 
-[Autoboxing and unboxing nedir örnekler ile açıklayınız.](#Autoboxing and unboxing nedir örnekler ile açıklayınız.)
 
+[Autoboxing and unboxing nedir örnekler ile açıklayınız.](full-URL-of-wiki-page).
 
 ### Autoboxing and unboxing nedir örnekler ile açıklayınız.
 
