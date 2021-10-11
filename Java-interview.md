@@ -1,6 +1,6 @@
 [Data Type](#1)
 
-[Autoboxing and unboxing nedir örnekler ile açıklayınız.](#Autoboxing-unboxing).
+[Autoboxing and unboxing nedir örnekler ile açıklayınız.](#2).
 
 
 ### 1
@@ -71,4 +71,4 @@ Primitive Data Types larının büyüklükleri nedir?
 * Char data type is used to store any character
 
 
-### Autoboxing-unboxing [Autoboxing and unboxing nedir örnekler ile açıklayınız.]
+### 2 [Autoboxing and unboxing nedir örnekler ile açıklayınız.]
