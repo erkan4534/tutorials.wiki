@@ -16,6 +16,8 @@
 
 [Hashcode ve equals arasındaki fark](#Hashcode-equals)
 
+[Clone](#Clone)
+
 
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
