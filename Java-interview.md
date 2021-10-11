@@ -74,4 +74,16 @@ Primitive Data Types larının büyüklükleri nedir?
 ### Autoboxing-and-unboxing
 <pre>**Autoboxing and unboxing nedir örnekler ile açıklayınız**</pre>
 
+```java
+
+//Küçük long veya int gibi primitive tipler büyük tiplere atanıyorsa Autoboxing dir.
+Integer inum = 3; //Assigning int  Integer: Autoboxing
+Long lnum = 32L; //Assigning long    Long: Autoboxing
+
+//Büyük Long gibi nesne tipler int gibi primitive tipler atanırsa buna unboxing denir.
+Integer inum = new Integer(5);
+int num = inum;  //unboxing object to primitive conversion
+
+```
+
 
