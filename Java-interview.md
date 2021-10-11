@@ -6,6 +6,8 @@
 
 [Heap ve stack arasındaki farklar.](#Heap-Stack)
 
+[Java by pass referance mı yoksa by pass  value mu?](#By-pass-value)
+
 
 
 #### Data-Type
@@ -102,7 +104,7 @@ UFT-16 da her karakter 2 byte’a karşılık geliyor ve tüm karakterleri karş
 <p>Memory iki kısma ayrılır biri heap biri stack dir.Heap de objeler tutulur ,stack de ise metodlar,thread lerin izleri tutulur.</p>
 
 ###### By-pass-value
-### <b>`10.	Java by pass referance mı yoksa by pass  value mu?`</b>
+### <b>`Java by pass referance mı yoksa by pass  value mu?`</b>
 
 <p>
 Java by pass value dur.Methodlara geçirilen parametreler stack’e push edilir ve burada kopyalanır. Method da bir referans geçirildiğinde sınıfın referansının kopyası methoda da yaratılır.Hem method içersindeki referance hemde method dışındaki referance aynı nesneyi işaret etmektedir.
