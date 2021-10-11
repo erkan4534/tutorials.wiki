@@ -15,8 +15,8 @@ Primitive Data Types larının büyüklükleri nedir?
 * A short is a 16-bit signed integer.
 
 **boolean**
-The boolean data type has only two possible values: true and false.
-byte<short<int<long
+* The boolean data type has only two possible values: true and false.
+* byte<short<int<long
 
 **byte**
 * Byte data type is an 8-bit signed two's complement integer
