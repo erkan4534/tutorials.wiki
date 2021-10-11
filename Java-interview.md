@@ -141,6 +141,9 @@ public class Test {
 }
 
 ```
+
+***
+
 ###### Classloader 
 ### <b>`Classloader nedir`</b>
 
@@ -150,7 +153,7 @@ ClassLoader Jvm contenti içersindeki classların bulmasına yarar. Sistem çal�
 2-)Extension Class Loader =Dışarıdan yeni kütüphaneler eklendiyse  eğer bu classlar extension  classloader’a yüklenir.
 3-)Bootstrap Class Loader =Jdk class’lar bu classloader’a eklenir.Bootstrap diğer class loader’ların parent’ıdır.Boostrap ‘ın yüklendiği class’ları native olarak yükler ve developer bu class’ların içeriğini göremez.
 
-Wrap
+######Wrap
 
 Integer.valueof(‘45’);   --- > büyük integer’a döndürür.Önce inçerde küçük int’a pars yapıyor sonra büyük integer’a sarıyor ve geriye yeni bir nesne veriyor.
 Ineger.parsInt(‘1’)  küçük integer’a dönüştürür yani primitiv’e döner.
