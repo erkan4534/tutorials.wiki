@@ -8,7 +8,7 @@
 
 [Java by pass referance mı yoksa by pass  value mu?](#By-pass-value)
 
-[Classloader](#Classloader)
+[Classloader nedir](#Classloader)
 
 
 #### Data-Type
