@@ -19,7 +19,7 @@ Primitive Data Types larının büyüklükleri nedir?
 * A double is a 64-bit signed integer.
 * A short is a 16-bit signed integer.
 
-####### **boolean**
+**boolean**
 * The boolean data type has only two possible values: true and false.
 * byte<short<int<long
 
