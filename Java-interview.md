@@ -70,6 +70,6 @@ Primitive Data Types larının büyüklükleri nedir?
 * Maximum value is '\uffff' (or 65,535 inclusive)
 * Char data type is used to store any character
 
-### Autoboxing-unboxing(Autoboxing and unboxing nedir örnekler ile açıklayınız.)
+### Autoboxing-unboxing
 
 
