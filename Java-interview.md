@@ -1,9 +1,9 @@
-[Data Type](#Data-Type)
+[Data Type](#1)
 
 [Autoboxing and unboxing nedir örnekler ile açıklayınız.](#Autoboxing-unboxing).
 
 
-### Data-Type
+### 1
 Primitive Data Types larının büyüklükleri nedir?
 
 * A byte is an 8-bit signed integer.
