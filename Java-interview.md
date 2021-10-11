@@ -72,4 +72,4 @@ Primitive Data Types larının büyüklükleri nedir?
 
 ### (ererer)Autoboxing-unboxing
 
-page#markdown-header-header-number-two
+page ### markdown-header-header-number-two
