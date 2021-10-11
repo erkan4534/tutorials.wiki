@@ -98,7 +98,7 @@ Unicode da her karakter için 2^32 lik yani 4 byt’lik yer ayrılmaktaydır bu 
 UFT-16 da her karakter 2 byte’a karşılık geliyor ve tüm karakterleri karşılıyabiliyor bu yüzden UTF16 çok kullanılıyor.Java UTF-16 dır.UTF-16 da her karakter 2byte dır.UTF 8 den UTF 16 ya geçme sebebi UTF 16 nın daha anlaşılır olmasıdır.</p>
 
 ###### Heap-Stack
-# <b>`Heap ve stack arasındaki farklar`</b>
+### <b>`Heap ve stack arasındaki farklar`</b>
 <p>Memory iki kısma ayrılır biri heap biri stack dir.Heap de objeler tutulur ,stack de ise metodlar,thread lerin izleri tutulur.</p>
 
 
