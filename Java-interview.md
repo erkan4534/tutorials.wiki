@@ -8,7 +8,7 @@
 
 
 
-<b>###### Data-Type</b>
+#### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
 
 * A byte is an 8-bit signed integer.
