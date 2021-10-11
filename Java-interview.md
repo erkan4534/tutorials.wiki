@@ -88,7 +88,7 @@ int num = inum;  //unboxing object to primitive conversion
 ```
 
 ### Java-character
-`Java da karakter ve saytı kaç byte ve kaç bit kullanır.`
+`**Java da karakter ve saytı kaç byte ve kaç bit kullanır.**`
 <p>ASCII 0-127 karakter aralığındadır.Unicode 0-2^21 aralığındadır.Unicode ASCII’nin superSet’i dir.Unicode’da bir karakter 8bit olamayabilir.Unicode da karakterler U+rt434 şeklide temsil edilir.
 Unicode da her karakter için 2^32 lik yani 4 byt’lik yer ayrılmaktaydır bu her karakter için ayrıldığı için gereksiz bir alan kaybına sebebiyet olmaktaydı bu yüzden UTF-8 ortaya çıkmıştır,UTF-8 de bir karakter  1 byte’ı geçtiği zaman 2,4,6 byte’a kadar gidebiliyor.
 UFT-16 da her karakter 2 byte’a karşılık geliyor ve tüm karakterleri karşılıyabiliyor bu yüzden UTF16 çok kullanılıyor.Java UTF-16 dır.UTF-16 da her karakter 2byte dır.UTF 8 den UTF 16 ya geçme sebebi UTF 16 nın daha anlaşılır olmasıdır.</p>
