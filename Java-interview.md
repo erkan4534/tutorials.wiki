@@ -10,6 +10,12 @@
 
 [Classloader nedir](#Classloader)
 
+[Wrap](#Wrap)
+
+[String](#String)
+
+[Hashcode ve equals arasındaki fark](#Hashcode-equals)
+
 
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
