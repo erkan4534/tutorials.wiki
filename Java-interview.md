@@ -101,4 +101,42 @@ UFT-16 da her karakter 2 byte’a karşılık geliyor ve tüm karakterleri karş
 ### <b>`Heap ve stack arasındaki farklar`</b>
 <p>Memory iki kısma ayrılır biri heap biri stack dir.Heap de objeler tutulur ,stack de ise metodlar,thread lerin izleri tutulur.</p>
 
+###### By-pass-value
+### <b>`10.	Java by pass referance mı yoksa by pass  value mu?`</b>
+
+<p>
+Java by pass value dur.Methodlara geçirilen parametreler stack’e push edilir ve burada kopyalanır. Method da bir referans geçirildiğinde sınıfın referansının kopyası methoda da yaratılır.Hem method içersindeki referance hemde method dışındaki referance aynı nesneyi işaret etmektedir.
+</p>
+
+```java
+public class Test {
+
+	public static void main(String[] args) {
+
+		Balloon red = new Balloon("Red"); // memory reference 50
+		Balloon blue = new Balloon("Blue"); // memory reference 100
+
+		swap(red, blue);
+		System.out.println("red color=" + red.getColor()); //Red
+		System.out.println("blue color=" + blue.getColor()); //Blue
+
+		foo(blue);
+		System.out.println("blue color=" + blue.getColor());//Red
+
+	}
+	private static void foo(Balloon balloon) { // baloon=100
+		balloon.setColor("Red"); // baloon=100
+		balloon = new Balloon("Green"); // baloon=200
+		balloon.setColor("Blue"); // baloon = 200
+	}
+	// Generic swap method
+	public static void swap(Object o1, Object o2) {
+		Object temp = o1;
+		o1 = o2;
+		o2 = temp;
+	}
+}
+
+```
+
 
