@@ -167,28 +167,31 @@ int  value2 = (int)value;
 
 ***
 ###### String
+### <b>`String Literal`</b>
    Javada bir string değişkenine değer atılınca heap deki string pool dan bir string alınır ,bu değişkene tekrardan bir değer setlenirse  pool dan başka bir string alınmış olur bu işleme string literal denir.
 Eğer string new’lenirse heap de string pool’un dışında yeni bir alan açılır.
 
 ***
-###### Hashcode ve equals arasındaki fark
+###### Hashcode-equals
+### <b>`Hashcode ve equals arasındaki fark`</b>
 Hashcode ve equals , obje class’nın birer metodu ve java da yazdığımız bütün sınıflar bu obje class’ından türer ve otomatik olarak bu metotları implemente eder.Equals’un anlamı obje referanslarını karşılaştırır = = ile aynı şeydir fakat wrapper class’lar da equals metodu ezilmiştir,karşılaitırılan iki objenin value’ları kontrol edilip ona göre value’lar eşitse true döner değilse false döner.İki obje equals metoduna göre eşitse hashcode’uda ayın interger’ı verir.
 Aynı class’ın farklı objeleri için farklı hashcode döner.
 Hashcode metodu native keyword’una sahipdir.Code’ları görünmez.
 
 ***
 ###### Clone
+### <b>`Clone`</b>
 Clone ile bir objenin içeriği kopyalanarak yeni bir instance yaratılır.Clone metodunu kullanabilmek için class’ı Cloneable interface’ine implemente edilmelidir eğer  implement edilmezse clone not supportted exception fırlatır.Bu kopyalama işlemine shallow copy denir.Clone metodu objenin içindedir. 
 
 ***
-###### Marker interface
+###### Marker-interface
+### <b>`Marker interface`</b>
 İçersinde hiç bir metod ve field olmayan interface’lere  denir.Örnek Serializable, Cloneable,Remote.Bunları implement eden sınıfların jvm’in anlaması için işaretler.
 https://www.geeksforgeeks.org/marker-interface-java/
 
 ***
 ###### final-finall-finalize
-
-final ,finally ve finalize
+### <b>`final ,finally ve finalize`</b>
 
 Final, üç şekilde tanımlanır:
 1-)Değişkene tanımlanır değişkenin değeri değiştirilemez.
