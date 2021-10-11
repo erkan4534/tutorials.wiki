@@ -18,6 +18,9 @@
 
 [Clone](#Clone)
 
+[Marker interface](#Marker-interface)
+
+[final ,finally ve finalize](#final-finall-finalize)
 
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
