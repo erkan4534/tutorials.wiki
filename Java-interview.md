@@ -186,8 +186,10 @@ int  value2 = (int)value;
 ***
 ###### String
 ### <b>`String Literal`</b>
-   Javada bir string değişkenine değer atılınca heap deki string pool dan bir string alınır ,bu değişkene tekrardan bir değer setlenirse  pool dan başka bir string alınmış olur bu işleme string literal denir.
+   Javada bir string değişkenine değer atılınca heap deki string pool dan bir string alınır ,bu değişkene tekrardan bir değer setlenirse  pool dan başka bir string alınmış olur bu işleme string literal denir.Eğer aynı string string literal de varsa yeni bir string heap de yaratılmaz
 Eğer string new’lenirse heap de string pool’un dışında yeni bir alan açılır.
+
+
 
 ***
 ###### Hashcode-equals
