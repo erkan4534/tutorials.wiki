@@ -22,6 +22,8 @@
 
 [final ,finally ve finalize](#final-finall-finalize)
 
+Polymorphism (#Polymorphism)
+
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
 
@@ -214,5 +216,20 @@ Finally,try catch bloklarındaki  kodda hata alsada almasa çalışan metotdur.T
 
 Finalize,JVM tarafından çağrılan gc(garbec collector)’lerin heap de olan referanssız objeleri silmeden önce çağıdığı metotdur.İstersek bu metot ezilebilir ve normal bir metot gibi çağıralıbilir fakat gc gibi silme işlemi yapmaz
 
+***
+###### Polymorphism
+### <b>`Polymorphism`</b>
+<p>Türkçe anlamı çok biçimliliktir.Aynı interface veya abstract’dan türemiş sınıfların runtime da , o tipe bağlı olarak farklı davranış sergilemesi, o tipe bağlı olan metot çağrılıyor.Compile time da karar veremez.Yani compile time da interface veya abstract sınıfların metotları görünür fakat runtime da implementted class’ların metotları bağlanır.</p>
+
+###### Coupling
+### <b>`Coupling`</b>   
+Coupling iki sınıf arasındaki bağımlılık derecesini ifade eder.Bu bağılılık eğer yüksekse buna tight coupling olarak ifade edilir eğer düşükse buna low coupling denir.Ana amaç sistemde low coupling ‘e yaklaşmaktır.Bağlılıktan kastedilen bir sınıfın öğelerinin direkt olarak diğer sınıfta kullanılmasıdır.Low coupling’i sağlamak için iki yaklaşım vardır:
+1-)Sınıf öğlerinin encapsule edilmesi yani direk olarak diğer sınıflar tarafından kullanılmasını engellemektir.
+2-)Low coupling’e ulaşmak için depency injection yani bağımlılığı interface’e taşımaktır.Bir sınıf için de diğer sınıfa ulaşmak istendiğinde bir arayüz(interface) yardımıyla metotlarını kullanmak.Böylece ulaşılmak istenen sınıfta yapılan herhangi bir değişiklik diğer tarafları etkilemez.
+
+###### Cohesion
+### <b>`Cohesion`</b>
+Cohesion da anahtar kelime single resposibility dir.Yan kısacası tek sınıf tek sorumuluktur bu yaklaşım maintanence’ı sağlar ve bu şekilde reuseablity artar bu işleme high cohesion denir.
+Eğer bir bu işlemi tersi yapılırsa yani tek sorumluluk yerine birden çok sorumluluk verilirse buna low cohesion denir bu da maintanence’ı zorlar ve reuseablity’i düşürür.
 
 
