@@ -22,7 +22,7 @@
 
 [final ,finally ve finalize](#final-finall-finalize)
 
-Polymorphism (#Polymorphism)
+[Polymorphism](#Polymorphism)
 
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
