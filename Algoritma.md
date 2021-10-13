@@ -30,8 +30,7 @@ public class TersdenYazdirma {
 ```
 
 ***
-###### Recursion
-### <b>`RecursionFactorial`</b>
+###### RecursionFactorial
 
 ```java
 public class RecursionFactorial {
