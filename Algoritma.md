@@ -6,6 +6,8 @@
 
 [Verilen dizide İkici büyüğü bulma algoritması](#printTwoMaxNumber)
 
+[AsalSayilar](#AsalSayilar)
+
 
 ###### revers-string
 ### <b>`String'i tersde yazdırma.`</b>
@@ -120,6 +122,60 @@ public class Maxtwo {
 		int num[] = { 5, 34, 78, 2, 45, 1, 99, 23,3,79 };
 		Maxtwo mx = new Maxtwo();
 		mx.printTwoMaxNumber(num);
+
+	}
+
+}
+
+```
+***
+### AsalSayilar 
+```java
+
+public class AsalSayilar {
+
+	public static void main(String[] args) {
+
+		@SuppressWarnings("resource")
+		Scanner scanner = new Scanner(System.in);
+
+		System.out.println("Bir Sayı Giriniz : ");
+
+		boolean asal = true;
+
+		int sayi = scanner.nextInt();
+
+		if (sayi <= 1)
+
+			System.out.println("1 den büyük pozitif tam sayılar asal olabilir ");
+
+		else {
+
+			for (int i = 2; i < sayi; i++) {
+
+				int kalan = sayi % i;
+
+				if (kalan == 0) {
+
+					asal = false;
+
+					break;
+
+				}
+
+			}
+
+			if (asal) {
+
+				System.out.println("Girdiğiniz Sayi Asal Sayıdır… ");
+
+			} else {
+
+				System.out.println("Girdiğiniz Sayi Asal Degildir… ");
+
+			}
+
+		}
 
 	}
 
