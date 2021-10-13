@@ -146,9 +146,7 @@ public class AsalSayilar {
 		int sayi = scanner.nextInt();
 
 		if (sayi <= 1)
-
-			System.out.println("1 den büyük pozitif tam sayılar asal olabilir ");
-
+		    System.out.println("1 den büyük pozitif tam sayılar asal olabilir ");
 		else {
 
 			for (int i = 2; i < sayi; i++) {
@@ -156,29 +154,17 @@ public class AsalSayilar {
 				int kalan = sayi % i;
 
 				if (kalan == 0) {
-
 					asal = false;
-
 					break;
-
 				}
-
 			}
-
 			if (asal) {
-
 				System.out.println("Girdiğiniz Sayi Asal Sayıdır… ");
-
 			} else {
-
 				System.out.println("Girdiğiniz Sayi Asal Degildir… ");
-
 			}
-
 		}
-
 	}
-
 }
 
 ```
