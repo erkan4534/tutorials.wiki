@@ -1,7 +1,9 @@
 [String'i tersde yazdırma](#revers-string)
 
 
-### revers-string
+***
+###### revers-string
+### <b>`String'i tersde yazdırma.`</b>
 
 ```java
 public class TersdenYazdirma {
