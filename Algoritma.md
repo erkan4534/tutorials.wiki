@@ -1,6 +1,6 @@
 [String'i tersde yazdırma](#revers-string)
 
-[RecursionFactorial](#Recursion)
+[RecursionFactorial](#RecursionFactorial)
 
 [findDuplicateChars](#findDuplicateChars)
 
@@ -30,7 +30,7 @@ public class TersdenYazdirma {
 ```
 
 ***
-###### RecursionFactorial
+#### RecursionFactorial
 
 ```java
 public class RecursionFactorial {
