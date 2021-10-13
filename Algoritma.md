@@ -1,7 +1,8 @@
 [String'i tersde yazdırma](#revers-string)
+[RecursionFactorial](#Recursion)
 
 
-***
+
 ###### revers-string
 ### <b>`String'i tersde yazdırma.`</b>
 
@@ -24,5 +25,34 @@ public class TersdenYazdirma {
 		
 	}	
 }
+
+```
+
+***
+###### Recursion
+### <b>`RecursionFactorial`</b>
+
+```java
+public class RecursionFactorial {
+  
+	
+	static int factorial(int n){
+		
+		if(n==0){
+			return 1;
+		}
+		
+		return n*factorial(n-1);
+		
+	}
+	
+	
+	public static void main(String[] args) {
+		
+		System.out.println(factorial(5));
+		
+	}
+}
+
 
 ```
