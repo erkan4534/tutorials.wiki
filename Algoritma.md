@@ -34,7 +34,7 @@ public class TersdenYazdirma {
 
 ```
 ***
-#### RecursionFactorial
+### RecursionFactorial
 
 ```java
 public class RecursionFactorial {
