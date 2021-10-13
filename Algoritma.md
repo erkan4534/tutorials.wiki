@@ -1,4 +1,4 @@
-
+[String'i tersde yazdırma](#revers-string)
 
 ```java
 
