@@ -4,6 +4,9 @@
 
 [findDuplicateChars](#findDuplicateChars)
 
+[Verilen dizide İkici büyüğü bulma algoritması](#printTwoMaxNumber)
+
+
 ###### revers-string
 ### <b>`String'i tersde yazdırma.`</b>
 
@@ -83,4 +86,43 @@ public class RecursionFactorial {
 		DuplicateCharsInString dcs = new DuplicateCharsInString();
 		dcs.findDuplicateChars("Andamaan");
 	}
+```
+
+***
+
+```java
+###### printTwoMaxNumber
+### <b>`Verilen dizide İkici büyüğü bulma algoritması`</b>
+public class Maxtwo {
+
+	private void printTwoMaxNumber(int[] num) {
+
+		int maxOne=0; int maxTwo=0;
+		
+		for (int i : num) {
+			
+			if(i>maxOne){
+				maxTwo=maxOne;
+				maxOne=i;
+			}
+			
+			else if(maxTwo<i){
+				maxTwo=i;
+			}
+			
+		}
+		
+		System.out.println("maxOne: "+maxOne+" maxTwo: "+maxTwo);
+		
+	}
+
+	public static void main(String[] args) {
+		int num[] = { 5, 34, 78, 2, 45, 1, 99, 23,3,79 };
+		Maxtwo mx = new Maxtwo();
+		mx.printTwoMaxNumber(num);
+
+	}
+
+}
+
 ```
