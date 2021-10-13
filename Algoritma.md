@@ -2,7 +2,7 @@
 
 [RecursionFactorial](#Recursion)
 
-
+[findDuplicateChars](#findDuplicateChars)
 
 ###### revers-string
 ### <b>`String'i tersde yazdırma.`</b>
@@ -56,4 +56,33 @@ public class RecursionFactorial {
 }
 
 
+```
+
+### findDuplicateChars
+
+```java
+
+	private void findDuplicateChars(String str) {
+
+		Map<Character, Integer> mapStr = new HashMap<Character, Integer>();
+		char[] chrs = str.toCharArray();
+
+		for (char c : chrs) {
+			if (mapStr.containsKey(c)) {
+				mapStr.put(c, mapStr.get(c) + 1);
+			} else {
+				mapStr.put(c, 1);
+			}
+		}
+
+		System.out.println("Letter Count");
+		mapStr.entrySet().stream().filter(map -> map.getValue() > 1).forEach(key -> {
+			System.out.println(key.getKey()+"      "+key.getValue());
+		});
+	}
+
+	public static void main(String[] args) {
+		DuplicateCharsInString dcs = new DuplicateCharsInString();
+		dcs.findDuplicateChars("Andamaan");
+	}
 ```
