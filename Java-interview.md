@@ -28,6 +28,9 @@
 
 [Cohesion](#Cohesion)
 
+[String-equal](#String-equal)
+
+
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
 
@@ -243,3 +246,48 @@ Cohesion da anahtar kelime single resposibility dir.Yan kısacası tek sınıf t
 Eğer bir bu işlemi tersi yapılırsa yani tek sorumluluk yerine birden çok sorumluluk verilirse buna low cohesion denir bu da maintanence’ı zorlar ve reuseablity’i düşürür.
 
 
+***
+###### String-equal
+```java
+	
+String d1 =new String("12");
+	
+String d2 =new String("12");
+
+if(d1==d2) {
+	System.out.println("Esit");
+}else{
+	System.out.println("Esit degil");
+}
+
+//Rresult=Esit degil
+
+if(d1.equals(d2) ){
+	System.out.println("Esit");
+}else{
+	System.out.println("Esit degil");
+}
+
+//Result= Esit
+
+String d3="12";
+
+String d4 ="12";
+
+if(d3==d4) {
+	System.out.println("Esit");
+}else{
+	System.out.println("Esit degil");
+}
+
+//Result=Esit
+
+if(d3.equals(d4)) {
+	System.out.println("Esit");
+}else{
+	System.out.println("Esit degil");
+}
+                 
+//Result=Esit
+
+```
