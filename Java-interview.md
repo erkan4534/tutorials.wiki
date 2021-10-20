@@ -247,7 +247,7 @@ Eğer bir bu işlemi tersi yapılırsa yani tek sorumluluk yerine birden çok so
 
 
 ***
-###### String-equal
+### String-equal
 ```java
 	
 String d1 =new String("12");
