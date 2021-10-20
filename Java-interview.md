@@ -296,6 +296,9 @@ if(d3.equals(d4)) {
 
 ***
 ### Tree-algorithm
+
+![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/tree.JPG)
+
 ```java
  public static class Node{  
         int data;  
