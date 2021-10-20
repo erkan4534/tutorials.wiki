@@ -32,6 +32,8 @@
 
 [Tree-algorithm](#Tree-algorithm)
 
+[Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
+
 
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
@@ -368,6 +370,8 @@ if(d3.equals(d4)) {
 
 ```
 ***
+### public-private-protected-default
+
 <b>
 Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 
