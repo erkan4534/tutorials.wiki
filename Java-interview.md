@@ -358,7 +358,7 @@ if(d3.equals(d4)) {
         bt.root.right.right = new Node(6);  
   
         //Display smallest node in the binary tree  
-        System.out.println("Smallest element in the binary tree: " + bt.smallestElement(bt.root));  
+        System.out.println("Smallest element in the binary tree: " + bt.smallestElement(bt.root));  //result 1
       }  
 
 ```
