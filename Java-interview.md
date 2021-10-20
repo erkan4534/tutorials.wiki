@@ -375,11 +375,12 @@ if(d3.equals(d4)) {
 
 <b>
 Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
-
-Java da Public her yerden herkes erişebilir anlamındadır. Private sadece o sınıf içersin de erişilebilir. Protected aynı package içersin de bu tarz keyword içeren method,değişken vb. yapıları içersen  class’ı extend eden class lar erişebilir bu işlem farklı package içersin de yapılırsa erişilemez.Default ise aynı package içersin de erişilebilir. 
-
 </b>
+
+<p>Java da Public her yerden herkes erişebilir anlamındadır. Private sadece o sınıf içersin de erişilebilir. Protected aynı package içersin de bu tarz keyword içeren method,değişken vb. yapıları içersen  class’ı extend eden class lar erişebilir bu işlem farklı package içersin de yapılırsa erişilemez.Default ise aynı package içersin de erişilebilir.</p> 
+
+
 
 ***
 ### Marshal-Unmarshal 
-<b>Marshal object'i xml çevirir,unmarshal xml'i object'i çevirir</b>
+<p>Marshal object'i xml çevirir,unmarshal xml'i object'i çevirir</p>
