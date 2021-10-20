@@ -297,7 +297,9 @@ if(d3.equals(d4)) {
 ***
 ### Tree-algorithm
 
-![tree_image](https://github.com/erkan4534/tutorials/blob/main/tree.JPG)
+<p align="center">
+  <img  src="https://github.com/erkan4534/tutorials/blob/main/tree.JPG">
+</p>
 
 ```java
  public static class Node{  
