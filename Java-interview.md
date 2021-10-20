@@ -34,6 +34,7 @@
 
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
+[Marshal-Unmarshal](#Marshal-Unmarshal)
 
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
@@ -379,3 +380,6 @@ Java da Public her yerden herkes erişebilir anlamındadır. Private sadece o s�
 
 </b>
 
+***
+### Marshal-Unmarshal 
+<b>Marshal object'i xml çevirir,unmarshal xml'i object'i çevirir</b>
