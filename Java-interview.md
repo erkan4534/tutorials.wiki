@@ -370,13 +370,8 @@ if(d3.equals(d4)) {
       }  
 
 ```
-
+***
 ```java
-
-
-
-
-
 package com.sha.model;
 
 import lombok.Getter;
