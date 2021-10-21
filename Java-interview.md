@@ -34,7 +34,7 @@
 
 [Builder-pattern](#Builder-pattern)
 
-[Builder-pattern](#Builder-pattern)
+[Singleton-pattern](#Singleton-pattern)
 
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
@@ -375,7 +375,6 @@ if(d3.equals(d4)) {
 
 ```
 ***
-
 ### Builder-pattern
 
 ```java
@@ -485,6 +484,7 @@ public class BuilderDesignPattern {
     }
 
 ```
+***
 ### Singleton-pattern
 
 ```java
