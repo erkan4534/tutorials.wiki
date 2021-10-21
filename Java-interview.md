@@ -243,7 +243,7 @@ Coupling iki sınıf arasındaki bağımlılık derecesini ifade eder.Bu bağıl
 2-)Low coupling’e ulaşmak için depency injection yani bağımlılığı interface’e taşımaktır.Bir sınıf için de diğer sınıfa ulaşmak istendiğinde bir arayüz(interface) yardımıyla metotlarını kullanmak.Böylece ulaşılmak istenen sınıfta yapılan herhangi bir değişiklik diğer tarafları etkilemez.
 
 ***
-#### Cohesion
+### Cohesion
 Cohesion da anahtar kelime single resposibility dir.Yan kısacası tek sınıf tek sorumuluktur bu yaklaşım maintanence’ı sağlar ve bu şekilde reuseablity artar bu işleme high cohesion denir.
 Eğer bir bu işlemi tersi yapılırsa yani tek sorumluluk yerine birden çok sorumluluk verilirse buna low cohesion denir bu da maintanence’ı zorlar ve reuseablity’i düşürür.
 
