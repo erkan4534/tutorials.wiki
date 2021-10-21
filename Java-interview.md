@@ -32,6 +32,8 @@
 
 [Tree-algorithm](#Tree-algorithm)
 
+[Builder](#Builder)
+
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
 [Marshal-Unmarshal](#Marshal-Unmarshal)
@@ -371,6 +373,9 @@ if(d3.equals(d4)) {
 
 ```
 ***
+
+### Builder
+
 ```java
 package com.sha.model;
 
