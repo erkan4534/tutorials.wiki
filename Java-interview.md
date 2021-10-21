@@ -30,7 +30,7 @@
 
 [String-equal](#String-equal)
 
-[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern)
+[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern) , [Strategy-pattern](#### Strategy-pattern)
 
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
@@ -535,6 +535,23 @@ Singleton oluşturma adımları:
 </p>
 
 ***
+### Strategy-pattern
+
+```java
+
+Create an interface.
+
+Strategy.java
+
+public interface Strategy {
+   public int doOperation(int num1, int num2);
+}
+
+
+```
+
+***
+
 ### public-private-protected-default
 
 <b>
