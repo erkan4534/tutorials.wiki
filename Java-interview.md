@@ -30,7 +30,7 @@
 
 [String-equal](#String-equal)
 
-[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern) , [Strategy-pattern](#### Strategy-pattern)
+[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern) , [Strategy-pattern](#Strategy-pattern)
 
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
