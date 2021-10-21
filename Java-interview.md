@@ -604,6 +604,59 @@ public class StrategyPatternDemo {
 */
 
 ```
+***
+```java
+
+interface Document {
+	 public String getDocumentType();
+}
+
+class Pdf implements Document{
+	
+	@Override
+	public String getDocumentType() {
+		return "Pdf";
+	}
+}
+
+class Word implements Document{
+
+	@Override
+	public String getDocumentType() {
+		return "Word";
+	}	
+}
+
+
+class DocumentFactory {
+	 
+    public static Document createDocument(String type){
+ 
+        if("PDF".equals(type)){
+            return new Pdf();
+        } else if("WORD".equals(type)){
+            return new Word();
+        } else {
+            throw new RuntimeException("Doküman tipi belli değil!");
+        }
+    }
+}
+
+
+public class FactoryTest {
+
+	public static void main(String[] args) {
+        Document document = DocumentFactory.createDocument("PDF");
+        System.out.println(document.getDocumentType());
+ 
+        document = DocumentFactory.createDocument("WORD");
+        System.out.println(document.getDocumentType());
+    }
+	
+}
+
+
+```
 
 ***
 
