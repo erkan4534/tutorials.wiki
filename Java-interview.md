@@ -525,6 +525,7 @@ public class SingletonObject implements Cloneable,Serializable {
 <p>
 Bir sınıftan birtane nesne oluşturmak için singleton pattern’nı kullanırız.
 Singleton oluşturma adımları:
+
 *  Constructor’ı private yapılır.
 
 *  Singleton sınıfı tipinde bir değişken oluşturulur ve static yapılır.
