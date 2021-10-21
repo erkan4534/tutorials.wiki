@@ -178,8 +178,8 @@ ClassLoader Jvm contenti içersindeki classların bulmasına yarar. Sistem çal�
 3-)Bootstrap Class Loader =Jdk class’lar bu classloader’a eklenir.Bootstrap diğer class loader’ların parent’ıdır.Boostrap ‘ın yüklendiği class’ları native olarak yükler ve developer bu class’ların içeriğini göremez.
 
 ***
-###### Wrap
-### <b>`Wrap`</b>
+### Wrap
+
 Integer.valueof(‘45’);   --- > büyük integer’a döndürür.Önce inçerde küçük int’a pars yapıyor sonra büyük integer’a sarıyor ve geriye yeni bir nesne veriyor.
 Ineger.parsInt(‘1’)  küçük integer’a dönüştürür yani primitiv’e döner.
 Caracter.Digit(‘C’)=-1 döner.
@@ -214,8 +214,8 @@ Hashcode metodu native keyword’una sahipdir.Code’ları görünmez.
 Clone ile bir objenin içeriği kopyalanarak yeni bir instance yaratılır.Clone metodunu kullanabilmek için class’ı Cloneable interface’ine implemente edilmelidir eğer  implement edilmezse clone not supportted exception fırlatır.Bu kopyalama işlemine shallow copy denir.Clone metodu objenin içindedir. 
 
 ***
-###### Marker-interface
-### <b>`Marker interface`</b>
+### Marker-interface
+
 İçersinde hiç bir metod ve field olmayan interface’lere  denir.Örnek Serializable, Cloneable,Remote.Bunları implement eden sınıfların jvm’in anlaması için işaretler.
 https://www.geeksforgeeks.org/marker-interface-java/
 
@@ -237,15 +237,13 @@ Finalize,JVM tarafından çağrılan gc(garbec collector)’lerin heap de olan r
 <p>Türkçe anlamı çok biçimliliktir.Aynı interface veya abstract’dan türemiş sınıfların runtime da , o tipe bağlı olarak farklı davranış sergilemesi, o tipe bağlı olan metot çağrılıyor.Compile time da karar veremez.Yani compile time da interface veya abstract sınıfların metotları görünür fakat runtime da implementted class’ların metotları bağlanır.</p>
 
 ***
-###### Coupling
-### <b>`Coupling`</b>   
+### Coupling 
 Coupling iki sınıf arasındaki bağımlılık derecesini ifade eder.Bu bağılılık eğer yüksekse buna tight coupling olarak ifade edilir eğer düşükse buna low coupling denir.Ana amaç sistemde low coupling ‘e yaklaşmaktır.Bağlılıktan kastedilen bir sınıfın öğelerinin direkt olarak diğer sınıfta kullanılmasıdır.Low coupling’i sağlamak için iki yaklaşım vardır:
 1-)Sınıf öğlerinin encapsule edilmesi yani direk olarak diğer sınıflar tarafından kullanılmasını engellemektir.
 2-)Low coupling’e ulaşmak için depency injection yani bağımlılığı interface’e taşımaktır.Bir sınıf için de diğer sınıfa ulaşmak istendiğinde bir arayüz(interface) yardımıyla metotlarını kullanmak.Böylece ulaşılmak istenen sınıfta yapılan herhangi bir değişiklik diğer tarafları etkilemez.
 
 ***
-###### Cohesion
-### <b>`Cohesion`</b>
+#### Cohesion
 Cohesion da anahtar kelime single resposibility dir.Yan kısacası tek sınıf tek sorumuluktur bu yaklaşım maintanence’ı sağlar ve bu şekilde reuseablity artar bu işleme high cohesion denir.
 Eğer bir bu işlemi tersi yapılırsa yani tek sorumluluk yerine birden çok sorumluluk verilirse buna low cohesion denir bu da maintanence’ı zorlar ve reuseablity’i düşürür.
 
