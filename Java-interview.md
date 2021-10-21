@@ -537,33 +537,37 @@ Singleton oluşturma adımları:
 ***
 ### Strategy-pattern
 
+<p align="center">
+  <img  src="https://github.com/erkan4534/tutorials/blob/main/strategy.JPG">
+</p>
+
 ```java
+
 public interface Strategy {
    public int doOperation(int num1, int num2);
 }
-
+//
 public class OperationAdd implements Strategy{
    @Override
    public int doOperation(int num1, int num2) {
       return num1 + num2;
    }
 }
-
+//
 public class OperationSubstract implements Strategy{
    @Override
    public int doOperation(int num1, int num2) {
       return num1 - num2;
    }
 }
-
-
+//
 public class OperationMultiply implements Strategy{
    @Override
    public int doOperation(int num1, int num2) {
       return num1 * num2;
    }
 }
-
+//
 public class Context {
    private Strategy strategy;
 
@@ -575,8 +579,7 @@ public class Context {
       return strategy.doOperation(num1, num2);
    }
 }
-
-
+//
 public class StrategyPatternDemo {
    public static void main(String[] args) {
       Context context = new Context(new OperationAdd());		
