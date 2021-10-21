@@ -30,7 +30,7 @@
 
 [String-equal](#String-equal)
 
-[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern) , [Strategy-pattern](#Strategy-pattern) , [Factory-pattern](#Factory-pattern) , [Abstract-Factory-Pattern](#Abstract-Factory-Pattern)
+[Tree-Algorithm](#Tree-Algorithm) , [Builder-Pattern](#Builder-Pattern) , [Singleton-Pattern](#Singleton-Pattern) , [Strategy-Pattern](#Strategy-Pattern) , [Factory-Pattern](#Factory-Pattern) , [Abstract-Factory-Pattern](#Abstract-Factory-Pattern)
 
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
@@ -298,7 +298,7 @@ if(d3.equals(d4)) {
 ```
 
 ***
-### Tree-algorithm
+### Tree-Algorithm
 
 <p align="center">
   <img  src="https://github.com/erkan4534/tutorials/blob/main/tree.JPG">
@@ -371,7 +371,7 @@ if(d3.equals(d4)) {
 
 ```
 ***
-### Builder-pattern
+### Builder-Pattern
 
 ```java
 package com.sha.model;
@@ -481,7 +481,7 @@ public class BuilderDesignPattern {
 
 ```
 ***
-### Singleton-pattern
+### Singleton-Pattern
 
 ```java
 
@@ -535,7 +535,7 @@ Singleton oluşturma adımları:
 </p>
 
 ***
-### Strategy-pattern
+### Strategy-Pattern
 
 <p align="center">
   <img  src="https://github.com/erkan4534/tutorials/blob/main/strategy.JPG">
@@ -605,7 +605,7 @@ public class StrategyPatternDemo {
 
 ```
 ***
-### Factory-pattern
+### Factory-Pattern
 
 Factory pattern da tek bir factory yaratılır sonrasında if else veya swich case ile hangi nesne yaratılacağına karar verilir. Client tarafında hangi nesnenin yaratılacağı belirtilerek nesnenin nasıl yaratılacağı ile ilgilenmeden soyutlama yapılarak somut factory sınıfı üzerinden nesne yaratılmış olur.
 
