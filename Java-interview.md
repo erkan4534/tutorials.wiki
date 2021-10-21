@@ -526,10 +526,15 @@ public class SingletonObject implements Cloneable,Serializable {
 Bir sınıftan birtane nesne oluşturmak için singleton pattern’nı kullanırız.
 Singleton oluşturma adımları:
 *  Constructor’ı private yapılır.
+
 *  Singleton sınıfı tipinde bir değişken oluşturulur ve static yapılır.
+
 *  Daha sonra getInstance isminde bir sınıf yaratılır ardından method içersinde kontrol yapılır eğer nesne new’lenmişse static atandaki nesne döndürülür eğer newlenmemişse yaratılır böylece tek nesne yaratılımış olur.Bu işleme lazy initialized denir.
+
 *  Clone layarak nesnenin yaratılması engellemek için clone sınıfı ezilir metod içersinde exception throw edilir böyle yeni bir nesne yaratılmamış olur.
+
 *  Reflection ile nesne yaratılmasını engellemek için constructor içersinde instance null değilse exception fırlatılır. Böylece reflection ile nesne yaratılması engellenmiş olur.
+
 </p>
 
 ***
