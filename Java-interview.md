@@ -30,7 +30,7 @@
 
 [String-equal](#String-equal)
 
-[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern) , [Strategy-pattern](#Strategy-pattern) , [Factory-pattern](#Factory-pattern)
+[Tree-algorithm](#Tree-algorithm) , [Builder-pattern](#Builder-pattern) , [Singleton-pattern](#Singleton-pattern) , [Strategy-pattern](#Strategy-pattern) , [Factory-pattern](#Factory-pattern) , [Abstract-Factory-Pattern](#Abstract-Factory-Pattern)
 
 [Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?](#public-private-protected-default)
 
@@ -658,6 +658,80 @@ public class FactoryTest {
     }
 	
 }
+
+```
+***
+### Abstract-Factory-Pattern
+
+Abstract factory ile yaratılacak her bir nesne içinde ayrı birer factory sınıfı tanımlanır ve her bir factory sınıfı abstract factor sınıfını implemente eder.Daha sonra ana factory sınıfı yaratılır ve içersinde abstract factory tipinde nesne dönen nesnelerin yaratılacağı bir metot tanımlanır.
+
+```java
+
+interface Document {
+	 public String getDocumentType();
+}
+
+class Pdf implements Document{
+	
+	@Override
+	public String getDocumentType() {
+		return "Pdf";
+	}
+}
+
+class Word implements Document{
+
+	@Override
+	public String getDocumentType() {
+		return "Word";
+	}	
+}
+
+
+
+interface DocumentAbstractFactory {
+	public Document createDocument();
+}
+
+
+class PdfFactory implements DocumentAbstractFactory {
+
+   @Override
+   public Document createDocument() {
+       return new Pdf();
+   }
+}
+
+class WordFactory implements DocumentAbstractFactory {
+
+   @Override
+   public Document createDocument() {
+       return new Word();
+   }
+}
+
+class DocumentFactory {
+
+   public static Document createDocument(DocumentAbstractFactory documentAbstractFactory){
+       return documentAbstractFactory.createDocument();
+   }
+}
+
+
+public class AbstractFactoryTest {
+	
+	public static void main(String[] args) {
+		
+        Document document = DocumentFactory.createDocument(new PdfFactory());
+        System.out.println(document.getDocumentType());
+ 
+        document = DocumentFactory.createDocument(new WordFactory());
+        System.out.println(document.getDocumentType());
+		
+	}
+ 
+}   
+
 
 ```
 ***
