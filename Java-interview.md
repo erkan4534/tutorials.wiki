@@ -605,6 +605,10 @@ public class StrategyPatternDemo {
 
 ```
 ***
+### Factory-pattern
+
+Factory pattern da tek bir factory yaratılır sonrasında if else veya swich case ile hangi nesne yaratılacağına karar verilir. Client tarafında hangi nesnenin yaratılacağı belirtilerek nesnenin nasıl yaratılacağı ile ilgilenmeden soyutlama yapılarak somut factory sınıfı üzerinden nesne yaratılmış olur.
+
 ```java
 
 interface Document {
@@ -655,13 +659,9 @@ public class FactoryTest {
 	
 }
 
-
 ```
-
 ***
-
 ### public-private-protected-default
-
 <b>
 Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 </b>
