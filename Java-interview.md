@@ -370,6 +370,123 @@ if(d3.equals(d4)) {
       }  
 
 ```
+
+```java
+
+
+
+
+
+package com.sha.model;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+public abstract class Person implements IModel,Comparable<Person>{
+    private int id;
+    private String firstName;
+    private String lastName;
+
+    @Override
+    public int compareTo(Person o){
+       return 0;
+    }
+
+}
+
+///
+
+package com.sha.model;
+
+import lombok.Getter;
+import lombok.Setter;
+import java.util.HashSet;
+import java.util.Set;
+
+@Getter
+@Setter
+public class Patient extends Person implements IMeslek{
+
+    private static final long serialVersionUID = 1L;
+    private int version;
+    private String email;
+    private int operationCount;
+    private boolean live;
+    private Set<Operation> operations = new HashSet<>();
+    private Contact contact;
+
+    @Override
+    public String meslek() {
+        return "Belirsiz";
+    }
+
+    public static Builder builder(){
+        Builder builder = new Builder();
+        System.out.println(builder);
+        return builder;
+    }
+
+    public static class Builder{
+        Patient patient = new Patient();
+
+        public Builder setFirstName(String firstName){
+            patient.setFirstName(firstName);
+            System.out.println(this);
+            return  this;
+        }
+
+        public Builder setLastName(String lastName){
+            patient.setLastName(lastName);
+            return  this;
+        }
+
+        public Builder setEmail(String email){
+            patient.setEmail(email);
+            return  this;
+        }
+
+        public Builder setOperationCount(int operationCount){
+            patient.setOperationCount(operationCount);
+            return this;
+        }
+
+        public Patient build(){
+            return patient;
+        }
+    }
+}
+
+///
+
+
+package com.sha.pattern;
+
+import com.sha.model.Patient;
+import java.util.Arrays;
+import java.util.List;
+
+public class BuilderDesignPattern {
+
+
+    public List<Patient> buildPatientList(String firstName, String lastName, String email, int count){
+        return Arrays.asList(Patient.builder().setFirstName(firstName).setLastName(lastName).build(),
+                Patient.builder().setFirstName(firstName).setLastName(lastName).setEmail(email).build(),
+                Patient.builder().setFirstName(firstName).setLastName(lastName).setOperationCount(count).build());
+    }
+
+    public static void main(String[] args) {
+
+        BuilderDesignPattern builderDesignPattern = new BuilderDesignPattern();
+        builderDesignPattern.buildPatientList("erkan","yildirim","erkanyildirim28@gmail.com",12);
+
+    }
+
+```
+
+
+
 ***
 ### public-private-protected-default
 
