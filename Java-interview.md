@@ -209,8 +209,8 @@ Aynı class’ın farklı objeleri için farklı hashcode döner.
 Hashcode metodu native keyword’una sahipdir.Code’ları görünmez.
 
 ***
-###### Clone
-### <b>`Clone`</b>
+### Clone
+
 Clone ile bir objenin içeriği kopyalanarak yeni bir instance yaratılır.Clone metodunu kullanabilmek için class’ı Cloneable interface’ine implemente edilmelidir eğer  implement edilmezse clone not supportted exception fırlatır.Bu kopyalama işlemine shallow copy denir.Clone metodu objenin içindedir. 
 
 ***
@@ -233,8 +233,7 @@ Finally,try catch bloklarındaki  kodda hata alsada almasa çalışan metotdur.T
 Finalize,JVM tarafından çağrılan gc(garbec collector)’lerin heap de olan referanssız objeleri silmeden önce çağıdığı metotdur.İstersek bu metot ezilebilir ve normal bir metot gibi çağıralıbilir fakat gc gibi silme işlemi yapmaz
 
 ***
-###### Polymorphism
-### <b>`Polymorphism`</b>
+### Polymorphism
 <p>Türkçe anlamı çok biçimliliktir.Aynı interface veya abstract’dan türemiş sınıfların runtime da , o tipe bağlı olarak farklı davranış sergilemesi, o tipe bağlı olan metot çağrılıyor.Compile time da karar veremez.Yani compile time da interface veya abstract sınıfların metotları görünür fakat runtime da implementted class’ların metotları bağlanır.</p>
 
 ***
