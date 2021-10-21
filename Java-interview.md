@@ -460,7 +460,6 @@ public class Patient extends Person implements IMeslek{
 
 ///
 
-
 package com.sha.pattern;
 
 import com.sha.model.Patient;
