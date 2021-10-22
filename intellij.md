@@ -6,3 +6,4 @@
 * ctrl+alt+L kod formatlama
 * ctrl+P=constructor için info verir
 * ctrl+G=go to line
+* ctrl+alt+o=kullanılmaya import'ları temizler
