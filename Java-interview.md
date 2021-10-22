@@ -753,7 +753,9 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 *  Single-responsibility principle
    Bu prensibe göre bir sınıfın yalnızca tek bir sorumluluğu olmalıdır.
 *  Open-closed principle
-   Yeni bir özellik eklendiğinde mevcut yapıda bir değişklik olmamalıdır
+   Yeni bir özellik eklendiğinde mevcut yapıda bir değişiklik olmamalıdır
 *  Liskov substitution principle
+   Her yeni eklenen alt sınıf üst sınıfı korumalıdır yani üst sırınfta bir değişiklik olmamalıdır.
 *  Interface segregation principle
+   Her interface'e tek bir sorumluluk verilmelidir
 *  Dependency inversion principle
