@@ -751,7 +751,9 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 5 SOLID prensibi:
 
 *  Single-responsibility principle
+   Bu prensibe göre bir sınıfın yalnızca tek bir sorumluluğu olmalıdır.
 *  Open-closed principle
+   Yeni bir özellik eklendiğinde mevcut yapıda bir değişklik olmamalıdır
 *  Liskov substitution principle
 *  Interface segregation principle
 *  Dependency inversion principle
