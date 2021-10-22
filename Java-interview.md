@@ -744,3 +744,14 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 ***
 ### Marshal-Unmarshal 
 <p>Marshal object'i xml çevirir,unmarshal xml'i object'i çevirir</p>
+
+***
+### Solid-Presin
+
+5 SOLID prensibi:
+
+Single-responsibility principle
+Open-closed principle
+Liskov substitution principle
+Interface segregation principle
+Dependency inversion principle
