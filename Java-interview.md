@@ -750,8 +750,8 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 
 5 SOLID prensibi:
 
-Single-responsibility principle
-Open-closed principle
-Liskov substitution principle
-Interface segregation principle
-Dependency inversion principle
+*  Single-responsibility principle
+*  Open-closed principle
+*  Liskov substitution principle
+*  Interface segregation principle
+*  Dependency inversion principle
