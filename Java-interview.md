@@ -36,7 +36,9 @@
 
 [Marshal-Unmarshal](#Marshal-Unmarshal)
 
-[Database Partition nedir?](#database-Partition)
+[Database Partition nedir?](#Database-Partition)
+
+[Solid prensiplerini açıklaynız?](#Solid-Presin)
 
 
 #### Data-Type
@@ -750,6 +752,7 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 
 ***
 ### Solid-Presin
+<b>Solid prensiplerini açıklaynız</b>
 
 5 SOLID prensibi:
 
@@ -764,10 +767,9 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 *  Dependency inversion principle
 
 ***
-### database-Partition
-<b>
-Database Partition nedir?
-</b>
+### Database-Partition
+<b>Database Partition nedir?</b>
 
 Partition, kabaca tabloların ve indexlerin parçalara bölünmesi işlemidir. Örneğin 1 TB boyuta sahip bir tablonuz var. Ve bu tabloda datetime tipinde bir kolonunuz var. Tablonuzu bu datetime kolonuna göre günlük, aylık ya da yıllık olarak bölümlere ayırabilirsiniz. Daha önce gördüğüm bir örnekte bir uygulamacı tablonun çok büyümemesi için her ay için farklı bir tablo oluşturmuştu. Bu şekilde veritabanında aynı iş için yüzlerce tablo oluşuyor. SQL Server partition yöntemi ile bu özelliği sağlayabiliyor. Fark olarak, sorgularınız için yüzlerce tablo yerine tek tablo kullanmış oluyorsunuz. SQL Server arka planda bu tablodaki değerleri bölümlere ayırıyor.
+Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir veriye ulaşmaya çalıştığımızda sadece üçüncü aydaki partition’a erişeceğimiz için veriye daha hızlı erişebileceğiz.
 
