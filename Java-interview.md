@@ -36,6 +36,9 @@
 
 [Marshal-Unmarshal](#Marshal-Unmarshal)
 
+[Database Partition nedir?](#database-Partition)
+
+
 #### Data-Type
 Primitive Data Types larının büyüklükleri nedir?
 
@@ -759,3 +762,12 @@ Public,Private,Protected ve default keyword’ler arasındaki farklar nelerdir?
 *  Interface segregation principle
    Her interface'e tek bir sorumluluk verilmelidir
 *  Dependency inversion principle
+
+***
+### database-Partition
+<b>
+Database Partition nedir?
+</b>
+
+Partition, kabaca tabloların ve indexlerin parçalara bölünmesi işlemidir. Örneğin 1 TB boyuta sahip bir tablonuz var. Ve bu tabloda datetime tipinde bir kolonunuz var. Tablonuzu bu datetime kolonuna göre günlük, aylık ya da yıllık olarak bölümlere ayırabilirsiniz. Daha önce gördüğüm bir örnekte bir uygulamacı tablonun çok büyümemesi için her ay için farklı bir tablo oluşturmuştu. Bu şekilde veritabanında aynı iş için yüzlerce tablo oluşuyor. SQL Server partition yöntemi ile bu özelliği sağlayabiliyor. Fark olarak, sorgularınız için yüzlerce tablo yerine tek tablo kullanmış oluyorsunuz. SQL Server arka planda bu tablodaki değerleri bölümlere ayırıyor.
+
