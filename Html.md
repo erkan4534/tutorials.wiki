@@ -7,7 +7,7 @@
 
 <html>
   <head>
-    <link rel="stylesheet" href="lib/style.css" />
+    <link rel="stylesheet" href="lib/style.css" />                            
     <script src="lib/script.js"></script>
   </head>
 
