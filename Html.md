@@ -4,7 +4,7 @@
 
 [Form Tag](#Form Tag)
 
-[[HTML5 form additions]]
+== Introduction ==
 
 ### Format
 ```html
