@@ -4,7 +4,7 @@
 
 [findDuplicateChars](#findDuplicateChars)
 
-[Verilen dizide İkici büyüğü bulma algoritması(printTwoMaxNumber)](#Verilen-dizide-İkici-büyüğü-bulma-algoritması(printTwoMaxNumber))
+[Verilen dizide İkici büyüğü bulma algoritması](#Verilen-dizide-İkici-büyüğü-bulma-algoritması)
 
 [AsalSayilar](#AsalSayilar)
 
