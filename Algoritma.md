@@ -13,7 +13,6 @@
 [Find Max Value](#Find-Max-Value)
 
 ## Stringi tersde yazdırma.
-
 ```java
 public class TersdenYazdirma {
 
@@ -37,7 +36,6 @@ public class TersdenYazdirma {
 ```
 ***
 ## Recursion Factorial
-
 ```java
 public class RecursionFactorial {
   
@@ -64,7 +62,6 @@ public class RecursionFactorial {
 ```
 ***
 ## Find Duplicate Chars
-
 ```java
 
 	private void findDuplicateChars(String str) {
@@ -91,14 +88,9 @@ public class RecursionFactorial {
 		dcs.findDuplicateChars("Andamaan");
 	}
 ```
-
 ***
-
-## Verilen dizide ikici büyüğü bulma algoritması 
-(Print Two Max Number)
-
+## Verilen dizide ikici büyüğü bulma algoritması
 ```java
-
 public class Maxtwo {
 
 	private void printTwoMaxNumber(int[] num) {
@@ -135,7 +127,6 @@ public class Maxtwo {
 ***
 ## Asal Sayilar 
 ```java
-
 public class AsalSayilar {
 
 	public static void main(String[] args) {
@@ -174,7 +165,6 @@ public class AsalSayilar {
 ```
 ## Find Middle Index 
 ```java
-
 public class FindMiddleIndex {
 
 	public static int findMiddleIndex(int[] numbers) throws Exception {
@@ -226,7 +216,6 @@ public class FindMiddleIndex {
 ```
 ## Find Max Value 
 ```java
-
 public class Largest {
 
 	public static void main(String[] args) {
