@@ -4,6 +4,7 @@
 
 [Form-Tag](#Form-Tag)
 
+[[Link Text|nameofwikipage]]
 
 ### Format
 ```html
