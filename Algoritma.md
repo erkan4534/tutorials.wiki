@@ -6,7 +6,7 @@
 
 [Verilen dizide ikici büyüğü bulma algoritması](#Verilen-dizide-ikici-büyüğü-bulma-algoritması)
 
-[AsalSayilar](#AsalSayilar)
+[Asal Sayilar](#Asal-Sayilar)
 
 [FindMiddleIndex](#FindMiddleIndex)
 
@@ -131,7 +131,7 @@ public class Maxtwo {
 
 ```
 ***
-### AsalSayilar 
+## Asal Sayilar 
 ```java
 
 public class AsalSayilar {
