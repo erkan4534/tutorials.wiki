@@ -10,7 +10,7 @@
 
 [Find Middle Index](#Find-Middle-Index)
 
-[FindMaxValue](#FindMaxValue)
+[Find Max Value](#Find-Max-Value)
 
 ## Stringi tersde yazdırma.
 
@@ -222,7 +222,7 @@ public class FindMiddleIndex {
 }
 
 ```
-## FindMaxValue 
+## Find Max Value 
 ```java
 
 public class Largest {
