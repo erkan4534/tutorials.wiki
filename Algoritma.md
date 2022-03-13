@@ -6,6 +6,8 @@
 
 [Verilen dizide ikici büyüğü bulma algoritması (Print Two Max Number)](#Verilen-dizide-ikici-büyüğü-bulma-algoritması-(Print-Two-Max-Number))
 
+- [ ] \(Optional) Open a followup issue
+
 [Asal Sayilar](#Asal-Sayilar)
 
 [Find Middle Index](#Find-Middle-Index)
