@@ -1,9 +1,8 @@
-[Formatlama](#format)
+[Format](#Format)
 
 [Layout](#Layout)
 
-###### format
-### <b>`Formatlama`</b>
+### Format
 ```html
 <!DOCTYPE html>
 
@@ -54,8 +53,6 @@
 <footer>
    Copright &copy;
 </footer>
-
-
 
 ```
 
