@@ -58,7 +58,7 @@
 ![](https://github.com/erkan4534/tutorials/blob/main/layout.JPG)
 ***
 
-### <code>Form-Tag</code>
+### Form-Tag
 
 ```html
 
