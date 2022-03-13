@@ -2,6 +2,8 @@
 
 [Layout](#Layout)
 
+[Form Tag](#Form Tag)
+
 ### Format
 ```html
 <!DOCTYPE html>
@@ -56,4 +58,70 @@
 ![](https://github.com/erkan4534/tutorials/blob/main/layout.JPG)
 ***
 
+### Form Tag
+
+```html
+
+<form action="formmm.html">
+     
+     <table>
+
+         <tr>
+            <td><label>First Name :<Label></td>
+            <td><input name="firstName" type="text" required/><td>
+         </tr> 
+
+         <tr>
+            <td><label>Password :<Label></td>
+            <td><input name="password" type="password" required/></td> 
+         </tr>
+
+         <tr>
+           <td><label>Gender :<Label></td>
+           <td>
+             <select name="gender">
+                <option>Erkek</option>
+                <option>Kadın</option>
+             </select>
+           </td> 
+         </tr>
+
+         <tr>
+           <td><label>En sevdiğiniz araba :<Label></td>
+           <td>
+             <select name="car" size="5" multiple >
+                <option>Volvo</option>
+                <option>BMW</option>
+                <option>Mercedes</option>
+                <option>Audi</option>
+                <option>Renault</option>
+                <option>Peugeot</option>
+             </select>
+           </td> 
+         </tr>
+
+         <tr>
+           <td><label>About :<Label></td>
+           <td>
+             <textarea name="biography" rows="4" cols="30"></textarea>
+           </td> 
+         </tr>
+
+         <tr>
+           <td>
+             <input type="submit" value="Save"/>
+           </td>
+         </tr>
+
+         <tr>
+           <td>
+             <button onclick="alert('Press save')">Save</button>
+           </td>
+         </tr> 
+
+     </table>
+
+</form>
+
+```
 
