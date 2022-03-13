@@ -54,5 +54,34 @@
    Copright &copy;
 </footer>
 
+```
+
+***
+### Layout
+
+```html
+<header>
+  Bu bir başlık, sayfanın başlığı  
+<header>
+
+<nav>
+  <ul>
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Adana</li>
+  <ul>
+</nav>
+
+<article>
+   Burası ana kısım
+</article>
+
+<footer>
+   Copright &copy;
+</footer>
+
+
 
 ```
+
+
