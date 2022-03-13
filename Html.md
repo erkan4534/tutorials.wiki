@@ -2,9 +2,7 @@
 
 [Layout](#Layout)
 
-[Form-Tag](#Form-Tag)
-
-[[Link Text|nameofwikipage]]
+[[Form Tag|Form-Tag]]
 
 ### Format
 ```html
