@@ -1,6 +1,6 @@
 [Stringi tersde yazdırma](#revers-string)
 
-[Recursion Factorial](#Recursion Factorial)
+[Recursion Factorial](#Recursion-Factorial)
 
 [Find Duplicate Chars](#Find-Duplicate-Chars)
 
