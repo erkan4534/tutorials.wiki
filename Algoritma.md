@@ -2,7 +2,7 @@
 
 [RecursionFactorial](#RecursionFactorial)
 
-[findDuplicateChars](#findDuplicateChars)
+[Find Duplicate Chars](#Find-Duplicate-Chars)
 
 [Verilen dizide ikici büyüğü bulma algoritması (PrintTwoMaxNumber)](#Verilen-dizide-ikici-büyüğü-bulma-algoritması-(#PrintTwoMaxNumber))
 
@@ -63,7 +63,7 @@ public class RecursionFactorial {
 
 ```
 ***
-## findDuplicateChars
+## Find Duplicate Chars
 
 ```java
 
