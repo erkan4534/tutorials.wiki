@@ -4,7 +4,7 @@
 
 [Form Tag](#Form Tag)
 
-<code>&lt;input&gt;</code>
+[[HTML5 form additions]]
 
 ### Format
 ```html
