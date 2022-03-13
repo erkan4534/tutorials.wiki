@@ -12,8 +12,7 @@
 
 [FindMaxValue](#FindMaxValue)
 
-###### revers-string
-### <b>`String'i tersde yazdırma.`</b>
+## String'i tersde yazdırma.
 
 ```java
 public class TersdenYazdirma {
