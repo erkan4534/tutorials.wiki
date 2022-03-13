@@ -170,7 +170,7 @@ public class AsalSayilar {
 }
 
 ```
-### FindMiddleIndex 
+## FindMiddleIndex 
 ```java
 
 public class FindMiddleIndex {
@@ -222,7 +222,7 @@ public class FindMiddleIndex {
 }
 
 ```
-### FindMaxValue 
+## FindMaxValue 
 ```java
 
 public class Largest {
