@@ -4,6 +4,8 @@
 
 [Form Tag](#Form Tag)
 
+<code>&lt;input&gt;</code>
+
 ### Format
 ```html
 <!DOCTYPE html>
