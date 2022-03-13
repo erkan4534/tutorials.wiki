@@ -90,6 +90,7 @@ public class RecursionFactorial {
 ```
 ***
 ## Verilen dizide ikici büyüğü bulma algoritması
+
 ```java
 public class Maxtwo {
 
