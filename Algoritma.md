@@ -4,7 +4,7 @@
 
 [findDuplicateChars](#findDuplicateChars)
 
-[Verilen dizide İkici büyüğü bulma algoritması](#Verilen-dizide-İkici-büyüğü-bulma-algoritması)
+[Verilen dizide ikici buyugu bulma algoritmasi](#Verilen dizide ikici buyugu bulma algoritmasi)
 
 [AsalSayilar](#AsalSayilar)
 
@@ -94,7 +94,7 @@ public class RecursionFactorial {
 
 ***
 
-## Verilen dizide İkici büyüğü bulma algoritması(printTwoMaxNumber)
+## Verilen dizide ikici buyugu bulma algoritmasi
 ```java
 
 public class Maxtwo {
