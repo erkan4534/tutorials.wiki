@@ -8,7 +8,7 @@
 
 [Asal Sayilar](#Asal-Sayilar)
 
-[FindMiddleIndex](#FindMiddleIndex)
+[Find Middle Index](#Find-Middle-Index)
 
 [FindMaxValue](#FindMaxValue)
 
@@ -170,7 +170,7 @@ public class AsalSayilar {
 }
 
 ```
-## FindMiddleIndex 
+## Find Middle Index 
 ```java
 
 public class FindMiddleIndex {
