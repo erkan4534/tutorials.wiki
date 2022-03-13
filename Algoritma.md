@@ -93,8 +93,8 @@ public class RecursionFactorial {
 ```
 
 ***
-###### printTwoMaxNumber
-### <b>`Verilen dizide İkici büyüğü bulma algoritması`</b>
+
+## Verilen dizide İkici büyüğü bulma algoritması
 ```java
 
 public class Maxtwo {
