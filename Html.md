@@ -2,7 +2,7 @@
 
 [Layout](#Layout)
 
-[[Form Tag|Form-Tag]]
+[Form Tag](#Form-Tag)
 
 ### Format
 ```html
