@@ -94,7 +94,7 @@ public class RecursionFactorial {
 
 ***
 
-## Verilen dizide ikici buyugu bulma algoritmasi
+## Verilen dizide ikici buyugu bulma algoritması
 ```java
 
 public class Maxtwo {
