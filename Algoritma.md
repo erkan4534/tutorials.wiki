@@ -4,7 +4,7 @@
 
 [findDuplicateChars](#findDuplicateChars)
 
-[Verilen dizide ikici buyugu bulma algoritmasi](#Verilen dizide ikici buyugu bulma algoritmasi)
+[Verilen dizide ikici buyugu bulma algoritmasi](#Verilen-dizide-ikici-buyugu-bulma-algoritmasi)
 
 [AsalSayilar](#AsalSayilar)
 
