@@ -36,7 +36,7 @@ public class TersdenYazdirma {
 
 ```
 ***
-### RecursionFactorial
+## RecursionFactorial
 
 ```java
 public class RecursionFactorial {
@@ -63,7 +63,7 @@ public class RecursionFactorial {
 
 ```
 ***
-### findDuplicateChars
+## findDuplicateChars
 
 ```java
 
