@@ -1,4 +1,5 @@
 [Formatlama](#format)
+[Layout](#Layout)
 
 ###### format
 ### <b>`Formatlama`</b>
@@ -29,3 +30,29 @@
 ![](https://github.com/erkan4534/tutorials/blob/main/format.JPG)
 
 
+###### Layout
+### <b>`Layout`</b>
+```html
+
+<header>
+  Bu bir başlık, sayfanın başlığı  
+<header>
+
+<nav>
+  <ul>
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Adana</li>
+  <ul>
+</nav>
+
+<article>
+   Burası ana kısım
+</article>
+
+<footer>
+   Copright &copy;
+</footer>
+
+
+```
