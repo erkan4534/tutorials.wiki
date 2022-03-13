@@ -6,7 +6,7 @@
 
 [Hosted Tool Cache](#Hosted-Tool-Cache)
 
-### Format
+## Format
 ```html
 <!DOCTYPE html>
 
@@ -33,7 +33,7 @@
 ![](https://github.com/erkan4534/tutorials/blob/main/format.JPG)
 
 ***
-### Layout
+## Layout
 
 ```html
 <header>
@@ -127,5 +127,3 @@
 
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/form.JPG)
-
-## Hosted Tool Cache
