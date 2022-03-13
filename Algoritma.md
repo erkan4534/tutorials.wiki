@@ -1,10 +1,10 @@
 [Stringi tersde yazdırma](#revers-string)
 
-[RecursionFactorial](#RecursionFactorial)
+[Recursion Factorial](#Recursion Factorial)
 
 [Find Duplicate Chars](#Find-Duplicate-Chars)
 
-[Verilen dizide ikici büyüğü bulma algoritması (Print Two Max Number)](#Verilen-dizide-ikici-büyüğü-bulma-algoritması-\(Print-Two-Max-Number\))
+[Verilen dizide ikici büyüğü bulma algoritması (Print Two Max Number)](#Verilen-dizide-ikici-büyüğü-bulma-algoritması-(Print-Two-Max-Number))
 
 [Asal Sayilar](#Asal-Sayilar)
 
@@ -36,7 +36,7 @@ public class TersdenYazdirma {
 
 ```
 ***
-## RecursionFactorial
+## Recursion Factorial
 
 ```java
 public class RecursionFactorial {
