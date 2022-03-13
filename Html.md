@@ -4,8 +4,6 @@
 
 [Form Tag](#Form-Tag)
 
-[Hosted Tool Cache](#Hosted-Tool-Cache)
-
 ## Format
 ```html
 <!DOCTYPE html>
