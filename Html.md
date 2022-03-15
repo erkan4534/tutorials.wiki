@@ -1,4 +1,4 @@
-[Format](#Format)  ggg
+[Format](#Format)
 
 [Layout](#Layout)
 
