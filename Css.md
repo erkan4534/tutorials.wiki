@@ -81,4 +81,67 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 
 ***
 
-
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid black;
+      }
+      th {
+        height: 30px;
+        text-align: left;
+      }
+      td {
+        height: 40px;
+        vertical-align: center;
+        text-align: left;
+        padding-left: 10px;
+      }
+      tr:hover {
+        background-color: black;
+      }
+      tr:nth-child(even) {
+        background-color: yellow;
+      }
+      tr:nth-child(odd) {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <th>Name</th>
+      <th>Surname</th>
+      <th>Age</th>
+      <tr>
+        <td>Ali</td>
+        <td>Deniz</td>
+        <td>24</td>
+      </tr>
+      <tr>
+        <td>Hasan</td>
+        <td>Hüsseyin</td>
+        <td>50</td>
+      </tr>
+      <tr>
+        <td>Kerem</td>
+        <td>Kaya</td>
+        <td>40</td>
+      </tr>
+      <tr>
+        <td>Asli</td>
+        <td>Çakır</td>
+        <td>32</td>
+      </tr>
+    </table>
+  </body>
+</html>
+```
