@@ -39,9 +39,7 @@ Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arası
 
 
 ```
-
 ![](https://github.com/erkan4534/tutorials/blob/main/margin.JPG)
-
 ***
 ## Padding
 
@@ -73,5 +71,8 @@ Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arası
   </body>
 </html>
 
-
 ```
+![](https://github.com/erkan4534/tutorials/blob/main/margin.JPG)
+***
+
+
