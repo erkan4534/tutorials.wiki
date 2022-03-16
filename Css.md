@@ -148,12 +148,15 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
 
-<b>vertical-align</b>
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
+| Tables         | Are           | Cool  |
+| -------------  |:-------------:| -----:|
+| vertical-align:center | right-aligned | $1600 |
+| text-align:left    | centered      |   $12 |
+| border-collapse:collapse| are neat      |    $1 |
+| tr:hover | are neat      |    $1 |
+| tr:nth-child(even) | are neat      |    $1 |
+| tr:nth-child(odd) | are neat      |    $1 |
 
 ***
