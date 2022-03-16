@@ -150,7 +150,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 
 
 
-| Tables                  | Are           | Cool  |
+| CSS                     | Explain       | Cool  |
 | -------------           |:-------------:| -----:|
 | vertical-align:center   | right-aligned | $1600 |
 | text-align:left         | centered      |   $12 |
