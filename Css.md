@@ -41,4 +41,33 @@ Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arası
 ![](https://github.com/erkan4534/tutorials/blob/main/margin.JPG)
 
 ***
+```html
 
+<!doctype html>
+
+<html>
+  <head>
+    <style>
+       body {
+          background-color: white;
+       }
+
+       div {
+         border: 1px solid black;
+         padding-top:100px;
+         padding-left:30px;
+         padding-bottom:30px;
+         background-color: red;
+       }
+    </style>
+
+  </head>
+  <body>
+     <div>
+        It always seems impossible until it's done
+     </div>
+  </body>
+</html>
+
+
+```
