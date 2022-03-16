@@ -3,7 +3,7 @@
 
 [Padding](#padding)
 
-[Table Css(tr:hover,tr:nth-child,vertical-align,text-align,border-collapse,border)](#Table-Css)
+[Table Css(hover,nth-child,vertical-align,text-align,border-collapse,border)](#Table-Css)
 
 ## Margin
 
