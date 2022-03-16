@@ -150,14 +150,14 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 
 
 
-| CSS                     | Explain       
-| -------------           |:-------------:|
-| vertical-align:center   | Hücre içerisindeki yazıları dikeyde hizalar.                                                                |
-| text-align:left         | Hücre içerisindeki yazıları yatayda hizalar.                                                                | 
-| border-collapse:collapse| Profil şekilli borderları çizgi haline getirir.                                                             |
-| tr:hover                | Satır üzerinde hareket sağlar.                                                                              |    
-| tr:nth-child(even)      | Çift sayıya denk gelen satırları boyar.                                                                     | 
-| tr:nth-child(odd)       | Tek  sayıya denk gelen satırları boyar.                                                                     |
-| border: 1px solid black | Profil şeklinde siyah kenarlı border oluşturur. Sadece piksel vermek border oluşması için yeterli değildir. |
+| CSS                      | Explain       
+| -------------            |:-------------:|
+| vertical-align:center    | Hücre içerisindeki yazıları dikeyde hizalar.                                                                |
+| text-align:left          | Hücre içerisindeki yazıları yatayda hizalar.                                                                | 
+| border-collapse:collapse | Profil şekilli borderları çizgi haline getirir.                                                             |
+| tr:hover                 | Satır üzerinde hareket sağlar.                                                                              |    
+| tr:nth-child(even)       | Çift sayıya denk gelen satırları boyar.                                                                     | 
+| tr:nth-child(odd)        | Tek  sayıya denk gelen satırları boyar.                                                                     |
+| border: 1px solid black  | Profil şeklinde siyah kenarlı border oluşturur. Sadece piksel vermek border oluşması için yeterli değildir. |
 
 ***
