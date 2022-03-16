@@ -4,6 +4,9 @@
 
 
 ## Margin
+
+Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arasında boşluk koymaya yarar.
+
 ```html
 
 <!doctype html>
