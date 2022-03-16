@@ -3,7 +3,7 @@
 
 [Padding](#padding)
 
-
+[Table Css](#Table-Css)
 
 ## Margin
 
@@ -80,6 +80,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 ![](https://github.com/erkan4534/tutorials/blob/main/margin.JPG)
 
 ***
+## Table Css
 
 ```html
 <!DOCTYPE html>
