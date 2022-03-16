@@ -43,6 +43,8 @@ Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arası
 ***
 ## Padding
 
+Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile arasında içerden boşluk verir
+
 ```html
 
 <!doctype html>
