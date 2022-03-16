@@ -145,3 +145,6 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
   </body>
 </html>
 ```
+![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
+
+***
