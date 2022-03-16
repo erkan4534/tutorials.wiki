@@ -150,13 +150,13 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 
 
 
-| CSS                     | Explain       | Cool  |
-| -------------           |:-------------:| -----:|
-| vertical-align:center   | right-aligned | $1600 |
-| text-align:left         | centered      |   $12 |
-| border-collapse:collapse| are neat      |    $1 |
-| tr:hover | are neat     |    $1         |       |
-| tr:nth-child(even)      | are neat      |    $1 |
-| tr:nth-child(odd)       | are neat      |    $1 |
+| CSS                     | Explain       
+| -------------           |:-------------:|
+| vertical-align:center   | right-aligned |
+| text-align:left         | centered      | 
+| border-collapse:collapse| are neat      |
+| tr:hover | are neat     |    $1         |    
+| tr:nth-child(even)      | are neat      | 
+| tr:nth-child(odd)       | are neat      |
 
 ***
