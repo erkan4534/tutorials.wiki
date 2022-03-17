@@ -150,6 +150,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
 
+[[https://embed.plnkr.co/plunk/rg0jEQKB7NSXXYif]]
 
 
 | CSS                      | Explain       
@@ -224,8 +225,6 @@ https://run.plnkr.co/preview/cl0u5ek7j0009386r480pdrkq/
 </html>
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/input-focus.jpg)
-
-
 
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
