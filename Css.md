@@ -150,7 +150,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
 
-[go](http://stackoverflow.com){:target="_blank" rel="noopener"}
+Live Demo: [demo](https://example.com){target="_blank"}
 
 [[https://embed.plnkr.co/plunk/rg0jEQKB7NSXXYif]]
 
