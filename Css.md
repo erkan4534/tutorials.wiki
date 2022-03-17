@@ -222,7 +222,6 @@ https://run.plnkr.co/preview/cl0u5ek7j0009386r480pdrkq/
     </table>
   </body>
 </html>
-
-
-
 ```
+![](https://github.com/erkan4534/tutorials/blob/main/input-focus.jpg)
+
