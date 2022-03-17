@@ -150,7 +150,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
 
-[Stackoverflow The Key](https://stackoverflow.blog/2021/03/31/the-key-copy-paste/){:target="_blank" rel="noopener"}
+[go](http://stackoverflow.com){:target="_blank" rel="noopener"}
 
 [[https://embed.plnkr.co/plunk/rg0jEQKB7NSXXYif]]
 
