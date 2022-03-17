@@ -227,11 +227,8 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
 ***
-<dl>
-  <dt>Definition list</dt>
-  <dd>Is something people use sometimes.</dd>
-
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em><iframe src="https://www.w3schools.com" title="W3Schools Free Online Web Tutorials">
-</iframe></em>.</dd>
-</dl>
+> [AZURE.SELECTOR-LIST (Dropdown1 | Dropdown2 )]
+- [(Text1 | Example1 )](../articles/folder/article-name1.md)
+- [(Text1 | Example2 )](../articles/folder/article-name2.md)
+- [(Text2 | Example3 )](../articles/folder/article-name3.md)
+- [(Text2 | Example4 )](../articles/folder/article-name4.md)
