@@ -231,3 +231,6 @@ https://run.plnkr.co/preview/cl0u5ek7j0009386r480pdrkq/
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
 ***
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
