@@ -89,7 +89,7 @@ public class RecursionFactorial {
 	}
 ```
 ***
-## Verilen-dizide-ikici-büyüğü-bulma-algoritması 
+## Verilen dizide ikici büyüğü bulma algoritması 
 (Print Two Max Number) 
 
 ```java
