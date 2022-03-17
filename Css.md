@@ -5,6 +5,8 @@
 
 [Table Css (hover,nth-child,vertical-align,text-align,border-collapse,border) ](#Table-Css)
 
+[input focus](#input-focus)
+
 ## Margin
 
 Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arasında boşluk koymaya yarar.
@@ -163,3 +165,64 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 https://run.plnkr.co/preview/cl0u5ek7j0009386r480pdrkq/
 
 ***
+## input focus
+
+```html
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <style>
+       input[type=text],input[type=password] {
+          padding:10px;
+          border:1px solid green;
+          color:white;
+          background-color:#3CBC8D;
+       }
+        
+       input[type=text]:focus,input[type=password]:focus {
+          background-color:lightblue;
+       }
+
+       .myClass{
+          color:red;
+          background-color:blue;
+          width:100%;
+       }
+
+
+    </style>
+  </head>
+
+  <body>
+    <table>
+      <caption class="myClass">
+          Form
+      </caption>
+      <tr>
+        <td>Ad:</td>
+        <td><input type="text"/></td>
+      </tr>
+
+      <tr>
+        <td>Email:</td>
+        <td><input type="text"/></td>
+      </tr>
+
+      <tr>
+        <td>Şifre:</td>
+        <td><input type="password"/></td>
+      </tr>
+
+      <tr>
+        <td colspan="2"><input type="submit"/></td>
+      </tr>
+
+    </table>
+  </body>
+</html>
+
+
+
+```
