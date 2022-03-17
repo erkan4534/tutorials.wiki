@@ -150,8 +150,6 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 ```
 ![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
 
-Live Demo: [demo](https://example.com){target="_blank"}
-
 [[https://embed.plnkr.co/plunk/rg0jEQKB7NSXXYif]]
 
 
@@ -164,8 +162,6 @@ Live Demo: [demo](https://example.com){target="_blank"}
 | tr:nth-child(even)       | Çift sayıya denk gelen satırları boyar.                                                                     | 
 | tr:nth-child(odd)        | Tek  sayıya denk gelen satırları boyar.                                                                     |
 | border: 1px solid black  | Profil şeklinde siyah kenarlı border oluşturur. Sadece piksel vermek border oluşması için yeterli değildir. |
-
-https://run.plnkr.co/preview/cl0u5ek7j0009386r480pdrkq/
 
 ***
 ## input focus
