@@ -236,5 +236,6 @@ https://run.plnkr.co/preview/cl0u5ek7j0009386r480pdrkq/
   <dd>Is something people use sometimes.</dd>
 
   <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>[[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]</em>.</dd>
+  <dd>Does *not* work **very** well. Use HTML <em><iframe src="https://www.w3schools.com" title="W3Schools Free Online Web Tutorials">
+</iframe></em>.</dd>
 </dl>
