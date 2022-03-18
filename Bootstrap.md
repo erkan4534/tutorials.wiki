@@ -3,7 +3,7 @@
 
 [Container](#Container)
 
-[Form Checkbox Radio Select Textarea](#form)
+[Form Checkbox Radio Select Textarea](#Form-Checkbox-Radio-Select-Textarea)
 
 ## Table
 
@@ -162,7 +162,7 @@
 [[https://embed.plnkr.co/plunk/MNnrkgBh2UEwkOXT]]
 
 ***
-## form
+## Form Checkbox Radio Select Textarea
 
 ```html
 
