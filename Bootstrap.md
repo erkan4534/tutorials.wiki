@@ -90,5 +90,16 @@
   </body>
 </html>
 ```
+| CSS class                                           | Explain       
+| -------------                                       |:-------------:                                                      |
+| table                                               | Tabloya direk hazır  css'ler giydirir.                              |
+| table-striped                                       | Tabloya şerit şeklinde css'ler giydirir.                            | 
+| table-bordered                                      | Tabloya kenarlık veriri.                                            |
+| table-borderless                                    | Tablodaki kenarlıkları kaldırır.                                    |
+| table-hover                                         | Satır üzerinde hareket sağlar.                                      |    
+| container                                           | Çift sayıya denk gelen satırları boyar.                             | 
+| table-dark,table-success,table-danger,table-warning | Table,thead,tr,td vb birçok yere renk vermeyi sağlar.               |                                                                    
+| container                                           | Ekranı row ve col parametreleri ile bölere reponsive özellik veriri.|
+
 
 ***
