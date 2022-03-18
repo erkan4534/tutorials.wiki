@@ -112,3 +112,42 @@
 
 ## Container
 
+```html
+
+<!doctype html>
+
+<html>
+  <head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+  </head>
+
+  <body>
+     <div class="jumbotron text-center">
+          <h2>Kolon 1</h2>         
+          <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p> 
+     </div>
+     <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+              <h2>Kolon 1</h2>
+              <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p>
+              <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p> 
+          </div>
+           <div class="col-md-4">
+              <h2>Kolon 1</h2>
+              <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p>
+              <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p> 
+          </div>
+          <div class="col-md-4">
+              <h2>Kolon 1</h2>
+              <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p>
+              <p>Başarının yolu, konuşmayı bırakmak ve yapmaya başlamaktır</p> 
+          </div>
+
+        </div>
+     </div>
+  </body>
+</html>
+
+
+```
