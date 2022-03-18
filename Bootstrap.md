@@ -2,6 +2,9 @@
 [Table](#Table)
 
 ## Table
+
+<p>Bootstrap da basit bir şekilde bootstrap'in sağladığı class ile table'lara css giydirilebilir.</p>
+
 ```html
 
 <!doctype html>
