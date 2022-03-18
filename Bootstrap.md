@@ -3,6 +3,8 @@
 
 [Container](#Container)
 
+[form checkbox radio select textarea](#form)
+
 ## Table
 
 <p>Bootstrap da basit bir şekilde bootstrap'in sağladığı class ile table'lara css giydirilebilir.</p>
@@ -160,3 +162,126 @@
 [[https://embed.plnkr.co/plunk/MNnrkgBh2UEwkOXT]]
 
 ***
+## form
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+      integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+
+   <div class="container">
+      <div class="col-md-6">
+          <form>
+            <div class="form-group">
+                <label for="firstName">First Name:</label>
+                <input type="text" class="form-control" id="firstName" placeholder="First Name"/>
+            <div>
+
+            <div class="form-group">
+                <label for="lastName">Last Name:</label>
+                <input type="text" class="form-control" id="lastName" placeholder="Last Name"/>
+            <div> 
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" class="form-control" id="email" placeholder="E-mail"/>
+            <div> 
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" class="form-control" id="password" placeholder="Password"/>
+            <div>
+
+            <div class="form-group">
+                <label for="city">City:</label>
+                <select class="form-control" id="city">
+                    <option>Ankara</option>
+                    <option>İstanbul</option>
+                    <option>İzmir</option>
+                </select>
+            <div>
+
+            <div class="form-group">
+                <label for="bio">About:</label>
+                <textarea rows="3" class="form-control" id="bio"></textarea>
+            <div>
+
+            <div class="form-check disabled">
+                <label class="form-check-label" for="term">
+                  <input type="checkbox" checked="true" disabled class="form-check-input">
+                    I accept the terms:
+                  </input>
+                </label>
+            </div>
+
+            <div class="form-check">
+                <label class="form-check-label" for="term">
+                  <input type="checkbox" class="form-check-input">
+                    I accept the terms:
+                  </input>
+                </label>
+            </div> 
+
+            <div class="form-check">
+                <label class="form-check-label" for="term">
+                  <input type="checkbox" class="form-check-input">
+                    I accept the terms:
+                  </input>
+                </label>
+            </div>
+
+             <div class="form-check">
+                <label class="form-check-label" name="radio" for="radio">
+                  <input type="radio" class="form-check-input" name="radio"     id="radio" >
+                     Option
+                  </input>
+                </label>
+             </div>
+
+             <div class="form-check">
+                <label class="form-check-label" for="radio">
+                  <input type="radio" class="form-check-input" name="radio" id="radio">
+                    Option
+                  </input>
+                </label>
+             </div>
+
+             <div class="form-check">
+                <label class="form-check-label" for="radio">
+                  <input type="radio" class="form-check-input" name="radio" id="radio">
+                     Option
+                  </input>
+                </label>
+             </div>
+
+            <button type="submit" class="btn btn-success" >Send</button> 
+          </form> 
+      </div>
+   </div>
+
+  </body>
+
+   <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
+      crossorigin="anonymous"
+    ></script>
+
+</html>
+
+
+```
