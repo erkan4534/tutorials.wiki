@@ -116,6 +116,8 @@
 
 ## Container
 
+<p>Container ekranı row ve col parametreleri ile böler ve reponsive özellik veriri.</p>
+
 ```html
 
 <!doctype html>
