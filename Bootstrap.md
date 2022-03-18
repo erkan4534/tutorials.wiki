@@ -1,9 +1,8 @@
 
 [Table](#Table)
 
-
-```html
 ## Table
+```html
 
 <!doctype html>
 <html>
