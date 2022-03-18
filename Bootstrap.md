@@ -104,5 +104,6 @@
 | table-dark,table-success,table-danger,table-warning | Table,thead,tr,td vb birçok yere renk vermeyi sağlar.               |                                                                    
 | container                                           | Ekranı row ve col parametreleri ile bölere reponsive özellik veriri.|
 
+https://embed.plnkr.co/plunk/J3MMP0VQT8z62rGY
 
 ***
