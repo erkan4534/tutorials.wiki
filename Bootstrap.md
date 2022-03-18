@@ -288,3 +288,62 @@
 
 https://embed.plnkr.co/plunk/upvhAabjHd4f4Mk6
 ***
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+      integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+
+    <div class="container">
+        <div class="col-md-3">
+           <ul class="list-group">
+              <li class="list-group-item">İzmit</li>
+              <li class="list-group-item">Tekirdağ</li>
+              <li class="list-group-item">İstanbul</li>
+           </ul>
+        </div>
+        <br><br>
+        <div class="col-md-3">
+            <div class="list-group">
+               <a href="#" class="list-group-item list-group-item-action disabled">İzmit<a>
+               <a href="#" class="list-group-item list-group-item-action active">Tekirdağ</a>
+               <a href="#" class="list-group-item list-group-item-action">İstanbul</a>
+            </div>   
+        </div>
+
+        <br><br>
+        <div class="col-md-3">
+            <div class="list-group">
+               <a href="#" class="list-group-item list-group-item-action disabled">İzmit<a>
+               <a href="#" class="list-group-item list-group-item-action list-group-item-primary">Tekirdağ</a>
+               <a href="#" class="list-group-item list-group-item-action list-group-item-warning">Tekirdağ</a>
+               <a href="#" class="list-group-item list-group-item-action">İstanbul</a>
+            </div>   
+        </div>
+
+    </div>
+
+  </body>
+
+   <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
+      crossorigin="anonymous"
+    ></script>
+
+</html>
+```
+![image](https://user-images.githubusercontent.com/8522891/159044914-0fd22231-9b2f-476f-be6a-ce117c4b1fc6.png)
