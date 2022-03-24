@@ -35,7 +35,18 @@ NaN
 
 sumTwoDigit();
 NaN
+```
 
+```javascript
+
+function sumTwoDigit(a,b){
+    return a+b;
+}
+
+var sumResult = sumTwoDigit(3,5);
+
+console.log(sumResult);
+8
 
 ```
 
