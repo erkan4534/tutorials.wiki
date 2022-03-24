@@ -1,7 +1,7 @@
 
 [Escepe character](#Escepe-character)
 
-**Not:**Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için clear() metodu consola yazılıp enter'a basilirsa consol temizlenir.
+<p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için clear() metodu consola yazılıp enter'a basilirsa consol temizlenir.</p>
 
 ## Escepe character
 
