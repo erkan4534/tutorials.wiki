@@ -27,14 +27,12 @@ function sumTwoDigit(a,b){
     console.log(a+b);
 }
 
-sumTwoDigit(3,5);
-8
+sumTwoDigit(3,5); //8
 
-sumTwoDigit(4);
-NaN
+sumTwoDigit(4); //NaN
 
-sumTwoDigit();
-NaN
+sumTwoDigit(); //NaN
+
 ```
 
 ```javascript
@@ -45,8 +43,7 @@ function sumTwoDigit(a,b){
 
 var sumResult = sumTwoDigit(3,5);
 
-console.log(sumResult);
-8
+console.log(sumResult); //8
 
 ```
 
