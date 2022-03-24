@@ -13,6 +13,6 @@
 
 ## Number
 
-<p>Number fonksiyonu string bir değeri sayi'ya parse etmeye yarar.Örnekteki gibi prompt ile ekranda alınan değerler string'dir sonrasında Number ile parse edilere iki sayı toplanır</p>
+<p>Number fonksiyonu string bir değeri sayi'ya parse etmeye yarar. Örnekteki gibi prompt ile ekranda alınan değerler string'dir sonrasında Number ile parse edilere iki sayı toplanır.</p>
 
 ![image](https://user-images.githubusercontent.com/8522891/159961086-06e9ffa9-ce1d-41a7-b603-2cc97be5c9be.png)
