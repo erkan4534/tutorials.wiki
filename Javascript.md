@@ -1,6 +1,8 @@
 
 [Escepe character](#Escepe-character)
 
+[Number](#Number)
+
 <p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için clear() metodu consola yazılıp enter'a basilirsa consol temizlenir.</p>
 
 ## Escepe character
@@ -8,3 +10,9 @@
 <p>Javascriptte escape karakteri algılamaması için  "\" karakteri kullanılır.Bu işaret kullanılınca arkasından gelen escape karakteri derlenmmez </p>
 
 ![image](https://user-images.githubusercontent.com/8522891/159952811-c5340f50-66b0-4e55-b9ae-0f3e79803ffd.png)
+
+## Number
+
+<p>Number fonksiyonu string bir değeri sayi'ya parse etmeye yarar.Örnekteki gibi prompt ile ekranda alınan değerler stringdir sonrasında Number ile parse edilere iki sayi toplanır
+
+![image](https://user-images.githubusercontent.com/8522891/159961086-06e9ffa9-ce1d-41a7-b603-2cc97be5c9be.png)
