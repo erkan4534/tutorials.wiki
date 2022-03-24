@@ -3,7 +3,7 @@
 
 [Number](#Number)
 
-<p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için clear() metodu consola yazılıp enter'a basilirsa consol temizlenir.</p>
+<p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için clear() metodu consola yazılıp enter'a basilirsa consol temizlenir.Eğer crome'un console ekranında alt satırdan code yazmaya devam etmek için shift+Enter tuşuna basılarak alt satıra geçilir ve böylelikle code'umuzu yazmaya devam edebiliriz.</p>
 
 ## Escepe character
 
