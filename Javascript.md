@@ -121,4 +121,17 @@ citys
 (4) ['Adana', 'İstanbul', 'İzmir', 'Bursa']
 
 ```
+<p><b>concat()</b> metodu iki diziyi birleştirir ardından geriye yeni bir dizi yaratır ve bellekte yeni bir yer ayırır.</p>
 
+```javascript
+var citys = ["Adana","İstanbul","İzmir"];
+
+var allCitys =citys.concat(["Bursa","Mersin"]);
+
+allCitys
+(5) ['Adana', 'İstanbul', 'İzmir', 'Bursa', 'Mersin']
+
+citys
+(3) ['Adana', 'İstanbul', 'İzmir']
+
+```
