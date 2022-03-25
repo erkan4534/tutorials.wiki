@@ -59,6 +59,7 @@ citys[0];
 //'Ankara'
 
 ```
+<b>Javascript de array içersinde istediğimizi yazabiliriz hatta function bile yazabiliriz.
 
 ```javascript
 
@@ -68,17 +69,18 @@ var functionArray = [function sumOne(){
     console.log("sum two working");   
 }];
 
-functionArray[0](); //sum one working
+functionArray[0](); //'sum one working'
 
-functionArray[1](); // sum two working
+functionArray[1](); //'sum two working'
 
 ```
+<b>Javascript de array içersine istediğimiz tipde data ekleyebiliriz. 
 
 ```javascript
 
 var mixedArray = ["Ali",true,1];
 
-mixedArray[0];//Ali
+mixedArray[0];//'Ali'
 
 mixedArray[1];//true
 
