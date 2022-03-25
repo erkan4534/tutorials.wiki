@@ -227,8 +227,3 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
 ***
-> [AZURE.SELECTOR-LIST (Dropdown1 | Dropdown2 )]
-- [(Text1 | Example1 )](../articles/folder/article-name1.md)
-- [(Text1 | Example2 )](../articles/folder/article-name2.md)
-- [(Text2 | Example3 )](../articles/folder/article-name3.md)
-- [(Text2 | Example4 )](../articles/folder/article-name4.md)
