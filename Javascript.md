@@ -60,6 +60,20 @@ citys[0];
 
 ```
 
+```javascript
+
+var functionArray = [function sumOne(){
+    console.log("sum one working");
+},function sumTwo(){
+    console.log("sum two working");   
+}];
+
+functionArray[0](); //sum one working
+
+functionArray[1](); // sum two working
+
+```
+
 
 
 
