@@ -74,7 +74,7 @@ functionArray[0](); //'sum one working'
 functionArray[1](); //'sum two working'
 
 ```
-<p>Javascript de array içersine istediğimiz tipde data ekleyebiliriz.</p> 
+<p>Javascript de array içersine istediğimiz tip de data ekleyebiliriz.</p> 
 
 ```javascript
 
@@ -85,7 +85,7 @@ mixedArray[0];//'Ali'
 mixedArray[1];//true
 
 ```
-<p>Pop metodu dizinin sonundan eleman çıkarır.</p>
+<p><b>Pop</b> metodu dizinin sonundan eleman çıkarır.</p>
 
 ```javascript
 
