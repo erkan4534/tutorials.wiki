@@ -135,3 +135,15 @@ citys
 (3) ['Adana', 'İstanbul', 'İzmir']
 
 ```
+<p><b>sort()</b> metodu diziyi büyükten küçüğe sıralamaya yarar</p>
+
+```javascript
+
+var citys = ["Adana","İstanbul","Bursa"];
+
+citys.sort();
+
+citys
+(3) ['Adana', 'Bursa', 'İstanbul']
+
+```
