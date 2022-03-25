@@ -85,8 +85,18 @@ mixedArray[0];//'Ali'
 mixedArray[1];//true
 
 ```
+<p>Pop metodu dizinin sonunda eleman çıkarır.</p>
 
+```javascript
 
+var citys = ["Adana","İstanbul","İzmir"];
+
+citys.pop(); //izmir
+
+citys
+(2) ['Adana', 'İstanbul']
+
+```
 
 
 
