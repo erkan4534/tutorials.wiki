@@ -74,7 +74,15 @@ functionArray[1](); // sum two working
 
 ```
 
+```javascript
 
+var mixedArray = ["Ali",true,1];
+
+mixedArray[0];//Ali
+
+mixedArray[1];//true
+
+```
 
 
 
