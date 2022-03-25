@@ -97,6 +97,17 @@ citys
 (2) ['Adana', 'İstanbul']
 
 ```
+<p><b>shift()</b> metodu dizinin başından eleman siler.</p>
 
+```javascript
+
+var citys = ["Adana","İstanbul","İzmir"];
+
+citys.shift();
+
+citys
+(2) ['İstanbul', 'İzmir']
+
+```
 
 
