@@ -56,7 +56,7 @@ console.log(sumResult); //8
 var citys = ["Ankara","İstanbul","İzmir"];
 
 citys[0];
-'Ankara'
+//'Ankara'
 
 ```
 
