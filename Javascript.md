@@ -109,5 +109,16 @@ citys
 (2) ['İstanbul', 'İzmir']
 
 ```
+<p><b>push()</b> metodu dizinin sonuna eleman ekler</p>
 
+```javascript
+
+var citys = ["Adana","İstanbul","İzmir"];
+
+citys.push("Bursa");
+
+citys
+(4) ['Adana', 'İstanbul', 'İzmir', 'Bursa']
+
+```
 
