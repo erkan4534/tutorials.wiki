@@ -59,7 +59,7 @@ citys[0];
 //'Ankara'
 
 ```
-<b>Javascript de array içersinde istediğimizi yazabiliriz hatta function bile yazabiliriz.
+<p>Javascript de array içersinde istediğimizi yazabiliriz hatta function bile yazabiliriz.</p>
 
 ```javascript
 
@@ -74,7 +74,7 @@ functionArray[0](); //'sum one working'
 functionArray[1](); //'sum two working'
 
 ```
-<b>Javascript de array içersine istediğimiz tipde data ekleyebiliriz. 
+<p>Javascript de array içersine istediğimiz tipde data ekleyebiliriz.</p> 
 
 ```javascript
 
