@@ -156,7 +156,8 @@ var citys = ["Adana","İstanbul","İzmir"];
 citys.length //3
 
 ```
-<p>lenght bir özelliktir metod değildir. Sonuna parantez konulmaz.</p>
+<p><b>lenght</b> bir özelliktir metod değildir. Sonuna parantez konulmaz.</p>
+
 ![image](https://user-images.githubusercontent.com/8522891/160080957-7ab4c30d-625d-4b18-9ac2-23c1f0f5dd4d.png)
 
 ***
