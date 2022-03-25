@@ -85,7 +85,7 @@ mixedArray[0];//'Ali'
 mixedArray[1];//true
 
 ```
-<p><b>Pop</b> metodu dizinin sonundan eleman çıkarır.</p>
+<p><b>pop()</b> metodu dizinin sonundan eleman çıkarır.</p>
 
 ```javascript
 
