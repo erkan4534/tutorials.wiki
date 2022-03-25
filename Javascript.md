@@ -5,6 +5,8 @@
 
 [Function](#Function)
 
+[Array](#Array)
+
 <p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için <b>clear()</b> metodu consola yazılıp enter'a basilirsa consol temizlenir.Eğer crome'un console ekranında alt satırdan code yazmaya devam etmek için <b>shift+Enter</b> tuşuna basılarak alt satıra geçilir ve böylelikle code'umuzu yeni satırda yazmaya devam edebiliriz.</p>
 
 ## Escepe character
@@ -44,6 +46,17 @@ function sumTwoDigit(a,b){
 var sumResult = sumTwoDigit(3,5);
 
 console.log(sumResult); //8
+
+```
+***
+## Array
+
+```javascript
+
+var citys = ["Ankara","İstanbul","İzmir"];
+
+citys[0];
+'Ankara'
 
 ```
 
