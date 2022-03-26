@@ -1,4 +1,4 @@
-[Stringi tersde yazdırma](#revers-string)
+[Stringi tersden yazdırma](#revers-string)
 
 [Recursion Factorial](#Recursion-Factorial)
 
@@ -12,7 +12,7 @@
 
 [Find Max Value](#Find-Max-Value)
 
-## Stringi tersde yazdırma.
+## Stringi tersden yazdırma
 ```java
 public class TersdenYazdirma {
 
