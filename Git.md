@@ -1,4 +1,6 @@
 
+[#Terminal Komutları](Terminal Komutları)
+
 Git’i aşağıdaki siteden indirebilirsiniz.
 
 [Git download](https://git-scm.com/)
@@ -146,7 +148,46 @@ Delete the most recent commit:
 
 Delete the most recent commit, without destroying the work you've done:
 
+***
+<p>Git bir versiyon kontrol sistemidir.</p>
 
+<p>Linus Benedict Torvalds git'i geliştiren adam aynı zamanda linux'u da geliştirmiştir.</p>
+
+## Terminal Komutları
+
+git --version --> version bilgisini verir
+
+
+ls içersinde bulunduğumuz dizini listeler.
+
+pwd(print working directory) nerde olduğunu anlaşılır.
+
+clear ekranı temizler
+
+git enter ile git de kullanılan komutlar listelenir.
+
+mkdir gitKursu ---> dosya oluşturur
+
+touch not.txt ---> dosya oluşturur.
+
+rm not.txt ---> dosyayı siler.
+
+rm -rf GitKursu ---> klasörü siler eğer -rf parametresi vermezsek silmez
+
+
+git de defaulr kullanıcı ve email tanıtmak için aşağıdaki komutlar kullanılır böylelikle commit atınca abilgilerimiz
+görünecektir
+git config --global user.name "Erkan Yıldırım"
+
+git config --global user.email erkanyildirim28@gmail.com
+
+git config --global user.email + enter direk mevcut email'i gösterir
+
+git config --global user.name + enter direk mevcut kullanıcıyı gösterir.
+
+mecut editor değişim komutunu aşağıdaki dökümandan görebilirsiniz
+
+https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config
 
 
 	
