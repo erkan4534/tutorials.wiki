@@ -1,4 +1,4 @@
-[Stringi tersden yazdırma](#revers-string)
+[Stringi tersden yazdırma](#Stringi-tersden-yazdırma)
 
 [Recursion Factorial](#Recursion-Factorial)
 
