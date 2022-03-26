@@ -1,5 +1,5 @@
 
-[#Terminal Komutları](Terminal Komutları)
+[Terminal Komutları](#Terminal Komutları)
 
 Git’i aşağıdaki siteden indirebilirsiniz.
 
