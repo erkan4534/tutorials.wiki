@@ -1,5 +1,5 @@
 
-[Terminal](#Terminal)
+[Terminal Komutları](#Terminal-Komutları)
 
 
 Git’i aşağıdaki siteden indirebilirsiniz.
@@ -154,7 +154,7 @@ Delete the most recent commit, without destroying the work you've done:
 
 <p>Linus Benedict Torvalds git'i geliştiren adam aynı zamanda linux'u da geliştirmiştir.</p>
 
-## Terminal
+## Terminal Komutları
 
 git --version --> version bilgisini verir
 
