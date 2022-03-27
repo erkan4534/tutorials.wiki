@@ -194,8 +194,12 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 <b>git commit –m "Initial commit"</b> Stage area'ya atılan dosyaları commit ile artık git'e atmış oluruz.
 
 ## Git ignore dosyası oluşturma
-Aşağıdaki komut ile gitignore dosyası oluşturulur .gitignore ismi yanlış yazılmamalıdır aksi taktirde git ignore dosyasını tanımaz.
+
+.gitignore commitlenmesini istemediğimiz dosyaların belirtildiği dosyadır. Aşağıdaki adımlar ile .gitignore dosyası oluşturulur.
+
+1-)Aşağıdaki komut ile gitignore dosyası oluşturulur .gitignore ismi yanlış yazılmamalıdır aksi taktirde git ignore dosyasını tanımaz.
 <b>touch .gitignore</b>
+2-)Ardında oluşan .gitignore dosyası içerisine commit'lenmesini istemediğimiz dosya isimleri yazılır. 
 
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
