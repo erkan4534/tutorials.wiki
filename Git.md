@@ -1,6 +1,7 @@
 
 [Terminal Komutları](#Terminal-Komutları)
 
+[Git ignore dosyası oluşturma](#Git-ignore-dosyası-oluşturma)
 
 Git’i aşağıdaki siteden indirebilirsiniz.
 
