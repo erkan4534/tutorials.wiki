@@ -175,10 +175,12 @@ Delete the most recent commit, without destroying the work you've done:
 
 <b>git config --global user.email erkanyildirim28@gmail.com</b>
 
-<b>git config --global user.email + enter ile komut satırında mevcut email'i gösterir.</b>
+<p>Mevcut email ve kullanıcıyı göstermek için aşağıdaki komutlar kullanılır, tek tek komut satırına yazıldıktan sonra enter ile ekranda mevcut email ve kullanıcı görünür.</p>
 
-<b>git config --global user.name + enter ile komut satırında mevcut kullanıcıyı gösterir.</b>
+<b>git config --global user.email + enter</b>
 
-Mevcut editör değişim komutunu aşağıdaki link görebilirsiniz.</b>
+<b>git config --global user.name + enter</b>
+
+<p>Mevcut editör değişim komutunu aşağıdaki link görebilirsiniz.</p>
 
 [git change editor](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config)
