@@ -165,8 +165,9 @@ citys.length //3
 ***
 ## Object Notation
 
+<p>Javascript de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
+
 ```javascript
-<b>Javascript de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.
 
 var person = {name:"Jack",
               surname:"Nacol",
