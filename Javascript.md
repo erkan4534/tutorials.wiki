@@ -194,3 +194,8 @@ person.name="Donald"
 
 person.name //Donald' 
 ```
+örnek
+https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/
+
+https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A
+
