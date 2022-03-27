@@ -199,6 +199,7 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 1-)Aşağıdaki komut ile gitignore dosyası oluşturulur .gitignore ismi yanlış yazılmamalıdır aksi taktirde git ignore dosyasını tanımaz.
 <b>touch .gitignore</b>
+
 2-)Ardında oluşan .gitignore dosyası içerisine commit'lenmesini istemediğimiz dosya isimleri yazılır. 
 
 
