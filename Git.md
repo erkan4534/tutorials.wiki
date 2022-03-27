@@ -179,7 +179,6 @@ git config --global user.email + enter ile komut satırında mevcut email'i gös
 
 git config --global user.name + enter ile komut satırında mevcut kullanıcıyı gösterir.
 
-Mevcut editor değişim komutunu aşağıdaki dökümandan görebilirsiniz.
+Mevcut editör değişim komutunu aşağıdaki link görebilirsiniz.
 
-https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config
-
+[git change editor](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config)
