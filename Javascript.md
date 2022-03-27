@@ -196,6 +196,37 @@ person.name //Donald'
 ```
 <b>Örnek:</b>
 
+```javascript
+
+var users = [
+            {email:"jack.nacol@gmail.com",password:"12345"},
+            {email:"neo.bil@gmail.com",password:"12345"}
+];
+
+var tivits = [
+   {email:"jack.nacol@gmail.com",tivit:"today is good"},
+   {email:"jack.nacol@gmail.com",tivit:"today is good but it is boring"},
+   {email:"neo.bil@gmail.com",tivit:"it is time to go away"}
+];
+
+var email = prompt("email?");
+
+var password = prompt("password?");
+
+
+function login(){
+   if((email==users[0].email && password==users[0].password) || 
+      (email==users[1].email && password==users[1].password)){
+        console.log(tivits);    
+   }else{
+     console.log("Username and password are wrong!");
+   }
+}
+
+
+login(email,password);
+
+```
 [web](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)
 
 [code](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
