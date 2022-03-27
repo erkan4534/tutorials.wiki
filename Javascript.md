@@ -196,6 +196,6 @@ person.name //Donald'
 ```
 <b>Örnek:</b>
 
-[code](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)
+[web](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)
 
-[web](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
+[code](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
