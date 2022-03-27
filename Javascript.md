@@ -194,8 +194,9 @@ person.name="Donald"
 
 person.name //Donald' 
 ```
-örnek
-https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/
+<b>Örnek:</b>
 
-https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A
+(code)[https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/]
+
+(web)[https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A]
 
