@@ -182,5 +182,13 @@ var person = {name:"Jack",
 ```javascript
 person.age //40
 
+person.name //Jack
+
 person.saveInfo() //save Info
+```
+
+```javascript
+person.name="Donald"
+
+person.name //Donald' 
 ```
