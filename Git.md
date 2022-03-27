@@ -166,7 +166,7 @@ Delete the most recent commit, without destroying the work you've done:
 | mkdir                         | Dosya oluşturur. Örnek <b>mkdir gitKursu</b>                   |                 
 | touch                         | Dosya oluşturur. Örnek  <b>touch not.txt</b>                   |
 | rm                            | Dosyayı siler. Örnek  <b>rm not.txt</b>                        |
-| rm -rf                        | Klasörü siler. Örnek  rm -rf GitKursu                          |
+| rm -rf                        | Klasörü siler. Örnek  <b>rm -rf GitKursu</b>                   |
 
 
 <p>Git de default kullanıcı ve email tanıtmak için aşağıdaki komutlar kullanılır, böylelikle commit atınca bilgilerimiz history de görünecektir.</p>
