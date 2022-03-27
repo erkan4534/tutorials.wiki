@@ -181,6 +181,6 @@ Delete the most recent commit, without destroying the work you've done:
 
 <b>git config --global user.name + enter</b>
 
-<p>Mevcut editör değişim komutunu aşağıdaki link görebilirsiniz.</p>
+<p>Mevcut editör değişim komutunu aşağıdaki linkden görebilirsiniz.</p>
 
 [git change editor](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config)
