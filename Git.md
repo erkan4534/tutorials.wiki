@@ -184,3 +184,9 @@ Delete the most recent commit, without destroying the work you've done:
 <p>Mevcut editör değişim komutunu aşağıdaki link'den görebilirsiniz.</p>
 
 [git change editor](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config)
+
+
+
+![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
+
+
