@@ -191,3 +191,6 @@ Delete the most recent commit, without destroying the work you've done:
 
 ![image](https://user-images.githubusercontent.com/8522891/160274777-b1252a6a-742f-4fe3-a849-167ef9652321.png)
 
+![image](https://user-images.githubusercontent.com/8522891/160274793-8ab52f99-2726-4b78-a192-6b6be4e48007.png)
+
+
