@@ -163,9 +163,9 @@ Delete the most recent commit, without destroying the work you've done:
 | pwd(print working directory)  | Hangi dizinde olduğunuzu anlamak için kullanılan komuttur dur. |
 | clear                         | Ekranı temizler.                                               |    
 | git+enter                     | Git de kullanılan komutlar listelenir.                         | 
-| mkdir                         | Dosya oluşturur. Örnek  mkdir gitKursu                         |                 
-| touch                         | Dosya oluşturur. Örnek  touch not.txt                          |
-| rm                            | Dosyayı siler. Örnek  rm not.txt                               |
+| mkdir                         | Dosya oluşturur. Örnek <b>mkdir gitKursu</b>                   |                 
+| touch                         | Dosya oluşturur. Örnek  <b>touch not.txt</b>                   |
+| rm                            | Dosyayı siler. Örnek  <b>rm not.txt</b>                        |
 | rm -rf                        | Klasörü siler. Örnek  rm -rf GitKursu                          |
 
 
