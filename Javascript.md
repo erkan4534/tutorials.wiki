@@ -164,3 +164,17 @@ citys.length //3
 
 ***
 ## Object-Notation
+
+```javascript
+
+var person = {name:"Jack",
+              surname:"Nacol",
+              age:40,
+              email:"jack.nacol@gmail.com",
+              firends:["Neo","Mark","Pole"],
+              saveInfo: function(){
+                  console.log("save Info")
+              }           
+             }
+
+```
