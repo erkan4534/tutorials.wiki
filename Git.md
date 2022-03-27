@@ -33,7 +33,7 @@ Git’i aşağıdaki siteden indirebilirsiniz.
 **git clone** https://github.com/git/git
 
 
-# github
+## github
 
 Github locak bilgisayarınıza bağlamak için aşağıdaki adımları izlemeniz gerekiyor.  
 
