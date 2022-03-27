@@ -98,7 +98,7 @@ Resolving deltas: 100% (97/97), done.
 **git clone git@github.com:erkan4534/myProject.git** = projeyi local bilgisayara indirmek için kullanılır
 
 
-# GIT Cheat Sheet
+## GIT Cheat Sheet
  
 **init** — Create an empty GIT repository in your development directory
 
