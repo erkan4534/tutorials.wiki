@@ -156,40 +156,30 @@ Delete the most recent commit, without destroying the work you've done:
 
 ## Terminal Komutları
 
+| Komut(command)                | Explain       
+| -------------                 |:-------------:|
+| git --version                 | Version bilgisini verir.                                       |
+| ls                            | içersinde bulunduğumuz dizini listeler.                        | 
+| pwd(print working directory)  | Hangi dizinde olduğunuzu anlamak için kullanılan komuttur dur. |
+| clear                         | Ekranı temizler.                                               |    
+| git+enter                     | Git de kullanılan komutlar listelenir.                         | 
+| mkdir                         | Dosya oluşturur. Örnek  mkdir gitKursu                         |                 
+| touch                         | Dosya oluşturur. Örnek  touch not.txt                          |
+| rm                            | Dosyayı siler. Örnek  rm not.txt                               |
+| rm -rf                        | Klasörü siler. Örnek  rm -rf GitKursu                          |
 
-git enter ile git de kullanılan komutlar listelenir.
 
-mkdir gitKursu ---> dosya oluşturur
+<p>Git de default kullanıcı ve email tanıtmak için aşağıdaki komutlar kullanılır, böylelikle commit atınca bilgilerimiz history de görünecektir.</p>
 
-touch not.txt ---> dosya oluşturur.
-
-rm not.txt ---> dosyayı siler.
-
-rm -rf GitKursu ---> klasörü siler eğer -rf parametresi vermezsek silmez
-
-git de defaulr kullanıcı ve email tanıtmak için aşağıdaki komutlar kullanılır böylelikle commit atınca abilgilerimiz
-görünecektir
 git config --global user.name "Erkan Yıldırım"
 
 git config --global user.email erkanyildirim28@gmail.com
 
-git config --global user.email + enter direk mevcut email'i gösterir
+git config --global user.email + enter ile komut satırında mevcut email'i gösterir
 
-git config --global user.name + enter direk mevcut kullanıcıyı gösterir.
+git config --global user.name + enter ile komut satırında mevcut kullanıcıyı gösterir.
 
-mecut editor değişim komutunu aşağıdaki dökümandan görebilirsiniz
+Mevcut editor değişim komutunu aşağıdaki dökümandan görebilirsiniz.
 
 https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config
 
-| Komut(command)                | Explain       
-| -------------                 |:-------------:|
-| git --version                 | Version bilgisini verir.                                                                                    |
-| ls                            | içersinde bulunduğumuz dizini listeler.                                                                     | 
-| pwd(print working directory)  | Hangi dizinde olduğunuzu anlamak için kullanılan komuttur dur.                                              |
-| clear                         | Ekranı temizler.                                                                              |    
-| tr:nth-child(even)            | Çift sayıya denk gelen satırları boyar.                                                                     | 
-| tr:nth-child(odd)             | Tek  sayıya denk gelen satırları boyar.                                                                     |
-| border: 1px solid black       | Profil şeklinde siyah kenarlı border oluşturur. Sadece piksel vermek border oluşması için yeterli değildir. |
-
-
-	
