@@ -178,3 +178,9 @@ var person = {name:"Jack",
              }
 
 ```
+
+```javascript
+person.age //40
+
+person.saveInfo() //save Info
+```
