@@ -203,6 +203,9 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 2-)Ardında oluşan .gitignore dosyası içerisine commit'lenmesini istemediğimiz dosya isimleri yazılır. 
 
+Not: internette projesiniz için örnek ignore template dosyası bulabilirsiniz. Örneği aşağıdaki link de bulabilirsiniz.
+
+[Örnek git ignore template](https://gist.github.com/JonathanGawrych/32afe529fd519a7312df)
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
