@@ -7,7 +7,6 @@ Git’i aşağıdaki siteden indirebilirsiniz.
 [Git download](https://git-scm.com/)
 
 
-
 | Git komut     | Açıklama           |
 | ------------- |:-------------:|
 |git init     	|Folder’ı git’e initialize eder.|
