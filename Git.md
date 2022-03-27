@@ -171,14 +171,14 @@ Delete the most recent commit, without destroying the work you've done:
 
 <p>Git de default kullanıcı ve email tanıtmak için aşağıdaki komutlar kullanılır, böylelikle commit atınca bilgilerimiz history de görünecektir.</p>
 
-git config --global user.name "Erkan Yıldırım"
+<b>git config --global user.name "Erkan Yıldırım"</b>
 
-git config --global user.email erkanyildirim28@gmail.com
+<b>git config --global user.email erkanyildirim28@gmail.com</b>
 
-git config --global user.email + enter ile komut satırında mevcut email'i gösterir
+<b>git config --global user.email + enter ile komut satırında mevcut email'i gösterir.</b>
 
-git config --global user.name + enter ile komut satırında mevcut kullanıcıyı gösterir.
+<b>git config --global user.name + enter ile komut satırında mevcut kullanıcıyı gösterir.</b>
 
-Mevcut editör değişim komutunu aşağıdaki link görebilirsiniz.
+Mevcut editör değişim komutunu aşağıdaki link görebilirsiniz.</b>
 
 [git change editor](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config)
