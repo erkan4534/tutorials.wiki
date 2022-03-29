@@ -290,3 +290,16 @@ do{
 }while(i<=10);
 
 ```
+
+```javascript
+
+//Birkere de olsa çalışır
+
+var i = 1;
+
+do{
+  console.log(i);  
+}while(i>10)
+//1
+
+```
