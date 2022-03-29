@@ -304,3 +304,19 @@ do{
 //1
 
 ```
+
+```javascript
+
+var citys = ['Ankara','İstanbul','İzmir','Adana'];
+
+citys.forEach(function(city){
+    console.log(city);
+});
+
+/*
+Ankara
+İstanbul
+İzmir
+Adana
+*/
+```
