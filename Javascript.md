@@ -242,3 +242,20 @@ for(i=1;i<=10;i++){
 
 ```
 
+
+```javascript
+
+var citys = ['Ankara','İstanbul','İzmir','Adana'];
+
+for(i=0;i<citys.length;i++){
+  console.log(citys[i]);
+}
+
+/*
+Ankara
+İstanbul
+İzmir
+Adana
+*/
+```
+
