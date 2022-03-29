@@ -9,7 +9,7 @@
 
 [Object Notation](#Object-Notation)
 
-[iteration](#iteration)
+[Iteration](#Iteration)
 
 <p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için <b>clear()</b> metodu consola yazılıp enter'a basilirsa consol temizlenir.Eğer crome'un console ekranında alt satırdan code yazmaya devam etmek için <b>shift+Enter</b> tuşuna basılarak alt satıra geçilir ve böylelikle code'umuzu yeni satırda yazmaya devam edebiliriz.</p>
 
@@ -232,7 +232,7 @@ login(email,password);
 [web](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)  [code](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
 
 ***
-## iteration
+## Iteration
 
 ```javascript
 
