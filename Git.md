@@ -194,6 +194,10 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 <b>git commit –m "Initial commit"</b> Stage area'ya atılan dosyaları commit ile artık git'e atmış oluruz.
 
+<b>git branch</b> mevcut brancları listeler.
+
+<b>git branch feature</b> feature isminde yeni bir branch yaratır.
+
 ## Git ignore dosyası oluşturma
 
 .gitignore commitlenmesini istemediğimiz dosyaların belirtildiği dosyadır. Aşağıdaki adımlar ile .gitignore dosyası oluşturulur.
