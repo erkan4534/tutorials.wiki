@@ -198,7 +198,9 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 <b>git branch feature</b> feature isminde yeni bir branch yaratır.
 
-<b>git switch feature</b> git switch branch değiştirmemizi sağlar bu komut ile birlikte feature ismindeki branch'a geçilmiş olur.
+<b>git switch feature</b>"git switch" komutu branch değiştirmemizi sağlar bu komut ile birlikte feature ismindeki branch'a geçilmiş olur.
+
+<b>git merge feature</b>"git merge" komutu mevcuttaki branch'ımıza feature branch'ı merge eder. 
 
 ## Git ignore dosyası oluşturma
 
