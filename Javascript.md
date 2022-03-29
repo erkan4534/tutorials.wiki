@@ -280,6 +280,7 @@ i=10
 */
 ```
 <p>do-while döngüsünde önce kod'lar çalışır sonra şart kontrolü yapılır.</p>
+
 ```javascript
 var i=1;
 
@@ -287,4 +288,5 @@ do{
   console.log(i);
   i++;  
 }while(i<=10);
+
 ```
