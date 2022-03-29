@@ -290,6 +290,7 @@ do{
 }while(i<=10);
 
 ```
+<p>do-while da şart uymasa bile çalışacak kod bir kere de olsa çalışır.</p>
 
 ```javascript
 
