@@ -242,7 +242,7 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 <b>git stash list</b> sistemde ne kadar stash yapılmış bütün stash id'leri listeler.
 
-<b>git stash pop</b> sistemdeki stash listesindeki ip'si en küçük olan stash geri stage'e koyar.
+<b>git stash pop</b> sistemdeki stash listesindeki en son stash'i getirir ve en son stash'i siler.
 
 <b>git stash clear</b> sistemdeki tüm stash'leri bellekten siler.
 
