@@ -3,6 +3,8 @@
 
 [Git ignore dosyası oluşturma](#Git-ignore-dosyası-oluşturma)
 
+[head](#head)
+
 Git’i aşağıdaki siteden indirebilirsiniz.
 
 [Git download](https://git-scm.com/)
@@ -212,6 +214,10 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 2-)Ardında oluşan .gitignore dosyası içerisine commit'lenmesini istemediğimiz dosya isimleri yazılır. 
 
 Not: internette projesiniz için örnek ignore template dosyası bulabilirsiniz. Örneği aşağıdaki link de bulabilirsiniz.
+
+## head
+
+Head hem güncelle konumumuzu yani hangi branch da olduğumuzu hem de güncel commit'imizi gösterir.
 
 [Örnek git ignore template](https://gist.github.com/JonathanGawrych/32afe529fd519a7312df)
 
