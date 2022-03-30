@@ -240,6 +240,8 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 <b>git stash</b> stage deki ve unstage'deki değişklikleri commitlemeye gerek kalmadan saklamaya yarar.Komut çalışınca geriye her bir stash için id döner.
 
+<b>git stash list</b> sistemde ne kadar stash yapılmış bütün stash id'leri listeler.
+
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160274746-29ef309d-3b52-41ce-9175-7d4466b61f8a.png)
