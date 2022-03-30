@@ -3,7 +3,9 @@
 
 [Git ignore dosyası oluşturma](#Git-ignore-dosyası-oluşturma)
 
-[head](#head)
+[Head](#Head)
+
+[Fast Forwarding](#Fast Forwarding)
 
 Git’i aşağıdaki siteden indirebilirsiniz.
 
@@ -186,7 +188,7 @@ Delete the most recent commit, without destroying the work you've done:
 <p>Mevcut editör değişim komutunu aşağıdaki link'den görebilirsiniz.</p>
 
 [git change editor](https://git-scm.com/book/en/v2/Appendix-C%3A-Git-Commands-Setup-and-Config)
-***
+
 <b>git init</b> İle bir kodu veya belgeyi git de artık takip etmek için bu komutu kullanırız. Kısacası bir projeyi ilk defa git'e almak gerekiyorsa bu komutu bir kere çalıştırırız. Çalıştıktan sonra .git klasörü oluşur bu klasörde ne zaman commit atıldığı hangi branch'lar olduğu vb. bilgiler mevcuttur.
 Bu dosyayı silersek proje git'den çıkarılmış olur.
 
@@ -218,10 +220,14 @@ Not: internette projesiniz için örnek ignore template dosyası bulabilirsiniz.
 [Örnek git ignore template](https://gist.github.com/JonathanGawrych/32afe529fd519a7312df)
 
 ***
-## head
+## Head
 Head hem güncelle konumumuzu yani hangi branch da olduğumuzu hem de güncel commit'imizi gösterir.
 
 ***
+## Fast Forwarding
+
+Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master'a merge etmeye denir,bu merge şeklinde commit gerekmez direk otomatik commit atılmış olur.
+
 ![image](https://user-images.githubusercontent.com/8522891/160796884-725f454c-e0bf-48d5-a7ad-60ff420b9509.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160796646-1267806f-e228-47d6-9cd3-d65345f7f4fd.png)
