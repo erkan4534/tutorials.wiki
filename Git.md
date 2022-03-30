@@ -5,7 +5,7 @@
 
 [Head](#Head)
 
-[Fast Forwarding](#Fast Forwarding)
+[Fast Forwarding](#Fast-Forwarding)
 
 Git’i aşağıdaki siteden indirebilirsiniz.
 
