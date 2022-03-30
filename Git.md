@@ -7,6 +7,8 @@
 
 [Fast Forwarding](#Fast-Forwarding)
 
+[Stash](#Stash)
+
 Git’i aşağıdaki siteden indirebilirsiniz.
 
 [Git download](https://git-scm.com/)
@@ -233,6 +235,10 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 ![image](https://user-images.githubusercontent.com/8522891/160796884-725f454c-e0bf-48d5-a7ad-60ff420b9509.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160796646-1267806f-e228-47d6-9cd3-d65345f7f4fd.png)
+
+## Stash
+
+<b>git stash</> Stage deki ve unstage'deki değişklikleri commitlenmeye gerek kalmadan saklamaya yarar. Komut çalışınca geriye her bir stash için id döner.
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
