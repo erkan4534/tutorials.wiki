@@ -244,6 +244,8 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 <b>git stash pop</b> sistemdeki stash listesindeki ip'si en küçük olan stash geri stage'e koyar.
 
+<b>git stash clear</b> sistemdeki tüm stash'leri bellekten siler.
+
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160274746-29ef309d-3b52-41ce-9175-7d4466b61f8a.png)
