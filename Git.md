@@ -222,6 +222,8 @@ Not: internette projesiniz için örnek ignore template dosyası bulabilirsiniz.
 Head hem güncelle konumumuzu yani hangi branch da olduğumuzu hem de güncel commit'imizi gösterir.
 
 ***
+![image](https://user-images.githubusercontent.com/8522891/160796884-725f454c-e0bf-48d5-a7ad-60ff420b9509.png)
+
 ![image](https://user-images.githubusercontent.com/8522891/160796646-1267806f-e228-47d6-9cd3-d65345f7f4fd.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
