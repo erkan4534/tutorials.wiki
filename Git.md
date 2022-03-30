@@ -246,7 +246,7 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 <b>git stash clear</b> sistemdeki tüm stash'leri bellekten siler.
 
-<b>git stash apply</b>sistemdeki stash listesindeki en son stash'i getirir ve stash'i bellekten silmez.
+<b>git stash apply</b> sistemdeki stash listesindeki en son stash'i getirir ve stash'i bellekten silmez.
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
