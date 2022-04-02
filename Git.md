@@ -252,6 +252,8 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 ## Check out ile önceki commitlere gitme
 
+git checkout komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz.
+
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160274746-29ef309d-3b52-41ce-9175-7d4466b61f8a.png)
