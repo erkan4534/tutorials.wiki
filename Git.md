@@ -165,7 +165,7 @@ Delete the most recent commit, without destroying the work you've done:
 | git --version                 | Version bilgisini verir.                                       |
 | ls                            | içersinde bulunduğumuz dizini listeler.                        | 
 | pwd(print working directory)  | Hangi dizinde olduğunuzu anlamak için kullanılan komuttur dur. |
-| clear                         | Ekranı temizler.                                               |    
+| Clear                         | Ekranı temizler.                                               |    
 | git+enter                     | Git de kullanılan komutlar listelenir.                         | 
 | mkdir                         | Dosya oluşturur. Örnek <b>mkdir gitKursu</b>                   |                 
 | touch                         | Dosya oluşturur. Örnek  <b>touch not.txt</b>                   |
@@ -252,7 +252,9 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 ## Check out ile önceki commitlere gitme
 
-git checkout komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz.
+Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz.
+
+
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
