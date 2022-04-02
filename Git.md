@@ -254,8 +254,16 @@ Masterda olmayan bir geliştirmeyi feature branch üzerinde yaparak direk master
 
 Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz.
 
+![image](https://user-images.githubusercontent.com/8522891/161388023-fe9c8c83-0823-4fa7-bfa8-79008edc0b25.png)
+
+<p>Eski commit geçince head artık bulunduğumuz branch da olmayacaktır geri gittimiz commit noktasında olacaktır. Bu noktadan sonra istersek yeni branch açabiliriz veya eski konumuza switch ile dönebiliriz</p>
+
+![image](https://user-images.githubusercontent.com/8522891/161388071-e4c2d40a-d006-4c5f-a3d1-f5e2019965d8.png)
+
+![image](https://user-images.githubusercontent.com/8522891/161388095-99c67c38-4b5b-4ddd-b090-b777498f7dfd.png)
 
 
+***
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
 ![image](https://user-images.githubusercontent.com/8522891/160274746-29ef309d-3b52-41ce-9175-7d4466b61f8a.png)
