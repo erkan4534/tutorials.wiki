@@ -210,6 +210,8 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 <b>git restore ornek.txt</b>"git restore" komutu ornek.txt dosyasındaki  add ile eklenmemiş(unstage) değişiklikleri geri alır.
 
+<b>git checkout name or commit_id</b>"git checkout" komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz. 
+
 ## Git ignore dosyası oluşturma
 
 .gitignore commitlenmesini istemediğimiz dosyaların belirtildiği dosyadır. Aşağıdaki adımlar ile .gitignore dosyası oluşturulur.
