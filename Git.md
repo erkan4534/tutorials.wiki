@@ -204,13 +204,13 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 <b>git branch feature</b> feature isminde yeni bir branch yaratır.
 
-<b>git switch feature</b>"git switch" komutu branch değiştirmemizi sağlar bu komut ile birlikte feature ismindeki branch'a geçilmiş olur.
+<b>git switch feature</b> git switch komutu branch değiştirmemizi sağlar bu komut ile birlikte feature ismindeki branch'a geçilmiş olur.
 
-<b>git merge feature</b>"git merge" komutu mevcuttaki branch'ımıza feature branch'ı merge eder.
+<b>git merge feature</b> git merge komutu mevcuttaki branch'ımıza feature branch'ı merge eder.
 
-<b>git restore ornek.txt</b>"git restore" komutu ornek.txt dosyasındaki  add ile eklenmemiş(unstage) değişiklikleri geri alır.
+<b>git restore ornek.txt</b> git restore komutu ornek.txt dosyasındaki  add ile eklenmemiş(unstage) değişiklikleri geri alır.
 
-<b>git checkout name or commit_id</b>"git checkout" komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz. 
+<b>git checkout name or commit_id</b> git checkout komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz. 
 
 ## Git ignore dosyası oluşturma
 
