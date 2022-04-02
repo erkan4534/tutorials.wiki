@@ -256,7 +256,7 @@ Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id i
 
 ![image](https://user-images.githubusercontent.com/8522891/161388023-fe9c8c83-0823-4fa7-bfa8-79008edc0b25.png)
 
-<p>Önceki commit'e geçince head artık bulunduğumuz commit noktasında da olmayacaktır, geri gittiğimiz commit noktasında Detached HEAD olarak gelecektir. Bu noktadan sonra istersek yeni branch açabiliriz veya eski konumumuza switch ile branch ismini yazarak dönebiliriz.</p>
+<p>Önceki commit'e geçince head artık bulunduğumuz commit noktasında da olmayacaktır, geri gittiğimiz commit noktasında Detached HEAD olarak gelecektir.Bunun anlamı branch'in bulunduğu son commit de değilim demektir. Bu noktadan sonra istersek yeni branch açabiliriz veya eski konumumuza switch ile branch ismini yazarak dönebiliriz.</p>
 
 ![image](https://user-images.githubusercontent.com/8522891/161388071-e4c2d40a-d006-4c5f-a3d1-f5e2019965d8.png)
 
