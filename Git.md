@@ -9,7 +9,7 @@
 
 [Stash](#Stash)
 
-[Check out ile önceki commitlere gitme](#Check out ile önceki commitlere gitme)
+[Check out ile önceki commitlere gitme](#Check-out-ile-önceki-commitlere-gitme)
 
 
 | Git komut     | Açıklama           |
