@@ -14,9 +14,6 @@
 [Reset and revert](#Reset-and-revert)
 
 
-| Git komut     | Açıklama           |
-| ------------- |:-------------:|
-
 
 |git branch name -d	|Branch’i normal siler|
 |git branch name -D	|Branch’i force’layarak siler|
