@@ -19,12 +19,9 @@
 
 |git status  	|Dosyaların statüsünü gösterir.|
 
-|git branch   name	|Yeni branch yaratır|
 
-|git merge name	|Merge işlemi yapar|
 |git branch name -d	|Branch’i normal siler|
 |git branch name -D	|Branch’i force’layarak siler|
-|git log	|History’i gösterir|
 |git revert commit_id	|commit id sil ile geri alır commit id ler get log komutu ile öğrenilir.|
 |git rm –-cached name.uzanti	|Stage’a add ile eklene dosyayı geri alır.|
 |git reset HEAD <file>.	|Stage’a add ile eklene dosyayı geri alır.|
@@ -114,8 +111,6 @@ Create a new branch and check-out files in one command
     •git branch test –d  
 Or to force the delete:  
     •git branch test –D  
-**log** — View commit history (including long commit ID numbers)  
-    •git log  
 **revert** — Revert all files back to a previous commit point  
     •git revert <long commit ID from the log command>  
 
