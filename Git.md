@@ -11,6 +11,8 @@
 
 [Check out ile önceki commitlere gitme](#Check-out-ile-önceki-commitlere-gitme)
 
+[reset vs.revert](#reset-vs.-revert)
+
 
 | Git komut     | Açıklama           |
 | ------------- |:-------------:|
