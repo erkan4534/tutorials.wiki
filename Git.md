@@ -152,7 +152,11 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 <b>git add .</b> Dosyaları stage area'ya atar yani indexler.
 
+![image](https://user-images.githubusercontent.com/8522891/160274777-b1252a6a-742f-4fe3-a849-167ef9652321.png)
+
 <b>git commit –m "Initial commit"</b> Stage area'ya atılan dosyaları commit ile artık git'e atmış oluruz.
+
+![image](https://user-images.githubusercontent.com/8522891/160275272-a951e54a-a8a4-4748-928d-f194c64d28b4.png)
 
 <b>git branch</b> mevcut brancları listeler.
 
@@ -244,9 +248,3 @@ Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id i
 
 
 ***
-
-![image](https://user-images.githubusercontent.com/8522891/160274777-b1252a6a-742f-4fe3-a849-167ef9652321.png)
-
-![image](https://user-images.githubusercontent.com/8522891/160275272-a951e54a-a8a4-4748-928d-f194c64d28b4.png)
-
-
