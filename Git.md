@@ -105,12 +105,6 @@ Resolving deltas: 100% (97/97), done.
 
 
 ## GIT Cheat Sheet
- 
-
- 
-**status** — Show the current state of the repository including un-added and un-committed files  
-      •git status  
- 
    
 **branch** — Create a new branch of the project  
      1.Choose a name for the new branch (original branch is master), e.g. test  
