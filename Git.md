@@ -112,14 +112,6 @@ Or to force the delete:
 **revert** — Revert all files back to a previous commit point  
     •git revert <long commit ID from the log command>  
 
-**git reset --hard HEAD~1**
-
-Delete the most recent commit:
-
-**git reset --soft HEAD~1**
-
-Delete the most recent commit, without destroying the work you've done:
-
 ***
 <p>Git bir versiyon kontrol sistemidir.</p>
 
