@@ -196,6 +196,8 @@ Not: internette projesiniz için örnek ignore template dosyası bulabilirsiniz.
 ## Head
 Head hem güncelle konumumuzu yani hangi branch da olduğumuzu hem de güncel commit'imizi gösterir.
 
+![image](https://user-images.githubusercontent.com/8522891/160768433-0b2f7137-c203-4226-8215-1ed61f756803.png)
+
 ***
 ## Fast Forwarding
 
@@ -248,5 +250,5 @@ Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id i
 
 ![image](https://user-images.githubusercontent.com/8522891/160275272-a951e54a-a8a4-4748-928d-f194c64d28b4.png)
 
-![image](https://user-images.githubusercontent.com/8522891/160768433-0b2f7137-c203-4226-8215-1ed61f756803.png)
+
 
