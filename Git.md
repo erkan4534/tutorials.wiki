@@ -11,7 +11,7 @@
 
 [Check out ile önceki commitlere gitme](#Check-out-ile-önceki-commitlere-gitme)
 
-[reset and revert](#reset-and-revert)
+[Reset and revert](#Reset-and-revert)
 
 
 | Git komut     | Açıklama           |
@@ -235,7 +235,7 @@ Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id i
 
 ***
 
-## reset and revert
+## Reset and revert
 
 ![image](https://user-images.githubusercontent.com/8522891/160274730-5fb3302e-c73c-46f1-87e7-f80282014733.png)
 
