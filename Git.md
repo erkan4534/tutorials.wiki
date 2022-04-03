@@ -16,12 +16,11 @@
 
 | Git komut     | Açıklama           |
 | ------------- |:-------------:|
-|git init     	|Folder’ı git’e initialize eder.|
+
 |git status  	|Dosyaların statüsünü gösterir.|
-|git add	|Dosl|
-|git commit  -m ‘initial commit’|	|
+
 |git branch   name	|Yeni branch yaratır|
-|git checkout name	|Başka bir branch ile çalışmayı sağlar(swich)|
+
 |git merge name	|Merge işlemi yapar|
 |git branch name -d	|Branch’i normal siler|
 |git branch name -D	|Branch’i force’layarak siler|
@@ -107,19 +106,12 @@ Resolving deltas: 100% (97/97), done.
 
 ## GIT Cheat Sheet
  
-**init** — Create an empty GIT repository in your development directory
 
-   1.Go to directory  
-   2.git init 
  
 **status** — Show the current state of the repository including un-added and un-committed files  
       •git status  
  
-  
-**commit** — Commit all changes to the repository for first time (-m means message)  
-     •git commit –m “Initial commit”  
-Commit all changes to the repository for later activities  
-     •git commit –m “Description of changes being made to project”  
+   
 **branch** — Create a new branch of the project  
      1.Choose a name for the new branch (original branch is master), e.g. test  
      2.git branch test  
