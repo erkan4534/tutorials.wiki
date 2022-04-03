@@ -115,11 +115,7 @@ Resolving deltas: 100% (97/97), done.
 **status** — Show the current state of the repository including un-added and un-committed files  
       •git status  
  
-**add** — Add a file to the repository staging area  
-      1.Create a file, e.g. file.txt  
-      2.git add file.txt  
-Add all new or changed files to the repository staging area (the period means all)  
-     •git add .  
+  
 **commit** — Commit all changes to the repository for first time (-m means message)  
      •git commit –m “Initial commit”  
 Commit all changes to the repository for later activities  
@@ -144,8 +140,6 @@ Or to force the delete:
     •git log  
 **revert** — Revert all files back to a previous commit point  
     •git revert <long commit ID from the log command>  
-**rm -cache**
-    •Removes cache from a specific file so that it can be added to the .gitignore
 
 **git reset --hard HEAD~1**
 
