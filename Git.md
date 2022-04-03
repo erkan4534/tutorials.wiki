@@ -184,7 +184,7 @@ Bu dosyayı silersek proje git'den çıkarılmış olur.
 
 <b>git checkout name or commit_id</b> git checkout komutu ile branch değiştirebiliriz veya commit id ile önceki commitlere gidebiliriz. 
 
-<b>git log</b> Bulunduğunuz branch'daki logları gösterir.
+<b>git log</b> bulunduğunuz branch'daki logları gösterir.
 
 ## Git ignore dosyası oluşturma
 
