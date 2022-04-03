@@ -121,9 +121,6 @@ List all branches (* appears next to current branch)
     •git checkout test  
 Create a new branch and check-out files in one command  
     •git checkout –b test  
-**merge** — Merge two branches together (go to the destination branch first, e.g. master)  
-    1.git checkout master  
-    2.git merge test  
 **(delete)** — Delete a branch that you no longer need (e.g. after a merge)  
     •git branch test –d  
 Or to force the delete:  
