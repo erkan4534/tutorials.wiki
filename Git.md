@@ -17,8 +17,6 @@
 | Git komut     | Açıklama           |
 | ------------- |:-------------:|
 
-|git status  	|Dosyaların statüsünü gösterir.|
-
 
 |git branch name -d	|Branch’i normal siler|
 |git branch name -D	|Branch’i force’layarak siler|
@@ -161,7 +159,7 @@ Delete the most recent commit, without destroying the work you've done:
 <b>git init</b> İle bir kodu veya belgeyi git de artık takip etmek için bu komutu kullanırız. Kısacası bir projeyi ilk defa git'e almak gerekiyorsa bu komutu bir kere çalıştırırız. Çalıştıktan sonra .git klasörü oluşur bu klasörde ne zaman commit atıldığı hangi branch'lar olduğu vb. bilgiler mevcuttur.
 Bu dosyayı silersek proje git'den çıkarılmış olur.
 
-<b>git status</b> Güncel git durumunu gösterir. Eğer proje git'e tanıtılmamışsa bu proje git de değildir uyarısı verir. Ayrıca index area'ya (stage) atılacak dosyaları gösterir. 
+<b>git status</b> güncel git durumunu gösterir. Eğer proje git'e tanıtılmamışsa bu proje git de değildir uyarısı verir. Ayrıca index area'ya (stage) atılacak dosyaları gösterir. 
 
 <b>git add .</b> Dosyaları stage area'ya atar yani indexler.
 
