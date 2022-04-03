@@ -34,7 +34,7 @@
 **git clone** https://github.com/git/git
 
 
-## github
+## Github
 
 Github locak bilgisayarınıza bağlamak için aşağıdaki adımları izlemeniz gerekiyor.  
 
