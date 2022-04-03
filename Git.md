@@ -106,11 +106,6 @@ Resolving deltas: 100% (97/97), done.
 
 ## GIT Cheat Sheet
    
-**branch** — Create a new branch of the project  
-     1.Choose a name for the new branch (original branch is master), e.g. test  
-     2.git branch test  
-List all branches (* appears next to current branch)  
-    •git branch  
 **checkout** — Switch branches and check-out all files (e.g. to test branch)  
     •git checkout test  
 Create a new branch and check-out files in one command  
