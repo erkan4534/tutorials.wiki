@@ -239,6 +239,8 @@ Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id i
 
 ![image](https://user-images.githubusercontent.com/8522891/161453310-cc908bf8-acdf-4a4a-bbbb-d18ce8910d97.png)
 
+![image](https://user-images.githubusercontent.com/8522891/161453381-193b4265-494c-459b-8abc-35bd0ca0a28e.png)
+
 ![image](https://user-images.githubusercontent.com/8522891/161453330-dc3f88e9-d24a-4d0b-8459-cb3189252ccd.png)
 
 
