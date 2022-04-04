@@ -244,6 +244,6 @@ Git de <b>git checkout</b> komutu ile branch değiştirebiliriz veya commit id i
 
 **3.** ![image](https://user-images.githubusercontent.com/8522891/161453330-dc3f88e9-d24a-4d0b-8459-cb3189252ccd.png)
 
-<b>git revert commit_id</b> belirtilen commit_id branch dan çıkarılır ama commit logları history de görünür. Sıra ile commtilerin alınmasında fayda var aksi taktirde conflictler çıkabilir sonrasında merge etmek zorunda kalırsınız. Bu komut çalıştırılınca commit branch dan çıkar ve sisteme otomatik commit atılır bir daha commit atmamıza gerek kalmaz.
+<b>git revert commit_id</b> belirtilen commit_id branch dan çıkarılır ama commit logları history de görünür. Sıra ile commitlerin alınmasında fayda var aksi taktirde conflictler çıkabilir sonrasında merge etmek zorunda kalırsınız. Bu komut çalıştırılınca commit branch dan çıkar ve sisteme otomatik commit atılır bir daha commit atmamıza gerek kalmaz.
 
 ***
