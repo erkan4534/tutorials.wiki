@@ -329,6 +329,8 @@ Adana
 
 ![image](https://user-images.githubusercontent.com/8522891/162325603-8669a483-9b74-45df-b203-58cc6c347c63.png)
 
+### innerHtml
+
 ```javascript
 
 <!doctype html>
