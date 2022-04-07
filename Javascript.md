@@ -325,5 +325,7 @@ Adana
 ***
 ## Document Object
 
-![image](https://user-images.githubusercontent.com/8522891/162325336-2444182a-0d75-41b1-b6ae-c9284e2d2c05.png)
+<p>Html yapısı tree şeklindedir, web sayfaları yüklenirken browser sayfanın Document Object Model'ini yaratır.</p>
+
+![image](https://user-images.githubusercontent.com/8522891/162325603-8669a483-9b74-45df-b203-58cc6c347c63.png)
 
