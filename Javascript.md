@@ -348,4 +348,4 @@ Adana
 </html>
 
 ```
-[Örnek](https://embed.plnkr.co/plunk/n4UMsjMZOV0XwqaP)
+[web](https://run.plnkr.co/plunks/n4UMsjMZOV0XwqaP/) [code](https://embed.plnkr.co/plunk/n4UMsjMZOV0XwqaP/)
