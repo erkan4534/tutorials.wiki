@@ -329,3 +329,23 @@ Adana
 
 ![image](https://user-images.githubusercontent.com/8522891/162325603-8669a483-9b74-45df-b203-58cc6c347c63.png)
 
+```javascript
+
+<!doctype html>
+<html>
+  <head>
+  
+  </head>
+      
+  <body>
+    <p id="bio">Hello Plunker!</p>
+  </body>
+
+  <script>
+     document.getElementById("bio").innerHTML="Hellooo";
+   </script>
+
+</html>
+
+```
+[Örnek](https://embed.plnkr.co/plunk/n4UMsjMZOV0XwqaP)
