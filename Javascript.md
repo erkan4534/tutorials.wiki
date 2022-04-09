@@ -358,6 +358,8 @@ Adana
 ***
 ### getElementsByTagName
 
+<p>Html kodları içerisinde html kodunu tag ismi ile yakalamaya yarayan bir yapıdır. Geriye liste döner çünkü aynı html sayfası içerisinde aynı tag'den bir kaç tane olabilir. 
+ 
 ```javascript
 
 <!doctype html>
