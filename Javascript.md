@@ -356,7 +356,7 @@ Adana
 ***
 ### getElementsByTagName
 
-```javascript html
+```javascript
 
 <!doctype html>
 
