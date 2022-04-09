@@ -361,6 +361,6 @@ Adana
 ```javascript
 var tumListeler = document.getElementsByTagName("ul");  //geri ye liste döner
 ```
- 
+[web](https://run.plnkr.co/plunks/Iazbu9ZM33yPsXuR/)  [code](https://embed.plnkr.co/plunk/Iazbu9ZM33yPsXuR)
 ***
 
