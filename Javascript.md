@@ -331,6 +331,8 @@ Adana
 
 ### innerHtml
 
+<p>İnnerHTml bir objenin içeriğini okumak hem de içeriğini değiştirmek için kullanılan bir yapıdır.
+
 ```javascript
 
 <!doctype html>
@@ -351,3 +353,60 @@ Adana
 
 ```
 [web](https://run.plnkr.co/plunks/n4UMsjMZOV0XwqaP/) [code](https://embed.plnkr.co/plunk/n4UMsjMZOV0XwqaP/)
+***
+### getElementsByTagName
+
+```javascript
+
+<!doctype html>
+
+<html>
+  <head>
+  
+  </head>
+
+  <body>
+    <p id="intro1">İlk paragraf</p>
+    <p id="intro2">İkinci paragraf</p>
+    <p id="intro3">Üçüncü paragraf</p>
+    <ul>
+       <li>Ankara</li>
+       <li>İstanbul</li>
+       <li>İzmir</li>
+       <li>Adana</li>
+       <li>Van</li>
+    </ul> 
+    <p id="mesaj"></p>
+
+    <input type="text" name="musteriAdi" value="Riza çalimbay" />
+    <h1>Kazazım yol</h1>
+    <h1 id="yazar"></h1>
+    <p id="agac">
+       Ağaç değeri
+    </p>
+    <div id="div1">
+        <p id="p1">Bu kısım P1</p>
+        <p id="p2">Bu kısım P2</p>
+    </div>
+
+  </body>
+
+  <script>
+       var intro1 = document.getElementById("intro1");
+       var mesaj = document.getElementById("mesaj");
+       mesaj.innerHTML=intro1.innerHTML;
+
+       var tumListeler = document.getElementsByTagName("ul");
+       var sehirler = tumListeler[0];
+
+       tumElemanlar = sehirler.getElementsByTagName("li");
+
+       for(i=0;i<tumElemanlar.length;i++){
+          alert(tumElemanlar[i].innerHTML);
+       }
+  </script>
+
+</html>
+
+```
+
