@@ -344,7 +344,16 @@ Adana
 <p>Html kodları içerisinde html kodunu tag ismi ile yakalamaya yarayan bir yapıdır. Geriye liste döner çünkü aynı html sayfası içerisinde aynı tag'den bir kaç tane olabilir.
 
 ```javascript
-var tumListeler = document.getElementsByTagName("ul");  //geri ye liste döner
+
+ var tumListeler = document.getElementsByTagName("ul");   //geri ye liste döner
+ var sehirler = tumListeler[0];
+
+ var tumElemanlar = sehirler.getElementsByTagName("li");
+
+ for(i=0;i<tumElemanlar.length;i++){
+    // alert(tumElemanlar[i].innerHTML);
+ }
+
 ```
 [web](https://run.plnkr.co/plunks/Iazbu9ZM33yPsXuR/)  [code](https://embed.plnkr.co/plunk/Iazbu9ZM33yPsXuR)
 ***
