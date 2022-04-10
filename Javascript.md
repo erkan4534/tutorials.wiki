@@ -409,7 +409,7 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/LRUA5mfGZCiEeYnl/) [code](https://embed.plnkr.co/plunk/LRUA5mfGZCiEeYnl)
 ***
 
-## addEventListener
+### addEventListener
 
 <p>addEventListener yapısı elementlere click,onmouseover vb. eventler tanımlamalar için kullanılır.</p>
 
