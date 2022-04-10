@@ -514,3 +514,5 @@ alert(classElemanlari[0].innerHTML);
 </html>
 
 ```
+[web](https://run.plnkr.co/plunks/gro7Fhg6uibL1teX/) [code](https://embed.plnkr.co/plunk/gro7Fhg6uibL1teX)
+***
