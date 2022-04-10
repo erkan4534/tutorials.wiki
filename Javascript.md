@@ -499,14 +499,14 @@ alert(classElemanlari[0].innerHTML);
 
        baslik.appendChild(node);
    
-       var div1 = document.getElementById("divi");
+       var div1 = document.getElementById("div1");
        var p2 = document.getElementById("p2");
     
        div1.insertBefore(baslik,p2);
 
-       div.removeChild(p2);
+       alert("P2 siliniyor");
+       div1.removeChild(p2);
   </script>
 </html>
-
 
 ```
