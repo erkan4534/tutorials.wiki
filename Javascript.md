@@ -406,4 +406,4 @@ getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi
 </html>
 
 ```
-
+[web](https://run.plnkr.co/plunks/LRUA5mfGZCiEeYnl/) [code](https://embed.plnkr.co/plunk/LRUA5mfGZCiEeYnl)
