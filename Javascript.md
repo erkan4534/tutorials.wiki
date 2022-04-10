@@ -388,9 +388,13 @@ alert(classElemanlari[0].innerHTML);
 
 ### getElementsByName
 
-getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir
+getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir.
 
 ```javascript
+ var isimElemanlari = document.getElementsByName('musteriAdi');
+       alert(isimElemanlari[0].value);
+```
+```html
 
 <!doctype html>
 <html>
