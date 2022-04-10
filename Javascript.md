@@ -516,3 +516,34 @@ alert(classElemanlari[0].innerHTML);
 ```
 [web](https://run.plnkr.co/plunks/gro7Fhg6uibL1teX/) [code](https://embed.plnkr.co/plunk/gro7Fhg6uibL1teX)
 ***
+### replaceChild
+
+<p><b>replaceChild</b> metodu bir elementi başka bir element yerine geçmesini sağlar.</p>
+
+```html
+
+<!doctype html>
+<html>
+  <body>
+    
+    <div id="div1">
+        <p id="p1">Bu kısım P1</p>
+        <p id="p2">Bu kısım P2</p>
+    </div>
+
+  </body>
+
+  <script>
+       var baslik = document.createElement("h2");
+       var node = document.createTextNode("Merhaba JavaScript");
+
+       baslik.appendChild(node);
+   
+       var div1 = document.getElementById("div1");
+       var p2 = document.getElementById("p2");
+    
+       div1.replaceChild(baslik,p2);
+  </script>
+</html>
+
+```
