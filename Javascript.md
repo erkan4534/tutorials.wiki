@@ -545,5 +545,7 @@ alert(classElemanlari[0].innerHTML);
        div1.replaceChild(baslik,p2);
   </script>
 </html>
-
 ```
+[web](https://run.plnkr.co/plunks/aj9K3DWHavkXXCF4/) [code](https://embed.plnkr.co/plunk/aj9K3DWHavkXXCF4)
+
+***
