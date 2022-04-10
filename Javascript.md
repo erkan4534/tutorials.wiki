@@ -368,4 +368,7 @@ Adana
  alert(classElemanlari[0].innerHTML);
 
 ```
+[web](https://run.plnkr.co/plunks/n4UMsjMZOV0XwqaP/) [code](https://embed.plnkr.co/plunk/n4UMsjMZOV0XwqaP/)
+
+***
 
