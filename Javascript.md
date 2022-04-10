@@ -480,3 +480,33 @@ alert(classElemanlari[0].innerHTML);
 ***
 ### insertBefore,createTextNode,createElement
 
+```html
+
+<!doctype html>
+<html>
+  <body>
+    
+    <div id="div1">
+        <p id="p1">Bu kısım P1</p>
+        <p id="p2">Bu kısım P2</p>
+    </div>
+
+  </body>
+
+  <script>
+       var baslik = document.createElement("h2");
+       var node = document.createTextNode("Merhaba JavaScript");
+
+       baslik.appendChild(node);
+   
+       var div1 = document.getElementById("divi");
+       var p2 = document.getElementById("p2");
+    
+       div1.insertBefore(baslik,p2);
+
+       div.removeChild(p2);
+  </script>
+</html>
+
+
+```
