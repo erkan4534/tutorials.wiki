@@ -478,5 +478,5 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/UQxqE2A1rGc4k3S1/) [code](https://embed.plnkr.co/plunk/UQxqE2A1rGc4k3S1)
 
 ***
-
+### insertBefore,createTextNode,createElement
 
