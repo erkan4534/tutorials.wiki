@@ -373,7 +373,7 @@ Adana
 ***
 ### querySelectorAll
 
-querySelectorAll yapısı parantez içinde verilen class ismi ve bu class'ı kullanan tag'leri geriye liste olarak döner.
+<p>querySelectorAll yapısı parantez içinde verilen class ismi ve bu class'ı kullanan tag'leri geriye liste olarak döner.</p>
 
 ```javascript
 
@@ -388,7 +388,7 @@ alert(classElemanlari[0].innerHTML);
 
 ### getElementsByName
 
-getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir.
+<p>getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir.</p>
 
 ```html
 
@@ -407,3 +407,32 @@ getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi
 
 ```
 [web](https://run.plnkr.co/plunks/LRUA5mfGZCiEeYnl/) [code](https://embed.plnkr.co/plunk/LRUA5mfGZCiEeYnl)
+***
+
+## addEventListener
+
+<p>addEventListener yapısı elementlere click,onmouseover vb. eventler tanımlamalar için kullanılır.</p>
+
+```html
+<!doctype html>
+<html>
+  <body>
+    <p id="agac" style="background-color:red">
+       Ağaç değeri
+    </p>
+    <div id="div1">
+        <p id="p1">Bu kısım P1</p>
+        <p id="p2">Bu kısım P2</p>
+    </div>
+  </body>
+
+  <script>
+       var agac = document.getElementById("agac").addEventListener("click",rengiDegistir);
+
+       function rengiDegistir(){
+          document.getElementById("div1").style.color="red";
+       }
+  </script>
+</html>
+
+```
