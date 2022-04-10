@@ -439,3 +439,40 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/j8uCKuk0MjWPDl1D/) [code](https://embed.plnkr.co/plunk/j8uCKuk0MjWPDl1D)
 
 ***
+## childNodes and nodeValue
+
+<p>childNodes html'deki alt node'lara erişmek için kullanılır, geriye list döner. nodeValue node'ların value'larını okur.</p>
+
+```html
+
+<!doctype html>
+<html>
+  <body>
+    
+    <ul id="city">
+       <li>Ankara</li>
+       <li>İstanbul</li>
+       <li>İzmir</li>
+       <li>Adana</li>
+       <li>Van</li>
+    </ul> 
+  
+    <p id="agac">
+       Ağaç değeri
+    </p>
+
+  </body>
+
+  <script>
+    var agac = document.getElementById("agac");  
+    alert(agac.childNodes[0].nodeValue);
+    
+    document.getElementById("city").childNodes[1].style.backgroundColor="yellow";
+
+    alert(document.getElementById("city").childNodes[1].childNodes[0].nodeValue);
+  </script>
+
+</html>
+
+```
+
