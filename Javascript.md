@@ -359,7 +359,7 @@ Adana
 ***
 ### getElementsByClassName
 
-<p>getElementsByClassName yapısı verilen isimdeki css class'larını kullanan elementleri geriye liste olarak döner.</p>
+<p>getElementsByClassName yapısı parantez içinde verilen isimdeki css class'larını kullanan elementleri geriye liste olarak döner.</p>
 
 ```javascript
 
