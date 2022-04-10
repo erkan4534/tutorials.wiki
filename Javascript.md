@@ -351,10 +351,21 @@ Adana
  var tumElemanlar = sehirler.getElementsByTagName("li");
 
  for(i=0;i<tumElemanlar.length;i++){
-    // alert(tumElemanlar[i].innerHTML);
+     alert(tumElemanlar[i].innerHTML);
  }
 
 ```
 [web](https://run.plnkr.co/plunks/Iazbu9ZM33yPsXuR/)  [code](https://embed.plnkr.co/plunk/Iazbu9ZM33yPsXuR)
 ***
+### getElementsByClassName
+
+<p>getElementsByClassName yapısı verilen isimdeki css class'larını kullanan elementleri geriye liste olarak döner.</p>
+
+```javascript
+
+ var classElemanlari = document.getElementsByClassName("intro1"); // geriye liste döner
+
+ alert(classElemanlari[0].innerHTML);
+
+```
 
