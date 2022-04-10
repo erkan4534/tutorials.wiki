@@ -518,7 +518,7 @@ alert(classElemanlari[0].innerHTML);
 ***
 ### replaceChild
 
-<p><b>replaceChild</b> metodu bir elementi başka bir element yerine geçmesini sağlar.</p>
+<p><b>replaceChild</b> metodu bir elementin başka bir elementin yerine geçmesini sağlar.</p>
 
 ```html
 
