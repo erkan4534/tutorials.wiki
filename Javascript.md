@@ -439,7 +439,7 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/j8uCKuk0MjWPDl1D/) [code](https://embed.plnkr.co/plunk/j8uCKuk0MjWPDl1D)
 
 ***
-## childNodes and nodeValue
+### childNodes and nodeValue
 
 <p>childNodes html'deki alt node'lara erişmek için kullanılır, geriye list döner. nodeValue node'ların value'larını okur.</p>
 
