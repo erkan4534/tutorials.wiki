@@ -411,7 +411,7 @@ alert(classElemanlari[0].innerHTML);
 
 ### addEventListener
 
-<p>addEventListener yapısı elementlere click,onmouseover vb. eventler tanımlamalar için kullanılır.</p>
+<p>addEventListener yapısı elementlere click,mouseover vb. eventler tanımlamalar için kullanılır.</p>
 
 ```html
 <!doctype html>
