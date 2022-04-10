@@ -382,3 +382,6 @@ var classElemanlari = document.querySelectorAll("p.intro1"); //geriye liste dön
 alert(classElemanlari[0].innerHTML);
 
 ```
+[web](https://run.plnkr.co/plunks/bhyXGAhqbX0itYxq/) [code](https://embed.plnkr.co/plunk/bhyXGAhqbX0itYxq)
+
+***
