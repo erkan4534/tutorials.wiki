@@ -371,4 +371,14 @@ Adana
 [web](https://run.plnkr.co/plunks/YYUwg16E1whwRLi7/) [code](https://embed.plnkr.co/plunk/YYUwg16E1whwRLi7)
 
 ***
+### querySelectorAll
 
+querySelectorAll yapısı parantez içinde verilen class ismi ve bu class'ı kullanan tag'leri geriye liste olarak döner.
+
+```javascript
+
+var classElemanlari = document.querySelectorAll("p.intro1"); //geriye liste döner
+
+alert(classElemanlari[0].innerHTML);
+
+```
