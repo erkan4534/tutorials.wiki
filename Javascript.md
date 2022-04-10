@@ -316,7 +316,7 @@ Adana
 
 ### innerHtml
 
-<p>İnnerHTml bir objenin içeriğini okumak hem de içeriğini değiştirmek için kullanılan bir yapıdır.
+<p><b>innerHTml</b> bir objenin içeriğini okumak hem de içeriğini değiştirmek için kullanılan bir yapıdır.
 
 ```javascript
 
@@ -359,7 +359,7 @@ Adana
 ***
 ### getElementsByClassName
 
-<p>getElementsByClassName yapısı parantez içinde verilen isimdeki css class'larını kullanan elementleri geriye liste olarak döner.</p>
+<p><b>getElementsByClassName</b> yapısı parantez içinde verilen isimdeki css class'larını kullanan elementleri geriye liste olarak döner.</p>
 
 ```javascript
 
@@ -373,7 +373,7 @@ Adana
 ***
 ### querySelectorAll
 
-<p>querySelectorAll yapısı parantez içinde verilen class ismi ve bu class'ı kullanan tag'leri geriye liste olarak döner.</p>
+<p><b>querySelectorAll</b> yapısı parantez içinde verilen class ismi ve bu class'ı kullanan tag'leri geriye liste olarak döner.</p>
 
 ```javascript
 
@@ -388,7 +388,7 @@ alert(classElemanlari[0].innerHTML);
 
 ### getElementsByName
 
-<p>getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir.</p>
+<p><b>getElementsByName</b> yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir.</p>
 
 ```html
 
@@ -411,7 +411,7 @@ alert(classElemanlari[0].innerHTML);
 
 ### addEventListener
 
-<p>addEventListener yapısı elementlere click,mouseover vb. eventler tanımlamalar için kullanılır.</p>
+<p><b>addEventListener</b> yapısı elementlere click,mouseover vb. eventler tanımlamalar için kullanılır.</p>
 
 ```html
 <!doctype html>
@@ -441,7 +441,7 @@ alert(classElemanlari[0].innerHTML);
 ***
 ### childNodes and nodeValue
 
-<p>childNodes html'deki alt node'lara erişmek için kullanılır, geriye list döner. nodeValue node'ların value'larını okur.</p>
+<p><b>childNodes</b> html'deki alt node'lara erişmek için kullanılır, geriye list döner. nodeValue node'ların value'larını okur.</p>
 
 ```html
 
@@ -479,6 +479,10 @@ alert(classElemanlari[0].innerHTML);
 
 ***
 ### createTextNode,createElement,insertBefore
+
+<b>createElement</b> yeni yaratılacak elementin belirtildiği method'dur.
+<b>createTextNode</b> yeni yaratılacak elementin içereceği text'in belirtildiği method'dur.
+<b>insertBefore</b> yeni yaratılacak elementin nereye konulanacağını belirten method'dur.
 
 ```html
 
