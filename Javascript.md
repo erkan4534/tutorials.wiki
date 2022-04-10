@@ -385,3 +385,25 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/bhyXGAhqbX0itYxq/) [code](https://embed.plnkr.co/plunk/bhyXGAhqbX0itYxq)
 
 ***
+
+### getElementsByName
+
+getElementsByName yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir
+
+```javascript
+
+<!doctype html>
+<html>
+  <body>
+    <input type="text" name="musteriAdi" value="Riza çalimbay" />
+  </body>
+
+  <script>
+       var isimElemanlari = document.getElementsByName('musteriAdi');
+       alert(isimElemanlari[0].value);
+  </script>
+
+</html>
+
+```
+
