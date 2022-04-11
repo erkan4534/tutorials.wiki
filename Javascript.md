@@ -584,6 +584,7 @@ Aşağıdaki örnekte city değişkeni var olarak function içersinde tanımlanm
  console.log(city); //Uncaught ReferenceError: city is not defined at <anonymous>:10:14
 
 ```
+For döngülerinde i başlangıç değeri default var'dır ve i değerine döngü dışından erişilebilir, fakat let kullanırsa o zaman erişilemez, erişilmeye çalışılırsa da sistem hata verir.
 
 ```javascript
 
