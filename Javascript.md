@@ -548,4 +548,24 @@ alert(classElemanlari[0].innerHTML);
 ```
 [web](https://run.plnkr.co/plunks/aj9K3DWHavkXXCF4/) [code](https://embed.plnkr.co/plunk/aj9K3DWHavkXXCF4)
 
+
 ***
+
+## var vs let
+
+```javascript
+
+ var city="Ankara";
+ var city="İstanbul"; //hata vermez
+
+ let townShip="Çankaya";
+ let townShip="Kadıköy"; //hata verir 
+
+ function getcity() {
+    console.log(sehir);
+    conosle.log(townShip);
+ }
+
+ getcity();
+
+```
