@@ -39,6 +39,24 @@ var sumResult = sumTwoDigit(3,5);
 console.log(sumResult); //8
 
 ```
+
+```javascript
+
+var functionOne = function message(){
+    console.log("Hello world");
+}
+
+functionOne();//Hello world
+
+```
+
+```javascirpt
+
+
+
+```
+
+
 ***
 ## Array
 
