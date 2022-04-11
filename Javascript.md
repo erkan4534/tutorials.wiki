@@ -584,7 +584,7 @@ Aşağıdaki örnekte city değişkeni var olarak function içersinde tanımlanm
  console.log(city); //Uncaught ReferenceError: city is not defined at <anonymous>:10:14
 
 ```
-For döngülerinde i başlangıç değeri default var'dır ve i değerine döngü dışından erişilebilir, fakat let kullanırsa o zaman erişilemez, erişilmeye çalışılırsa da sistem hata verir.
+<p>For döngülerinde i başlangıç değeri default var'dır ve i değerine döngü dışından erişilebilir, fakat let kullanırsa o zaman erişilemez, erişilmeye çalışılırsa da sistem hata verir.</p>
 
 ```javascript
 
@@ -603,6 +603,8 @@ console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defi
 ***
 ## const
 
+<p>const olarak tanımlanmış bir değişkene bir kere değer atanır sonrasında aynı değişkene tekrar değer atanırsa hata verir.</p>
+
 ```javascript
 
 const surname='kaya';
@@ -610,6 +612,8 @@ const surname='kaya';
 surname='deniz' // hata verir ---> Uncaught TypeError: Assignment to constant variable. at <anonymous>:3:8
 
 ```
+<p>const olarak tanımlanmış dizi değişkenine tekrar bir dizi tanımlanırsa hata verir ,fakat aynı diziye push ile değer atarsak hata vermez çünkü push ile değişkenin referans'ı değişmez, aynı referansa sadece yeni bir değer atanır.</p>
+
 ```javascript
 
 const citys = ['Adana','İzmir','Kahramanmaraş'];
