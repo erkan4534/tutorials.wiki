@@ -570,3 +570,17 @@ alert(classElemanlari[0].innerHTML);
  getCity();
 
 ```
+Aşağıdaki örnekte city değişkeni var olarak function içersinde tanımlanmıştır sonrasında function dışından erişilmeye çalışılmıştır. Bu şekilde bir erişim olamaz sistem hata verir, var'ın skope'u sadece function içersindedir. 
+
+```javascript
+
+ function getcity() {
+   var city="Ankara";
+    console.log(city);
+ }
+
+ 
+ getcity();
+ console.log(city); //Uncaught ReferenceError: city is not defined at <anonymous>:10:14
+
+```
