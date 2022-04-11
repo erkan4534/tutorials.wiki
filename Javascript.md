@@ -550,8 +550,9 @@ alert(classElemanlari[0].innerHTML);
 
 
 ***
+## var vs. let
 
-## var vs let
+<p>var keyword'ü javascript'de artık legacy kodu'dur. Ecmascript 6 ile birlikte değişkenler let keyword'ü ile tanımlanmaktadır.var ile aynı değişken ismi aynı scope'da tanımlanabilir ve sistem hata vermez fakat let buna izinmez sistem hata verir.
 
 ```javascript
 
@@ -559,13 +560,13 @@ alert(classElemanlari[0].innerHTML);
  var city="İstanbul"; //hata vermez
 
  let townShip="Çankaya";
- let townShip="Kadıköy"; //hata verir 
+ let townShip="Kadıköy"; //hata verir  ![image](https://user-images.githubusercontent.com/8522891/162807243-509f2015-6008-4757-85e9-5d51aad96ef9.png)
 
- function getcity() {
+ function getCity() {
     console.log(sehir);
     conosle.log(townShip);
  }
 
- getcity();
+ getCity();
 
 ```
