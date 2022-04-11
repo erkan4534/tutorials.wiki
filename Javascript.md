@@ -52,7 +52,26 @@ functionOne();//Hello world
 
 ```javascirpt
 
+const functionTwo = ()=>{
+   console.log("Hello world");
+   console.log("Hello man");
+}
 
+functionTwo();
+
+//Hello world
+// Hello man
+
+```
+
+```javascript
+
+const functionThree = (message)=>{
+   console.log(message);
+}
+
+functionThree("Hello world");
+// Hello world
 
 ```
 
