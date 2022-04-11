@@ -557,10 +557,10 @@ alert(classElemanlari[0].innerHTML);
 ```javascript
 
  var city="Ankara";
- var city="İstanbul"; //hata vermez
+ var city="İstanbul"; //**hata vermez**
 
  let townShip="Çankaya";
- let townShip="Kadıköy";    ![image](https://user-images.githubusercontent.com/8522891/162807243-509f2015-6008-4757-85e9-5d51aad96ef9.png)
+ let townShip="Kadıköy"; //**hata verir     Uncaught SyntaxError: Identifier 'townShip' has already been declared**
 
  function getCity() {
     console.log(sehir);
