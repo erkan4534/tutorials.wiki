@@ -599,9 +599,12 @@ for (let i=0;i<10;i++) {
 }
 console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defined at <anonymous>:5:13
 
+```
 
+```javascript
 
+const surname='kaya';
 
-
+surname='deniz' // hata verir ---> Uncaught TypeError: Assignment to constant variable. at <anonymous>:3:8
 
 ```
