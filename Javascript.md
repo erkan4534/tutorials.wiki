@@ -618,8 +618,10 @@ surname='deniz' // hata verir ---> Uncaught TypeError: Assignment to constant va
 
 const citys = ['Adana','İzmir','Kahramanmaraş'];
 
-citys.push('Bursa');
+citys.push('Bursa'); //hata vermez
 
 console.log(citys);// ['Adana', 'İzmir', 'Kahramanmaraş', 'Bursa']
+
+citys = ['Mardin','Sivas']; // hata verir  --->Uncaught TypeError: Assignment to constant variable.at <anonymous>:1:7
 
 ```
