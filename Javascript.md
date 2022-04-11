@@ -46,7 +46,8 @@ var functionOne = function message(){
     console.log("Hello world");
 }
 
-functionOne();//Hello world
+functionOne();
+//Hello world
 
 ```
 
@@ -58,7 +59,6 @@ const functionTwo = ()=>{
 }
 
 functionTwo();
-
 //Hello world
 // Hello man
 
@@ -74,7 +74,17 @@ functionThree("Hello world");
 // Hello world
 
 ```
+```javascript
 
+var sum = (number1,number2)=>{
+     return number1+number2
+}
+
+let sumResult = sum(3,4);
+
+console.log(sumResult); //7
+
+```
 
 ***
 ## Array
