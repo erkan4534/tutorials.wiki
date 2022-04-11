@@ -560,7 +560,7 @@ alert(classElemanlari[0].innerHTML);
  var city="İstanbul"; //hata vermez
 
  let townShip="Çankaya";
- let townShip="Kadıköy"; //hata verir  ![image](https://user-images.githubusercontent.com/8522891/162807243-509f2015-6008-4757-85e9-5d51aad96ef9.png)
+ let townShip="Kadıköy";    ![image](https://user-images.githubusercontent.com/8522891/162807243-509f2015-6008-4757-85e9-5d51aad96ef9.png)
 
  function getCity() {
     console.log(sehir);
