@@ -584,3 +584,23 @@ Aşağıdaki örnekte city değişkeni var olarak function içersinde tanımlanm
  console.log(city); //Uncaught ReferenceError: city is not defined at <anonymous>:10:14
 
 ```
+
+```javascript
+
+for (var i=0;i<10;i++) {
+
+}
+
+console.log(i); //10
+
+for (let i=0;i<10;i++) {
+
+}
+console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defined at <anonymous>:5:13
+
+
+
+
+
+
+```
