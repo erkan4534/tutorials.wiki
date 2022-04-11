@@ -50,7 +50,7 @@ functionOne();//Hello world
 
 ```
 
-```javascirpt
+```javascript
 
 const functionTwo = ()=>{
    console.log("Hello world");
