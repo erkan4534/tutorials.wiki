@@ -608,3 +608,12 @@ const surname='kaya';
 surname='deniz' // hata verir ---> Uncaught TypeError: Assignment to constant variable. at <anonymous>:3:8
 
 ```
+```javascript
+
+const citys = ['Adana','İzmir','Kahramanmaraş'];
+
+citys.push('Bursa');
+
+console.log(citys);// ['Adana', 'İzmir', 'Kahramanmaraş', 'Bursa']
+
+```
