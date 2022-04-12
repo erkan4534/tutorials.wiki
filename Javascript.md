@@ -198,6 +198,7 @@ citys
 #### length
 
 <p> length özelliği dizinin boyutunu döner.</p>
+
 ```javascript
 
 var citys = ["Adana","İstanbul","İzmir"];
