@@ -268,29 +268,52 @@ login(email,password);
 ***
 ## Iteration
 
+<b>Normal For
+
 ```javascript
 
 for(i=1;i<=10;i++){
     console.log(i);
 }
 
-```
-
-
-```javascript
-
 var citys = ['Ankara','İstanbul','İzmir','Adana'];
 
 for(i=0;i<citys.length;i++){
   console.log(citys[i]);
 }
-
 /*
 Ankara
 İstanbul
 İzmir
 Adana
 */
+
+```
+
+<b>forEach</b>
+
+```javascript
+
+var citys = ['Ankara','İstanbul','İzmir','Adana'];
+
+citys.forEach(function(city){
+    console.log(city);
+});
+/*
+Ankara
+İstanbul
+İzmir
+Adana
+*/
+
+const numberArray = [1,2,3,4];
+const squareArray= [];
+
+numberArray.forEach(number=>{
+   squareArray.push(number*number);      
+});
+
+console.log(squareArray); //[1, 4, 9, 16]
 ```
 
 ```javascript
@@ -339,32 +362,7 @@ do{
 //1
 
 ```
-<b>forEach</b>
 
-```javascript
-
-var citys = ['Ankara','İstanbul','İzmir','Adana'];
-
-citys.forEach(function(city){
-    console.log(city);
-});
-
-const numberArray = [1,2,3,4];
-const squareArray= [];
-
-numberArray.forEach(number=>{
-   squareArray.push(number*number);      
-});
-
-console.log(squareArray); //[1, 4, 9, 16]
-
-/*
-Ankara
-İstanbul
-İzmir
-Adana
-*/
-```
 ***
 ## Document Object
 
