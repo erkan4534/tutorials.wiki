@@ -123,7 +123,7 @@ mixedArray[0];//'Ali'
 mixedArray[1];//true
 
 ```
-### pop()  \*metodu dizinin sonundan eleman çıkarır.\*
+###### pop()  \*metodu dizinin sonundan eleman çıkarır.\*
 
 ```javascript
 
