@@ -277,19 +277,6 @@ var objectTwo={value:1};
 objectOne===objectTwo //false
 
 ```
-
-
-console.log(this);
-VM700:1 Window {window: Window, self: Window, document: document, name: '', location: Location, …}
-undefined
-this===window
-true
-
-
-
-
-
-
 #### Object Notation
 <p>Javascript'de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
 
@@ -306,7 +293,6 @@ var person = {name:"Jack",
              }
 
 ```
-
 ```javascript
 person.age //40
 
@@ -354,6 +340,10 @@ login(email,password);
 
 ```
 [web](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)  [code](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
+
+#### this
+
+
 
 ***
 ## Iteration
