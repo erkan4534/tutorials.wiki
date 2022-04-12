@@ -343,6 +343,16 @@ login(email,password);
 
 #### this
 
+<p>Javascript'de this scope seviyesinde için bulunduğu objenin kendisini döner.</p>
+
+<p>Aşağıdaki gibi console'la direk ana sayfada herhangi bir method'un içinde olmadan this verirsek window'un kendisini verir.<p>
+
+```javascript
+
+console.log(this);
+this===window //false
+
+```
 
 
 ***
