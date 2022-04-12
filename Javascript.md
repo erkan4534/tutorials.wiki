@@ -292,6 +292,23 @@ Ankara
 Adana
 */
 ```
+
+
+```javascript
+
+const numberArray = [1,2,3,4];
+
+const squareArray= [];
+
+numberArray.forEach(number=>{
+   squareArray.push(number*number);      
+});
+
+console.log(squareArray); //[1, 4, 9, 16]
+
+```
+
+
 ```javascript
 
 var i=1;
