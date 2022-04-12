@@ -268,7 +268,7 @@ login(email,password);
 ***
 ## Iteration
 
-<b>Standart for</b>
+### Standart for
 
 ```javascript
 
@@ -290,7 +290,7 @@ Adana
 
 ```
 
-<b>forEach</b>
+### forEach
 
 ```javascript
 
@@ -315,7 +315,7 @@ numberArray.forEach(number=>{
 
 console.log(squareArray); //[1, 4, 9, 16]
 ```
-<b>while</b>
+### while
 
 ```javascript
 
