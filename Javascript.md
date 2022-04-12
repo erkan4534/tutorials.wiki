@@ -261,8 +261,43 @@ const total = numberArray.reduce((acc,number)=>{
 console.log(total);//20
 ```
 ***
-## Object Notation
+## Object
 
+
+[]===[]
+false
+[1,2]===[1,2]
+false
+var objectOne={value:1};
+
+var objectTwo={value:1};
+
+
+undefined
+objectOne=objectTwo
+{value: 1}value: 1[[Prototype]]: Object
+objectOne===objectTwo
+true
+objectOne===objectTwo
+true
+var objectOne={value:1};
+
+var objectTwo={value:1};
+undefined
+objectOne===objectTwo
+false
+console.log(this);
+VM700:1 Window {window: Window, self: Window, document: document, name: '', location: Location, …}
+undefined
+this===window
+true
+
+
+
+
+
+
+#### Object Notation
 <p>Javascript'de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
 
 ```javascript
