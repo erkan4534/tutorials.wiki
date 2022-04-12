@@ -338,7 +338,7 @@ i=9
 i=10
 */
 ```
-<b>do while</b>
+### do while
 <p>do-while döngüsünde önce kod'lar çalışır sonra şart kontrolü yapılır.</p>
 
 ```javascript
