@@ -263,29 +263,22 @@ console.log(total);//20
 ***
 ## Object
 
+<p>Javascript'de objeler ve diziler referans tipdir.Bellekteki adresleri farklıdır bu yüzden dizilerin veya objelerin karşılaştırmasında hep false dönecektir çünkü referansları farklıdır. 
 
-[]===[]
-false
-[1,2]===[1,2]
-false
+```javascript
+
+[]===[] //false
+
+[1,2]===[1,2] //false
+
 var objectOne={value:1};
-
 var objectTwo={value:1};
 
+objectOne===objectTwo //false
 
-undefined
-objectOne=objectTwo
-{value: 1}value: 1[[Prototype]]: Object
-objectOne===objectTwo
-true
-objectOne===objectTwo
-true
-var objectOne={value:1};
+```
 
-var objectTwo={value:1};
-undefined
-objectOne===objectTwo
-false
+
 console.log(this);
 VM700:1 Window {window: Window, self: Window, document: document, name: '', location: Location, …}
 undefined
