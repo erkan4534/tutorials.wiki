@@ -210,6 +210,21 @@ citys.length //3
 
 ![image](https://user-images.githubusercontent.com/8522891/160080957-7ab4c30d-625d-4b18-9ac2-23c1f0f5dd4d.png)
 
+#### map
+
+<p>map data transformasyonu içi kullanılır.<p>
+
+```javascript
+
+const numberArray = [1,2,3,4];
+
+const mapArray=numberArray.map(num=>num*3);
+
+console.log(mapArray); //[3, 6, 9, 12]
+
+```
+
+
 ***
 ## Object Notation
 
