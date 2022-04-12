@@ -350,10 +350,22 @@ login(email,password);
 ```javascript
 
 console.log(this);
-this===window //false
+this===window //true
 
 ```
+<p>Aşağıdaki örnekte olduğu gibi eğer this keyword'ünü bir function'nın içerisinde kullanırsak this yine içinde bulunduğu nesneyi döner yani function'nın kendisini döner.<p>
 
+```javascript
+
+const productService = {
+      add:function(){
+         console.log(this);  
+      }
+}
+
+productService.add(); //{add: ƒ}
+
+```
 
 ***
 ## Iteration
