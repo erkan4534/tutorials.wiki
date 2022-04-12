@@ -135,7 +135,7 @@ citys
 (2) ['Adana', 'İstanbul']
 
 ```
-<p><b>shift()</b> metodu dizinin başından eleman siler.</p>
+#### shift() metodu dizinin başından eleman siler.
 
 ```javascript
 
@@ -147,7 +147,7 @@ citys
 (2) ['İstanbul', 'İzmir']
 
 ```
-<p><b>push()</b> metodu dizinin sonuna eleman ekler</p>
+#### push() metodu dizinin sonuna eleman ekler
 
 ```javascript
 
@@ -159,7 +159,7 @@ citys
 (4) ['Adana', 'İstanbul', 'İzmir', 'Bursa']
 
 ```
-<p><b>concat()</b> metodu iki diziyi birleştirir ardından geriye yeni bir dizi yaratır ve bellekte yeni bir yer ayırır.</p>
+#### concat()  metodu iki diziyi birleştirir ardından geriye yeni bir dizi yaratır ve bellekte yeni bir yer ayırır.
 
 ```javascript
 var citys = ["Adana","İstanbul","İzmir"];
