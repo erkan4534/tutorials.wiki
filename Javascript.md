@@ -236,7 +236,30 @@ const filterArray = numberArray.filter(number=>number>2);
 console.log(filterArray);// [3, 4]
 
 ```
+#### reduce()
 
+reduce metodu bir dizideki toplama işlemini yapar.
+
+```javascript
+
+const numberArray = [1,2,3,4];
+
+const total = numberArray.reduce((acc,number)=>{
+    return acc+number;
+});
+
+console.log(total); // 10
+```
+<p>Aşağıdaki örnekteki gibi istersek 10 başlangıç değeri atanabilir.
+
+```javascript
+const numberArray = [1,2,3,4];
+const total = numberArray.reduce((acc,number)=>{
+    return acc+number;
+},10);
+
+console.log(total);//20
+```
 ***
 ## Object Notation
 
