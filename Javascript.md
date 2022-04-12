@@ -268,7 +268,7 @@ login(email,password);
 ***
 ## Iteration
 
-<b>Normal For
+<b>Standart for</b>
 
 ```javascript
 
@@ -315,6 +315,7 @@ numberArray.forEach(number=>{
 
 console.log(squareArray); //[1, 4, 9, 16]
 ```
+<b>while</b>
 
 ```javascript
 
@@ -337,6 +338,7 @@ i=9
 i=10
 */
 ```
+<b>do while</b>
 <p>do-while döngüsünde önce kod'lar çalışır sonra şart kontrolü yapılır.</p>
 
 ```javascript
