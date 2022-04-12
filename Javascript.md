@@ -343,7 +343,7 @@ login(email,password);
 
 #### this
 
-<p>Javascript'de this scope seviyesinde için bulunduğu objenin kendisini döner.</p>
+<p>Javascript'de this keyword'ü scope seviyesinde için bulunduğu objenin kendisini döner.</p>
 
 <p>Aşağıdaki gibi console'la direk ana sayfada herhangi bir method'un içinde olmadan this verirsek window'un kendisini verir.<p>
 
@@ -351,6 +351,10 @@ login(email,password);
 
 console.log(this);
 this===window //true
+
+
+this.alert(1);  === window.alert(1); === alert(1); //her üç method da aynı sonucu verir. Her objenin önünde görünmeyen this veya window vardır.
+
 
 ```
 <p>Aşağıdaki örnekte olduğu gibi eğer this keyword'ünü bir function'nın içerisinde kullanırsak this yine içinde bulunduğu nesneyi döner yani function'nın kendisini döner.<p>
