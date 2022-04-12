@@ -123,7 +123,9 @@ mixedArray[0];//'Ali'
 mixedArray[1];//true
 
 ```
-#### pop()  \metodu dizinin sonundan eleman çıkarır\
+#### pop()  
+
+<p>pop metodu dizinin sonundan eleman çıkarır.</p>
 
 ```javascript
 
@@ -135,7 +137,9 @@ citys
 (2) ['Adana', 'İstanbul']
 
 ```
-#### shift() metodu dizinin başından eleman siler.
+#### shift()
+
+<p>shift metodu dizinin başından eleman siler.</p>
 
 ```javascript
 
@@ -147,7 +151,9 @@ citys
 (2) ['İstanbul', 'İzmir']
 
 ```
-#### push() metodu dizinin sonuna eleman ekler
+#### push()
+
+<p>push metodu dizinin sonuna eleman ekler.<p>
 
 ```javascript
 
@@ -159,7 +165,9 @@ citys
 (4) ['Adana', 'İstanbul', 'İzmir', 'Bursa']
 
 ```
-#### concat()  metodu iki diziyi birleştirir ardından geriye yeni bir dizi yaratır ve bellekte yeni bir yer ayırır.
+#### concat()
+
+<p>concat metodu iki diziyi birleştirir ardından geriye yeni bir dizi yaratır ve bellekte yeni bir yer ayırır.</p>
 
 ```javascript
 var citys = ["Adana","İstanbul","İzmir"];
@@ -173,7 +181,9 @@ citys
 (3) ['Adana', 'İstanbul', 'İzmir']
 
 ```
-<p><b>sort()</b> metodu diziyi büyükten küçüğe sıralamaya yarar</p>
+#### sort()
+
+<p>sort metodu diziyi büyükten küçüğe sıralamaya yarar</p>
 
 ```javascript
 
@@ -185,8 +195,9 @@ citys
 (3) ['Adana', 'Bursa', 'İstanbul']
 
 ```
-<p><b>length</b> özelliği dizinin boyutunu döner.</p>
+#### length
 
+<p> length özelliği dizinin boyutunu döner.</p>
 ```javascript
 
 var citys = ["Adana","İstanbul","İzmir"];
