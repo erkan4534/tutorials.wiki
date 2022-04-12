@@ -290,7 +290,7 @@ Adana
 
 ```
 
-### forEach
+###### forEach
 
 ```javascript
 
@@ -315,7 +315,7 @@ numberArray.forEach(number=>{
 
 console.log(squareArray); //[1, 4, 9, 16]
 ```
-### while
+###### while
 
 ```javascript
 
@@ -338,7 +338,7 @@ i=9
 i=10
 */
 ```
-### do while
+###### do while
 <p>do-while döngüsünde önce kod'lar çalışır sonra şart kontrolü yapılır.</p>
 
 ```javascript
