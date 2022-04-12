@@ -223,7 +223,19 @@ const mapArray=numberArray.map(num=>num*3);
 console.log(mapArray); //[3, 6, 9, 12]
 
 ```
+#### filter
 
+<p>filter metodu filtlereme işlemi yapar.<p>
+
+```javascript
+
+const numberArray = [1,2,3,4];
+
+const filterArray = numberArray.filter(number=>number>2);
+
+console.log(filterArray);// [3, 4]
+
+```
 
 ***
 ## Object Notation
