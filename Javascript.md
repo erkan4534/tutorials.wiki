@@ -210,9 +210,9 @@ citys.length //3
 
 ![image](https://user-images.githubusercontent.com/8522891/160080957-7ab4c30d-625d-4b18-9ac2-23c1f0f5dd4d.png)
 
-#### map
+#### map()
 
-<p>map data transformasyonu içi kullanılır.<p>
+<p>map metodu data transformasyonu içi kullanılır.<p>
 
 ```javascript
 
@@ -223,7 +223,7 @@ const mapArray=numberArray.map(num=>num*3);
 console.log(mapArray); //[3, 6, 9, 12]
 
 ```
-#### filter
+#### filter()
 
 <p>filter metodu filtlereme işlemi yapar.<p>
 
