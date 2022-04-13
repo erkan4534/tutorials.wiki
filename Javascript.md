@@ -815,3 +815,4 @@ personel.save();
 console.log(personel.surname_);
 
 ```
+[code](https://embed.plnkr.co/plunk/wzasyadWAEmFyWAw)
