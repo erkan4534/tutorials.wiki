@@ -789,3 +789,27 @@ console.log(citys);// ['Adana', 'İzmir', 'Kahramanmaraş', 'Bursa']
 citys = ['Mardin','Sivas']; // hata verir  --->Uncaught TypeError: Assignment to constant variable.at <anonymous>:1:7
 
 ```
+
+## Class
+
+```javascript
+
+class Personal {
+
+  constructor(name,surname){
+      this.name_=name;
+      this.surname_=surname;
+  }
+
+  save(){
+    console.log(`Personel saved : ${this.name_}`);
+  }
+}
+
+const personel = new Personal("Deniz","Boz");
+
+personel.save();
+
+console.log(personel.surname_);
+
+```
