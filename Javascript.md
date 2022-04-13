@@ -765,7 +765,7 @@ console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defi
 
 ```
 ***
-## const
+## Const
 
 <p>const olarak tanımlanmış bir değişkene bir kere değer atanır sonrasında aynı değişkene tekrar değer atanırsa hata verir.</p>
 
