@@ -792,6 +792,8 @@ citys = ['Mardin','Sivas']; // hata verir  --->Uncaught TypeError: Assignment to
 
 ## Class
 
+<p>Javascript'de prototype özellik vardır yani bir obje veya sınıfda tanımı olmaya yeni propertiler ile genişletilebilir. Örneğin bir sınıfda isim propertisi yoktur fakat eklenebilir. Aslında bir sınıfdaki propertiler this keywordü ile prototype  olarak eklenir yani aslında default olarak bir class da hiçbir properti yoktur.</p>
+
 ```javascript
 
 class Personal {
