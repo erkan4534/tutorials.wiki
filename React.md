@@ -21,7 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/8522891/163709351-2d42ab05-6a20-41b3-a18c-0320bf519d8f.png)
 
-
+<p>React da runtime de sadece değişen component render olur. React bunu algoritmik olarak virtual dom tekniği ile sağlıyor. Bu şekilde çok büyük performans sağlıyor.</p> 
                                                                                                                       
 
 
