@@ -24,4 +24,11 @@
 <p>React da runtime de sadece değişen component render olur. React bunu algoritmik olarak virtual dom tekniği ile sağlıyor. Bu şekilde çok büyük performans sağlıyor.</p> 
                                                                                                                       
 
+React da componentler üç şekilde dir:
+1.	Fonksiyon componentler.
+2.	Class componentler.
+3.	Reat hooks yapısı ile oluşturulan componentler.
+
+<p>React da componentler arasında jsx dediğimiz javascript xml denen bir yapı kullanılmaktadır. Componentlerin içersinde ana bir tag olan div tagini olması gerekiyor ana tag içersinde alt tagler yazma şeklinde tag mimarisi vardır. Ana tag olan div container içerisine yazılmayan tagler hata verir.
+Componentler pascalcase olarak isimlendirilmektedir yani kelimelerin ilk harfi büyük olacak şekilde isimlendirilmektedir.</p>
 
