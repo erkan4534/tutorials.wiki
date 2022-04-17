@@ -19,6 +19,9 @@
 
 <p>React da data en alttaki component’e data taşıyabilmek için sıra sıra componentleri gezmek gerekir zıplayıp en son component’e veri aktarılamaz. React da geliştirme ana component de başlanır. Ana component içerisine alt componentler koyularak geliştirme tamamlanır.</p>
 
+![image](https://user-images.githubusercontent.com/8522891/163709351-2d42ab05-6a20-41b3-a18c-0320bf519d8f.png)
+
+
                                                                                                                       
 
 
