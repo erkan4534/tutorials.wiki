@@ -13,6 +13,10 @@
 
 ![image](https://user-images.githubusercontent.com/8522891/163708868-45237049-a2e1-426c-8f8d-2535a3aed234.png)
 
+<p>React da component hiyerarşisi aşağıdaki gibidir. İç içe bir component yapısı vardır. Alt component üst component’in içindedir.</p>
+
+![image](https://user-images.githubusercontent.com/8522891/163709157-7ac0763d-275d-4a95-a6a4-e7dc5fe596df.png)
+
 
 
 
