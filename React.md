@@ -32,3 +32,5 @@ React da componentler üç şekilde dir:
 <p>React da componentler arasında jsx dediğimiz javascript xml denen bir yapı kullanılmaktadır. Componentlerin içersinde ana bir tag olan div tagini olması gerekiyor ana tag içersinde alt tagler yazma şeklinde tag mimarisi vardır. Ana tag olan div container içerisine yazılmayan tagler hata verir.
 Componentler pascalcase olarak isimlendirilmektedir yani kelimelerin ilk harfi büyük olacak şekilde isimlendirilmektedir.</p>
 
+## ReactStrap
+
