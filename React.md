@@ -58,7 +58,7 @@ index.js ana javascript konfigürasyon dosyamızdır.
     "react": "^17.0.1",
     "react-dom": "^17.0.1",
     "react-scripts": "4.0.0",
-    "reactstrap": "^8.7.1",
+   ** "reactstrap": "^8.7.1",**
     "web-vitals": "^0.2.4"
   },
 
