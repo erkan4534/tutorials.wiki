@@ -35,15 +35,20 @@ Componentler pascalcase olarak isimlendirilmektedir yani kelimelerin ilk harfi b
 ## ReactStrap
 
 <p>Reactstrap bootstrap’in uygulanmasını sağlayan bir kütüphanedir.</p>
+
 https://reactstrap.github.io/
+
 Reactstrap’ı projeye eklemek için aşağıdaki komut çalıştırılır.
+
 <b>npm install  reactstrap</b>
-<p>Ardından aşağıdaki importtu index.js’e eklenir böylece hem bootstrap’in kendisi hemde reactstrap’in kullanımı mümkün olur.Ardından da npm install bootstrap komutu çalıştırılır.</p>
+
+<p>Ardından aşağıdaki importtu index.js’e eklenir böylece hem bootstrap’in kendisi hemde reactstrap’in kullanımı mümkün olur.Ardından da <b>npm install bootstrap</b> komutu çalıştırılır.</p>
+
 <b>import 'bootstrap/dist/css/bootstrap.min.css';</b>
 
 index.js ana javascript konfigürasyon dosyamızdır.
 
-reactstrap’ı npm deyip ekleyebileceğimiz gibi package.json dosyasındaki dependencies bölümüne reactstrap kodu eklenerek de yapılabilir.
+<p>reactstrap’ı npm deyip ekleyebileceğimiz gibi package.json dosyasındaki dependencies bölümüne reactstrap kodu eklenerek de yapılabilir.</p>
 
 ```json
 "dependencies": {
