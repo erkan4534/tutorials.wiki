@@ -48,7 +48,7 @@ Reactstrap’ı projeye eklemek için aşağıdaki komut çalıştırılır.
 
 index.js ana javascript konfigürasyon dosyamızdır.
 
-<p>reactstrap’ı npm deyip ekleyebileceğimiz gibi package.json dosyasındaki dependencies bölümüne reactstrap kodu eklenerek de yapılabilir.</p>
+<p>reactstrap’ı npm deyip ekleyebileceğimiz gibi package.json dosyasındaki dependencies bölümüne reactstrap("reactstrap": "^8.7.1") kodu eklenerek de yapılabilir.</p>
 
 ```json
 "dependencies": {
