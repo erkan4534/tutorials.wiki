@@ -812,7 +812,7 @@ student.name="Deniz"; //hata vermez
 console.log(student); //{name: 'Deniz', age: 5}
 
 ```
-Aşağıdaki örnekteki gibi student isimli nesnesi tekar oluşturulursa hata verir
+Aşağıdaki örnekteki gibi student isimli nesnesi tekar oluşturulursa hata verir. Çünkü bellekteki referans değişir. 
 
 ```javascript
 const student = {
