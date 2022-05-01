@@ -812,7 +812,7 @@ student.name="Deniz"; //hata vermez
 console.log(student); //{name: 'Deniz', age: 5}
 
 ```
-Aşağıdaki örnekteki gibi student isimli nesnesi tekar oluşturulursa hata verir. Çünkü bellekteki referans değişir. 
+<p>Aşağıdaki örnekteki gibi student isimli nesnesi tekrar oluşturulursa hata verir. Çünkü bellekteki referans değişir.</p> 
 
 ```javascript
 const student = {
@@ -826,7 +826,6 @@ student={       // hata verir  --->Uncaught SyntaxError: Invalid shorthand prope
 }    
 
 console.log(student);
-
 ```
 
 ## Class
