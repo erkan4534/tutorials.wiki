@@ -776,6 +776,15 @@ const surname='kaya';
 surname='deniz' // hata verir ---> Uncaught TypeError: Assignment to constant variable. at <anonymous>:3:8
 
 ```
+<p>const için  mutlaka başlangıç değeri atanmalıdır aksi taktirde hata verir.</p>
+
+```javascript
+
+const name ;  //hata verir ---> Uncaught SyntaxError: Missing initializer in const declaration
+name="zeynep"
+
+```
+
 <p>const olarak tanımlanmış dizi değişkenine tekrar bir dizi tanımlanırsa hata verir ,fakat aynı diziye push ile değer atarsak hata vermez çünkü push ile değişkenin referans'ı değişmez, aynı referansa sadece yeni bir değer atanır.</p>
 
 ```javascript
@@ -789,14 +798,21 @@ console.log(citys);// ['Adana', 'İzmir', 'Kahramanmaraş', 'Bursa']
 citys = ['Mardin','Sivas']; // hata verir  --->Uncaught TypeError: Assignment to constant variable.at <anonymous>:1:7
 
 ```
-<p>const için  mutlaka başlangıç değeri atanmalıdır aksi taktirde hata verir.</p>
+const ile kullanılan array veya objelerin içeriği değiştirilebilir, fakat referansı değişmez yani bellekteki adresi değişince hata verir.
 
 ```javascript
 
-const name ;  //hata verir ---> Uncaught SyntaxError: Missing initializer in const declaration
-name="zeynep"
+const student = {
+    name:"Kemal",
+    age:5
+}
+
+student.name="Deniz"; //hata vermez
+
+console.log(student); //{name: 'Deniz', age: 5}
 
 ```
+
 
 ## Class
 
