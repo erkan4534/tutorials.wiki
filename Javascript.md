@@ -827,6 +827,25 @@ student={       // hata verir  --->Uncaught SyntaxError: Invalid shorthand prope
 
 console.log(student);
 ```
+### Object freeze
+
+<p>Eğer bir objenin içeriğini değiştirmek istemiyorsak <b>Object.freeze</b> metodunu kullanırız.</p>
+
+```javascript
+
+const student = {
+    name:"Kemal",
+    age:5
+}
+
+Object.freeze(student);
+
+student.name="Ali";
+
+console.log(student);
+VM472:10 {name: 'Kemal', age: 5}
+
+```
 
 ## Class
 
