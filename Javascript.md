@@ -765,7 +765,7 @@ console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defi
 
 ```
 ***
-## Const
+## const
 
 <p>const olarak tanımlanmış bir değişkene bir kere değer atanır sonrasında aynı değişkene tekrar değer atanırsa hata verir.</p>
 
@@ -818,7 +818,7 @@ const student = {
     age:5
 }
 
-student={            **Uncaught SyntaxError: Invalid shorthand property initializer**
+student={       <b>Uncaught SyntaxError: Invalid shorthand property initializer</b>
    name="Ali",
    age=5 
 }    
