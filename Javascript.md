@@ -812,13 +812,15 @@ student.name="Deniz"; //hata vermez
 console.log(student); //{name: 'Deniz', age: 5}
 
 ```
+Aşağıdaki örnekteki gibi student isimli nesnesi tekar oluşturulursa hata verir
+
 ```javascript
 const student = {
     name:"Kemal",
     age:5
 }
 
-student={       <b>Uncaught SyntaxError: Invalid shorthand property initializer</b>
+student={       // hata verir  --->Uncaught SyntaxError: Invalid shorthand property initializer
    name="Ali",
    age=5 
 }    
