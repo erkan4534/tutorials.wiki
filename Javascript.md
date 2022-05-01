@@ -812,7 +812,20 @@ student.name="Deniz"; //hata vermez
 console.log(student); //{name: 'Deniz', age: 5}
 
 ```
+```javascript
+const student = {
+    name:"Kemal",
+    age:5
+}
 
+student={            **Uncaught SyntaxError: Invalid shorthand property initializer**
+   name="Ali",
+   age=5 
+}    
+
+console.log(student);
+
+```
 
 ## Class
 
