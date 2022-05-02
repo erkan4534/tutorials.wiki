@@ -793,6 +793,19 @@ if(y===1){
 console.log("resultThree="+y); //resultThree=1
 
 ```
+### Hosting
+
+javascript kodu okumaya başlayınca önce var değişkenlerine <b>undefined</b> atıyor sonra var değerleri atıyor. Ama let'de böyle bir durum yok var gibi önce undefined atanmıyor aşağıdaki örneklerde bu durumu görebilirsiniz. Bu duruma hosting denir.
+
+```javascript
+console.log(y); //undefined
+var y= 2;
+```
+
+```javascript
+console.log(y); //hata verir   --->Uncaught ReferenceError: y is not defined
+let y=6;
+```
 
 ***
 ## const
@@ -874,19 +887,6 @@ student.name="Ali";
 
 console.log(student);// {name: 'Kemal', age: 5}
 
-```
-### Hosting
-
-javascript kodu okumaya başlayınca önce var değişkenlerine <b>undefined</b> atıyor sonra var değerleri atıyor. Ama let'de böyle bir durum yok var gibi önce undefined atanmıyor aşağıdaki örneklerde bu durumu görebilirsiniz. Bu duruma hosting denir.
-
-```javascript
-console.log(y); //undefined
-var y= 2;
-```
-
-```javascript
-console.log(y); //hata verir   --->Uncaught ReferenceError: y is not defined
-let y=6;
 ```
 
 ## Class
