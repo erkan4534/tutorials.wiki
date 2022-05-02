@@ -779,6 +779,20 @@ if(x===1){
 console.log("resultThree="+x); // resultThree=10
 
 ```
+<p>LET block scope</p>
+
+```javascript
+let y=1;
+console.log("resultOne="+y); //resultOne=1
+
+if(y===1){
+  let y = 10;
+  console.log("resultTwo="+y); //resultTwo=10
+}
+
+console.log("resultThree="+y); //resultThree=1
+
+```
 
 ***
 ## const
