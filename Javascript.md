@@ -765,7 +765,7 @@ console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defi
 
 ```
 
-<p>VAR global scope ve functional scope dur.</p>
+<p>VAR global scope ve functional scope'dur.</p>
 
 ```javascript
 var x=1;
@@ -779,7 +779,7 @@ if(x===1){
 console.log("resultThree="+x); // resultThree=10
 
 ```
-<p>LET block scope</p>
+<p>LET block scope'dur</p>
 
 ```javascript
 let y=1;
