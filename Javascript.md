@@ -764,6 +764,22 @@ for (let i=0;i<10;i++) {
 console.log(i);// hata verir --->VM1360:5 Uncaught ReferenceError: i is not defined at <anonymous>:5:13
 
 ```
+
+<p>VAR global scope ve functional scope dur.</p>
+
+```javascript
+var x=1;
+console.log("resultOne="+x); //resultOne=1
+
+if(x===1){
+  var x =10;
+  console.log("resultTwo="+x); //resultTwo=10 
+}
+
+console.log("resultThree="+x); // resultThree=10
+
+```
+
 ***
 ## const
 
