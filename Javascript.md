@@ -77,6 +77,7 @@ const myObj ={
 myObj.func(); //Object Element
 
 ```
+<p>Function expression fonctionlar iç içe çağrılabilir. Aşağıdaki örnekleri inceleyebilirsiniz.</p>
 
 ```javascript
 
