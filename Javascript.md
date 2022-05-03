@@ -59,6 +59,14 @@ console.log(sumResult); //8
 ```
 <p>Fonksiyonların function expression olarak kullanılmasının amacı fonksiyonu bir değişken olarak kullanmaktır. Aşağıdaki örneklerde görüldüğü gibi function expression olarak fonksiyonlar array ve object içersinde kullanılmıştır.</p>
 
+```javascript
+
+const myArr = [6,"Deniz",function() {console.log("Array Element")}];
+
+myArr[2](); //Array Element
+
+```
+
 
 
 ### Arrow Function
