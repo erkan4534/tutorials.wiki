@@ -33,7 +33,7 @@ sumTwoDigit(); //NaN
 ```
 ### Function Expression
 
-<p>Function Expression fonksiyonlar first function class'dır.</p>
+<p>Function Expression fonksiyonlar first function class'dır ve hoisted değildir yani javascript kodları çalışınca sisteme öncede setlenmez.</p>
 
 ```javascript
 
