@@ -77,7 +77,32 @@ const myObj ={
 myObj.func(); //Object Element
 
 ```
-Function expression fonctionlar IIFE dir. Yani kendi kendine çağrılabilir.
+
+```javascript
+
+const myFunc = function (num){
+   return function toDouble(){
+       console.log(num*2);
+   }
+}
+
+myFunc(7)(); //14
+
+const result = myFunc(7);
+result()  //14
+
+
+const addFive = function(num,func){
+   console.log(num+func());
+}
+
+addFive(10,function() {return 5}); //15
+
+
+```
+
+
+<p>Function expression fonctionlar IIFE dir. Yani kendi kendine çağrılabilir.</p>
 
 ```javascript
 
