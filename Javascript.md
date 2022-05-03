@@ -77,7 +77,13 @@ const myObj ={
 myObj.func(); //Object Element
 
 ```
+Function expression fonctionlar IIFE dir. Yani kendi kendine çağrılabilir.
 
+```javascript
+
+console.log(20 + (function() {return 10;})());//30
+
+```
 
 ### Arrow Function
 
