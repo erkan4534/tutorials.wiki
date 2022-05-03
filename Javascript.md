@@ -33,6 +33,8 @@ sumTwoDigit(); //NaN
 ```
 ### Function Expression
 
+<p>Function Expression fonksiyonlar first function class'dır.</p>
+
 ```javascript
 
 var functionOne = function message(){
