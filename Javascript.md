@@ -31,6 +31,18 @@ sumTwoDigit(4); //NaN
 sumTwoDigit(); //NaN
 
 ```
+### Function Expression
+
+```javascript
+
+var functionOne = function message(){
+    console.log("Hello world");
+}
+
+functionOne();
+//Hello world
+
+```
 
 ```javascript
 
@@ -44,16 +56,7 @@ console.log(sumResult); //8
 
 ```
 
-```javascript
 
-var functionOne = function message(){
-    console.log("Hello world");
-}
-
-functionOne();
-//Hello world
-
-```
 
 ```javascript
 
