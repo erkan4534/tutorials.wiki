@@ -57,6 +57,9 @@ var sumResult = sumTwoDigit(3,5);
 console.log(sumResult); //8
 
 ```
+<p>Fonksiyonların function expression olarak kullanılmasının amacı fonksiyonu bir değişken olarak kullanmaktır. Aşağıdaki örneklerde görüldüğü gibi function expression olarak fonksiyonlar array ve object içersinde kullanılmıştır.</p>
+
+
 
 ### Arrow function
 
