@@ -37,7 +37,7 @@ sumTwoDigit(); //NaN
 
 ```javascript
 
-var functionOne = function message(){
+var functionOne = function message(){  //Func name is optional'dır.(İsim verilmek zorunda değil)
     console.log("Hello world");
 }
 
