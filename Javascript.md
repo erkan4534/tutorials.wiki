@@ -66,7 +66,17 @@ const myArr = [6,"Deniz",function() {console.log("Array Element")}];
 myArr[2](); //Array Element
 
 ```
+```javascript
 
+const myObj ={
+   age:5,
+   name:"Ali",
+   func: function() {console.log("Object Element")}  
+};
+
+myObj.func(); //Object Element
+
+```
 
 
 ### Arrow Function
