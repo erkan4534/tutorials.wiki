@@ -61,7 +61,7 @@ console.log(sumResult); //8
 
 
 
-### Arrow function
+### Arrow Function
 
 ```javascript
 
