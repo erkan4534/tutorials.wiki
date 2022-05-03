@@ -14,13 +14,17 @@
 ***
 ## Function
 
+### Function Declarion
+
+<p>Function declation hoisted dir.Yani javascript kodu çalışınca önce Function Declarion'lar çalışır halde yerleştirilir. Dolayısıylar function'ını önce veya sonra çalıştırmakta sorun yoktur her türlü çalışır çünkü sistemde hazır vaziyettedir.
+
 ```javascript
 
-function sumTwoDigit(a,b){
+function sumTwoDigit(a,b){ //Parametre
     console.log(a+b);
 }
 
-sumTwoDigit(3,5); //8
+sumTwoDigit(3,5); //8 //Arguman -->Invoke
 
 sumTwoDigit(4); //NaN
 
