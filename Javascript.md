@@ -14,7 +14,17 @@
 ***
 ## Function
 
-<p>Fonksiyonlar nesnedir dolayısılar referesanları vardır.Fonksiyonlar object yani nesne olduğu için propertileri vardır.</p>
+<p>Fonksiyonlar nesnedir dolayısıyla referesanları vardır. Fonksiyonlar object yani nesne olduğu için propertileri vardır. Aşağıdaki örnekte inceleyebilirsiniz</p>
+
+```javascript
+function square (num1,num2){
+   return (num1+num2);
+}
+
+console.log(square.name);//square
+console.log(square.length);//2
+
+```
 
 ### Function Declarion
 
