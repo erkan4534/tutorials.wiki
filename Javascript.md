@@ -390,7 +390,17 @@ javascript'de objenin property'lerin değerlerine <b>dot notation</b> ile aşağ
 console.log(person.age);//40
 ```
 
+```javascript
 
+javascript'de objenin özelliklerine aşağıdaki gibi <b>bracket Notation</b> ile erişilebilmektedir.
+
+console.log(person['age']); //40
+
+console.log(person['fullName']());// John Doe
+
+console.log(person['surname']);// Doe
+
+```
 
 ```javascript
 var person = {name:"Jack",
