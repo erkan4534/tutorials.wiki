@@ -377,14 +377,18 @@ const person = {
 }
 
 console.log(person.fullName());//John Doe
-
 ```
-
-Javascriptde objeler genişletilebilmektedir. Olmayan bir property eklenebilmektedir. Örneğin yukarıdaki örnekte job isminde bir property yok ama istersek bunu direk aşağıdaki gibi ekleyebiliriz.
+javascriptde objeler genişletilebilmektedir. Olmayan bir property eklenebilmektedir. Örneğin yukarıdaki örnekte job isminde bir property yok ama istersek bunu direk aşağıdaki gibi ekleyebiliriz.
 
 ```javascript
 person.job="student";
 console.log(person.job);//student
+```
+javascriptde objenin property'lerin değerlerine <b>dot notation</b> ile erişilebilir.
+
+```javascript
+
+
 ```
 
 ```javascript
