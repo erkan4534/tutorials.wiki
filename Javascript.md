@@ -466,7 +466,7 @@ login(email,password);
 
 <p>Constructor ile iki şekilde nesne üretilir.</p>
 
-**1. **
+**1-)**
 
 ```javascript
 
@@ -491,7 +491,7 @@ console.log(person1.fullName()); //John Doe
 console.log(person2); //{name: 'Ricardo', surname: 'Quaresma', age: 38, fullName: ƒ}
 
 ```
-**2.**
+**2-)**
 
 
 #### This
