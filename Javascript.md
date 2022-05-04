@@ -401,6 +401,7 @@ console.log(person['fullName']());// John Doe
 console.log(person['surname']);// Doe
 
 ```
+<b>Example:</b>
 
 ```javascript
 var person = {name:"Jack",
