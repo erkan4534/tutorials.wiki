@@ -106,9 +106,7 @@ addFive(10,function() {return 5}); //15
 <p>Javascript engin çalışmaya başlayınca bu tarz fonksiyonlar kendi kendine çalışırşar.</p>
 
 ```javascript
-
 console.log(20 + (function() {return 10;})());//30
-
 ```
 
 ```javascript
@@ -116,7 +114,7 @@ const sumResult = function(){
     return (5+6);
 }();
 
-console.log(sumResult);
+console.log(sumResult);//11
 ```
 
 ### Arrow Function
