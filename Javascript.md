@@ -559,7 +559,9 @@ deniz.age=5;
 console.log(deniz); //{name: 'Deniz', surname: 'Sofware', age: 5}
 console.log(deniz.fullName()); //Deniz Sofware 
 /*
- yeni yaratılan nesnede fullName metodu yok fakat deniz nesnesi var olan person nesnesi üzerinden yaratıldığı için inheritance mantığı ile gider person üzerindeki fullName methodunu çalıştırır.
+yeni yaratılan nesnede fullName metodu yok fakat deniz nesnesi var olan person nesnesi 
+üzerinden yaratıldığı için inheritance mantığı ile gider person üzerindeki fullName 
+methodunu çalıştırır.
 */
 
 
