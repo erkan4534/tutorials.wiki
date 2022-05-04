@@ -492,7 +492,9 @@ console.log(person2); //{name: 'Ricardo', surname: 'Quaresma', age: 38, fullName
 
 ```
 **2-)**
+
 <p>This parametresi genişletilerek constructor üzerinden obje üretmek.</p>
+
 ```javascript
 
 function Person(name,surname,age){
@@ -511,7 +513,6 @@ console.log(person1); //Person {name: 'John', surname: 'Doe', age: 40, fullName
 console.log(person1.name); //John
 console.log(person1.fullName()); //John Doe
 console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, fullName: ƒ}
-
 
 ```
 
