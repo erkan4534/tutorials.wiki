@@ -466,7 +466,7 @@ login(email,password);
 
 <p>Constructor ile iki şekilde nesne üretilir.</p>
 
-**1-)**
+**1-)** Fonksiyon içerisinde obj ismindeki objeyi genişleterek constructor üzerinden obje üretmek.
 
 ```javascript
 
@@ -492,6 +492,28 @@ console.log(person2); //{name: 'Ricardo', surname: 'Quaresma', age: 38, fullName
 
 ```
 **2-)**
+<p>This parametresi genişletilerek constructor üzerinden obje üretmek.</p>
+```javascript
+
+function Person(name,surname,age){
+    this.name=name;
+    this.surname=surname;
+    this.age=age;
+    this.fullName=function(){
+       return this.name+" "+this.surname
+    }
+}
+
+const person1 = new Person("John","Doe",40);
+const person2 = new Person("Ricardo","Quaresma",38);
+
+console.log(person1); //Person {name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+console.log(person1.name); //John
+console.log(person1.fullName()); //John Doe
+console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, fullName: ƒ}
+
+
+```
 
 
 #### This
