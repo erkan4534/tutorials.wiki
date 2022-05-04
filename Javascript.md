@@ -14,6 +14,8 @@
 ***
 ## Function
 
+<p>Fonksiyonlar nesnedir dolayısılar referesanları vardır.Fonksiyonlar object yani nesne olduğu için propertileri vardır.</p>
+
 ### Function Declarion
 
 <p>Function declation hoisted dir.Yani javascript kodu çalışınca önce Function Declarion'lar çalışır halde yerleştirilir. Dolayısıylar function'ını önce veya sonra çalıştırmakta sorun yoktur her türlü çalışır çünkü sistemde hazır vaziyettedir.
