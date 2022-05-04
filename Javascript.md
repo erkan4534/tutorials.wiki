@@ -101,14 +101,22 @@ addFive(10,function() {return 5}); //15
 
 
 ```
+### IIFE(Immediately Invocable Function Expression)
 
-
-<p>Function expression fonctionlar IIFE dir. Yani kendi kendine çağrılabilir.</p>
+<p>Javascript engin çalışmaya başlayınca bu tarz fonksiyonlar kendi kendine çalışırşar.</p>
 
 ```javascript
 
 console.log(20 + (function() {return 10;})());//30
 
+```
+
+```javascript
+const sumResult = function(){
+    return (5+6);
+}();
+
+console.log(sumResult);
 ```
 
 ### Arrow Function
