@@ -537,7 +537,31 @@ console.log(person1.age); //40
 console.log(person1.fullName());//John Doe
 
 ```
+#### Object.create() built in metodu ile obje yaratma
 
+```javascript
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+console.log(person); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+
+const deniz= Object.create(person);
+deniz.name="Deniz";
+ardenizn.surname="Sofware";
+deniz.age=5;
+
+console.log(arin); //{name: 'Deniz', surname: 'Sofware', age: 5}
+console.log(arin.fullName()); //Deniz Sofware
+
+
+
+```
 
 #### This
 
