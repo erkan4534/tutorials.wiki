@@ -357,7 +357,7 @@ var objectTwo={value:1};
 objectOne===objectTwo //false
 
 ```
-#### Object Notation (object literal)
+#### Object Notation (Object Literal)
 <p>Javascript'de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır bu oluşturma şekline <b>object literal</b> denmektedir. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
 
 ```javascript
