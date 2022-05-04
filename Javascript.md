@@ -380,6 +380,13 @@ console.log(person.fullName());//John Doe
 
 ```
 
+Javascriptde objeler genişletilebilmektedir. Olmayan bir property eklenebilmektedir. Örneğin yukarıdaki örnekte job isminde bir property yok ama istersek bunu direk aşağıdaki gibi ekleyebiliriz.
+
+```javascript
+person.job="student";
+console.log(person.job);//student
+```
+
 ```javascript
 
 var person = {name:"Jack",
