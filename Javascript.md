@@ -384,11 +384,10 @@ javascriptde objeler genişletilebilmektedir. Olmayan bir property eklenebilmekt
 person.job="student";
 console.log(person.job);//student
 ```
-javascriptde objenin property'lerin değerlerine <b>dot notation</b> ile erişilebilir.
+javascriptde objenin property'lerin değerlerine <b>dot notation</b> ile aşağıdaki gibi erişilebilir.
 
 ```javascript
-
-
+console.log(person.age);//40
 ```
 
 ```javascript
