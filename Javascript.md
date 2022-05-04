@@ -113,7 +113,7 @@ addFive(10,function() {return 5}); //15
 
 
 ```
-### IIFE(Immediately Invocable Function Expression)
+### IIFE (Immediately Invocable Function Expression)
 
 <p>Javascript engin çalışmaya başlayınca bu tarz fonksiyonlar kendi kendine çalışırşar.</p>
 
