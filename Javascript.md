@@ -390,8 +390,9 @@ javascript'de objenin property'lerin değerlerine <b>dot notation</b> ile aşağ
 console.log(person.age);//40
 ```
 
-```javascript
 
+
+```javascript
 var person = {name:"Jack",
               surname:"Nacol",
               age:40,
@@ -401,7 +402,6 @@ var person = {name:"Jack",
                   console.log("save Info")
               }           
              }
-
 ```
 ```javascript
 person.age //40
