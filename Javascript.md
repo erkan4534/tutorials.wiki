@@ -343,7 +343,7 @@ console.log(total);//20
 ***
 ## Object
 
-<p>javascript'de objeler ve diziler referans tipdir.Bellekteki adresleri farklıdır bu yüzden dizilerin veya objelerin karşılaştırmasında hep false dönecektir çünkü referansları farklıdır. 
+<p>javascript'de objeler ve diziler referans tip'dir. Bellekteki adresleri farklıdır bu yüzden dizilerin veya objelerin karşılaştırmasında hep false dönecektir çünkü referansları farklıdır.</p>
 
 ```javascript
 
@@ -357,7 +357,7 @@ var objectTwo={value:1};
 objectOne===objectTwo //false
 
 ```
-#### Object Notation (Object Literal)
+#### Object Notation(Object Literal)
 <p>Javascript'de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır bu oluşturma şekline <b>object literal</b> denmektedir. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
 
 ```javascript
@@ -461,6 +461,10 @@ login(email,password);
 
 ```
 [web](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)  [code](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
+
+### Constructor(Yapıcı)
+
+
 
 #### This
 
