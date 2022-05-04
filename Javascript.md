@@ -427,7 +427,7 @@ person.name="Donald"
 
 person.name //Donald' 
 ```
-<b>Örnek:</b>
+<b>Example:</b>
 
 ```javascript
 
