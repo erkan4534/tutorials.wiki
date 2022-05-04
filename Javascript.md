@@ -358,7 +358,27 @@ objectOne===objectTwo //false
 
 ```
 #### Object Notation
-<p>Javascript'de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
+<p>Javascript'de obje tanımı aşağıdaki gibi kıvırcık parantez içerisinde yapılmaktadır bu oluşturma şekline <b>object literal</b> denmektedir. Obje içerisinde sadece primitive değerler değil aynı zamanda array ve functionda tanımlanmaktadır ayrıca obje içerisindeki değişkenler runtime'da değiştirilebilmektedir.<p/>
+
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   languages:["Turkish","English","Spanish"],
+   fullName:function(){
+      return this.name+" "+this.surname
+   },
+   address:{
+       city:"Balıkesir",
+       district:"Akçay"
+   }
+}
+
+console.log(person.fullName());//John Doe
+
+```
 
 ```javascript
 
