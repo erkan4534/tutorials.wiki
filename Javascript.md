@@ -343,7 +343,7 @@ console.log(total);//20
 ***
 ## Object
 
-<p>Javascript'de objeler ve diziler referans tipdir.Bellekteki adresleri farklıdır bu yüzden dizilerin veya objelerin karşılaştırmasında hep false dönecektir çünkü referansları farklıdır. 
+<p>javascript'de objeler ve diziler referans tipdir.Bellekteki adresleri farklıdır bu yüzden dizilerin veya objelerin karşılaştırmasında hep false dönecektir çünkü referansları farklıdır. 
 
 ```javascript
 
@@ -378,13 +378,13 @@ const person = {
 
 console.log(person.fullName());//John Doe
 ```
-javascriptde objeler genişletilebilmektedir. Olmayan bir property eklenebilmektedir. Örneğin yukarıdaki örnekte job isminde bir property yok ama istersek bunu direk aşağıdaki gibi ekleyebiliriz.
+javascript'de objeler genişletilebilmektedir. Olmayan bir property eklenebilmektedir. Örneğin yukarıdaki örnekte job isminde bir property yok ama istersek bunu direk aşağıdaki gibi ekleyebiliriz.
 
 ```javascript
 person.job="student";
 console.log(person.job);//student
 ```
-javascriptde objenin property'lerin değerlerine <b>dot notation</b> ile aşağıdaki gibi erişilebilir.
+javascript'de objenin property'lerin değerlerine <b>dot notation</b> ile aşağıdaki gibi erişilebilir.
 
 ```javascript
 console.log(person.age);//40
