@@ -516,6 +516,10 @@ console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, 
 
 ```
 
+#### built in new Object
+
+
+
 
 #### This
 
