@@ -464,6 +464,34 @@ login(email,password);
 
 #### Constructor(Yapıcı)
 
+<p>Constructor ile iki şekilde nesne üretilir.</p>
+
+**1. **
+
+```javascript
+
+function Person(name,surname,age){
+    const obj = {};
+    obj.name=name;
+    obj.surname=surname;
+    obj.age=age;
+    obj.fullName=function(){
+       return this.name+" "+this.surname
+    }
+
+    return obj;
+}
+
+const person1 = new Person("John","Doe",40);
+const person2 = new Person("Ricardo","Quaresma",38);
+
+console.log(person1); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+console.log(person1.name); //John
+console.log(person1.fullName()); //John Doe
+console.log(person2); //{name: 'Ricardo', surname: 'Quaresma', age: 38, fullName: ƒ}
+
+```
+**2.**
 
 
 #### This
