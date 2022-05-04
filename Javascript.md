@@ -518,7 +518,25 @@ console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, 
 
 #### built in new Object
 
+<p>javascript kütüphanesinden gelen build in new Object ile obje yaratılabilir.</p>
 
+```javascript
+
+const person1 = new Object();
+
+person1.name='John';
+person1.surname='Doe';
+person1.age=40;
+person1.fullName=function(){
+  console.log(this);      -------------------------->// {name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+  return this.name + " " + this.surname;
+}
+
+console.log(person1); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+console.log(person1.age); //40
+console.log(person1.fullName());//John Doe
+
+```
 
 
 #### This
