@@ -556,8 +556,8 @@ deniz.name="Deniz";
 ardenizn.surname="Sofware";
 deniz.age=5;
 
-console.log(arin); //{name: 'Deniz', surname: 'Sofware', age: 5}
-console.log(arin.fullName()); //Deniz Sofware
+console.log(deniz); //{name: 'Deniz', surname: 'Sofware', age: 5}
+console.log(deniz.fullName()); //Deniz Sofware
 
 
 
