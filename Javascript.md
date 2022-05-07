@@ -1223,9 +1223,13 @@ console.log(person1);
 ```
 ![image](https://user-images.githubusercontent.com/8522891/167258631-75c3dbca-bc14-45c3-bd24-c69a7e61458e.png)
 
+```javascript
 const person2 = new Person("Ali",4);
-
 console.log(person2);
+```
+![image](https://user-images.githubusercontent.com/8522891/167258682-92e79bb9-825d-4485-8052-2a74ce304d28.png)
+
+
 
 
 
