@@ -1189,4 +1189,4 @@ console.log(person1);
 
 <p><b>Object + name , surname , age , fullName() ---->Person---->person1<b/><p/>
 
-<p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir.</p> 
+<p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir. Bu örnekte person1 nesnesinin özellikleri yani name, surname, age ve fullName özellikleri Constructor üzerinden gelmektedir.</p> 
