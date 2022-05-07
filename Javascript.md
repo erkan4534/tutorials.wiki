@@ -493,7 +493,7 @@ console.log(person2); //{name: 'Ricardo', surname: 'Quaresma', age: 38, fullName
 ```
 **2-)**
 
-<p>This parametresi genişletilerek constructor üzerinden obje üretmek.</p>
+<p>This parametresi genişletilerek constructor üzerinden obje üretmek.Bu tarz fonksiyonlara constructor fonksiyon denir.</p>
 
 ```javascript
 
