@@ -1220,9 +1220,13 @@ const person1 = new Person("Deniz",10);
 
 console.log(person1);
 
+```
+![image](https://user-images.githubusercontent.com/8522891/167258631-75c3dbca-bc14-45c3-bd24-c69a7e61458e.png)
+
 const person2 = new Person("Ali",4);
 
 console.log(person2);
 
-```
+
+
 
