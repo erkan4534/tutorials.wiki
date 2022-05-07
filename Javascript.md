@@ -1167,3 +1167,5 @@ console.log(person.hasOwnProperty('name')); // true
 
 console.log(person.hasOwnProperty('job')); // false
 ```
+<p>Object + name,surname,age,fullName() ---->Person<p/>
+
