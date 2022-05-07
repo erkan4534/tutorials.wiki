@@ -1199,6 +1199,31 @@ person1.toString = function(){
 }
 console.log(person1.toString());//Deniz
 ```
-<p>Default olarak gelen Object prototype üzerinde istersek ortak özellikleri ve method'ları ekleyebiliriz.</p>
+<p>Default olarak gelen Object prototype üzerinde istersek ortak özellikleri ve method'ları ekleyebiliriz.<b>Person.prototype.fullName</b> olarak ortak olan fullName metodunu prototype üzerinde tanımlayabiliriz, böylelikle her nesne yaratılınca bir daha fullName metodu tekrar yazılmasına gerek yoktur.Direk object prototype nesnesi üzerinden çalıştırabiliriz.</p>
 
+<b>Example</b>
+
+```javascript
+
+function Person (name,age){
+   this.name=name;
+   this.age=age;
+}
+
+Person.prototype.fullName=function(){
+   return this.name+" "+this.surname;
+}
+
+Person.prototype.surname="Kaya";
+
+const person1 = new Person("Deniz",10);
+
+'Kaya'
+console.log(person1);
+
+const person2 = new Person("Ali",4);
+
+console.log(person2);
+
+```
 
