@@ -1163,7 +1163,7 @@ age: 40
 fullName: ƒ ()
 name: "John"
 surname: "Doe"
-**[[Prototype]]: Object**
+<b>[[Prototype]]: Object</b>
 constructor: ƒ Object()
 hasOwnProperty: ƒ hasOwnProperty()
 isPrototypeOf: ƒ isPrototypeOf()
