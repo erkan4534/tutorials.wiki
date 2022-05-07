@@ -1230,7 +1230,31 @@ console.log(person2);
 ![image](https://user-images.githubusercontent.com/8522891/167258682-92e79bb9-825d-4485-8052-2a74ce304d28.png)
 
 
+```javascript
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
 
+console.log(person); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+
+const deniz= Object.create(person);
+deniz.name="Deniz";
+ardenizn.surname="Sofware";
+deniz.age=5;
+
+console.log(deniz); //{name: 'Deniz', surname: 'Sofware', age: 5}
+console.log(deniz.fullName()); //Deniz Sofware 
+/*
+yeni yaratılan nesnede fullName metodu yok fakat deniz nesnesi var olan person nesnesi 
+üzerinden yaratıldığı için inheritance mantığı ile gider person üzerindeki fullName 
+methodunu çalıştırır.
+*/
+```
 
 
 
