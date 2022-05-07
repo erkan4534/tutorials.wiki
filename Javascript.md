@@ -1256,6 +1256,13 @@ console.log(deniz);
 
 console.log(deniz.fullName()); //John Doe
 
+console.log(deniz.hasOwnProperty("age"));//true---> sadece ana objeyi kontrol eder dolayısı ile true döner
+
+console.log(deniz.hasOwnProperty("surname"));//false---> surname özelliği object prototype'ı üzerinde olduğu için false
+
+console.log("surname" in deniz);//true---> hem ana objeyi hem de prototype'ı kontrol ettiği için true
+
+
 ```
 
 
