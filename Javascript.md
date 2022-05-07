@@ -553,7 +553,7 @@ console.log(person); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
 
 const deniz= Object.create(person);
 deniz.name="Deniz";
-ardenizn.surname="Sofware";
+deniz.surname="Sofware";
 deniz.age=5;
 
 console.log(deniz); //{name: 'Deniz', surname: 'Sofware', age: 5}
