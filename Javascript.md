@@ -466,7 +466,7 @@ login(email,password);
 
 <p>Constructor ile iki şekilde nesne üretilir.</p>
 
-**1-)** Fonksiyon içerisinde obj ismindeki objeyi genişleterek constructor üzerinden obje üretmek.
+**1-)** <p>Fonksiyon içerisinde obj ismindeki objeyi genişleterek constructor üzerinden obje üretmek. Bu tarz fonksiyonlara constructor fonksiyon denir.</p>
 
 ```javascript
 
@@ -563,10 +563,6 @@ yeni yaratılan nesnede fullName metodu yok fakat deniz nesnesi var olan person 
 üzerinden yaratıldığı için inheritance mantığı ile gider person üzerindeki fullName 
 methodunu çalıştırır.
 */
-
-
-
-
 ```
 
 #### This
