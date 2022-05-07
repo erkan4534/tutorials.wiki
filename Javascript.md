@@ -1157,26 +1157,5 @@ const person={
 }
 
 console.log(person);
-/*
-{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
-age: 40
-fullName: ƒ ()
-name: "John"
-surname: "Doe"
-<b>[[Prototype]]: Object</b>
-constructor: ƒ Object()
-hasOwnProperty: ƒ hasOwnProperty()
-isPrototypeOf: ƒ isPrototypeOf()
-propertyIsEnumerable: ƒ propertyIsEnumerable()
-toLocaleString: ƒ toLocaleString()
-toString: ƒ toString()
-valueOf: ƒ valueOf()
-__defineGetter__: ƒ __defineGetter__()
-__defineSetter__: ƒ __defineSetter__()
-__lookupGetter__: ƒ __lookupGetter__()
-__lookupSetter__: ƒ __lookupSetter__()
-__proto__: (...)
-get __proto__: ƒ __proto__()
-set __proto__: ƒ __proto__()
-*/
-```
+![image](https://user-images.githubusercontent.com/8522891/167254003-37ccf440-a217-46d4-b75f-b74904d05a7e.png)
+
