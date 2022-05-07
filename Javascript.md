@@ -1139,3 +1139,7 @@ console.log(personel.surname_);
 
 ```
 [web](https://run.plnkr.co/plunks/wzasyadWAEmFyWAw/) [code](https://embed.plnkr.co/plunk/wzasyadWAEmFyWAw)
+
+***
+## Prototype
+
