@@ -1143,7 +1143,7 @@ console.log(personel.surname_);
 ***
 ## Prototype
 
-<p>javascript de her obje yaratılırken prototype olarak obje nesnesini alır.</p>
+* <p>javascript de her obje yaratılırken prototype olarak obje nesnesini alır.</p>
 
 ```javascript
 
@@ -1169,7 +1169,7 @@ console.log(person.hasOwnProperty('job')); // false
 ```
 <p><b>Object + name , surname , age , fullName() ---->Person<b/><p/>
 
-<p>Kısacası object javascript de temel nesnedir.</p>
+* <p>Kısacası object javascript de temel nesnedir.</p>
 
 ```javascript
 function Person(name,surname,age){
