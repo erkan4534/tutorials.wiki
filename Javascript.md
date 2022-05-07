@@ -1187,4 +1187,6 @@ console.log(person1);
 ```
 ![image](https://user-images.githubusercontent.com/8522891/167254672-970928d2-2206-4269-ae26-28ca895ad745.png)
 
+<p><b>Object + name , surname , age , fullName() ---->Person---->person1<b/><p/>
 
+<p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir.</p> 
