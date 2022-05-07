@@ -1157,5 +1157,5 @@ const person={
 }
 
 console.log(person);
+```
 ![image](https://user-images.githubusercontent.com/8522891/167254003-37ccf440-a217-46d4-b75f-b74904d05a7e.png)
-
