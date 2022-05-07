@@ -1244,10 +1244,20 @@ console.log(person); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
 
 const deniz= Object.create(person);
 deniz.age=5;
-
-console.log(deniz); //{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
-console.log(deniz.fullName()); //John Doe
 ```
+
+```javascript
+console.log(deniz);
+```
+![image](https://user-images.githubusercontent.com/8522891/167259223-6c582d2f-d2ec-493b-8b60-082c7c171c87.png)
+
+```javascript
+
+console.log(deniz.fullName()); //John Doe
+
+```
+
+
 
 
 
