@@ -1170,3 +1170,21 @@ console.log(person.hasOwnProperty('job')); // false
 <p><b>Object + name , surname , age , fullName() ---->Person<b/><p/>
 
 <p>Kısacası object javascript de temel nesnedir.</p>
+
+```javascript
+function Person(name,surname,age){
+    this.name=name;
+    this.surname=surname;
+    this.age=age;
+    this.fullName=function(){
+       return this.name+" "+this.surname
+    }
+}
+
+const person1 = new Person("John","Doe",40);
+
+console.log(person1);
+```
+![image](https://user-images.githubusercontent.com/8522891/167254672-970928d2-2206-4269-ae26-28ca895ad745.png)
+
+
