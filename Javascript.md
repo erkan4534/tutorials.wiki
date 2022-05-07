@@ -1229,7 +1229,7 @@ console.log(person2);
 ```
 ![image](https://user-images.githubusercontent.com/8522891/167258682-92e79bb9-825d-4485-8052-2a74ce304d28.png)
 
-* Object.create ile bir obje üzerinde obje yaratılınca eski objenin tüm özellikleri yeni objenin prototype'ında otomatik yerleştirilir.
+* <b>Object.create</b> ile bir obje üzerinde obje yaratılınca eski objenin tüm özellikleri yeni objenin prototype'ında otomatik yerleştirilir.
 
 ```javascript
 const person = {
