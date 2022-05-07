@@ -1189,9 +1189,9 @@ console.log(person1);
 
 <p><b>Object + name , surname , age , fullName() ---->Person---->person1<b/><p/>
 
-<p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir. Bu örnekte person1 nesnesinin özellikleri yani name, surname, age ve fullName özellikleri Constructor üzerinden gelmektedir.</p>
+* <p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir. Bu örnekte person1 nesnesinin özellikleri yani name, surname, age ve fullName özellikleri Constructor üzerinden gelmektedir.</p>
 
-<p>Bir nesnenin object prototype'ındaki method'lar değiştirilebilir.</p>
+* <p>Bir nesnenin object prototype'ındaki method'lar değiştirilebilir.</p>
 
 ```javascript
 person1.toString = function(){
@@ -1199,7 +1199,7 @@ person1.toString = function(){
 }
 console.log(person1.toString());//Deniz
 ```
-<p>Default olarak gelen Object prototype üzerinde istersek ortak özellikleri ve method'ları ekleyebiliriz.<b>Person.prototype.fullName</b> olarak ortak olan fullName metodunu prototype üzerinde tanımlayabiliriz, böylelikle her nesne yaratılınca bir daha fullName metodu tekrar yazılmasına gerek yoktur.Direk object prototype nesnesi üzerinden çalıştırabiliriz.</p>
+* <p>Default olarak gelen Object prototype üzerinde istersek ortak özellikleri ve method'ları ekleyebiliriz.<b>Person.prototype.fullName</b> olarak ortak olan fullName metodunu prototype üzerinde tanımlayabiliriz, böylelikle her nesne yaratılınca bir daha fullName metodu tekrar yazılmasına gerek yoktur.Direk object prototype nesnesi üzerinden çalıştırabiliriz.</p>
 
 <b>Example</b>
 
