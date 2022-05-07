@@ -1159,3 +1159,11 @@ const person={
 console.log(person);
 ```
 ![image](https://user-images.githubusercontent.com/8522891/167254003-37ccf440-a217-46d4-b75f-b74904d05a7e.png)
+
+```javascript
+console.log(person.toString()); //[object Object]
+
+console.log(person.hasOwnProperty('name')); // true
+
+console.log(person.hasOwnProperty('job')); // false
+```
