@@ -1199,4 +1199,6 @@ person1.toString = function(){
 }
 console.log(person1.toString());//Deniz
 ```
+<p>Default olarak gelen Object prototype üzerinde istersek ortak özellikleri ve method'ları ekleyebiliriz.</p>
+
 
