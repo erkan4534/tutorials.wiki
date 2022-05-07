@@ -1143,3 +1143,40 @@ console.log(personel.surname_);
 ***
 ## Prototype
 
+<p>javascript de her obje yaratılırken prototype olarak obje nesnesini alır.</p>
+
+```javascript
+
+const person={
+   name: 'John',
+   surname:'Doe',
+   age:40,
+   fullName: function() {
+      return this.name+" "+this.surname;   
+   }
+}
+
+console.log(person);
+/*
+{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+age: 40
+fullName: ƒ ()
+name: "John"
+surname: "Doe"
+**[[Prototype]]: Object**
+constructor: ƒ Object()
+hasOwnProperty: ƒ hasOwnProperty()
+isPrototypeOf: ƒ isPrototypeOf()
+propertyIsEnumerable: ƒ propertyIsEnumerable()
+toLocaleString: ƒ toLocaleString()
+toString: ƒ toString()
+valueOf: ƒ valueOf()
+__defineGetter__: ƒ __defineGetter__()
+__defineSetter__: ƒ __defineSetter__()
+__lookupGetter__: ƒ __lookupGetter__()
+__lookupSetter__: ƒ __lookupSetter__()
+__proto__: (...)
+get __proto__: ƒ __proto__()
+set __proto__: ƒ __proto__()
+*/
+```
