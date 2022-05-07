@@ -1218,7 +1218,6 @@ Person.prototype.surname="Kaya";
 
 const person1 = new Person("Deniz",10);
 
-'Kaya'
 console.log(person1);
 
 const person2 = new Person("Ali",4);
