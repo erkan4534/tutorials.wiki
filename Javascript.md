@@ -1189,4 +1189,14 @@ console.log(person1);
 
 <p><b>Object + name , surname , age , fullName() ---->Person---->person1<b/><p/>
 
-<p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir. Bu örnekte person1 nesnesinin özellikleri yani name, surname, age ve fullName özellikleri Constructor üzerinden gelmektedir.</p> 
+<p>Bu örnekte Constuctor yardımı ile  person1 nesnesi oluşturuldu. Bu örnekte person1'in prototype'i Person, Person'nın prototype Object'dir. Bu örnekte person1 nesnesinin özellikleri yani name, surname, age ve fullName özellikleri Constructor üzerinden gelmektedir.</p>
+
+<p>Bir nesnenin object prototype'ındaki method'lar değiştirilebilir.</p>
+
+```javascript
+person1.toString = function(){
+   return "Deniz";
+}
+console.log(person1.toString());//Deniz
+```
+
