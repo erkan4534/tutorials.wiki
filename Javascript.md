@@ -1169,3 +1169,4 @@ console.log(person.hasOwnProperty('job')); // false
 ```
 <p><b>Object + name , surname , age , fullName() ---->Person<b/><p/>
 
+<p>Kısacası object javascript de temel nesnedir.</p>
