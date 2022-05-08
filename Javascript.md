@@ -181,7 +181,7 @@ const person = {
 console.log(person.fullName());//John Doe
 
 ```
-<p>Yukarıdaki örnekteki obje içerisindeki function kısaltılarak yazılabilir.<b>function</b> anahtar kelimesi çıkarılarak daha kısa ifade yazılırsa yine aynı sonuç alınır.<p/>
+<p>Yukarıdaki örnekteki obje içerisindeki function kısaltılarak yazılabilir.<b>function</b> anahtar kelimesi ve <b>":"</b> işareti çıkarılarak daha kısa ifade yazılırsa yine aynı sonuç alınır.<p/>
 
 ```javascript
 
