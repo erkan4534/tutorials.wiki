@@ -1270,14 +1270,12 @@ console.log("surname" in deniz);//true---> hem ana objeyi hem de prototype'ı ko
 <p>javascript'de obje oluşturulurken key ve value değişkenleri aynı isimde iseler o zaman sadece key veya sadece value değişkenleri yazmamız yeterlidir.</p>
 
 ```javascript
-
 let name="Deniz",age=5;
 
 const myObjOne = {
    name:name,
    age:age 
 }
-
 
 const myObjTwo = {
    name,
