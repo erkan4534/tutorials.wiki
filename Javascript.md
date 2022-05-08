@@ -1290,6 +1290,8 @@ console.log(myObjTwo.name);//Deniz
 
 <b>Example ES5</b>
 
+<p>ES5 de bu işlemi yaparken önce boş bir nesne oluşturuluyor sonra atama yapılıyor.</p>
+
 ```javascript
 let prop ="name";
 
@@ -1300,6 +1302,8 @@ myObjOne[prop]="Ali";
 console.log(myObjOne);//{name: 'Ali'}
 ```
 <b>Example ES6</b>
+
+<p>ES6 da ise ES5 den farklı olarak direk obje yaratılırken atama yapılabiliyor. ES5 deki gibi boş nesne yaratıldıktan sonra atama yapılmasına gerek yok direk obje yaratılırken atama yapılabilir.<p/>
 
 ```javascript
 let prop ="name";
