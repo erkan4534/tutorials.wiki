@@ -677,6 +677,25 @@ numberArray.forEach(number=>{
 
 console.log(squareArray); //[1, 4, 9, 16]
 ```
+
+#### for of
+
+```javascript
+
+const cars = ["BMW", "Volvo", "Mini"];
+
+for (let x of cars) {
+  console.log(x);
+}
+
+/*
+BMW
+Volvo
+Mini
+*/
+
+```
+
 #### while
 
 ```javascript
