@@ -1370,3 +1370,58 @@ console.log(myVar2);//Doe
 ```
 <p>Yukarıdaki örnekte eskiden dot notation ile obje değerleri değişkenlere aktarılmaktaydı. Sonrasında aşağıdaki gibi daha kısa bir yöntem olan destructuring çıkınca daha kısa olan destructuring kullanılmaya başlandı.</p> 
 
+```javascript
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+let {name:myVar1,surname:myVar2}=person;
+
+console.log(myVar1);//John
+
+console.log(myVar2);//Doe
+
+```
+
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+let {name:name,surname:surname}=person;
+
+console.log(name);//John
+
+console.log(surname);//Doe
+
+```
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+let {name,surname}=person;
+
+console.log(name);//John
+
+console.log(surname);//Doe
+
+```
+
