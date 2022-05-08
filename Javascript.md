@@ -1287,6 +1287,6 @@ const myObjTwo = {
 console.log(myObjOne.name); //Deniz
 console.log(myObjTwo.name); //Deniz
 ```
-
+#### Computed Property Names
 
 
