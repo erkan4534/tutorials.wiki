@@ -1286,7 +1286,7 @@ console.log(myObjOne.name);//Deniz
 console.log(myObjTwo.name);//Deniz
 ```
 #### Computed Property Names
-<p>javascript'de obje yaratılırken property adı bracket notation olarak eklenebilir. ES5 ve ES6 versiyonlarında farklı olarak bu işlem yapılmaktadır. Aşağıdaki örnekleri inceleyebilirsiniz. Her iki şekilde de sorunsuz çalışacaktır.</p>
+<p>javascript'de obje yaratılırken property adı yani key adı bracket notation olarak eklenerek value değeri atanabilir. ES5 ve ES6 versiyonlarında farklı olarak bu işlem yapılmaktadır. Aşağıdaki örnekleri inceleyebilirsiniz. Her iki şekilde de sorunsuz çalışacaktır.</p>
 
 <b>Example ES5</b>
 
