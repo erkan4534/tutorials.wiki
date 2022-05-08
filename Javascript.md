@@ -1295,6 +1295,9 @@ let myObjOne = {};
 myObjOne[prop]="Ali";
 
 console.log(myObjOne);//{name: 'Ali'}
+```
+```javascript
+let prop ="name";
 
 let myObjTwo ={
     [prop]:"Deniz"
@@ -1302,3 +1305,5 @@ let myObjTwo ={
 
 console.log(myObjTwo);//{name: 'Deniz'}
 ```
+
+
