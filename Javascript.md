@@ -1405,7 +1405,10 @@ console.log(name);//John
 
 console.log(surname);//Doe
 
+
 ```
+<p>Eğer key ve value değişken isimleri aynı ise sadece key veya sadece value değişken adını yazmamız yeterlidir. Yukarıdaki örneği referans alarak aşağıdaki örneği inceleyebilirsiniz.</p>
+
 ```javascript
 
 const person = {
