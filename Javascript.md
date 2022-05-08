@@ -1346,5 +1346,10 @@ let myObjTwo ={
 
 console.log(myObjTwo);//{name: 'Deniz'}
 ```
-#### Object Destructuring 
+#### Object Destructuring
+
+<p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere atılması işlemine denir.</p>
+
+
+
 
