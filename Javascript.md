@@ -1370,6 +1370,8 @@ console.log(myVar2);//Doe
 ```
 <p>Yukarıdaki örnekte eskiden dot notation ile obje değerleri değişkenlere aktarılmaktaydı. Sonrasında aşağıdaki gibi daha kısa bir yöntem olan destructuring çıkınca daha kısa olan destructuring kullanılmaya başlandı.</p> 
 
+* <b>Example</b>
+
 ```javascript
 const person = {
    name:"John",
@@ -1387,6 +1389,7 @@ console.log(myVar1);//John
 console.log(myVar2);//Doe
 
 ```
+* <b>Example</b>
 
 ```javascript
 
@@ -1408,6 +1411,8 @@ console.log(surname);//Doe
 
 ```
 <p>Eğer key ve value değişken isimleri aynı ise sadece key veya sadece value değişken adını yazmamız yeterlidir. Yukarıdaki örneği referans alarak aşağıdaki örneği inceleyebilirsiniz.</p>
+
+* <b>Example</b>
 
 ```javascript
 
