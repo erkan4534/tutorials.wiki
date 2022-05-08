@@ -1348,8 +1348,25 @@ console.log(myObjTwo);//{name: 'Deniz'}
 ```
 #### Object Destructuring
 
-<p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere aktarılması işlemine denir.</p>
+<p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere aktarılması işlemine denir. Aşağıdaki örnekte önce eski yöntemde nasıl parçalandığını göstereceğim sonra destructuring yöntemine örneğimizi evireceğim.</p>
 
+```javascript
 
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+let myVar1 = person.name;
+console.log(myVar1);//John
+
+let myVar2 = person.surname;
+console.log(myVar2);//Doe
+
+```
 
 
