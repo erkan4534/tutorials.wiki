@@ -1267,6 +1267,8 @@ console.log("surname" in deniz);//true---> hem ana objeyi hem de prototype'ı ko
 
 #### Shorthand Properties
 
+<p>javascript'de obje oluşturulurken key ve value değişkenleri aynı isimde iseler o zaman sadece key veya sadece value değişkenleri yazmamız yeterlidir.</p>
+
 ```javascript
 
 let name="Deniz",age=5;
