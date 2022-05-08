@@ -1300,5 +1300,5 @@ let myObjTwo ={
     [prop]:"Deniz"
 }
 
-console.log(myObjTwo);// {name: 'Deniz'}
+console.log(myObjTwo);//{name: 'Deniz'}
 ```
