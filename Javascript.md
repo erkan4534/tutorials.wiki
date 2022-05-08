@@ -1289,4 +1289,18 @@ console.log(myObjTwo.name); //Deniz
 ```
 #### Computed Property Names
 
+```javascript
+let prop ="name";
 
+let myObjOne = {};
+
+myObjOne[prop]="Ali";
+
+console.log(myObjOne);//{name: 'Ali'}
+
+let myObjTwo ={
+    [prop]:"Deniz"
+}
+
+console.log(myObjTwo);// {name: 'Deniz'}
+```
