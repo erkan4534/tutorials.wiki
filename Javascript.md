@@ -1320,7 +1320,7 @@ console.log(myObjTwo.name);//Deniz
 #### Computed Property Names
 <p>javascript'de obje yaratılırken property adı yani key adı bracket notation olarak eklenerek value değeri atanabilir. ES5 ve ES6 versiyonlarında farklı olarak bu işlem yapılmaktadır. Aşağıdaki örnekleri inceleyebilirsiniz. Her iki şekilde de sorunsuz çalışacaktır.</p>
 
-<b>Example ES5</b>
+* <b>Example ES5</b>
 
 <p>ES5 de bu işlemi yaparken önce boş bir nesne oluşturuluyor sonra atama yapılıyor.</p>
 
@@ -1333,7 +1333,7 @@ myObjOne[prop]="Ali";
 
 console.log(myObjOne);//{name: 'Ali'}
 ```
-<b>Example ES6</b>
+* <b>Example ES6</b>
 
 <p>ES6 da ise ES5 den farklı olarak direk obje yaratılırken atama yapılabiliyor. ES5 deki gibi boş nesne yaratıldıktan sonra atama yapılmasına gerek yok direk obje yaratılırken atama yapılabilir.<p/>
 
