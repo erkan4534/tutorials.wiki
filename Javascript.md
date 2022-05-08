@@ -1368,5 +1368,5 @@ let myVar2 = person.surname;
 console.log(myVar2);//Doe
 
 ```
-
+<p>Yukarıdaki örnekte eskiden dot notaition ile obje değerleri değişkenlere aktarılmaktaydı. Sonrasında aşağıdaki gibi daha kısa bir yöntem olan destructuring çıkınca daha kısa olan destructuring kullanılmaya başlandı.</p> 
 
