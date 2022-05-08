@@ -1346,5 +1346,5 @@ let myObjTwo ={
 
 console.log(myObjTwo);//{name: 'Deniz'}
 ```
-
+#### Object Destructuring 
 
