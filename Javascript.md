@@ -165,6 +165,38 @@ let sumResult = sum(3,4);
 console.log(sumResult); //7
 
 ```
+#### Short Method Syntax
+
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+console.log(person.fullName());//John Doe
+
+```
+<p>Yukarıdaki örnekteki obje içerisindeki function kısaltılarak yazılabilir.<b>function</b> anahtar kelimesi çıkarılarak daha kısa ifade yazılırsa yine aynı sonuç alınır.<p/>
+
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName(){
+       return this.name+" "+this.surname
+   }
+}
+
+console.log(person.fullName());//John Doe
+
+```
 
 ***
 ## Array
