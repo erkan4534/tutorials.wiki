@@ -680,6 +680,8 @@ console.log(squareArray); //[1, 4, 9, 16]
 
 #### for of
 
+<p>ES6 ile birlikte çıkmış bir for çeşitididir.</p>
+
 ```javascript
 
 const cars = ["BMW", "Volvo", "Mini"];
