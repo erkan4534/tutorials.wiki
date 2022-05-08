@@ -1348,7 +1348,7 @@ console.log(myObjTwo);//{name: 'Deniz'}
 ```
 #### Object Destructuring
 
-<p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere atılması işlemine denir.</p>
+<p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere aktarılması işlemine denir.</p>
 
 
 
