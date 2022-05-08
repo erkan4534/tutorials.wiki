@@ -1262,8 +1262,10 @@ console.log(deniz.hasOwnProperty("surname"));//false---> surname özelliği obje
 
 console.log("surname" in deniz);//true---> hem ana objeyi hem de prototype'ı kontrol ettiği için true
 
-
 ```
+## New Object Syntax
+
+#### Shorthand Properties
 
 
 
