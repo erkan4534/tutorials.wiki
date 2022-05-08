@@ -1267,7 +1267,24 @@ console.log("surname" in deniz);//true---> hem ana objeyi hem de prototype'ı ko
 
 #### Shorthand Properties
 
+```javascript
 
+let name="Deniz",age=5;
+
+const myObjOne = {
+   name:name,
+   age:age 
+}
+
+
+const myObjTwo = {
+   name,
+   age 
+}
+
+console.log(myObjOne.name); //Deniz
+console.log(myObjTwo.name); //Deniz
+```
 
 
 
