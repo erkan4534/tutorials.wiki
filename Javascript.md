@@ -1516,3 +1516,5 @@ const books = [
 ```
 #### Spread Operator in Object Literals
 
+<p>Spread operator'ü sayesinde biz ya var olan bir nesnenin özelliklerini kopyalamada veya nesneleri birleştirmede kullanırız.</p>
+
