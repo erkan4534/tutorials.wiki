@@ -1518,3 +1518,33 @@ const books = [
 
 <p>Spread operator'ü sayesinde biz ya var olan bir nesnenin özelliklerini kopyalamada veya nesneleri birleştirmede kullanırız.</p>
 
+* <b>Example</b>
+
+<p>Aşağıdaki örnekte spread operatörü ile nesne kopyalama işlemi yapılmıştır.</p>
+
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName(){
+       return this.name+" "+this.surname
+   }
+}
+
+let person2 = {...person};
+
+console.log(person2);
+
+/*
+{name: 'John', surname: 'Doe', age: 40, fullName: ƒ}
+age: 40
+fullName: ƒ fullName()
+name: "John"
+surname: "Doe"
+[[Prototype]]: Object
+*/
+
+```
+
