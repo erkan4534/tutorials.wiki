@@ -1568,5 +1568,16 @@ let newObje = {...obje1,...obje2};
 console.log(newObje);
 
 /*{name: 'Ali', surname: 'Kemal', job: 'Student', age: '40'}*/
+
+```
+<p>İstersek araya başka bir özellik(property) daha ekleyebiliriz. Ekleyeceğimiz yeni özellikte yeni obje içerisinde görülecektir.</p>
+
+```javascript
+
+let newObje2 = {...obje1,school:'Marmara üniversitesi',...obje2};
+
+console.log(newObje2);
+/*{name: 'Ali', surname: 'Kemal', school: 'Marmara üniversitesi', job: 'Student', age: '40'}*/
+
 ```
 
