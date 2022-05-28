@@ -1551,5 +1551,22 @@ surname: "Doe"
 
 <p>Aşağıdaki örnekte spread operatörü ile iki objenin birleştirilerek yeni bir nesne yaratılma işlemi yapılmıştır.</p>
 
+```javascript
 
+let obje1 = {
+   name:"Ali",
+   surname:"Kemal"
+}
+
+let obje2 = {
+   job:"Student",
+   age:"40" 
+}
+
+let newObje = {...obje1,...obje2};
+
+console.log(newObje);
+
+/*{name: 'Ali', surname: 'Kemal', job: 'Student', age: '40'}*/
+```
 
