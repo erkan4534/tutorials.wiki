@@ -1547,4 +1547,9 @@ surname: "Doe"
 */
 
 ```
+* <b>Example</b>
+
+<p>Aşağıdaki örnekte spread operatörü ile iki objenin birleştirilerek yeni bir nesne yaratılma işlemi yapılmıştır.</p>
+
+
 
