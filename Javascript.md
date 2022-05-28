@@ -1429,7 +1429,6 @@ console.log(name);//John
 
 console.log(surname);//Doe
 
-
 ```
 <p>Eğer key ve value değişken isimleri aynı ise sadece key veya sadece value değişken adını yazmamız yeterlidir. Yukarıdaki örneği referans alarak aşağıdaki örneği inceleyebilirsiniz.</p>
 
@@ -1514,5 +1513,6 @@ const books = [
  Karamazov Kardeşler: Fyodor Mihayloviç Dostoyevski: 200
  Sultanın Korsanları: Emrah Safa Gürcan: 296
 */
-
 ```
+#### Spread Operator in Object Literals
+
