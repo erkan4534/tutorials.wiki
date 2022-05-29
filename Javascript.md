@@ -1606,6 +1606,24 @@ console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
 
 <p>Bir object'teki key ve value değerlerininiz array olarak bize veren javascript'i fonksiyonlarıdır.</p>
 
+```javascript
 
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+console.log(Object.keys(person)); /*(4) ['name', 'surname', 'age', 'fullName']*/   /*---->key değerlerini array olarak verir.*/
+
+console.log(Object.values(person));/*(4) ['John', 'Doe', 40, ƒ]*/  /*---->value değerlerini array olarak verir.*/
+
+console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)]*/ /*---->key ve value değerlerinin herbirini array olarak verir.*/
+
+
+```
 
 
