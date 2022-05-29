@@ -1603,3 +1603,9 @@ console.log(name); //John
 console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
 ```
 #### Object Values - Object Entries
+
+<p>Bir object'teki key ve value değerlerininiz array olarak bize veren javascript'i fonksiyonlarıdır./p>
+
+
+
+
