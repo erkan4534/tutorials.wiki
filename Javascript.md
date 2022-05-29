@@ -1582,3 +1582,5 @@ console.log(newObje2);
 ```
 
 #### Rest Operator in Object Literals
+
+<p>Rest operatörü ile object destructuring ile kalan özelliklerin başka bir nesneye dönüştürmeye yarar.</p>
