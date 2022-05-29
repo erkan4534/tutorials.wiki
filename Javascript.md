@@ -1602,3 +1602,4 @@ console.log(name); //John
 
 console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
 ```
+#### Object Values - Object Entries
