@@ -1584,3 +1584,21 @@ console.log(newObje2);
 #### Rest Operator in Object Literals
 
 <p>Rest operatörü ile object destructuring ile kalan özelliklerin başka bir nesneye dönüştürmeye yarar.</p>
+
+```javascript
+
+const person = {
+   name:"John",
+   surname:"Doe",
+   age:40,
+   fullName:function(){
+       return this.name+" "+this.surname
+   }
+}
+
+const {name,...rest}=person;
+
+console.log(name); //John
+
+console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
+```
