@@ -1581,3 +1581,4 @@ console.log(newObje2);
 
 ```
 
+#### Rest Operator in Object Literals
