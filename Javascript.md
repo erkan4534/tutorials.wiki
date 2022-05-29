@@ -1617,11 +1617,11 @@ const person = {
    }
 }
 
-console.log(Object.keys(person)); /*(4) ['name', 'surname', 'age', 'fullName']*/   /*---->key değerlerini array olarak verir.*/
+console.log(Object.keys(person)); /*(4) ['name', 'surname', 'age', 'fullName']  ---->key değerlerini array olarak verir.*/
 
-console.log(Object.values(person));/*(4) ['John', 'Doe', 40, ƒ]*/  /*---->value değerlerini array olarak verir.*/
+console.log(Object.values(person));/*(4) ['John', 'Doe', 40, ƒ] ---->value değerlerini array olarak verir.*/
 
-console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)]*/ /*---->key ve value değerlerinin herbirini array olarak verir.*/
+console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] ---->key ve value değerlerinin herbirini array olarak verir.*/
 
 
 ```
