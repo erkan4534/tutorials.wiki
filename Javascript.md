@@ -1596,7 +1596,7 @@ const person = {
    }
 }
 
-const {name,...rest}=person;
+const {name,...rest}=person;  /*İstersek rest ismini değiştirip başka isim verebiliriz.*/
 
 console.log(name); //John
 
