@@ -1,4 +1,4 @@
-
+hh
 
 Data bütünlüğünü koda yapmak tasarım anlamında en kötü davranıştır.
 
