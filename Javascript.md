@@ -1239,6 +1239,7 @@ const person1 = new Person("John","Doe",40);
 console.log(person1);
 ```
 <p>person1'in consol çıktısı aşağıdaki gibidir.</p>
+
 ![image](https://user-images.githubusercontent.com/8522891/167254672-970928d2-2206-4269-ae26-28ca895ad745.png)
 
 <p><b>Object + name , surname , age , fullName() ---->Person---->person1<b/><p/>
@@ -1318,6 +1319,9 @@ console.log(person2.friends); //(3)['Ali', 'Deniz', 'Kaya']
 
 console.log(person2);
 ```
+
+<p>person2'in consol çıktısı aşağıdaki gibidir.</p>
+
 ![image](https://user-images.githubusercontent.com/8522891/177034276-77993127-1ed9-4fc3-bd73-e5f4a916ae8c.png)
 
 
