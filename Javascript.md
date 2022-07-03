@@ -1193,6 +1193,8 @@ console.log(personel.surname_);
 ```
 [web](https://run.plnkr.co/plunks/wzasyadWAEmFyWAw/) [code](https://embed.plnkr.co/plunk/wzasyadWAEmFyWAw)
 
+<p>Javascript de class'lar da bir fonksiyondur. Class içersine yazılan bir fonksiyonu javascript engine prototype içerisine alır.Dolayısıyla her yaratılan nesnede metot bir defa yaratılmış olur.</p>
+
 ```javascript
 
 class Person {
