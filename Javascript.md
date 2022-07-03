@@ -1249,7 +1249,7 @@ console.log(person2.friends); //['Kerem', 'Arda', 'Yılmaz']
 console.log(typeof  Person); //function javascriptde class'larda bir metot'dur
 
 ```
-#### Class declaration ve class expression
+#### Class declaration ve expression
 
 <p>Javascriptde class'lar  class declaration ve class expression olarak iki şekilde yazılır.</p>
 
