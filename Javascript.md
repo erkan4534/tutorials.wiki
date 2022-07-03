@@ -1238,6 +1238,7 @@ const person1 = new Person("John","Doe",40);
 
 console.log(person1);
 ```
+<p>person1'in consol çıktısı aşağıdaki gibidir.</p>
 ![image](https://user-images.githubusercontent.com/8522891/167254672-970928d2-2206-4269-ae26-28ca895ad745.png)
 
 <p><b>Object + name , surname , age , fullName() ---->Person---->person1<b/><p/>
