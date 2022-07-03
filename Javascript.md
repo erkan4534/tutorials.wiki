@@ -14,7 +14,7 @@
 ***
 ## Function
 
-<p>Fonksiyonlar nesnedir dolayısıyla referesanları vardır. Fonksiyonlar object yani nesne olduğu için propertileri vardır. Aşağıdaki örnekte inceleyebilirsiniz</p>
+<p>Fonksiyonlar nesnedir dolayısıyla referesanları vardır. Fonksiyonlar object yani nesne olduğu için propertileri vardır. Aşağıdaki örnekte inceleyebilirsiniz.Function'lar **Function Declarion** ve **Function Expression** olarak iki şekilde oluşturulur.</p>
 
 ```javascript
 function square (num1,num2){
