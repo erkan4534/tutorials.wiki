@@ -1193,6 +1193,62 @@ console.log(personel.surname_);
 ```
 [web](https://run.plnkr.co/plunks/wzasyadWAEmFyWAw/) [code](https://embed.plnkr.co/plunk/wzasyadWAEmFyWAw)
 
+```javascript
+
+class Person {
+   constructor(name,surname,age) {
+     this.name=name;
+     this.surname=surname;
+     this.age=age;
+     this.friends=["Kerem","Arda"]
+   }
+
+   fullName(){ //Claas içerisine koyulan methotlar prototype'a eklenir.Yani her nesne için birtane yaratılmış olur
+     return this.name+" "+this.surname;
+   }
+}
+
+const person1 = new Person("Deniz","Aslan",25);
+
+const person2 = new Person("Ali","Ekber",40);
+
+console.log(person1);
+/*
+Person {name: 'Deniz', surname: 'Aslan', age: 25, friends: Array(2)}
+  age: 25
+  friends: (2) ['Kerem', 'Arda']
+  name: "Deniz"
+  surname: "Aslan"
+  [[Prototype]]: Object
+    constructor: ƒ Person(name, surname, age)
+    fullName: ƒ fullName()
+    [[Prototype]]: Object
+ */
+console.log(person1.fullName()); //Deniz Aslan
+console.log(person1.friends); //['Kerem', 'Arda']
+
+person2.friends.push("Yılmaz")
+
+console.log(person2);
+/*
+Person {name: 'Ali', surname: 'Ekber', age: 40, friends: Array(3)}
+  age: 40
+  friends: (3) ['Kerem', 'Arda', 'Yılmaz']
+  name: "Ali"
+  surname: "Ekber"
+  [[Prototype]]: Object
+    constructor: ƒ Person(name, surname, age)
+    fullName: ƒ fullName()
+    [[Prototype]]: Object
+ */
+console.log(person2.fullName()); //Ali Ekber
+console.log(person2.friends); //['Kerem', 'Arda', 'Yılmaz']
+
+console.log(typeof  Person); //function javascriptde class'larda bir metot'dur
+
+```
+
+
 ***
 ## Prototype
 
