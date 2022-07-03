@@ -1316,8 +1316,9 @@ const person2 = new Person("John","Doe",40);
 console.log(person2.friends); //(3)['Ali', 'Deniz', 'Kaya']
 
 console.log(person2);
-
 ```
+![image](https://user-images.githubusercontent.com/8522891/177034276-77993127-1ed9-4fc3-bd73-e5f4a916ae8c.png)
+
 
 * <b>Object.create</b> ile bir obje üzerinde obje yaratılınca eski objenin tüm özellikleri yeni objenin prototype'ında otomatik yerleştirilir.
 
