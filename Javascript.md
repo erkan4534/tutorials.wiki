@@ -1282,6 +1282,43 @@ console.log(person2);
 ```
 ![image](https://user-images.githubusercontent.com/8522891/167258682-92e79bb9-825d-4485-8052-2a74ce304d28.png)
 
+<b>Example</b>
+
+```javascript
+
+function Person(name,surname,age){
+  this.name=name;
+  this.surname=surname;
+  this.age=age
+ // this.fullName=fullName
+
+}
+
+Person.prototype.fullName=function(){
+  return this.name+" "+this.surname
+}
+
+Person.prototype.friends=["Ali","Deniz"];
+
+
+//function fullName() {
+  //return this.name + " " + this.surname
+//}
+
+const person1 = new Person("John","Doe",40);
+person1.friends.push("Kaya");
+console.log(person1.fullName());//John Doe
+
+console.log(person1.friends); //(3)['Ali', 'Deniz', 'Kaya']
+
+const person2 = new Person("John","Doe",40);
+
+console.log(person2.friends); //(3)['Ali', 'Deniz', 'Kaya']
+
+console.log(person2);
+
+```
+
 * <b>Object.create</b> ile bir obje üzerinde obje yaratılınca eski objenin tüm özellikleri yeni objenin prototype'ında otomatik yerleştirilir.
 
 ```javascript
