@@ -1494,7 +1494,7 @@ console.log("surname" in deniz);//true---> hem ana objeyi hem de prototype'ı ko
 ```
 ## New Object Syntax
 
-#### Shorthand Properties
+### Shorthand Properties
 
 <p>javascript'de obje oluşturulurken key ve value değişkenleri aynı isimde iseler o zaman sadece key veya sadece value değişkenleri yazmamız yeterlidir.</p>
 
@@ -1514,7 +1514,7 @@ const myObjTwo = {
 console.log(myObjOne.name);//Deniz
 console.log(myObjTwo.name);//Deniz
 ```
-#### Computed Property Names
+### Computed Property Names
 <p>javascript'de obje yaratılırken property adı yani key adı bracket notation olarak eklenerek value değeri atanabilir. ES5 ve ES6 versiyonlarında farklı olarak bu işlem yapılmaktadır. Aşağıdaki örnekleri inceleyebilirsiniz. Her iki şekilde de sorunsuz çalışacaktır.</p>
 
 * <b>Example ES5</b>
@@ -1543,7 +1543,7 @@ let myObjTwo ={
 
 console.log(myObjTwo);//{name: 'Deniz'}
 ```
-#### Object Destructuring
+### Object Destructuring
 
 <p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere aktarılması işlemine denir. Aşağıdaki örnekte önce eski yöntemde nasıl parçalandığını göstereceğim sonra destructuring yöntemine örneğimizi evireceğim.</p>
 
@@ -1690,7 +1690,7 @@ const books = [
  Sultanın Korsanları: Emrah Safa Gürcan: 296
 */
 ```
-#### Spread Operator in Object Literals
+### Spread Operator in Object Literals
 
 <p>Spread operator'ü sayesinde biz ya var olan bir nesnenin özelliklerini kopyalamada veya nesneleri birleştirmede kullanırız.</p>
 
@@ -1778,7 +1778,7 @@ console.log(name); //John
 
 console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
 ```
-#### Object Values - Object Entries
+### Object Values - Object Entries
 
 <p>Bir object'teki key ve value değerlerininiz array olarak bize veren javascript'i fonksiyonlarıdır. Üç çeşiti vardır :</p>
 
