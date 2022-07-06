@@ -1756,8 +1756,7 @@ console.log(newObje2);
 /*{name: 'Ali', surname: 'Kemal', school: 'Marmara üniversitesi', job: 'Student', age: '40'}*/
 
 ```
-
-#### Rest Operator in Object Literals
+### Rest Operator in Object Literals
 
 <p>Rest operatörü ile object destructuring ile kalan özelliklerin başka bir nesneye dönüştürmeye yarar.</p>
 
