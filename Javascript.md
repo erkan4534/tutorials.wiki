@@ -1249,7 +1249,7 @@ console.log(person2.friends); //['Kerem', 'Arda', 'Yılmaz']
 console.log(typeof  Person); //function javascriptde class'larda bir metot'dur
 
 ```
-#### Class declaration ve expression
+### Class declaration ve expression
 
 <p>Javascriptde class'lar  class declaration ve class expression olarak iki şekilde yazılır.</p>
 
@@ -1293,9 +1293,37 @@ const Person =class {
 const person1 = new Person("Deniz","Aslan",25);
 const person2 = new Person("Ali","Ekber",40);
 ```
-#### This
+### This
+
+```javascript
+
+class Person {
+    constructor(name,surname,age) {
+        this.name=name;
+        this.surname=surname;
+        this.age=age;
+    }
+
+    fullName(){
+        return this.name+" "+this.surname;
+    }
+}
+
+class Engineer extends Person{
+    constructor(name,surname,age,job) {
+        super(name,surname,age);
+        this.job=job;
+    }
+}
 
 
+const mahir = new Person("Mahir","Yılmaz",10);
+const ali = new Engineer("Ali","Deniz",40,"Softwaer Engineer");
+
+console.log(mahir);
+console.log(ali);
+
+```
 
 
 ***
