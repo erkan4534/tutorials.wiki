@@ -1166,7 +1166,7 @@ console.log(student);// {name: 'Kemal', age: 5}
 
 ```
 ***
-## class info
+## Class info
 
 <p>Javascript'de prototype özellik vardır yani bir obje veya sınıfda tanımı olmaya yeni propertiler ile genişletilebilir. Örneğin bir sınıfda isim propertisi yoktur fakat eklenebilir. Aslında bir sınıfdaki propertiler this keywordü ile prototype  olarak eklenir yani aslında default olarak bir class da hiçbir properti yoktur.</p>
 
@@ -1293,7 +1293,7 @@ const Person =class {
 const person1 = new Person("Deniz","Aslan",25);
 const person2 = new Person("Ali","Ekber",40);
 ```
-### this
+#### This
 
 
 
