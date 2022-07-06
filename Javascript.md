@@ -1293,6 +1293,10 @@ const Person =class {
 const person1 = new Person("Deniz","Aslan",25);
 const person2 = new Person("Ali","Ekber",40);
 ```
+### this
+
+
+
 
 ***
 ## Prototype
