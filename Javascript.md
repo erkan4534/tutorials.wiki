@@ -1295,6 +1295,8 @@ const person2 = new Person("Ali","Ekber",40);
 ```
 ### Inheritance
 
+<p>Javascript'de miras alınan sıfındaki(baseClass ya da süper class) constructor'ın birden çok parametresi varsa subClass üzerinde nesne yaratılırken super üzerinden ortak propertyler baseClass geçilmelidir.Eğer bu işlem yapılmazsa hata alınır. Aşağıdaki örneği inceleyebilirsiniz.</p>
+
 ```javascript
 
 class Person {
