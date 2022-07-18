@@ -605,12 +605,20 @@ methodunu çalıştırır.
 
 ```javascript
 
-console.log(this);
-this===window //true
+//obj func() --->this obj
+//this ---> global object ---> window(global)
 
+console.log(this); //Window {window: Window, self: Window, document: #document, name: "", location: Location, ...}
+
+console.log(this===window); //true
+
+console.log(this.location); //Location {ancestorOrigins: DOMStringList, href: "http://localhost:63342/javascript/object_info/index.html", origin:"http://localhost:63342", protocol: "http:", host: "localhost:63342", ...}
+
+console.log(this.location.href); //http://localhost:63342/javascript/object_info/index.html
+
+console.log(window.location.href); //http://localhost:63342/javascript/object_info/index.html
 
 this.alert(1);  === window.alert(1); === alert(1); //her üç method da aynı sonucu verir. Her objenin önünde görünmeyen this veya window vardır.
-
 
 ```
 <p>Aşağıdaki örnekte olduğu gibi eğer this keyword'ünü bir function'nın içerisinde kullanırsak this yine içinde bulunduğu nesneyi döner yani function'nın kendisini döner.<p>
