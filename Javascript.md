@@ -494,7 +494,7 @@ login(email,password);
 ```
 [web](https://run.plnkr.co/plunks/wN1HIT1PTePc5U3A/)  [code](https://embed.plnkr.co/plunk/wN1HIT1PTePc5U3A)
 
-#### Constructor(Yapıcı)
+### Constructor(Yapıcı)
 
 <p>Constructor ile iki şekilde nesne üretilir.</p>
 
@@ -548,7 +548,7 @@ console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, 
 
 ```
 
-#### built in new Object
+### built in new Object
 
 <p>javascript kütüphanesinden gelen build in new Object ile obje yaratılabilir.</p>
 
@@ -569,7 +569,7 @@ console.log(person1.age); //40
 console.log(person1.fullName());//John Doe
 
 ```
-#### Object.create() built in metodu ile obje yaratma
+### Object.create() built in metodu ile obje yaratma
 
 ```javascript
 const person = {
@@ -597,7 +597,7 @@ methodunu çalıştırır.
 */
 ```
 
-#### This
+### This
 
 <p>Javascript'de this keyword'ü scope seviyesinde için bulunduğu objenin kendisini döner.</p>
 
