@@ -625,6 +625,22 @@ this.alert(1);  === window.alert(1); === alert(1); //her üç method da aynı so
 
 ```javascript
 
+const name = "Kemal";
+
+console.log(name); //Kemal
+console.log(this.name); //Deniz
+
+//function declaration
+function func1(){
+    this.name="Deniz";
+
+}
+
+```
+
+
+```javascript
+
 const productService = {
       add:function(){
          console.log(this);  
