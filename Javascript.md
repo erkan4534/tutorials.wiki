@@ -1173,7 +1173,7 @@ student={       // hata verir  --->Uncaught SyntaxError: Invalid shorthand prope
 
 console.log(student);
 ```
-#### Object freeze
+### Object freeze
 
 <p>Eğer bir objenin içeriğini değiştirmek istemiyorsak <b>Object.freeze</b> metodunu kullanırız.</p>
 
