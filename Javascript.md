@@ -235,7 +235,7 @@ mixedArray[0];//'Ali'
 mixedArray[1];//true
 
 ```
-#### pop()  
+### pop()  
 
 <p>pop metodu dizinin sonundan eleman çıkarır.</p>
 
@@ -249,7 +249,7 @@ citys
 (2) ['Adana', 'İstanbul']
 
 ```
-#### shift()
+### shift()
 
 <p>shift metodu dizinin başından eleman siler.</p>
 
@@ -263,7 +263,7 @@ citys
 (2) ['İstanbul', 'İzmir']
 
 ```
-#### push()
+### push()
 
 <p>push metodu dizinin sonuna eleman ekler.<p>
 
@@ -277,7 +277,7 @@ citys
 (4) ['Adana', 'İstanbul', 'İzmir', 'Bursa']
 
 ```
-#### concat()
+### concat()
 
 <p>concat metodu iki diziyi birleştirir ardından geriye yeni bir dizi yaratır ve bellekte yeni bir yer ayırır.</p>
 
@@ -293,7 +293,7 @@ citys
 (3) ['Adana', 'İstanbul', 'İzmir']
 
 ```
-#### sort()
+### sort()
 
 <p>sort metodu diziyi büyükten küçüğe sıralamaya yarar</p>
 
@@ -307,7 +307,7 @@ citys
 (3) ['Adana', 'Bursa', 'İstanbul']
 
 ```
-#### length
+### length
 
 <p> length özelliği dizinin boyutunu döner.</p>
 
@@ -322,7 +322,7 @@ citys.length //3
 
 ![image](https://user-images.githubusercontent.com/8522891/160080957-7ab4c30d-625d-4b18-9ac2-23c1f0f5dd4d.png)
 
-#### map()
+### map()
 
 <p>map metodu data transformasyonu içi kullanılır.<p>
 
@@ -335,7 +335,7 @@ const mapArray=numberArray.map(num=>num*3);
 console.log(mapArray); //[3, 6, 9, 12]
 
 ```
-#### filter()
+### filter()
 
 <p>filter metodu filtlereme işlemi yapar.<p>
 
@@ -348,7 +348,7 @@ const filterArray = numberArray.filter(number=>number>2);
 console.log(filterArray);// [3, 4]
 
 ```
-#### reduce()
+### reduce()
 
 reduce metodu bir dizideki toplama işlemini yapar.
 
@@ -983,7 +983,7 @@ alert(classElemanlari[0].innerHTML);
 ```
 [web](https://run.plnkr.co/plunks/gro7Fhg6uibL1teX/) [code](https://embed.plnkr.co/plunk/gro7Fhg6uibL1teX)
 ***
-#### replaceChild
+### replaceChild
 
 <p><b>replaceChild</b> metodu bir elementin başka bir elementin yerine geçmesini sağlar.</p>
 
