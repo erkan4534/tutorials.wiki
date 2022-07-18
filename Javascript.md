@@ -621,7 +621,7 @@ console.log(window.location.href); //http://localhost:63342/javascript/object_in
 this.alert(1);  === window.alert(1); === alert(1); //her üç method da aynı sonucu verir. Her objenin önünde görünmeyen this veya window vardır.
 
 ```
-<p> Aşağıdaki örnekte this.name globaldeki name'i görür console.log(name); ise sadece Kemal'i görür.</p>
+<p> Aşağıdaki örnekte this.name globaldeki name'i görür console.log(name) ise sadece Kemal'i görür.</p>
 
 ```javascript
 
