@@ -26,7 +26,7 @@ console.log(square.length);//2
 
 ```
 
-#### Function Declarion
+### Function Declarion
 
 <p>Function declation hoisted dir.Yani javascript kodu çalışınca önce Function Declarion'lar çalışır halde yerleştirilir. Dolayısıylar function'ını önce veya sonra çalıştırmakta sorun yoktur her türlü çalışır çünkü sistemde hazır vaziyettedir.
 
@@ -43,7 +43,7 @@ sumTwoDigit(4); //NaN
 sumTwoDigit(); //NaN
 
 ```
-#### Function Expression
+### Function Expression
 
 <p>Function Expression fonksiyonlar first function class'dır ve hoisted değildir yani javascript kodları çalışınca sisteme öncede setlenmez.</p>
 
@@ -113,7 +113,7 @@ addFive(10,function() {return 5}); //15
 
 
 ```
-#### IIFE (Immediately Invocable Function Expression)
+### IIFE (Immediately Invocable Function Expression)
 
 <p>Javascript engin çalışmaya başlayınca bu tarz fonksiyonlar kendi kendine çalışırşar.</p>
 
@@ -129,7 +129,7 @@ const sumResult = function(){
 console.log(sumResult);//11
 ```
 
-#### Arrow Function
+### Arrow Function
 
 ```javascript
 
@@ -165,7 +165,7 @@ let sumResult = sum(3,4);
 console.log(sumResult); //7
 
 ```
-#### Short Method Syntax
+### Short Method Syntax
 
 ```javascript
 
