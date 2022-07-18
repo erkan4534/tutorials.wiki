@@ -656,7 +656,7 @@ productService.add(); //{add: ƒ}
 ***
 ## Iteration
 
-#### Standart for
+### Standart for
 
 ```javascript
 
@@ -678,7 +678,7 @@ Adana
 
 ```
 
-#### forEach
+### forEach
 
 ```javascript
 
@@ -704,7 +704,7 @@ numberArray.forEach(number=>{
 console.log(squareArray); //[1, 4, 9, 16]
 ```
 
-#### for of
+### for of
 
 <p>ES6 ile birlikte çıkmış bir for çeşitididir.</p>
 
@@ -724,7 +724,7 @@ Mini
 
 ```
 
-#### while
+### while
 
 ```javascript
 
@@ -747,7 +747,7 @@ i=9
 i=10
 */
 ```
-#### do while
+### do while
 <p>do-while döngüsünde önce kod'lar çalışır sonra şart kontrolü yapılır.</p>
 
 ```javascript
@@ -781,7 +781,7 @@ do{
 
 ![image](https://user-images.githubusercontent.com/8522891/162325603-8669a483-9b74-45df-b203-58cc6c347c63.png)
 
-#### innerHtml
+### innerHtml
 
 <p><b>innerHTml</b> bir objenin içeriğini okumak hem de içeriğini değiştirmek için kullanılan bir yapıdır.
 
@@ -806,7 +806,7 @@ do{
 ```
 [web](https://run.plnkr.co/plunks/n4UMsjMZOV0XwqaP/) [code](https://embed.plnkr.co/plunk/n4UMsjMZOV0XwqaP/)
 ***
-#### getElementsByTagName
+### getElementsByTagName
 
 <p>Html kodları içerisinde html kodunu tag ismi ile yakalamaya yarayan bir yapıdır. Geriye liste döner çünkü aynı html sayfası içerisinde aynı tag'den bir kaç tane olabilir.
 
@@ -824,7 +824,7 @@ do{
 ```
 [web](https://run.plnkr.co/plunks/Iazbu9ZM33yPsXuR/)  [code](https://embed.plnkr.co/plunk/Iazbu9ZM33yPsXuR)
 ***
-#### getElementsByClassName
+### getElementsByClassName
 
 <p><b>getElementsByClassName</b> yapısı parantez içinde verilen isimdeki css class'larını kullanan elementleri geriye liste olarak döner.</p>
 
@@ -838,7 +838,7 @@ do{
 [web](https://run.plnkr.co/plunks/YYUwg16E1whwRLi7/) [code](https://embed.plnkr.co/plunk/YYUwg16E1whwRLi7)
 
 ***
-#### querySelectorAll
+### querySelectorAll
 
 <p><b>querySelectorAll</b> yapısı parantez içinde verilen class ismi ve bu class'ı kullanan tag'leri geriye liste olarak döner.</p>
 
@@ -853,7 +853,7 @@ alert(classElemanlari[0].innerHTML);
 
 ***
 
-#### getElementsByName
+### getElementsByName
 
 <p><b>getElementsByName</b> yapısı ile elementlerin name attribute'ü ile element objesi yakalanır ve value,id vb. değerlere erişilebilir.</p>
 
@@ -876,7 +876,7 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/LRUA5mfGZCiEeYnl/) [code](https://embed.plnkr.co/plunk/LRUA5mfGZCiEeYnl)
 ***
 
-#### addEventListener
+### addEventListener
 
 <p><b>addEventListener</b> yapısı elementlere click,mouseover vb. eventler tanımlamalar için kullanılır.</p>
 
@@ -906,7 +906,7 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/j8uCKuk0MjWPDl1D/) [code](https://embed.plnkr.co/plunk/j8uCKuk0MjWPDl1D)
 
 ***
-#### childNodes and nodeValue
+### childNodes and nodeValue
 
 <p><b>childNodes</b> html'deki alt node'lara erişmek için kullanılır, geriye list döner. nodeValue node'ların value'larını okur.</p>
 
@@ -945,7 +945,7 @@ alert(classElemanlari[0].innerHTML);
 [web](https://run.plnkr.co/plunks/UQxqE2A1rGc4k3S1/) [code](https://embed.plnkr.co/plunk/UQxqE2A1rGc4k3S1)
 
 ***
-#### createTextNode,createElement,insertBefore
+### createTextNode,createElement,insertBefore
 
 <b>createElement</b> yeni yaratılacak elementin belirtildiği method'dur.
 <b>createTextNode</b> yeni yaratılacak elementin içereceği text'in belirtildiği method'dur.
