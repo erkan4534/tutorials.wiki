@@ -653,6 +653,37 @@ productService.add(); //{add: ƒ}
 
 ```
 
+```javascript
+
+const kemal = {
+    name:"Kemal",
+    age:5,
+    surname:"Kaya",
+    fullName: function(){
+        console.log(this);       //--------------------->{name: 'Kemal', age: 5, surname: 'Kaya', mother: {…}, fullName: ƒ}
+        return this.name+ " " + this.surname;
+    },
+
+    mother :{
+        name:"Beste",
+        age:40,
+        surname:"Kaya",
+        fullName: function(){
+            console.log(this);  //--------------------->{name: 'Beste', age: 40, surname: 'Kaya', fullName: ƒ}
+            return this.name+ " " + this.surname;
+        },
+    }
+
+}
+
+console.log(kemal);                   //{name: 'Kemal', age: 5, surname: 'Kaya', mother: {…}, fullName: ƒ}
+console.log(kemal.fullName());        //Kemal Kaya
+
+console.log(kemal.mother);            //{name: 'Beste', age: 40, surname: 'Kaya', fullName: ƒ}
+console.log(kemal.mother.fullName()); //Beste Kaya
+
+```
+
 ***
 ## Iteration
 
