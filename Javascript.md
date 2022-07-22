@@ -667,6 +667,27 @@ const funcy2 = kemal.funcy;
 console.log(funcy2());
 
 ```
+<p>Kendi başına bir anonim function'nın this'i globaldeki window nesnesine eşittir.</p>
+
+```javascript
+
+const  kemal = {
+    name:"kemal",
+    funcy:function (){
+        console.log(this==kemal);//false
+        setTimeout(function (){
+            console.log(this==kemal);//false
+            console.log(this==window);//true
+        },20)
+    }
+}
+
+console.log(kemal.funcy());
+
+
+```
+
+
 <b>Example:</b>
 
 ```javascript
