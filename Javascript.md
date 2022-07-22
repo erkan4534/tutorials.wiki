@@ -637,9 +637,7 @@ function func1(){
 }
 
 ```
-
-<p>Aşağıdaki örnekte olduğu gibi eğer this keyword'ünü bir function'nın içerisinde kullanırsak this yine içinde bulunduğu nesneyi döner yani function'nın kendisini döner.<p>
-
+<p>function bir objenin (nesnesnin) içersindeyse this objeyi gösteri, diğer durumda yani function bir objeye ait değilse window nesnesini yani globali referans verir.<p>
 
 ```javascript
 
