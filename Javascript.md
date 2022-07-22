@@ -651,7 +651,6 @@ console.log(kemal.funcy());
 
 
 ```
-
 <p>Aşağıdaki örnekte funcy ismindeki function funcy2 değişkenine atanmış dolayısıyla funcy2  bir nesne içerisinde olmadığından dolayı function içerisindeki this window nesnesini görür.</p>
 
 ```javascript
@@ -668,7 +667,7 @@ const funcy2 = kemal.funcy;
 console.log(funcy2());
 
 ```
-
+<b>Example:</b>
 
 ```javascript
 
