@@ -643,6 +643,16 @@ function func1(){
 
 ```javascript
 
+const  kemal = {
+    name:"kemal",
+    funcy:function (){
+        console.log(this==kemal); //true döner çünkü function bir obje içersindedir
+    }
+}
+console.log(kemal.funcy());
+
+
+
 const productService = {
       add:function(){
          console.log(this);  
@@ -652,6 +662,22 @@ const productService = {
 productService.add(); //{add: ƒ}
 
 ```
+
+```javascript
+
+const  kemal = {
+    name:"kemal",
+    funcy:function (){
+        console.log(this==kemal);//false döner 
+        console.log(this==window);//true döner burada this bir global nesne olan window'u referansını gösterir.
+    }
+}
+
+const funcy2 = kemal.funcy;
+console.log(funcy2());
+
+```
+
 
 ```javascript
 
