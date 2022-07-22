@@ -637,7 +637,7 @@ function func1(){
 }
 
 ```
-<p>function bir objenin (nesnesnin) içersindeyse this objeyi gösteri, diğer durumda yani function bir objeye ait değilse window nesnesini yani globali referans verir.<p>
+<p>Function bir objenin (nesnesnin) içerisindeyse this objeyi gösteri, diğer durumda yani function bir objeye ait değilse window nesnesini yani globali referans verir.<p>
 
 ```javascript
 
@@ -650,16 +650,9 @@ const  kemal = {
 console.log(kemal.funcy());
 
 
-
-const productService = {
-      add:function(){
-         console.log(this);  
-      }
-}
-
-productService.add(); //{add: ƒ}
-
 ```
+
+<p>Aşağıdaki örnekte funcy ismindeki function funcy2 değişkenine atanmış dolayısıyla funcy2  bir nesne içerisinde olmadığından dolayı function içerisindeki this window nesnesini görür.</p>
 
 ```javascript
 
