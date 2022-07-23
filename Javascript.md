@@ -194,6 +194,7 @@ console.log(square(8));//64
 console.log(square(8));//64
 
 ```
+<p>Arrow function içerisinde kullanılan this keyword'ü içinde bulunduğu  objeyi referans göstermez, global windows nesnesini referans gösterir.</p>
 
 ```javascript
 
