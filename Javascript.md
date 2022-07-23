@@ -195,6 +195,28 @@ console.log(square(8));//64
 
 ```
 
+```javascript
+
+const  person = {
+    name: "kemal",
+    tellName: function () {
+        console.log(this);
+        console.log(this.name);
+    },
+
+    tellName2 :()=> {
+        console.log(this);
+        console.log(this.name);
+    }
+}
+
+person.tellName();
+
+person.tellName2();
+
+
+```
+
 ### Short Method Syntax
 
 ```javascript
