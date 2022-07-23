@@ -201,20 +201,14 @@ window.name="Ali";
 
 const  person = {
     name: "kemal",
-    tellName: function () {
-        console.log(this);  //{name: 'kemal', tellName: ƒ, tellName2: ƒ}
-        console.log(this.name); //kemal
-    },
 
-    tellName2 :()=> {
+    tellName :()=> {
         console.log(this); //Window {window: Window, self: Window, document: document, name: 'Ali', location: Location, …}
         console.log(this.name); //Ali
     }
 }
 
 person.tellName();
-
-person.tellName2();
 
 ```
 
