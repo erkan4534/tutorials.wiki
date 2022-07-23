@@ -165,6 +165,34 @@ let sumResult = sum(3,4);
 console.log(sumResult); //7
 
 ```
+
+```javascript
+
+console.log(square(4));//16
+
+//Declaration function
+function square(num){
+    return (num*num);
+}
+
+//Function Expression
+const square2 = function(num){
+    return (num*num);
+}
+
+console.log(square2(6));//36
+
+//Arrow Function Expression
+const square3 = function (num){return (num*num)};
+const square4 =(num)=>{return (num*num)};
+const square5= num=>(num*num);
+
+console.log(square3(8));//64
+console.log(square4(8));//64
+console.log(square5(8));//64
+
+```
+
 ### Short Method Syntax
 
 ```javascript
