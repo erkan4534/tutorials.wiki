@@ -165,6 +165,7 @@ let sumResult = sum(3,4);
 console.log(sumResult); //7
 
 ```
+<p>Normal function'nın arrow function'na dönüştürülme adımları aşağıdaki gibidir.</p>
 
 ```javascript
 
