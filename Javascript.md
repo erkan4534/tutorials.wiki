@@ -730,12 +730,9 @@ const  kemal = {
     }
 }
 
-console.log(kemal.funcy());
-
+kemal.funcy();
 
 ```
-
-
 <b>Example:</b>
 
 ```javascript
