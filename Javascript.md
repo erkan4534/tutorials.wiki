@@ -171,7 +171,7 @@ console.log(sumResult); //7
 
 console.log(square(4));//16
 
-//Declaration function
+//Declaration function hoisted olduğu için yani javascript engin öncesinde çalıştı
 function square(num){
     return (num*num);
 }
