@@ -171,26 +171,27 @@ console.log(sumResult); //7
 
 console.log(square(4));//16
 
-//Declaration function hoisted olduğu için yani javascript engin öncesinde çalıştı
+//Function declaration hoisted'dir. Yani javascript kodu çalışınca önce Function Declarion'lar çalışır halde yerleştirilir. Dolayısıyla function'nı önce veya sonra çalıştırmakta sorun yoktur her türlü çalışır çünkü sistemde hazır vaziyettedir.
 function square(num){
     return (num*num);
 }
 
-//Function Expression
-const square2 = function(num){
+//Function Expression hoiste değildir yani öncesinde çalıştırılmaz.
+const square = function(num){
     return (num*num);
 }
 
 console.log(square2(6));//36
 
-//Arrow Function Expression
-const square3 = function (num){return (num*num)};
-const square4 =(num)=>{return (num*num)};
-const square5= num=>(num*num);
+const square = function (num){return (num*num)}; //Function Expression tek satırda yazılabilir.
 
-console.log(square3(8));//64
-console.log(square4(8));//64
-console.log(square5(8));//64
+//Arrow Function Expression
+const square =(num)=>{return (num*num)}; //square ismindeki functionda <b>function</b> keyword'ü kaldırılır sonrasında => işareti eklenerek arrow function'na çevrilir 
+const square= num=>(num*num);//function tek parametre aldığı için parantezde kaldırılılabilir.
+
+console.log(square(8));//64
+console.log(square(8));//64
+console.log(square(8));//64
 
 ```
 
