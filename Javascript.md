@@ -176,7 +176,7 @@ function square(num){
     return (num*num);
 }
 
-//Function Expression hoiste değildir yani öncesinde çalıştırılmaz.
+//Function Expression hoisted değildir yani öncesinde çalıştırılmaz.
 const square = function(num){
     return (num*num);
 }
@@ -197,23 +197,24 @@ console.log(square(8));//64
 
 ```javascript
 
+window.name="Ali";
+
 const  person = {
     name: "kemal",
     tellName: function () {
-        console.log(this);
-        console.log(this.name);
+        console.log(this);  //{name: 'kemal', tellName: ƒ, tellName2: ƒ}
+        console.log(this.name); //kemal
     },
 
     tellName2 :()=> {
-        console.log(this);
-        console.log(this.name);
+        console.log(this); //Window {window: Window, self: Window, document: document, name: 'Ali', location: Location, …}
+        console.log(this.name); //Ali
     }
 }
 
 person.tellName();
 
 person.tellName2();
-
 
 ```
 
