@@ -26,9 +26,9 @@ console.log(square.length);//2
 
 ```
 
-### Function Declarion
+### Function Declaration
 
-<p>Function declation hoisted dir.Yani javascript kodu çalışınca önce Function Declarion'lar çalışır halde yerleştirilir. Dolayısıylar function'ını önce veya sonra çalıştırmakta sorun yoktur her türlü çalışır çünkü sistemde hazır vaziyettedir.
+<p>Function declaration hoisted'dir. Yani javascript kodu çalışınca önce Function Declarion'lar çalışır halde yerleştirilir. Dolayısıyla function'nı önce veya sonra çalıştırmakta sorun yoktur her türlü çalışır çünkü sistemde hazır vaziyettedir.
 
 ```javascript
 
