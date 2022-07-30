@@ -212,15 +212,17 @@ const  person = {
 person.tellName();
 
 ```
+<p>Arrow function'nın kendine ait bir this olmadığından içinde bulunduğu objenin değil de dışarıdaki objeyi yani window nesnesini referans gösterir.</p>
+
 ```javascript
 window.year=100;
 
 const myObj = {
     year:2020,
     showYear1: function (){
-        console.log(this.year,this)
+        console.log(this.year,this) //2020 {year: 2020, showYear1: ƒ, showYear2: ƒ}
     },
-    showYear2:()=>console.log(this.year,this)
+    showYear2:()=>console.log(this.year,this) //101 Window {window: Window, self: Window, document: document, name: '', location: Location, …}
 }
 
 myObj.showYear1();
