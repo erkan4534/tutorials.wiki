@@ -244,6 +244,59 @@ const myObj = {
 myObj.showYear1();
 myObj.showYear2();
 ```
+<b>Example<b/>
+
+```javascript
+window.name="Kemal"
+window.grade=0
+
+const student = {
+    examResult:function (){
+        return this.name + " " + this.grade;
+    }
+}
+
+const student1= {
+    name:"Ahmet",
+    grade:80
+}
+
+const student2 = {
+    name:"Kerem",
+    grade:77
+}
+
+
+console.log(student.examResult.call(student1));//Ahmet 80
+console.log(student.examResult.call(student2));//Kerem 77
+
+```
+<b>Example<b/>
+
+```javascript
+window.name="Kemal"
+window.grade=0
+
+const student = {
+    examResult: ()=>{
+        return this.name + " " + this.grade;
+    }
+}
+
+const student1= {
+    name:"Ahmet",
+    grade:80
+}
+
+const student2 = {
+    name:"Kerem",
+    grade:77
+}
+
+
+console.log(student.examResult.call(student1)); //Kemal 0
+console.log(student.examResult.call(student2));  //Kemal 0
+```
 
 ### Short Method Syntax
 
