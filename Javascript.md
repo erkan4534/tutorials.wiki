@@ -212,6 +212,22 @@ const  person = {
 person.tellName();
 
 ```
+<p>Eğer arrow function normal bir function içerisinde ise ve normal function da bir obje'nin içerisinde ise arrow function normal function gösterdiği this'i referans gösterir.Çünkü arrow function'nin kendine ait bir this'i yoktur dışarıdaki nesneyi referans gösterir.</p> 
+
+```javascript
+const  kemal = {
+    name:"kemal",
+    funcy:function (){
+        console.log(this);  //{name: 'kemal', funcy: ƒ}
+        setTimeout( ()=>{
+            console.log(this); //{name: 'kemal', funcy: ƒ}
+        },20)
+    }
+}
+
+kemal.funcy();
+```
+
 <p>Arrow function'nın kendine ait bir this olmadığından içinde bulunduğu objenin değil de dışarıdaki objeyi yani window nesnesini referans gösterir.</p>
 
 ```javascript
