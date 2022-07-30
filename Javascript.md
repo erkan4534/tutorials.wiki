@@ -212,6 +212,20 @@ const  person = {
 person.tellName();
 
 ```
+```javascript
+window.year=100;
+
+const myObj = {
+    year:2020,
+    showYear1: function (){
+        console.log(this.year,this)
+    },
+    showYear2:()=>console.log(this.year,this)
+}
+
+myObj.showYear1();
+myObj.showYear2();
+```
 
 ### Short Method Syntax
 
