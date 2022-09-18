@@ -238,7 +238,7 @@ const myObj = {
     showYear1: function (){
         console.log(this.year,this) //2020 {year: 2020, showYear1: ƒ, showYear2: ƒ}
     },
-    showYear2:()=>console.log(this.year,this) //101 Window {window: Window, self: Window, document: document, name: '', location: Location, …}
+    showYear2:()=>console.log(this.year,this) //100 Window {window: Window, self: Window, document: document, name: '', location: Location, …}
 }
 
 myObj.showYear1();
