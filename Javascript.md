@@ -2037,6 +2037,8 @@ console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] -
 <p>Javascript sigle thread ve synchronous'dır.Yani javascript belir bir zamanda tek bir yapar ve bu işleri sıralı bir şekilde yapar.</p>
 <p>Javascript'in synchronous olması sıralı işlemlerde eksik veri getirme veya bir işin bloklanması sonucu sonraki adıma geçememe sorunları yaratabilmektedir.</p>
 
+<p>call stack fonksiyonların çalışma sırası belirtir.Aşağıdaki örnekteki gibi fonksiyonlar sıra ile çalışır.Bu örnek fonksiyonların call stack de çalışma sırasını göstermektedir</p>
+
 ```javascript
 
 function add(a, b) {
@@ -2052,7 +2054,6 @@ let x = average(10, 20);
 console.log("result="+x);  //result=15
 
 ```
-
 ![image](https://user-images.githubusercontent.com/8522891/191309190-ceddbdd9-ab44-4a62-9ca0-9ee3b45ba41d.png)
 
 
