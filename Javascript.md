@@ -2093,11 +2093,14 @@ Console çıktısı aşağıdaki gibidir:
 
 <p>Call back geri çağırma fonksiyonudur.Call back bir iş yapıldıktan sonra başka işlemin yapılması demektir veya bir işleminin tamamlandığı şeklinde geri bildirim yapar.Bir fonksiyon başka bir fonksiyona arguman olarak geliyorsa arguman olarak gelen fonksiyon callback fonksiyondur.Call back javascript'in asekro çalışma için bulduğu çözümlerden bir tanesidir.</p>
 
-
+<p>Aşağıdaki örnekte myName metodu başka bir metoda arguman olarak geçtiği için call back fonksiyondur.</p>
 
 ```javascript
 
+const myName =()=>{
+    console.log("Hello word");
+}
 
-
+setTimeout(myName,3000);
 
 ```
