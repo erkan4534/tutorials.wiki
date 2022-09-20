@@ -2034,3 +2034,8 @@ console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] -
 ```
 ## Call back function ve call stack nedir?
 
+```javascript
+
+
+
+```
