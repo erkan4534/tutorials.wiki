@@ -2032,5 +2032,5 @@ console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] -
 
 
 ```
-## callback function ve call stack nedir.
+## Call back function ve call stack nedir?
 
