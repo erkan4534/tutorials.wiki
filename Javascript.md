@@ -2056,6 +2056,6 @@ console.log("result="+x);  //result=15
 ```
 ![image](https://user-images.githubusercontent.com/8522891/191309190-ceddbdd9-ab44-4a62-9ca0-9ee3b45ba41d.png)
 
-
+<p>Javascipt'deki synchronous yapıdan dolayı oluşan sorunların önüne geçmek için callback functionlar gibi yapılar kullanılarak sanki asynchronous işlemler oluyormuş bir işlemler yapılır.</p>
 
 
