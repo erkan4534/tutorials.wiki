@@ -2034,6 +2034,9 @@ console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] -
 ```
 ## Call back function ve call stack nedir?
 
+<p>Javascript sigle thread ve synchronous'dır.Yani javascript belir bir zamanda tek bir yapar ve bu işleri sıralı bir şekilde yapar.</p>
+<p>Javascript'in synchronous olması sıralı işlemlerde eksik veri getirme veya bir işin bloklanması sonucu sonraki adıma geçememe sorunları yaratabilmektedir.</p>
+
 ```javascript
 
 
