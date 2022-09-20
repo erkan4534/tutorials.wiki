@@ -2058,6 +2058,8 @@ console.log("result="+x);  //result=15
 
 <p>Javascipt'deki synchronous yapıdan dolayı oluşan sorunların önüne geçmek için callback functionlar gibi yapılar kullanılarak sanki asynchronous işlemler oluyormuş gibi işlemler yapılır.</p>
 
+<p>Javascirpt'de önce callstack deki normal fonksiyonlar çalışır sonra callback sırasındaki callback fonksiyonlar çalışır.Normal fonksiyonların çalışması bitmeden callback fonksiyonlar çalışmaz. Bu işlemi javascript'de event loop yönetmektedir.</p>
+
 ```javascript
 
 function task(message) {
@@ -2086,4 +2088,5 @@ Console çıktısı aşağıdaki gibidir:
 
 ![image](https://user-images.githubusercontent.com/8522891/191313324-5220568b-6994-4fcd-8879-ed834068bf94.png)
 
+![image](https://user-images.githubusercontent.com/8522891/191315418-3429fcb7-aaa7-4774-a49e-4b42761443e3.png)
 
