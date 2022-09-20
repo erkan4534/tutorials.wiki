@@ -2058,4 +2058,32 @@ console.log("result="+x);  //result=15
 
 <p>Javascipt'deki synchronous yapıdan dolayı oluşan sorunların önüne geçmek için callback functionlar gibi yapılar kullanılarak sanki asynchronous işlemler oluyormuş gibi işlemler yapılır.</p>
 
+```javascript
+
+function task(message) {
+    // emulate time consuming task
+    let n = 10000000000;
+    while (n > 0){
+        n--;
+    }
+    console.log(message);
+}
+
+console.log("1");
+
+setTimeout(() => {
+    console.log("2");
+}, 1000);
+
+console.log("3");
+
+console.log("4");
+
+task("islem tamamlandi");
+
+```
+Console çıktısı aşağıdaki gibidir:
+
+![image](https://user-images.githubusercontent.com/8522891/191313324-5220568b-6994-4fcd-8879-ed834068bf94.png)
+
 
