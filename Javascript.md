@@ -2032,7 +2032,7 @@ console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] -
 
 
 ```
-## Call back function ve call stack nedir?
+## Call stack function ve Call back nedir?
 
 <p>Javascript sigle thread ve synchronous'dır.Yani javascript belir bir zamanda tek bir yapar ve bu işleri sıralı bir şekilde yapar.</p>
 <p>Javascript'in synchronous olması sıralı işlemlerde eksik veri getirme veya bir işin bloklanması sonucu sonraki adıma geçememe sorunları yaratabilmektedir.</p>
@@ -2090,3 +2090,14 @@ Console çıktısı aşağıdaki gibidir:
 
 ![image](https://user-images.githubusercontent.com/8522891/191315418-3429fcb7-aaa7-4774-a49e-4b42761443e3.png)
 
+
+<p>Call back geri çağırma fonksiyonudur.Call back bir iş yapıldıktan sonra başka işlemin yapılması demektir veya bir işleminin tamamlandığı şeklinde geri bildirim yapar.Bir fonksiyon başka bir fonksiyona arguman olarak geliyorsa arguman olarak gelen fonksiyon callback fonksiyondur.Call back javascript'in asekro çalışma için bulduğu çözümlerden bir tanesidir.</p>
+
+
+
+```javascript
+
+
+
+
+```
