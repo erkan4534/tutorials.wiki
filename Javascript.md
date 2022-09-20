@@ -2039,6 +2039,22 @@ console.log(Object.entries(person));/*[Array(2), Array(2), Array(2), Array(2)] -
 
 ```javascript
 
+function add(a, b) {
+    return a + b;
+}
 
+function average(a, b) {
+    return add(a, b) / 2;
+}
+
+let x = average(10, 20);
+
+console.log("result="+x);  //result=15
 
 ```
+
+![image](https://user-images.githubusercontent.com/8522891/191309190-ceddbdd9-ab44-4a62-9ca0-9ee3b45ba41d.png)
+
+
+
+
