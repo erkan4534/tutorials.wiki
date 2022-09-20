@@ -2103,4 +2103,10 @@ const myName =()=>{
 
 setTimeout(myName,3000);
 
+//Kısa yazım şekli aşağıdaki gibidir
+
+setTimeout(()=>{
+    console.log("Hello word");
+},3000);
+
 ```
