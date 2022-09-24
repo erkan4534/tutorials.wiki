@@ -2132,7 +2132,7 @@ setTimeout(()=>{
 
 const btn = document.querySelector("button");
 
-addText = () => {
+addText = () => {   //call back fonksiyonu
     let pElem = document.createElement('P');
     pElem.textContent='This is a n';
     document.body.appendChild(pElem);
