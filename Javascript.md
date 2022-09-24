@@ -2132,7 +2132,7 @@ setTimeout(()=>{
 
 const btn = document.querySelector("button");
 
-addText = () => {   //addText metodu bir  call back fonksiyonudur.
+addText = () => {   //addText metodu bir call back fonksiyonudur.
     let pElem = document.createElement('P');
     pElem.textContent='This is a n';
     document.body.appendChild(pElem);
