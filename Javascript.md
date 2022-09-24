@@ -2163,13 +2163,7 @@ const books =[
  
  const listBooks = function () {
      books.map((book,index)=>{
-        console.log(book,index);
-        /*
-        { name: 'Pinball 1973', author: 'Haruki Murakami' } 0
-        { name: 'Özgürlük', author: 'Zygmunt Bauman' } 1
-        { name: "Türkiye'de Çağdaşlama", author: 'Niyazi Berkes' } 2
-        { name: 'Berlin Hatıralarım', author: 'Hüsrev Gerede' } 3
-        */
+        console.log(book,index);                      
      })
  }
  
@@ -2180,6 +2174,17 @@ const books =[
  
  
  addNewBook({name:"Berlin Hatıralarım",author:"Hüsrev Gerede"},listBooks);
+
+
+/*
+Console çıktısı aşağıdaki gibidir:
+
+{ name: 'Pinball 1973', author: 'Haruki Murakami' } 0
+{ name: 'Özgürlük', author: 'Zygmunt Bauman' } 1
+{ name: "Türkiye'de Çağdaşlama", author: 'Niyazi Berkes' } 2
+{ name: 'Berlin Hatıralarım', author: 'Hüsrev Gerede' } 3
+
+*/
 
 ```
 
