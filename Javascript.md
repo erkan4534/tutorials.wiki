@@ -2109,7 +2109,9 @@ setTimeout(()=>{
     console.log("Hello word");
 },3000);
 
-```
+``
+<b>Example<b/>
+
 ```javascript
 
 const btn = document.querySelector("button");
