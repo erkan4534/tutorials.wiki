@@ -2110,3 +2110,28 @@ setTimeout(()=>{
 },3000);
 
 ```
+```javascript
+
+const btn = document.querySelector("button");
+
+addText = () => {
+    let pElem = document.createElement('P');
+    pElem.textContent='This is a n';
+    document.body.appendChild(pElem);
+}
+
+btn.addEventListener("click", addText);
+
+//Kısa yazım şekli aşağıdaki gibidir
+
+const btn = document.querySelector("button");
+
+btn.addEventListener("click", () => {
+    let pElem = document.createElement('P');
+    pElem.textContent='This is a n';
+    document.body.appendChild(pElem);
+});
+
+
+```
+
