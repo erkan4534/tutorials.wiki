@@ -2109,7 +2109,7 @@ setTimeout(()=>{
     console.log("Hello word");
 },3000);
 
-``
+```
 <b>Example<b/>
 
 ```javascript
