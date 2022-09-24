@@ -2112,6 +2112,22 @@ setTimeout(()=>{
 ```
 <b>Example<b/>
 
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>A JavaScript project</title>
+</head>
+<body>
+  <button>Click</button>
+  <script src="main.js"></script>
+</body>
+</html>
+
+
+```
+
 ```javascript
 
 const btn = document.querySelector("button");
