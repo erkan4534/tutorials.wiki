@@ -2150,6 +2150,36 @@ btn.addEventListener("click", () => {
     document.body.appendChild(pElem);
 });
 
+```
+<b>Example<b/>
+
+```javascript
+
+const books =[
+    {name:"Pinball 1973",author:"Haruki Murakami"},
+    {name:"Özgürlük",author:"Zygmunt Bauman"},
+    {name:"Türkiye'de Çağdaşlama",author:"Niyazi Berkes"}        
+ ];
+ 
+ const listBooks = function () {
+     books.map((book,index)=>{
+        console.log(book,index);
+        /*
+        { name: 'Pinball 1973', author: 'Haruki Murakami' } 0
+        { name: 'Özgürlük', author: 'Zygmunt Bauman' } 1
+        { name: "Türkiye'de Çağdaşlama", author: 'Niyazi Berkes' } 2
+        { name: 'Berlin Hatıralarım', author: 'Hüsrev Gerede' } 3
+        */
+     })
+ }
+ 
+ const addNewBook = (newBook,callback)=>{
+     books.push(newBook);
+     callback();
+ }
+ 
+ 
+ addNewBook({name:"Berlin Hatıralarım",author:"Hüsrev Gerede"},listBooks);
 
 ```
 
