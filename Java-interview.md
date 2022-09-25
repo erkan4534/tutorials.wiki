@@ -459,7 +459,7 @@ public final class BesinDegeri {
                 .demir(3)
                 .build();
 
-        System.out.println(besin);  //BesinDegeri{kalori=4, kolesterol=6, protein=0, yag=0, karbonhidrat=0, demir=0}
+        System.out.println(besin);  //BesinDegeri{kalori=120, kolesterol=8, protein=0, yag=12, karbonhidrat=26, demir=3}
     }
 }
  
