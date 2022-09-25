@@ -538,13 +538,7 @@ Singleton oluşturma adımları:
 
 ***
 ### Strategy-Pattern
-
-<p align="center">
-
-![image](https://user-images.githubusercontent.com/8522891/192158744-c76bc997-6b1d-4181-ad30-b7676558c3ed.png)
-
-</p>
-
+![image](https://user-images.githubusercontent.com/8522891/192159021-bc460fa4-2819-43ac-8ee3-c31a1d36f32f.png)
 ```java
 
 interface Strategy {
