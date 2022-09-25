@@ -540,7 +540,7 @@ Singleton oluşturma adımları:
 ### Strategy-Pattern
 
 <p align="center">
-  <img  src="https://github.com/erkan4534/tutorials/blob/main/strategy.JPG">
+![image](https://user-images.githubusercontent.com/8522891/192158630-b287ea37-2f0c-4f53-b043-0e1291add34f.png)
 </p>
 
 ```java
