@@ -376,110 +376,93 @@ if(d3.equals(d4)) {
 ### Builder-Pattern
 
 ```java
-package com.sha.model;
 
-import lombok.Getter;
-import lombok.Setter;
 
-@Getter
-@Setter
-public abstract class Person implements IModel,Comparable<Person>{
-    private int id;
-    private String firstName;
-    private String lastName;
+public final class BesinDegeri {
 
-    @Override
-    public int compareTo(Person o){
-       return 0;
-    }
+    private final int kalori;
+    private final int kolesterol;
+    private final int protein;
+    private final int yag;
+    private final int karbonhidrat;
+    private final int demir;
 
-}
+    public static class Builder {
 
-///
+        // Zorunlu parametreler, yapıcı metota geçilmeleri lazım
+        private final int kalori;
+        private final int kolesterol;
 
-package com.sha.model;
+        // Opsiyonel parametreler, varsayılan değerler atıyoruz
+        private int protein = 0;
+        private int yag = 0;
+        private int karbonhidrat = 0;
+        private int demir = 0;
 
-import lombok.Getter;
-import lombok.Setter;
-import java.util.HashSet;
-import java.util.Set;
-
-@Getter
-@Setter
-public class Patient extends Person implements IMeslek{
-
-    private static final long serialVersionUID = 1L;
-    private int version;
-    private String email;
-    private int operationCount;
-    private boolean live;
-    private Set<Operation> operations = new HashSet<>();
-    private Contact contact;
-
-    @Override
-    public String meslek() {
-        return "Belirsiz";
-    }
-
-    public static Builder builder(){
-        Builder builder = new Builder();
-        System.out.println(builder);
-        return builder;
-    }
-
-    public static class Builder{
-        Patient patient = new Patient();
-
-        public Builder setFirstName(String firstName){
-            patient.setFirstName(firstName);
-            System.out.println(this);
-            return  this;
+        public Builder(int kalori, int kolesterol) {
+            this.kalori = kalori;
+            this.kolesterol = kolesterol;
         }
 
-        public Builder setLastName(String lastName){
-            patient.setLastName(lastName);
-            return  this;
-        }
-
-        public Builder setEmail(String email){
-            patient.setEmail(email);
-            return  this;
-        }
-
-        public Builder setOperationCount(int operationCount){
-            patient.setOperationCount(operationCount);
+        public Builder protein(int deger) {
+            protein = deger;
             return this;
         }
 
-        public Patient build(){
-            return patient;
+        public Builder yag(int deger) {
+            yag = deger;
+            return this;
+        }
+
+        public Builder karbonhidrat(int deger) {
+            karbonhidrat = deger;
+            return this;
+        }
+
+        public Builder demir(int deger) {
+            demir = deger;
+            return this;
+        }
+
+        public BesinDegeri build() {
+            return new BesinDegeri(this);
         }
     }
-}
 
-///
-
-package com.sha.pattern;
-
-import com.sha.model.Patient;
-import java.util.Arrays;
-import java.util.List;
-
-public class BuilderDesignPattern {
+    private BesinDegeri(Builder builder) {
+        kalori = builder.kalori;
+        kolesterol = builder.kolesterol;
+        protein = builder.protein;
+        yag = builder.yag;
+        karbonhidrat = builder.karbonhidrat;
+        demir = builder.demir;
+    }
 
 
-    public List<Patient> buildPatientList(String firstName, String lastName, String email, int count){
-        return Arrays.asList(Patient.builder().setFirstName(firstName).setLastName(lastName).build(),
-                Patient.builder().setFirstName(firstName).setLastName(lastName).setEmail(email).build(),
-                Patient.builder().setFirstName(firstName).setLastName(lastName).setOperationCount(count).build());
+    @Override
+    public String toString() {
+        return "BesinDegeri{" +
+                "kalori=" + kalori +
+                ", kolesterol=" + kolesterol +
+                ", protein=" + protein +
+                ", yag=" + yag +
+                ", karbonhidrat=" + karbonhidrat +
+                ", demir=" + demir +
+                '}';
     }
 
     public static void main(String[] args) {
 
-        BuilderDesignPattern builderDesignPattern = new BuilderDesignPattern();
-        builderDesignPattern.buildPatientList("erkan","yildirim","erkanyildirim28@gmail.com",12);
+        BesinDegeri besin = new BesinDegeri.Builder(120,8).
+                 yag(12)
+                .karbonhidrat(26)
+                .demir(3)
+                .build();
 
+        System.out.println(besin);  //BesinDegeri{kalori=4, kolesterol=6, protein=0, yag=0, karbonhidrat=0, demir=0}
     }
+}
+ 
 
 ```
 ***
