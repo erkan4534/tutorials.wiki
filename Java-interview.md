@@ -235,7 +235,7 @@ Final, üç şekilde tanımlanır:
 
 Finally,try catch bloklarındaki  kodda hata alsada almasa çalışan metotdur.Try cath 
 
-Finalize,JVM tarafından çağrılan gc(garbec collector)’lerin heap de olan referanssız objeleri silmeden önce çağıdığı metotdur.İstersek bu metot ezilebilir ve normal bir metot gibi çağıralıbilir fakat gc gibi silme işlemi yapmaz
+Finalize,JVM tarafından çağrılan gc(garbec collector)’lerin heap de olan referanssız objeleri silmeden önce çağırdığı metotdur. İstersek bu metot ezilebilir ve normal bir metot gibi çağırılabilir fakat gc gibi silme işlemi yapmaz.
 
 ***
 ### Polymorphism
