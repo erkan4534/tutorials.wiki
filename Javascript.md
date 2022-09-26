@@ -2196,3 +2196,6 @@ Console çıktısı aşağıdaki gibidir:
 
 ```
 ## Promise
+
+<p>Promise asynchronous işlem yapmımızı sağlan javascript nesnesidir.</p>
+
