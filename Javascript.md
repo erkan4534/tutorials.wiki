@@ -10,7 +10,15 @@
 
 <p>Number fonksiyonu string bir değeri sayi'ya parse etmeye yarar. Örnekteki gibi prompt ile ekranda alınan değerler string'dir sonrasında Number ile parse edilere iki sayı toplanır.</p>
 
-![image](https://user-images.githubusercontent.com/8522891/159961086-06e9ffa9-ce1d-41a7-b603-2cc97be5c9be.png)
+```javascript
+var sayi1 = prompt("Sayi 1?"); //5
+
+var sayi2 = prompt("Sayi 2?"); //5
+
+var toplam = Number(sayi1)+Number(sayi2);
+
+console.log(toplam); //10
+```
 ***
 ## Function
 
