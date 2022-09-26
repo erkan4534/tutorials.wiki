@@ -2195,4 +2195,4 @@ Console çıktısı aşağıdaki gibidir:
 */
 
 ```
-
+## Promise
