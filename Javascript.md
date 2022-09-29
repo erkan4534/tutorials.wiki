@@ -2233,9 +2233,9 @@ setlenir.</p>
 ```javascript
  const promise1 = new Promise(function (resolve,reject){
     resolve('DATA');
-    resolve('DATA2');
-    reject('ERROR'); 
-    reject('ERROR2');  
+    resolve('DATA2');//ilk yazılan resolve dan sonra yazılan bu resolve artık durum değiştiremez.
+    reject('ERROR'); //ilk yazılan resolve dan sonra yazılan bu reject artık durum değiştiremez.
+    reject('ERROR2');//ilk yazılan resolve dan sonra yazılan bu reject artık durum değiştiremez. 
  });
  
  console.log(promise1);
