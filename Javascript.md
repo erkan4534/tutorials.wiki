@@ -2221,7 +2221,7 @@ setlenir.</p>
 ```javascript
  const promise1 = new Promise(function (resolve,reject){
     resolve('DATA');
-    //reject(ERROR);  
+    //reject('ERROR');  
  });
  
  console.log(promise1);
