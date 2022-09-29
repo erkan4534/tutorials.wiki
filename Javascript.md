@@ -2209,7 +2209,7 @@ alır.Resolve yapılan işlemin başarılı olduğunu belirtir.Reject ise yapıl
 
  console.log(promise1);
 ```
-<p>Promise nesnemizi iki tane önemli özelli var.Bunlar <b>PromiseState</b> ve <b>PromiseResult</b>'dır.PromiseState promisin durumunu belirtir örneğin bir api'dan data çekilirken data çekiline kadar durum pending olur.</p>
+<p>Promise nesnemizi iki tane önemli özelli var.Bunlar <b>PromiseState</b> ve <b>PromiseResult</b>'dır.PromiseState promisin durumunu belirtir örneğin bir api'dan data çekilirken data çekiline kadar durum pending olur.Eğer data başarılı bir şekilde çekildiyse o zaman durum <b>fulfilled</b> olur.Data api'den çekilirken hata oluşursa bu sefer durum <b>rejected</b> olur.</p>
 
 ![image](https://user-images.githubusercontent.com/8522891/193153578-2918269f-f3b0-4d0c-8358-2ff5d528e1a5.png)
 
