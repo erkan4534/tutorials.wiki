@@ -2203,8 +2203,8 @@ alır.Resolve yapılan işlemin başarılı olduğunu belirtir.Reject ise yapıl
  
 ```javascript
  const promise1 = new Promise(function (resolve,reject){
-     
-     
+     resolve();
+   //reject();     
  });
 
  console.log(promise1);
