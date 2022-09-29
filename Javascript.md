@@ -2228,3 +2228,17 @@ setlenir.</p>
 ```
 ![image](https://user-images.githubusercontent.com/8522891/193155616-ed963c5a-f48d-4094-b174-189dd7a2bc7a.png)
 
+<p>Promis'in durumunu pending'den başka bir duruma değiştiren ilk işlem geçerlidir.İlk işlemden sonra yazılan resolve ve rejectler atık durumu değiştirmez.Yani bir promise'in durumu yalnızca birkez değiştirilebilir.</p>
+
+```javascript
+ const promise1 = new Promise(function (resolve,reject){
+    resolve('DATA');
+    resolve('DATA2');
+    reject('ERROR'); 
+    reject('ERROR2');  
+ });
+ 
+ console.log(promise1);
+```
+![image](https://user-images.githubusercontent.com/8522891/193158486-57415dcd-b57d-4afe-b748-120a57803b46.png)
+
