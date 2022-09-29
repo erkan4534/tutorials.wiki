@@ -2198,4 +2198,18 @@ Console çıktısı aşağıdaki gibidir:
 ## Promise
 
 <p>Promise asynchronous işlem yapmımızı sağlan javascript nesnesidir.</p>
+<p>Promise yaratılırken parametre olarak gönderilen function'na executer function denir.Bu function  resolve ve reject olmak üzere iki parametre 
+alır.Resolve yapılan işlemin başarılı olduğunu belirtir.Reject ise yapılan işlemin başarısız olduğunu gösterir.</p>
+ 
+```javascript
+ const promise1 = new Promise(function (resolve,reject){
+     
+     
+ });
+
+ console.log(promise1);
+```
+<p>Promise nesnemizi iki tane önemli özelli var.Bunlar <b>PromiseState</b> ve <b>PromiseResult</b>'dır.PromiseState promisin durumunu belirtir örneğin bir api'dan data çekilirken data çekiline kadar durum pending olur.</p>
+
+![image](https://user-images.githubusercontent.com/8522891/193153578-2918269f-f3b0-4d0c-8358-2ff5d528e1a5.png)
 
