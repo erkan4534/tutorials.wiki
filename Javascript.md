@@ -2213,11 +2213,12 @@ alır.Resolve yapılan işlemin başarılı olduğunu belirtir.Reject ise yapıl
 
 ![image](https://user-images.githubusercontent.com/8522891/193153578-2918269f-f3b0-4d0c-8358-2ff5d528e1a5.png)
 
-<p>Promise ait <b>PromiseResult</b> özelliği ise api veya başka bir sistemden dönülen datayı gösterir.Eğer bir hatadan dolayı reject olursa bu sefer <b>PromiseResult</b> özelliğine undefined setlenir.</p>
+<p>Promise ait <b>PromiseResult</b> özelliği ise api veya başka bir sistemden dönülen datayı gösterir.Eğer bir hatadan dolayı reject olursa bu sefer <b>PromiseResult</b> özelliğine hata olduğunda dair bilgi set'lenebilir.</p>
 
 ```javascript
  const promise1 = new Promise(function (resolve,reject){
     resolve('DATA');
+    //reject(ERROR);  
  });
  
  console.log(promise1);
