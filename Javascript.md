@@ -2242,4 +2242,12 @@ setlenir.</p>
 ```
 ![image](https://user-images.githubusercontent.com/8522891/193158486-57415dcd-b57d-4afe-b748-120a57803b46.png)
 
-<p>Promise içerisindeki başarılı durumuların değerine yani PromiseResult sonucuna direk ulaşamayız bunu için then yapısını kullanırız.</p>
+<p>Promise'de başarılı durumularda resolve içerisindeki data'ya yani PromiseResult sonucuna direk ulaşamayız bunu için then yapısını kullanırız.</p>
+
+```javascript
+
+
+
+```
+
+
