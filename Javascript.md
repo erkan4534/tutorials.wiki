@@ -2276,7 +2276,7 @@ promise1.then(()=>{
     console.log('VERİLER ALINDI')
 })
 ```
-<p>**finally **metodu hem reject de hem de resolve çalışan bir metotdur.Ayrıca **then**,**catch **ve **finally** metotları arka arkaya aşağıdaki gibi yazılabilir.</p>
+<p><b>finally</b> metodu hem reject de hem de resolve çalışan bir metotdur.Ayrıca <b>then</b>,<b>catch</b> ve <b>finally</b> metotları arka arkaya aşağıdaki gibi yazılabilir.</p>
 
 ```javascript
 
