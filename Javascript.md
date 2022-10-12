@@ -2253,5 +2253,14 @@ setlenir.</p>
 promise1.then(value => console.log(value)); //DATA
 
 ```
+<p>Promise'de başarısız durumularda reject içerisindeki data'ya yani PromiseResult sonucuna direk ulaşamayız bunu için catch yapısını kullanırız.</p>
 
+```javascript
 
+const promise1 = new Promise(function (resolve,reject){
+    reject('ERROR');
+});
+
+promise1.catch(reason => console.log(reason)); //ERROR
+
+```
