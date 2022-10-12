@@ -2314,3 +2314,38 @@ promise1
  })
 
 ```
+<b>Example:</b>
+
+```javascript
+
+const books =[
+    {name:"Pinball 1973",author:"Haruki Murakami"},
+    {name:"Özgürlük",author:"Zygmunt Bauman"},
+    {name:"Türkiye'de Çağdaşlama",author:"Niyazi Berkes"}
+];
+
+const listBooks = function () {
+    books.map((book,index)=>{
+        console.log(book,index);
+    })
+}
+
+const addNewBook = (newBook)=>{
+    const promise1 = new Promise((resolve,reject)=>{
+        books.push(newBook);
+        resolve(books);
+    });
+
+    return promise1;
+}
+
+
+addNewBook({name:"Berlin Hatıralarım",author:"Hüsrev Gerede"})
+    .then(()=>{
+        console.log('Yeni List');
+        listBooks();
+    }).catch(()=>{
+        console.log('Hata alindi');
+    });
+
+```
