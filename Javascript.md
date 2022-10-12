@@ -2264,3 +2264,17 @@ const promise1 = new Promise(function (resolve,reject){
 promise1.catch(reason => console.log(reason)); //ERROR
 
 ```
+<p>Promise'in arrow function' olarak kullanım şekli aşağıdaki gibidir.</p>
+
+```javascript
+
+const promise1 = new Promise( (resolve,reject)=>{
+    resolve();
+});
+
+promise1.then(()=>{
+    console.log('VERİLER ALINDI')
+})
+
+
+```
