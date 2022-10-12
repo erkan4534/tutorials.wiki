@@ -2246,7 +2246,11 @@ setlenir.</p>
 
 ```javascript
 
-
+ const promise1 = new Promise(function (resolve,reject){
+    resolve('DATA');
+ });
+ 
+promise1.then(value => console.log(value)); //DATA
 
 ```
 
