@@ -2297,3 +2297,20 @@ promise1
  })
 
 ```
+<p>İstersek reject durumunu then ile de yakalayabiliriz,ikici parametre olarak reject için callback fonksiyonu tanımlayabiliriz,kullanımı çok tercih edilmez.</p>
+
+```javascript
+
+const promise1 = new Promise( (resolve,reject)=>{
+    reject();
+   // resolve();
+});
+
+promise1
+ .then(()=>{
+     console.log('VERİLER ALINDI')
+},() => {
+     console.log('VERİLER ALINMADI') //VERİLER ALINMADI
+ })
+
+```
