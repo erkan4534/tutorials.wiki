@@ -2275,6 +2275,25 @@ const promise1 = new Promise( (resolve,reject)=>{
 promise1.then(()=>{
     console.log('VERİLER ALINDI')
 })
+```
+<p>**finally **metodu hem reject de hem de resolve çalışan bir metotdur.Ayrıca **then**,**catch **ve **finally** metotları arka arkaya aşağıdaki gibi yazılabilir.</p>
 
+```javascript
+
+const promise1 = new Promise( (resolve,reject)=>{
+    //reject();
+    resolve();
+});
+
+promise1
+ .then(()=>{
+     console.log('VERİLER ALINDI')
+})
+ .catch(() => {
+     console.log('VERİLER ALINMADI')
+})
+.finally(()=>{
+    console.log('HER DURUMDA ÇALIŞIR')    
+ })
 
 ```
