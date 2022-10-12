@@ -2350,3 +2350,31 @@ addNewBook({name:"Berlin Hatıralarım",author:"Hüsrev Gerede"})
     });
 
 ```
+
+<b>Example:</b>
+
+```javascript
+
+const addTwoNumbers = (num1,num2)=> {
+    const promise2 = new Promise((resolve, reject) => {
+        const sum = num1 + num2;
+        (typeof num1 !== 'number' || typeof num2 !== 'number')
+            ? reject('2 SAYI GIRMENIZ GEREKIR')
+            : resolve(sum)
+    })
+
+    return promise2;
+}
+
+
+addTwoNumbers(4,'8')
+    .then( (value) => {
+        console.log('TOPLAM: ',value)
+    })
+    .catch((reason) => {
+        console.log('HATA: ',reason)
+})
+
+result: HATA:  2 SAYI GIRMENIZ GEREKIR
+
+```
