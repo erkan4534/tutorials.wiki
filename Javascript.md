@@ -2334,6 +2334,7 @@ const addNewBook = (newBook)=>{
     const promise1 = new Promise((resolve,reject)=>{
         books.push(newBook);
         resolve(books);
+        //reject();
     });
 
     return promise1;
