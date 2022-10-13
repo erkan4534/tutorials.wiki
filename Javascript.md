@@ -20,7 +20,7 @@ var toplam = Number(sayi1)+Number(sayi2);
 console.log(toplam); //10
 ```
 ***
-### Function
+## Function
 
 <p>Fonksiyonlar nesnedir dolayısıyla referesanları vardır. Fonksiyonlar object yani nesne olduğu için propertileri vardır. Aşağıdaki örnekte inceleyebilirsiniz.Function'lar <b>Function Declarion</b> ve <b>Function Expression</b> olarak iki şekilde oluşturulur.</p>
 
