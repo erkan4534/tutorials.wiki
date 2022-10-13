@@ -815,7 +815,7 @@ console.log(funcy2());
 const  kemal = {
     name:"kemal",
     funcy:function (){
-        console.log(this==kemal);//false
+        console.log(this==kemal);//true
         setTimeout(function (){
             console.log(this==kemal);//false
             console.log(this==window);//true
