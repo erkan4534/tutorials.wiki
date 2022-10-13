@@ -1,12 +1,12 @@
 <p><b>Not:</b>Basit javascrit işlemleri için cromeda F12 yaparak consolu kullanabiliriz. Consolu temizlemek için <b>clear()</b> metodu consola yazılıp enter'a basilirsa consol temizlenir.Eğer crome'un console ekranında alt satırdan code yazmaya devam etmek için <b>shift+Enter</b> tuşuna basılarak alt satıra geçilir ve böylelikle code'umuzu yeni satırda yazmaya devam edebiliriz.</p>
 
-## Escepe character
+### Escepe character
 
 <p>Javascriptte escape karakteri algılamaması için  "\" karakteri kullanılır.Bu işaret kullanılınca arkasından gelen escape karakteri derlenmmez </p>
 
 ![image](https://user-images.githubusercontent.com/8522891/159952811-c5340f50-66b0-4e55-b9ae-0f3e79803ffd.png)
 ***
-## Number
+### Number
 
 <p>Number fonksiyonu string bir değeri sayi'ya parse etmeye yarar. Örnekteki gibi prompt ile ekranda alınan değerler string'dir sonrasında Number ile parse edilere iki sayı toplanır.</p>
 
@@ -20,7 +20,7 @@ var toplam = Number(sayi1)+Number(sayi2);
 console.log(toplam); //10
 ```
 ***
-## Function
+### Function
 
 <p>Fonksiyonlar nesnedir dolayısıyla referesanları vardır. Fonksiyonlar object yani nesne olduğu için propertileri vardır. Aşağıdaki örnekte inceleyebilirsiniz.Function'lar <b>Function Declarion</b> ve <b>Function Expression</b> olarak iki şekilde oluşturulur.</p>
 
