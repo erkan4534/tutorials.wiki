@@ -21,6 +21,17 @@
 
 ![image](https://user-images.githubusercontent.com/8522891/163709351-2d42ab05-6a20-41b3-a18c-0320bf519d8f.png)
 
+<p>
+
+<b>Imperative = </b> Direk çalışma mantığıdır yani bir butona basınca direk ilgili fonksiyon çalışır ve değişiklik sistem yansır
+
+<b> Declarative = </b> Yapılacak işin dolaylı olarak yapılmasıdır.
+
+React programdaki olan bir değişkliği direk htmlde dom yapısına müdahe ederek yapmaz.Virtual dom üzerinde değişiklikleri sisteme yansıtır dolayısıyla react declarative(dolaylı) mantıkla çalışmaktadır.
+
+</p>
+
+
 <p>React da runtime de sadece değişen component render olur. React bunu algoritmik olarak virtual dom tekniği ile sağlıyor. Bu şekilde çok büyük performans sağlıyor.</p> 
                                                                                                                       
 
