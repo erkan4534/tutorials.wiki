@@ -43,6 +43,20 @@ React da componentler üç şekilde dir:
 <p>React da componentler içerisinde yazılan söz(syntax) dizimi için jsx dediğimiz javascript xml denen bir yapı kullanılmaktadır. Componentlerin içersinde ana bir tag olan div tagini olması gerekiyor ana tag içersinde alt tagler yazma şeklinde tag mimarisi vardır. Ana tag olan div container içerisine yazılmayan tagler hata verir.
 Componentler pascalcase olarak isimlendirilmektedir yani kelimelerin ilk harfi büyük olacak şekilde isimlendirilmektedir.</p>
 
+<p>
+
+react kodları es6 es7 hata üzeri versiyonlar ilse yazılıyor, tarayıcının bu kodları
+anlaması için react arkada babel ve webpack kullanmaktadır.
+
+node_module klasörü projemizin çalıması için gerekli olan paketleri tutulduğu klasördür.
+
+React bize sayfanın tamamının tekrar yüklenmesin  değilde sadece ilgili component da olan değişikliğin tekrar yüklenmesini sağlar.Bu 
+özellik reactda yüksek performans olarak özelliğini ön plana çıkarmaktadır.
+
+JSX ,javascript'inimze html benzeri bir yapı eklenerek oluşturulmuz bir syntax'dır diyebiliriz.
+
+</p>
+
 ## ReactStrap
 
 <p>Reactstrap bootstrap’in uygulanmasını sağlayan bir kütüphanedir.</p>
