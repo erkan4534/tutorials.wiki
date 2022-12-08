@@ -29,6 +29,8 @@
 
 React programdaki olan bir değişkliği direk htmlde dom yapısına müdahe ederek yapmaz.Virtual dom üzerinde değişiklikleri sisteme yansıtır dolayısıyla react declarative(dolaylı) mantıkla çalışmaktadır.React'da vistual dom yapısı react-dom kütüphanesinden gelmektedir.(import ReactDOM from 'react-dom')
 
+![image](https://user-images.githubusercontent.com/8522891/206324264-241862cc-2735-4d56-aa71-bb575effbf38.png)
+
 </p>
 
 
