@@ -65,6 +65,9 @@ Propslar ile veri iletimi sağlanır.props lar parent dan child'a doğru gönder
 
 </p>
 
+<p>React da {} arasına aşağıdaki örnekteki gibi javascript kodları yazılabilmektedir.
+
+<b>Example</b>
 ```javascript
 
 const names = ['Ali','Kemal','Mustafa'];
