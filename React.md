@@ -57,6 +57,12 @@ React bize sayfanın tamamının tekrar yüklenmesin  değilde sadece ilgili com
 
 JSX ,javascript'inimze html benzeri bir yapı eklenerek oluşturulmuz bir syntax'dır diyebiliriz.
 
+React da metot içersinideki JSX codelarını return edebilmek için bir tane parent elementi içerisinde olmalı.
+
+React da JSX codeları babel yardımı ile tarayıcının anlayacağı javascript code'larına dönüştürülmektedir.
+
+Propslar ile veri iletimi sağlanır.props lar parent dan child'a doğru gönderilmektedir.Yani tek yönde aktarım olmaktadır.
+
 </p>
 
 ## ReactStrap
