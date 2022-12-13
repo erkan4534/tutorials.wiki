@@ -65,6 +65,35 @@ Propslar ile veri iletimi sağlanır.props lar parent dan child'a doğru gönder
 
 </p>
 
+```react
+
+const names = ['Ali','Kemal','Mustafa'];
+
+function App(){
+
+    const str1='Click';
+    const str2='Me';
+
+    return (
+            <div>
+                {names.map(firstName=><h1>{firstName}</h1>)}
+                <h1>Faruk</h1>
+
+                <button type="button" style={{padding:'10px',color:'white',backgroundColor:'blue',border:'2px solid yellow'}}>{str1.concat(str2)}</button>
+
+            </div>
+        );
+}
+
+
+ReactDOM.render(
+    <App/>,
+    document.querySelector('#root')  //document.getElementById('root')
+);
+
+
+```
+
 ## ReactStrap
 
 <p>Reactstrap bootstrap’in uygulanmasını sağlayan bir kütüphanedir.</p>
