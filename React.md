@@ -65,7 +65,7 @@ Propslar ile veri iletimi sağlanır.props lar parent dan child'a doğru gönder
 
 </p>
 
-```react
+```javascript
 
 const names = ['Ali','Kemal','Mustafa'];
 
