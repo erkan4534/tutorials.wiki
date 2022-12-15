@@ -98,6 +98,8 @@ ReactDOM.render(
 ```
 ## Props Childeren ilişkisi
 
+<p>Componentler iç içer kullanılabilir.İçerideki component dışarıdaki component'in children'nı dir.</p>
+
 ```javascript
 
 import React from 'react';
