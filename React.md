@@ -161,7 +161,7 @@ const Collapse = (props) => {
                 Link with href
         </a>
         <div className="collapse" id={props.href}>
-            {props.children}
+            {props.children} //children component'in ana componentdeki kullanım şekli.children componentde bir props dır ve props gibi davranır.
         </div>
     </div>);
 };
