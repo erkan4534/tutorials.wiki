@@ -190,6 +190,7 @@ const Card = (props) => {
 export default Card;
 ```
 
+![image](https://user-images.githubusercontent.com/8522891/207990074-00fdad58-4409-4570-8ba0-2a21b6b30159.png)
 
 
 ## ReactStrap
