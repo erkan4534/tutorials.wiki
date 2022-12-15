@@ -96,6 +96,98 @@ ReactDOM.render(
 
 
 ```
+## Props Childeren ilişkisi
+
+```javascript
+
+import React from 'react';
+
+const Card = (props) => {
+    console.log(props)
+    return (
+        <div className="card">
+            <img src={props.image}  className="card-img-top" alt="..."/>
+            <div className="card-body">
+                <h5 className="card-title">{props.cardTitle}</h5>
+                <p className="card-text">{props.cardText}</p>
+                <p className="card-text"><small className="text-muted">{props.updatedTime}</small></p>
+            </div>
+        </div>
+    );
+};
+
+export default Card;
+
+```
+```javascript
+import React from 'react';
+
+const Collapse = (props) => {
+    console.log(props.children)
+    return (<div>
+
+        <a className="btn btn-primary" data-bs-toggle="collapse" href={"#".concat(props.href)} role="button" aria-expanded="false" aria-controls="collapseExample">
+                Link with href
+        </a>
+        <div className="collapse" id={props.href}>
+            {props.children}
+        </div>
+    </div>);
+};
+
+export default Collapse;
+
+```
+
+```javascript
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+import Card from './components/Card'
+import Collapse from "./components/Collapse";
+
+function App() {
+
+    return (
+        <div>
+
+            <div className="card-group">
+
+                <Collapse href="collapseExample1">
+                    <Card
+                        cardTitle="Card Title I"
+                        cardText="Lorem Ipsum Text I"
+                        updatedTime="Last Updated 1 mim ago"
+                        image="https://picsum.photos/id/1/200/300"/>
+                </Collapse>
+
+                <Collapse href="collapseExample2">
+                    <Card cardTitle="Card Title II"
+                          cardText="Lorem Ipsum Text II"
+                          updatedTime="Last Updated 2 mim ago"
+                          image="https://picsum.photos/id/10/200/300"/>
+                </Collapse>
+
+                <Collapse href="collapseExample3">
+                    <Card cardTitle="Card Title III"
+                          cardText="Lorem Ipsum Text III"
+                          updatedTime="Last Updated 3 mim ago"
+                          image="https://picsum.photos/id/100/200/300"/>
+                </Collapse>
+            </div>
+
+
+        </div>
+    );
+}
+
+ReactDOM.render(
+    <App/>,
+    document.querySelector('#root')  //document.getElementById('root')
+);
+
+```
+
 
 ## ReactStrap
 
