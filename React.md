@@ -170,6 +170,7 @@ export default Collapse;
 
 ```
 <p>Children componentde bir props dır ve props gibi davranır.Browserdaki console görüntüsü aşağıdaki gibidir.</p>
+
 ![image](https://user-images.githubusercontent.com/8522891/207990834-33beea25-9ea5-4cb1-a262-55161b1ed1d8.png)
 
 ```javascript
