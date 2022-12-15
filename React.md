@@ -98,7 +98,9 @@ ReactDOM.render(
 ```
 ## Props Childeren ilişkisi
 
-<p>Componentler iç içer kullanılabilir.İçerideki component dışarıdaki component'in children'nı dir.</p>
+<p>Componentler iç içer kullanılabilir.İçerideki component dışarıdaki component'in children'nı dır.Ana component'de {props.children} şeklinde çağrılarak işlem yapılır.Aşağıdaki örneği inceleyebilirsiniz.</p>
+
+<b>Example</b>
 
 ```javascript
 
