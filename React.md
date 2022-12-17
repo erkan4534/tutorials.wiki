@@ -196,6 +196,25 @@ export default Card;
 
 ![image](https://user-images.githubusercontent.com/8522891/207990074-00fdad58-4409-4570-8ba0-2a21b6b30159.png)
 
+## Component
+
+<p>
+React'da function component ve class base component olmak üzere iki şekilde component vardır.State kullanmadığımız sadece props lar ile işlem yaptığımızda function component kullanıyoruz.Hem state'leri hem de props'ları kullanma durumunda class component'leri kullanıyoruz.Artık hooks yapısı ile state'leri hem functional hem de class componentlerde kullanabiliyoruz.
+</p>
+
+```javascript
+
+function Welcome(props) {
+    return <h1>Hello, {props.name}</h1>;
+}
+
+class Welcome extends React.Component {
+    render() {
+        return <h1>Hello, {this.props.name}</h1>;
+    }
+}
+
+```
 
 ## ReactStrap
 
