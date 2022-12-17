@@ -220,7 +220,7 @@ class Welcome extends React.Component {
 
 ## defaultProps
 
-<p>React da eğer props'lardan birinin boş gelmesi durumunda boş olan props'ın default olarak bir değer gelmesini istiyorsak defaultProps yapısını kullanırız.</p>
+<p>React da eğer props'lardan birinin boş gelmesi durumunda boş olan props'ın default olarak bir değer gelmesini istiyorsak defaultProps yapısını kullanırız.Aşağıdaki örnekte cardTitle props'ı boş gelirse default olarak "Default Card Title" değeri cardTitle props'ı setlenir.</p>
 
 ```javascript
 
