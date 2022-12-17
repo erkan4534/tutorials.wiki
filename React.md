@@ -246,6 +246,8 @@ Card.defaultProps={
 
 ## propTypes
 
+<p>propTypes ile props'a ait olan veri tipinin ve boş olamaması sınırlandırılabilir.Aşağıdaki örnekte cardText props'ı string gelmeli ve boş olmamalı aksi takdirde browser'ın console'unda hatalar çıkar.</p>
+
 ```javascript
 
 class Card extends React.Component{
@@ -264,7 +266,7 @@ class Card extends React.Component{
 }
 
 Card.propTypes ={
-    cardText: PropTypes.array
+    cardText: PropTypes.string.isRequired
 }
 
 ```
