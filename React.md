@@ -270,6 +270,9 @@ Card.propTypes ={
 }
 
 ```
+## state
+
+<p>State kelime anlamı durum demektir.React de state, react component'ın o anki durumuna ait özellikleri tutan javascript nesnesidir.</p>
 
 ## ReactStrap
 
