@@ -215,6 +215,7 @@ class Welcome extends React.Component {
 }
 
 ```
+<p>Class component'lerdeki render fonkdiyonu eğer statlerde bir değişiklik olunca component'i tekrar çalıştırmak için react tarafından kullanılmaktadır.</p>
 
 ## ReactStrap
 
