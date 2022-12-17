@@ -219,6 +219,9 @@ class Welcome extends React.Component {
 
 
 ## defaultProps
+
+<p>React da eğer props'lardan birinin boş gelmesi durumunda boş olan props'ın default olarak bir değer gelmesini istiyorsak defaultProps yapısını kullanırız.</p>
+
 ```javascript
 
 class Card extends React.Component{
@@ -239,10 +242,6 @@ class Card extends React.Component{
 Card.defaultProps={
     cardTitle :"Default Card Title"
 }
-Card.propTypes ={
-    cardText: PropTypes.array
-}
-
 
 ```
 
