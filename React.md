@@ -202,6 +202,15 @@ export default Card;
 React'da function component ve class base component olmak üzere iki şekilde component vardır.State kullanmadığımız sadece props lar ile işlem yaptığımızda function component kullanıyoruz.Hem state'leri hem de props'ları kullanma durumunda class component'leri kullanıyoruz.Artık hooks yapısı ile state'leri hem functional hem de class componentlerde kullanabiliyoruz.
 </p>
 
+These methods are called in the following order when an instance of a component is being created and inserted into the DOM:
+
+Class component'den bir instance yaratılırken aşağıdaki sıradaki metotlar çalışır.
+
+* constructor()
+* static getDerivedStateFromProps()
+* render()
+* componentDidMount()
+
 ```javascript
 
 function Welcome(props) {
