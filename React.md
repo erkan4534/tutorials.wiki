@@ -281,6 +281,8 @@ Card.propTypes ={
 
 <p>State kelime anlamı durum demektir.React de state, react component'ın o anki durumuna ait özellikleri tutan javascript nesnesidir.Props'lar ve state'ler arasında fark vardır.Props'ların içeriği değiştirilemez fakat state'lerin içeriği değiştirilebilir.</p>
 
+https://react-collapse-ex.stackblitz.io/
+
 ## ReactStrap
 
 <p>Reactstrap bootstrap’in uygulanmasını sağlayan bir kütüphanedir.</p>
