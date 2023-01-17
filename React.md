@@ -281,7 +281,7 @@ Card.propTypes ={
 
 <p>State kelime anlamı durum demektir.React de state, react component'ın o anki durumuna ait özellikleri tutan javascript nesnesidir.Props'lar ve state'ler arasında fark vardır.Props'ların içeriği değiştirilemez fakat state'lerin içeriği değiştirilebilir.
 
-setState den sonra render metodu tekrar çalıştırılır.
+setState den sonra render metodu tekrar çalıştırılır ve durumu değişen componentler  render olur yani güncel datalar component'e yansımış olur.
 
 </p>
 
