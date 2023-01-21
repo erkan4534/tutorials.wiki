@@ -225,7 +225,7 @@ Class component'den bir instance yaratılırken aşağıdaki sıradaki metotlar 
 * componentDidMount()
 
 
-## defaultProps
+## DefaultProps
 
 <p>React da eğer props'lardan birinin boş gelmesi durumunda boş olan props'ın default olarak bir değer gelmesini istiyorsak defaultProps yapısını kullanırız.Aşağıdaki örnekte cardTitle props'ı boş gelirse default olarak "Default Card Title" değeri cardTitle props'ı setlenir.</p>
 
@@ -251,7 +251,7 @@ Card.defaultProps={
 }
 ```
 
-## propTypes
+## PropTypes
 
 <p>propTypes ile props'a ait olan veri tipinin ve boş olamaması sınırlandırılabilir.Aşağıdaki örnekte cardText props'ı string gelmeli ve boş olmamalı aksi takdirde browser'ın console'unda hatalar çıkar.</p>
 
@@ -277,7 +277,7 @@ Card.propTypes ={
 }
 
 ```
-## state
+## State
 
 <p>State kelime anlamı durum demektir.React de state, react component'ın o anki durumuna ait özellikleri tutan javascript nesnesidir.Props'lar ve state'ler arasında fark vardır.Props'ların içeriği değiştirilemez fakat state'lerin içeriği değiştirilebilir.
 
