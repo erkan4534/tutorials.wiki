@@ -295,6 +295,9 @@ https://stackblitz.com/edit/react-collapse-ex
 
 **componentDidMount()**  Component mount olduktan sonra yani tree içerisine yerleştirildikten sonra hemen çalışan metotdur.
 
+**componentDidUpdate()** is invoked immediately after updating occurs. This method is not called for the initial render.
+**componentDidUpdate()** Cmponentde update işlemi olduktan sonra çalışan metotdur.Bu metot component ilk initial render olduğu zaman çalışmaz sonradan update işlemi olduğu zaman çalışır.
+
 ## ReactStrap
 
 <p>Reactstrap bootstrap’in uygulanmasını sağlayan bir kütüphanedir.</p>
