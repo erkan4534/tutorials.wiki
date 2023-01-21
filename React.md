@@ -291,7 +291,8 @@ https://stackblitz.com/edit/react-collapse-ex
 
 ## Component lifecycles
 
-![image](https://user-images.githubusercontent.com/8522891/213868075-3925825e-9511-4b4c-bec6-1f36086d1e99.png)
+![image](https://user-images.githubusercontent.com/8522891/213868115-82ea6f7b-9911-4d3b-a93d-479d0c4f80f7.png)
+
 
 
 
