@@ -293,9 +293,7 @@ https://stackblitz.com/edit/react-collapse-ex
 
 ![image](https://user-images.githubusercontent.com/8522891/213868115-82ea6f7b-9911-4d3b-a93d-479d0c4f80f7.png)
 
-
-**componentDidMount()** is invoked immediately after a component is mounted (inserted into the tree).
-
+**componentDidMount()**  Component mount olduktan sonra yani tree içerisine yerleştirildikten sonra hemen çalışan metotdur.
 
 ## ReactStrap
 
