@@ -47,8 +47,8 @@ Componentler pascalcase olarak isimlendirilmektedir yani kelimelerin ilk harfi b
 
 <p>
 
-react kodları es6 es7 hata üzeri versiyonlar ilse yazılıyor, tarayıcının bu kodları
-anlaması için react arkada babel ve webpack kullanmaktadır.
+react kodları es6 es7 hatta üzeri versiyonlar ile yazılıyor, tarayıcının bu kodları
+anlaması için react arkada babel ve webpack kullanmaktadır.React da JSX codeları babel ve webpack yardımı ile tarayıcının anlayacağı javascript code'larına dönüştürülmektedir.
 
 node_module klasörü projemizin çalıması için gerekli olan paketleri tutulduğu klasördür.
 
@@ -58,8 +58,6 @@ React bize sayfanın tamamının tekrar yüklenmesin  değilde sadece ilgili com
 JSX ,javascript'inimze html benzeri bir yapı eklenerek oluşturulmuz bir syntax'dır diyebiliriz.
 
 React da metot içersinideki JSX codelarını return edebilmek için bir tane parent elementi içerisinde olmalı.
-
-React da JSX codeları babel yardımı ile tarayıcının anlayacağı javascript code'larına dönüştürülmektedir.
 
 Propslar ile veri iletimi sağlanır.props lar parent dan child'a doğru gönderilmektedir.Yani tek yönde aktarım olmaktadır.
 
