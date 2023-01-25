@@ -288,6 +288,7 @@ https://react-collapse-ex.stackblitz.io/
 https://stackblitz.com/edit/react-collapse-ex
 
 <p>State'ler constructor içerisinde yazılmaktadır.</p>
+
 ```javascript
   constructor() {
          super();
@@ -297,6 +298,7 @@ https://stackblitz.com/edit/react-collapse-ex
      }
 ```
 <p>State'ler aşağıdaki gibi kısa bir şekilde de yazılabilmektedir.Bu yazım şeklide aslında arka tarafta constructor içerisinde yazılmaktadır.</p>
+
 ```javascript
     state={showContent:false}
 ```
