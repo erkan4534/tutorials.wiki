@@ -408,7 +408,6 @@ export default MovieList;
 ```javascript
 <button type="button" onClick={(event)=>console.log(event)} className="btn btn-md btn-outline-danger">Delete</button>
 ```
-
 <p>Event handler'lar varsayılan olarak <b>event</b> isminde bir nesne sağlar.Bu <b>event</b> nesnesi event'ler hakkında bilgilere eğişmemizi sağlar.</p>
 
 ```javascript
