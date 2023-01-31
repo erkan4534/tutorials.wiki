@@ -314,7 +314,7 @@ https://stackblitz.com/edit/react-collapse-ex
 
 ## Event
 
-```react
+```javascript
 
 import React from 'react';
 
