@@ -404,7 +404,7 @@ export default MovieList;
 
 ```
 
-<p>Event handler'lar  varsayılan olarak <b>event</b> isminde bir nesne sağlar.Bu event nesnesi ile event'ler hakkında bilgilere eğişmemizi sağlar.</p>
+<p>Event handler'lar varsayılan olarak <b>event</b> isminde bir nesne sağlar.Bu <b>event</b> nesnesi event'ler hakkında bilgilere eğişmemizi sağlar.</p>
 
 ```javascript
 
