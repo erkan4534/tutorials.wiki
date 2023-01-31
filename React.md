@@ -316,6 +316,7 @@ https://stackblitz.com/edit/react-collapse-ex
 
 ```javascript
 
+
 import React from 'react';
 
 const MovieList =(props) =>{
@@ -336,7 +337,7 @@ const MovieList =(props) =>{
                                 <h5 className="card-title">{movie.name}</h5>
                                 <p className="card-text">{movie.overview}</p>
                                 <div className="d-flex justify-content-between align-items-center">
-                                    <button type="button" onClick={handleClick()}
+                                    <button type="button" onClick={handleClick()}  //handleClick() şeklinde sonuna parantez konulursa her return de handleClick metodu çalışır.
                                             className="btn btn-md btn-outline-danger">Delete</button>
                                     <h4><span className="badge text-bg-primary">{movie.rating}</span></h4>
                                 </div>
