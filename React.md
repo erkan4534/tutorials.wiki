@@ -321,7 +321,7 @@ import React from 'react';
 const MovieList =(props) =>{
     
        function handleClick(){
-           console.log("erkan");
+          console.log("it is working");
        }
 
         return (
