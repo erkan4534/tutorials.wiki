@@ -314,8 +314,10 @@ https://stackblitz.com/edit/react-collapse-ex
 
 ## Event
 
-```javascript
+<p>Event olarak kullanılan metodun kullanım şekli iki şekilde dir.Comment olarak gerekli açakılama aşağıdaki örneklerde açıklanmıştır.</p>
 
+1. 
+```javascript
 
 import React from 'react';
 
@@ -357,7 +359,7 @@ const MovieList =(props) =>{
 export default MovieList;
 
 ```
-
+2. 
 ```javascript
 
 import React from 'react';
@@ -399,7 +401,6 @@ const MovieList =(props) =>{
 }
 
 export default MovieList;
-
 
 ```
 
