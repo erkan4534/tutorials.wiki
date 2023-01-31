@@ -406,10 +406,8 @@ export default MovieList;
 <p>Onlick vb. event handler yapısına arrow function olarak da function lar eklenebilir.Return çalışır çalışmaz arrow function çalışmaz tıklanınca sadece çalışır.</p>
 
 ```javascript
-    <button type="button" onClick={(event)=>console.log(event)}
-    className="btn btn-md btn-outline-danger">Delete</button>
+<button type="button" onClick={(event)=>console.log(event)} className="btn btn-md btn-outline-danger">Delete</button>
 ```
-
 
 <p>Event handler'lar varsayılan olarak <b>event</b> isminde bir nesne sağlar.Bu <b>event</b> nesnesi event'ler hakkında bilgilere eğişmemizi sağlar.</p>
 
