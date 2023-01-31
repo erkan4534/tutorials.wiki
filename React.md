@@ -410,8 +410,8 @@ export default MovieList;
 
 const MovieList =(props) =>{
 
-       function handleClick(event){  //varsayılan olarak event nesnesi gelmektedir.Bu nesne ile event hakkında bilgiler öğrenilmektedir.
-           console.log(event.pageY);
+       function handleClick(event){  //varsayılan olarak event nesnesi gelmektedir.
+        console.log(event.pageY);    //Bu nesne ile event hakkında bilgiler öğrenilmektedir.         
        }
 
         return (
