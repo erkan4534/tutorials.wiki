@@ -303,14 +303,15 @@ https://stackblitz.com/edit/react-collapse-ex
     state={showContent:false}
 ```
 
-```javascript
-      this.setState({
-        movies:newMovieList
-     })        
-```
+<p>React da State updates işlemi asekrondur.Update isteği yapılacağı zaman update işlemini hemen olacağı garanti edilemez.Bu yüzden aşağıdaki ikinci state patern'nı kullanılmaktadır.Ikinic örnekte call back fonksiyonu kullanılmıştır.Normal fonksiyonlar çalıştıktan sonra call back fonksiyonu çalışacağından dolayı update işlemi garanti edilmiş olur.</p>
 
-```javascript 
-    this.setState((state)=>({movies:newMovieList}))
+```javascript
+this.setState({
+   movies:newMovieList
+})
+
+this.setState((state)=>({movies:newMovieList})) //call back fonsiyonu kullanılmıştır.
+      
 ```
 
 
@@ -452,10 +453,7 @@ const MovieList =(props) =>{
         )
 }
 
-
 ```
-
-
 
 ## ReactStrap
 
