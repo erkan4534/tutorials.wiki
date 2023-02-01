@@ -303,6 +303,16 @@ https://stackblitz.com/edit/react-collapse-ex
     state={showContent:false}
 ```
 
+```javascript
+      this.setState({
+        movies:newMovieList
+     })        
+```
+
+```javascript 
+    this.setState((state)=>({movies:newMovieList}))
+```
+
 
 ## Component lifecycles
 
