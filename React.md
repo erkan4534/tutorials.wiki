@@ -456,7 +456,7 @@ const MovieList =(props) =>{
 ```
 ## DefaultPrevented
 
-<p>Form elemanın varsayılan davranışını engelmek için kullanılan bir metotdur.Yani eğer bu metodu submit metodunu altına koymazsak eğer rastgele enter'a basarsak form submit olur ki bu istediğimiz bir durum değil biz event'i butona tıklayınca vb. işlemler ile olmasını istiyoruz.</p>
+<p>Form elemanın varsayılan submit davranışını engelmek için kullanılan bir metotdur.Yani eğer bu metodu submit metodunu altına koymazsak eğer rastgele enter'a basarsak form submit olur ki bu istediğimiz bir durum değil bunu engellemek için form'un submit handler altına aşağıdaki gibi metot yazılması gerekir.</p>
 
 ```javascript
 import React, {Component} from 'react';
@@ -465,11 +465,12 @@ class SearchBar extends Component {
 
     state = {
         searchQuery:""
-    }
-
-    handleFormSubmit = (event) =>{
-        event.defaultPrevented();
-    }
+    } 
+                                       /* 
+    handleFormSubmit = (event) =>{     Bu metodu konyunca formun varsayılan sumbmit özelliği engellenmiş 
+       event.defaultPrevented();       olur böylelikle enter'a basınca submit olması engellenemiş olur.  
+    }                                  */  
+                                                           
     render() {
         return (
             <form onSubmit={this.handleFormSubmit}>
