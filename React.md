@@ -466,10 +466,10 @@ class SearchBar extends Component {
     state = {
         searchQuery:""
     } 
-                                       /* 
-    handleFormSubmit = (event) =>{     Bu metodu konyunca formun varsayılan sumbmit özelliği engellenmiş 
-       event.defaultPrevented();       olur böylelikle enter'a basınca submit olması engellenemiş olur.  
-    }                                  */  
+                                        
+    handleFormSubmit = (event) =>{    // Bu metodu konyunca formun varsayılan sumbmit özelliği engellenmiş 
+       event.defaultPrevented();      // olur böylelikle enter'a basınca submit olması engellenemiş olur.  
+    }                                    
                                                            
     render() {
         return (
