@@ -454,7 +454,9 @@ const MovieList =(props) =>{
 }
 
 ```
-## defaultPrevented
+## DefaultPrevented
+
+<p>Form elemanın varsayılan davranışını engelmek için kullanılan bir metotdur.Yani eğer bu metodu submit metodunu altına koymazsak eğer rastgele enter'a basarsak form submit olur ki bu istediğimiz bir durum değil biz event'i butona tıklayınca vb. işlemler ile olmasını istiyoruz.</p>
 
 ```javascript
 import React, {Component} from 'react';
