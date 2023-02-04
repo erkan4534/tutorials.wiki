@@ -454,6 +454,39 @@ const MovieList =(props) =>{
 }
 
 ```
+## defaultPrevented
+
+```javascript
+import React, {Component} from 'react';
+
+class SearchBar extends Component {
+
+    state = {
+        searchQuery:""
+    }
+
+    handleFormSubmit = (event) =>{
+        event.defaultPrevented();
+    }
+    render() {
+        return (
+            <form onSubmit={this.handleFormSubmit}>
+                <div className="row mb-5">
+                    <div className="col-12">
+                       <input onChange={(event)=>this.setState({searchQuery:event.target.value})}
+                              type="text"
+                              className="form-control"
+                              placeholder="Search a movie"
+                              value={this.state.searchQuery}
+                       />
+                    </div>
+                </div>
+            </form>
+        )
+    }
+}
+
+```
 
 ## ReactStrap
 
