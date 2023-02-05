@@ -980,6 +980,10 @@ do{
 
 ```
 
+## String
+### indexOf
+
+
 ***
 ## Document Object
 
