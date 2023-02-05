@@ -983,6 +983,15 @@ do{
 ## String
 ### indexOf
 
+<p>Bir string'deki veya array'deki aranan ilk elemanın pozisyonunu bulur eğer bulamazsa -1 döner.</p>
+
+```javascript
+
+let text = "Hello world, welcome to the universe.";
+let result = text.indexOf("welcome");
+console.log(result); //13
+
+```
 
 ***
 ## Document Object
