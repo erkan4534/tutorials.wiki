@@ -514,6 +514,8 @@ Start JSON Server
 
 **json-server --watch db.json**
 
+https://jsonplaceholder.typicode.com/
+
 ## ReactStrap
 
 <p>Reactstrap bootstrap’in uygulanmasını sağlayan bir kütüphanedir.</p>
