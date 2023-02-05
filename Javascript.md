@@ -1010,6 +1010,15 @@ let result = text.indexOf("e");
 console.log(result); //1
 
 ```
+<p>indexOf ile belli bir pozisyondan sonraki ilk elemanın pozisyonun bul şekilde pozisyon vererek de işlem yapılabilir.Aşağıdaki örnekte 5 pozisyonundan sonraki ilk "e" harfinin poziyonu 14 dür.</p>
+
+```javascript
+
+let text = "Hello world, welcome to the universe.";
+let result = text.indexOf("e",5);
+console.log(result);//14
+
+```
 
 ***
 ## Document Object
