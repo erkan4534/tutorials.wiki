@@ -1019,6 +1019,15 @@ let result = text.indexOf("e",5); //string.indexOf(searchvalue, start)
 console.log(result);//14
 
 ```
+<p>Arrayde de aynı string'deki gibi aynı işlemler yapılabilmektedir.</p>
+
+```javascript
+
+let languages = ["Java", "JavaScript", "Python", "JavaScript"];
+let index = languages.indexOf("Python");
+console.log(index);//2
+
+```
 
 ***
 ## Document Object
