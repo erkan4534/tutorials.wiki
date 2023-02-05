@@ -516,7 +516,7 @@ Start JSON Server
 
 https://jsonplaceholder.typicode.com/
 
-https://github.com/typicode/json-server
+https://github.com/typicode/json-server  (json server kurulumu ve fake database kurulumu hakkından bilgileri bulabilirsiniz.)
 
 ## ReactStrap
 
