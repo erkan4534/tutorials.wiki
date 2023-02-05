@@ -1001,6 +1001,15 @@ let result = text.indexOf("Welcome");
 console.log(result); //-1
 
 ```
+<p>Aranan eleman birden fazla ise array'deki veya string'deki ilk elemanın pozisyonunu getirir.</p>
+
+```javascript
+
+let text = "Hello world, welcome to the universe.";
+let result = text.indexOf("e");
+console.log(result); //1
+
+```
 
 ***
 ## Document Object
