@@ -992,7 +992,7 @@ let result = text.indexOf("welcome");
 console.log(result); //13
 
 ```
-indexOf case sensitive dir.Büyük küçük harf duyarlılığı vardır.
+indexOf **case sensitive** dır.Büyük küçük harf duyarlılığı vardır.
 
 ```javascript
 
