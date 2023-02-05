@@ -491,7 +491,7 @@ class SearchBar extends Component {
 
 ```
 
-## Install JSON Server
+## install JSON Server
 
 **npm install json-server**
 
