@@ -983,13 +983,22 @@ do{
 ## String
 ### indexOf
 
-<p>Bir string'deki veya array'deki aranan ilk elemanın pozisyonunu bulur eğer bulamazsa -1 döner.</p>
+<p>Bir string'deki veya array'deki aranan elemanın pozisyonunu bulur eğer bulamazsa -1 döner.Aranan eleman birden fazla ise array'deki veya string'deki ilk elemanın pozisyonunu getirir.</p>
 
 ```javascript
 
 let text = "Hello world, welcome to the universe.";
 let result = text.indexOf("welcome");
 console.log(result); //13
+
+```
+indexOf case sensitive dir.Büyük küçük harf duyarlılığı vardır.
+
+```javascript
+
+let text = "Hello world, welcome to the universe.";
+let result = text.indexOf("Welcome");
+console.log(result); //-1
 
 ```
 
