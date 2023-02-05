@@ -491,11 +491,10 @@ class SearchBar extends Component {
 
 ```
 
-
-
 ## Install JSON Server
 
-**npm install -g json-server**
+**npm install json-server**
+
 Create a db.json file with some data
 
 ```json
@@ -511,11 +510,9 @@ Create a db.json file with some data
 }
 
 ```
-
 Start JSON Server
 
 **json-server --watch db.json**
-
 
 ## ReactStrap
 
