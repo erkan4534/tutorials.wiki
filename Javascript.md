@@ -2463,7 +2463,25 @@ myFunction().then(
 );
 
 ```
-Eğer **async** fonksiyonyon içerisinde bir işlemin sonuçlanmasını bekletmek istiyorsa **await** keywor'ü kullanılır bu keyword ile yapılan işlem bitmeden diğer işleme sistem geçmez. **await** keyword'ü sadece başında async yazan fonksiyonlar içerisinde kullanılır.
+<p>Eğer **async** fonksiyonyon içerisinde bir işlemin sonuçlanmasını bekletmek istiyorsa **await** keywor'ü kullanılır bu keyword ile yapılan işlem bitmeden diğer işleme sistem geçmez. **await** keyword'ü sadece başında async yazan fonksiyonlar içerisinde kullanılır.<p/>
+
+**Example:**
+
+```javascript
+
+   async componentDidMount() {
+        const  baseURL  ="http://localhost:3002/movies";
+        const response = await fetch(baseURL); //Tüm filmler çekilene kadar bekler sonra bir sonraki code çalışmaya devam eder
+        console.log(response);
+        const data = await response.json(); //Tüm response json tipine parse edilene kadar bekler sonra bir sonraki code bloğu çalışmaya devam eder.
+        console.log(data);
+        this.setState({movies:data})
+    }
+    
+
+```
+
+
 
 
 ## Fetch
