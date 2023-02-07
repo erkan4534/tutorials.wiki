@@ -319,7 +319,7 @@ this.setState((state)=>({movies:newMovieList})) //call back fonsiyonu kullanılm
 
 ![image](https://user-images.githubusercontent.com/8522891/213868115-82ea6f7b-9911-4d3b-a93d-479d0c4f80f7.png)
 
-* **componentDidMount()**  Component mount olduktan sonra yani tree içerisine yerleştirildikten sonra hemen çalışan metotdur.State'ler eğer componetDidMount içerisine yazılırsa render metodu bir daha çalışır.
+* **componentDidMount()**  Component mount olduktan sonra yani tree içerisine yerleştirildikten sonra hemen çalışan metotdur.Yani componentler dom'a yerleştik sonra çalışan metotdur.State'ler eğer componetDidMount içerisine yazılırsa render metodu bir daha çalışır.
 * **componentDidUpdate()** Component'de update işlemi olduktan sonra çalışan metotdur.Bu metot component ilk initial render olduğu zaman çalışmaz sonradan update işlemi olduğu zaman çalışır.
 * **componentWillUnmount()** Component unmount olmadan önce  yani silinmeden önce çalışan metotdur.
 
