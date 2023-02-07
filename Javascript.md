@@ -2429,8 +2429,8 @@ result: HATA:  2 SAYI GIRMENIZ GEREKIR
 ```
 ## Async
 
-<p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
-ile mesaj alınıp başka metoda gönderilerek işlem yapılabilir.</p>
+<p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metotun sonucu fonksiyon ile alınabilir ve başka metota gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
+ile mesaj alınıp başka metota gönderilerek işlem yapılabilir.</p>
 
 ```javascript
 
@@ -2441,7 +2441,7 @@ function myDisplayer(some) {
 async function myFunction() {return "Hello";}
 
 myFunction().then(
-  function(value) {myDisplayer(value);},
+  function(value) {myDisplayer(value);}, //Burada sadece başarılı sonuc dönen metot çalışır hata almadığında dolayı hata alan metot çalışmaz.
   function(error) {myDisplayer(error);}
 );
 
