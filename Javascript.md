@@ -2465,7 +2465,7 @@ myFunction().then(
 ```
 <p>Eğer **async** fonksiyonyon içerisinde bir işlemin sonuçlanmasını bekletmek istiyorsa **await** keywor'ü kullanılır bu keyword ile yapılan işlem bitmeden diğer işleme sistem geçmez. **await** keyword'ü sadece başında async yazan fonksiyonlar içerisinde kullanılır.<p/>
 
-**Example:**
+<b>Example:</b>
 
 ```javascript
 
@@ -2477,7 +2477,6 @@ myFunction().then(
         console.log(data);
         this.setState({movies:data})
     }
-    
 
 ```
 
