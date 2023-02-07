@@ -2429,7 +2429,8 @@ result: HATA:  2 SAYI GIRMENIZ GEREKIR
 ```
 ## Async
 
-<p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.</p>
+<p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
+ile mesaj alınıp başka metoda gönderilerek işlem yapılabilir.</p>
 
 ```javascript
 
@@ -2446,6 +2447,22 @@ myFunction().then(
 
 ```
 **result:Hello**
+
+<p>İstersek sadece error sonucu yakalayan metodu kullanmayıp sadece normal başarılı sonucu veren metodu kullanabiliriz</p>
+
+```javascript
+
+function myDisplayer(some) {
+  console.log(some)
+}
+
+async function myFunction() {return "Hello";}
+
+myFunction().then(
+  function(value) {myDisplayer(value);}
+);
+
+```
 
 ## Fetch
 <p> <b>fetch()</b> asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
