@@ -2463,7 +2463,7 @@ myFunction().then(
 );
 
 ```
-Eğer **async** fonksiyonyon içerisinde bir işlemin sonuçlanmasını bekletmek istiyorsa **await **keywor'ü kullanılır bu keyword ile yapılan işlem bitmeden diğer işleme sistem geçmez.**await **keyword'ü sadece başında async yazan fonksiyonlar içerisinde kullanılır.
+Eğer **async** fonksiyonyon içerisinde bir işlemin sonuçlanmasını bekletmek istiyorsa **await** keywor'ü kullanılır bu keyword ile yapılan işlem bitmeden diğer işleme sistem geçmez. **await** keyword'ü sadece başında async yazan fonksiyonlar içerisinde kullanılır.
 
 
 ## Fetch
