@@ -2429,6 +2429,23 @@ result: HATA:  2 SAYI GIRMENIZ GEREKIR
 ```
 ## Async
 
+<p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.</p>
+
+```javascript
+
+function myDisplayer(some) {
+  console.log(some)
+}
+
+async function myFunction() {return "Hello";}
+
+myFunction().then(
+  function(value) {myDisplayer(value);},
+  function(error) {myDisplayer(error);}
+);
+
+```
+
 ## Fetch
 <p> <b>fetch()</b> asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
 
