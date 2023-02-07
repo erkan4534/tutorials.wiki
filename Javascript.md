@@ -2434,7 +2434,7 @@ result: HATA:  2 SAYI GIRMENIZ GEREKIR
 ```javascript
 
 function myDisplayer(some) {
-  console.log(some)
+  console.log(some) //Hello
 }
 
 async function myFunction() {return "Hello";}
@@ -2445,6 +2445,7 @@ myFunction().then(
 );
 
 ```
+**result:Hello**
 
 ## Fetch
 <p> <b>fetch()</b> asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
