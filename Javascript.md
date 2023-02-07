@@ -2428,5 +2428,5 @@ result: HATA:  2 SAYI GIRMENIZ GEREKIR
 
 ```
 ## Fetch
-<p>**fetch()** asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
+<p> **fetch()** asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
 
