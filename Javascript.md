@@ -2528,8 +2528,12 @@ Diğer kısma geçmeden önce promise yapısı ile ilgili <b>promise.all( )</b> 
 
 ## Async
 
-<p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
-ile mesaj alınıp başka metoda gönderilerek işlem yapılabilir.</p>
+<p>
+Async/Await yapısı asynchronous işlemleri daha anlaşılması kolay bir hale getiren ECMAScript 2017 ile kullanıma sunulan promise tabanlı bir Javascript özelliğidir.
+
+Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
+ile mesaj alınıp başka metoda gönderilerek işlem yapılabilir.
+</p>
 
 ```javascript
 
@@ -2579,8 +2583,30 @@ myFunction().then(
 
 ```
 
+<p>Aşağıdaki örnekte gördüğünüz gibi A,B ve C harflerini sırayla yazdırdık.Ayrıca <b>addAll()</b> fonksiyonu içinde geçen <b>async</b> sözcüğü JavaScript’in <b>async/await</b> sözdizimini kullandığımızı bilmesini sağlar ve Await kullanmak istiyorsanız bu sözcüğü kullanmanız şarttır. Aksi taktirde hata alırsınız.</p>
 
+<p>Async-Await özelliği istek atarken ve o istekten dönen cevaplara göre işlem yapıyorsak sık kullanılan bir yapıdır.</p>
 
+```javascript
+
+function addString(previous, current) {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      resolve(previous + " " + current);
+    }, Math.floor(Math.random() * 100) + 1);
+  });
+}
+async function addAll() {
+  let toPrint = await addString("", "A");
+  toPrint = await addString(toPrint, "B");
+  toPrint = await addString(toPrint, "C");
+  console.log(toPrint);
+}
+addAll();
+
+//Output: A B C
+
+```
 
 ## Fetch
 <p> <b>fetch()</b> asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
