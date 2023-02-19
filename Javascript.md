@@ -2479,6 +2479,42 @@ addTwoNumbers(4,'8')
 result: HATA:  2 SAYI GIRMENIZ GEREKIR
 
 ```
+
+<p>
+Gördüğünüz gibi callback kullanmak yerine tüm fonksiyonu bir promise içerisine koyduk. Bu promise sonucunda fonksiyonumuz ya resolve olacak ya da reject. Ayrıca promiselerde eğer işlem başarılı olursa then( ) , başarısız olursa ve hata durumu olursa catch( ) fonksiyonlarının içine girer. Bu yapıya ise <b>Promise Chain</b> denir.
+</p>
+
+<p>Aşağıdaki örnekte A,B,C harflerini sırası ile yazdırmak için promise kullanılmıştır eğer promise kullanılmasaydı setTimeout fonsiyonundan dolayı sıra ile yazılmazdı.Gördüğünüz gibi A,B, C harflerini sırayla yazdırmayı başardık. Kod yapısına baktığımızda ise ilk fonksiyonun diğer fonksiyonun sonucunu return ettiğini ve sonucun bir sonraki fonsiyona gönderildiğini görürüz.</p>
+
+```javascript
+
+function addString(previous, current) {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      resolve(previous + " " + current);
+    }, Math.floor(Math.random() * 100) + 1);
+  });
+}
+
+function addAll() {
+  addString("", "A")
+    .then((result) => {
+      return addString(result, "B");
+    })
+    .then((result) => {
+      return addString(result, "C");
+    })
+    .then((result) => {
+      console.log(result);
+    })
+    .catch((error) => console.log(error));
+}
+addAll();
+
+//Output: A B C
+
+```
+
 ## Async
 
 <p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
