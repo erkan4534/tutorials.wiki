@@ -2244,6 +2244,63 @@ Console çıktısı aşağıdaki gibidir:
 */
 
 ```
+
+<p>Callback fonsiyonlarda bir işlem tamamlandıktan sonra diğer işlemin geçmesini sağlamak için iç içe callback fonsiyonu kullanılır.Örneği aşağıdaki örnekte A,B,C harflerini sıra ile yazmak istiyoruz lakin setTimeout fonksiyonu kullanıldığında dolayı her defasında  farklı sıra gelmektedir.</p>
+
+<p>Her ne kadar sırayla çağırılmış olsalar da printAll fonksiyonu her çağırıldığında A, B, C harfeleri farklı sırayla loglanır.<b>printString</b> fonksiyonu asynchronous çalışır. A, B, C için her fonksiyon sırayla çalıştırılır ancak setTimeOut fonksiyonundan dolayı farklı zamanlarda gercekleşirler. Bu da A, B, C harflerinin farklı sırayla loglanmasına sebep olur.</p>
+
+```javascript
+
+function printString(string) {
+  setTimeout(() => {
+    console.log(string);
+  }, Math.floor(Math.random() * 100) + 1);
+}
+
+function printAll() {
+  printString("A");
+  printString("B");
+  printString("C");
+}
+printAll();
+
+```
+
+<p>Callback fonksiyonları bağımsız bir değişken olarak başka bir fonksiyona geçirilen ve ilk fonksiyonun işlemi tamamlandıktan sonra diger fonksiyonun işlevini başlatan fonksiyonlardır. Callbackler genellikle asynchronous işlemler tamamlandıktan sonra kod yürütülmesine devam etmek için kullanılır.</p>
+
+<p>
+Gördüğünüz gibi bu sefer A,B, C harflerini sırayla yazdırmayı başardık lakin kodumuz oldukça karışık gözüküyor. Zaten callbakleri nerede ve ne zaman kullanacağımıza bu nedenle özen göstermeliyiz. Çünkü fonksiyon içinde fonksiyonları kullanmaya başladıkça kodu okumak gittikçe zorlaşacak ve zamanla <b>Callback Hell</b> adı verilen problem ortaya çıkacak
+</p>
+
+```javascript
+function addString(previous, current, callback){
+  setTimeout(() => {
+      callback((previous + ' ' + current))
+    },Math.floor(Math.random() * 100) + 1
+  )
+}
+
+function addAll(){
+  addString('', 'A', result => {
+    addString(result, 'B', result => {
+      addString(result, 'C', result => {
+       console.log(result)
+      })
+    })
+  })
+}
+addAll()
+
+//Output:
+A B C
+
+```
+
+
+
+
+
+
 ### Promise
 
 <p>Promise asynchronous işlem yapmımızı sağlan javascript nesnesidir.</p>
