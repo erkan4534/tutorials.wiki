@@ -2303,7 +2303,7 @@ A B C
 
 ### Promise
 
-<p>Promise asynchronous işlem yapmımızı sağlan javascript nesnesidir.</p>
+<p>Promise asynchronous işlem yapmımızı sağlan javascript nesnesidir.Promiseler, <b>Callback Hell</b> durumundan kaçınmak için ve beklenmeyen durumla karşılaşıldığında hata kontrolünün daha rahat yapılabilmesi için geliştirilmiş ES6 olarak bilinen ECMAScript 2015 ile bize sunulan asynchronous bir yapıdır.</p>
 <p>Promise yaratılırken parametre olarak gönderilen function'na executer function denir.Bu function  resolve ve reject olmak üzere iki parametre 
 alır.Resolve yapılan işlemin başarılı olduğunu belirtir.Reject ise yapılan işlemin başarısız olduğunu gösterir.</p>
  
@@ -2484,7 +2484,7 @@ addTwoNumbers(4,'8')
 result: HATA:  2 SAYI GIRMENIZ GEREKIR
 
 ```
-## Async
+### Async
 
 <p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
 ile mesaj alınıp başka metoda gönderilerek işlem yapılabilir.</p>
