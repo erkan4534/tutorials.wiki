@@ -2515,6 +2515,14 @@ addAll();
 
 ```
 
+Diğer kısma geçmeden önce promise yapısı ile ilgili <b>promise.all( )</b> ve <b>promise.race( )</b>, <b>promise.allSettled( )</b> ve <b>promise.any( )</b> özelliklerinden de bahsetmek istiyorum.
+
+<b>Promise.all( )</b>, birden fazla promise tek bir <b>then( )</b> ve <b>catch( )</b> ile yazılabiliyor. Promise’lerden biri <b>reject( )</b> olursa direk <b>catch( )</b>’e girer. Tüm Promise başarıyla tamamlanmasını bekler.
+<b>Promise.race( )</b>, ise promiselerden en önce hangi promise tamamlanırsa onun sonucunu alır.
+<b>Promise.allSettled( )</b>, tüm Promise başarılı, başarısız işletimleri bitince sonuçlarını status leri ile birlikte geriye döner.
+<b>Promise.any( )</b>, bu yöntem, yerine getiren ilk promisi döndürmek için kullanışlıdır. Bir promise yerine getirildikten sonra kısa devre yapar, bu nedenle bir resolve olmuş bir promise bulduktan sonra diğer promiselerin tamamlanmasını beklemez.
+
+
 ## Async
 
 <p>Fonksiyon önüne async yazdığımız zaman o fonksiyon artık asekron olur ve geriye promise döner.Aşağıdaki örnekte aynı promise gibi then ile asekron metodun sonucu fonksiyon ile alınabilir ve başka metoda gönderilerek işlemler yapılabilir, aynı şekilde error varsa da error fonksiyon 
