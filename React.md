@@ -514,6 +514,10 @@ Start JSON Server
 
 **json-server --watch db.json**
 
+Farklı bir port ile çalıştırmak istersek <b>--port</b> parametresini kullanırız.
+
+**json-server --watch db.json --port 3004**
+
 https://jsonplaceholder.typicode.com/
 
 https://github.com/typicode/json-server   (json server kurulumu ve fake database kurulumu hakkından bilgileri bulabilirsiniz)
