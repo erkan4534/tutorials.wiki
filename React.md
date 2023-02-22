@@ -524,11 +524,15 @@ https://github.com/typicode/json-server   (json server kurulumu ve fake database
 
 https://www.npmjs.com/package/json-server (Aynı şekilde json server kurulumu ve fake database kurulumu hakkından burada da bilgileri bulabilirsiniz)
 
-## axios
+## Axios
 
 <p>Axios http istekleri yapmamızı sağlayan promise tabanlı bir kütüphanedir.Projeye npm i axios komutu ile eklenmelidir.</p>
 
 https://www.npmjs.com/package/axios
+
+## Fetch
+
+fetch() asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.Bu fonksiyon direk javascript içersinden gelmektedir.Ekstradan proje npm paketleri ile yüklemeye gerek yoktur.
 
 ## ReactStrap
 
