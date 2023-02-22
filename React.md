@@ -526,13 +526,9 @@ https://www.npmjs.com/package/json-server (Aynı şekilde json server kurulumu v
 
 ## axios
 
-```javascipt
-
 <p>Axios http istekleri yapmamızı sağlayan promise tabanlı bir kütüphanedir.Projeye npm i axios komutu ile eklenmelidir.</p>
 
 https://www.npmjs.com/package/axios
-
-```
 
 ## ReactStrap
 
