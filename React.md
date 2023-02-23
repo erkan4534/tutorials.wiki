@@ -526,7 +526,7 @@ https://www.npmjs.com/package/json-server (Aynı şekilde json server kurulumu v
 
 ## Axios
 
-<p>Axios http istekleri yapmamızı sağlayan promise tabanlı bir kütüphanedir.Projeye npm i axios komutu ile eklenmelidir.</p>
+<p>Axios http istekleri yapmamızı sağlayan promise tabanlı bir kütüphanedir.Projeye <b>npm i axios</b> komutu ile eklenmelidir.</p>
 
 https://www.npmjs.com/package/axios
 
