@@ -530,9 +530,57 @@ https://www.npmjs.com/package/json-server (Aynı şekilde json server kurulumu v
 
 https://www.npmjs.com/package/axios
 
+```javascipt
+   async componentDidMount() {
+        const  baseURL  ="http://localhost:3002/movies";
+        const response = await axios.get(baseURL);
+        console.log(response.data);
+        this.setState({movies:response.data})
+    }
+```
+
+```javascript
+  deleteMovie = async (movie)=>{
+        const  baseURL  = `http://localhost:3002/movies/${movie.id}`;
+        await axios.delete(baseURL);
+        const newMovieList = this.state.movies.filter(
+            m=>m.id!==movie.id
+        );
+
+        this.setState((state)=>({
+            movies:newMovieList
+        }))
+    }
+```
+
 ## Fetch
 
 fetch() asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.Bu fonksiyon direk javascript içersinden gelmektedir.Ekstradan proje npm paketleri ile yüklemeye gerek yoktur.
+
+```javascript
+ async componentDidMount() {
+        const  baseURL  ="http://localhost:3002/movies";
+        const response = await fetch(baseURL);
+        console.log(response);
+        const data = await response.json();
+        console.log(data);
+        this.setState({movies:data})
+  }
+```
+```javascript
+  deleteMovie = async (movie)=>{
+            const  baseURL  = `http://localhost:3002/movies/${movie.id}`;
+            await fetch(baseURL,{
+                method:"DELETE"
+            })
+
+            const newMovieList = this.state.movies.filter(
+                m=>m.id!==movie.id
+            );
+
+            this.setState((state)=>({movies:newMovieList}))
+    }
+```
 
 ## ReactStrap
 
