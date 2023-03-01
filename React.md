@@ -534,8 +534,9 @@ https://www.npmjs.com/package/axios
    async componentDidMount() {
         const  baseURL  ="http://localhost:3002/movies";
         const response = await axios.get(baseURL);
-        console.log(response.data);
-        this.setState({movies:response.data})
+        console.log(response.data);           //axios kütüphanesi ile direk datayı fetch fonksiyondaki gibi json'na parse etmeden response.data şeklinde 
+        this.setState({movies:response.data}) //kullanabiliyoruz.Çünkü response.data zaten geriye json format dönmektedir
+        
     }
 ```
 
@@ -562,9 +563,9 @@ fetch() asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur v
         const  baseURL  ="http://localhost:3002/movies";
         const response = await fetch(baseURL);
         console.log(response);
-        const data = await response.json();
-        console.log(data);
-        this.setState({movies:data})
+        const data = await response.json(); //fetch fonksiyonu ile data çekildikten sonra response json'na çevrilmesi gerekiyor.Bunun için json() metodu 
+        console.log(data);                  //kullanılır.
+        this.setState({movies:data})      
   }
 ```
 
