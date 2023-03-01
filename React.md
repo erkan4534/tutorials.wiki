@@ -530,7 +530,7 @@ https://www.npmjs.com/package/json-server (Aynı şekilde json server kurulumu v
 
 https://www.npmjs.com/package/axios
 
-```javascipt
+```javascript
    async componentDidMount() {
         const  baseURL  ="http://localhost:3002/movies";
         const response = await axios.get(baseURL);
@@ -558,7 +558,6 @@ https://www.npmjs.com/package/axios
 fetch() asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.Bu fonksiyon direk javascript içersinden gelmektedir.Ekstradan proje npm paketleri ile yüklemeye gerek yoktur.
 
 ```javascript
-
  async componentDidMount() {
         const  baseURL  ="http://localhost:3002/movies";
         const response = await fetch(baseURL);
@@ -567,7 +566,6 @@ fetch() asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur v
         console.log(data);
         this.setState({movies:data})
   }
-
 ```
 
 ```javascript
