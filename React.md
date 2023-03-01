@@ -567,6 +567,7 @@ fetch() asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur v
         this.setState({movies:data})
   }
 ```
+
 ```javascript
   deleteMovie = async (movie)=>{
             const  baseURL  = `http://localhost:3002/movies/${movie.id}`;
