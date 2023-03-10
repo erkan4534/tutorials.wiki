@@ -3525,7 +3525,123 @@ public interface StrategyFactory<S> extends Factory<S> {
 	public void register();
 
 }
-							
+
+
+package com.avivasa.maf.service.individual.selfservice.enums;
+
+import com.avivasa.maf.service.individual.selfservice.model.SendPensionExitDocumentModelDto;
+import com.avivasa.maf.util.MafUtils;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import org.apache.commons.lang.StringUtils;
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+
+/**
+ *     TRANSFER_NOTIFICATION_LIST,//Aktarım Bildirim Cetveli
+ *     TRANSFER_INFO_FORM,//Aktarım Bilgi Formu
+ *     TRANSFER_DEMAND_FORM;//Aktarım Talep Formu
+ *
+ *
+ *     TRANSFER_NOTIFICATION_LIST,
+ * 	   TRANSFER_INFO_FORM,
+ * 	   TRANSFER_DEMAND_FORM;
+ */
+
+@AllArgsConstructor
+@NoArgsConstructor
+@Getter
+public enum TransferDocumentModelEnum {
+
+	TRANSFER_INFO_FORM(1,
+			        "Aktarım Bilgi Formu",
+			"E{contractNo} Aktarım Bilgi Formu"),
+
+	TRANSFER_DEMAND_FORM(2,
+			        "Aktarım Talep Formu",
+			"E{contractNo} Aktarım Talep Formu"),
+
+	TRANSFER_NOTIFICATION_LIST(3,
+					"Aktarım Bildirim Cetveli",
+			"E{contractNo} Aktarım Bildirim Cetveli"),
+
+	ACCOUNT_COMBINE_DEMAND_FORM(4,
+			        "Hesap Birleştirme Talep Formu",
+			"E{contractNo} Hesap Birleştirme Talep Formu"),
+
+	ACCOUNT_COMBINE_NOTIFICATION_LIST(5,
+			        "Hesap Birleştirme Bildirim Cetveli",
+			"E{contractNo} Hesap Birleştirme Bildirim Cetveli"),
+
+	ACCOUNT_COMBINE_DEMAND_FORM_FOR_IGES(6,
+			"Birikimlerin Transferi Talep Formu",
+			"E{contractNo} Birikimlerin Transferi Talep Formu"),
+
+	ACCOUNT_COMBINE_NOTIFICATION_LIST_FOR_IGES(7,
+			"Birikimlerin Transferi Bildirim Cetveli",
+			"E{contractNo} Birikimlerin Transferi Bildirim Cetveli"),
+
+	TRANSFER_EMPTY(8,"","");
+
+	private Integer key;
+	private String name;
+	private String attachmentName;
+
+	public static TransferDocumentModelEnum findDocumentWithKey(Integer key){
+	   return Arrays.stream(TransferDocumentModelEnum.values()).
+			   filter(val->val.key==key).
+			   findFirst().
+			   orElse(TRANSFER_EMPTY);
+	}
+
+	public static String getAttachmentName(Integer key) {
+		String attachmentName =findDocumentWithKey(key).getAttachmentName();
+		return attachmentName!=null?attachmentName:StringUtils.EMPTY;
+	}
+
+	public static boolean hasTransferDocument(List<SendPensionExitDocumentModelDto> exitDocuments){
+
+		List<String> documentKeyList = exitDocuments.stream().
+				filter(a->a.getIsTransfer()).
+				map(b->findDocumentWithKey(b.getDocumentKey()).getName()).
+				collect(Collectors.toList());
+
+		if(MafUtils.isEmpty(documentKeyList)){
+			return false;
+		}
+
+		return true;
+	}
+
+	public static String getTransferDocumentNameInfo(List<SendPensionExitDocumentModelDto> exitDocuments){
+
+		if(!hasTransferDocument(exitDocuments)){
+			return StringUtils.EMPTY;
+		}
+
+		List<String> documentKeyList = exitDocuments.stream().
+				                        filter(a->a.getIsTransfer()).
+				                        map(b->findDocumentWithKey(b.getDocumentKey()).getName()).
+										collect(Collectors.toList());
+
+
+
+		StringBuilder documentName = new StringBuilder();
+
+		for (String docName :documentKeyList) {
+			documentName.append(docName);
+			documentName.append(" , ");
+		}
+
+		documentName.delete(documentName.length()-3, documentName.length()) ;
+
+
+		return documentName.toString();
+	}
+}
+						
 					
 
 
