@@ -29,8 +29,9 @@ public class TersdenYazdirma {
 		System.out.println(buffer.toString());	
 	}	
 }
+```
 
-
+```java
 public class TersdenYazdirma {
 
     public static void main(String[] args) {
