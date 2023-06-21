@@ -2613,6 +2613,7 @@ addAll();
 
 ## JavaScript Array splice() Method
 
+<b>Example<b/>
 ```javascript
 let webDvlop = ["HTML", "CSS", "JS", "Bootstrap"];
  
@@ -2637,7 +2638,7 @@ JS
 HTML,CSS,PHP,React,React_Native,Bootstrap
 */
 ```
-
+<b>Example<b/>
 ```javascript
 let languages = ['C++', 'Java', 'Html', 'Python', 'C'];
  
