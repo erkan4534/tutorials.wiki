@@ -2628,4 +2628,11 @@ console.log(removed);
 // index from the ending
 webDvlop.splice(-2, 0, 'React')
 console.log(webDvlop)
+
+// Output:
+HTML,CSS,JS,Bootstrap
+HTML,CSS,PHP,React_Native,Bootstrap
+JS
+HTML,CSS,PHP,React,React_Native,Bootstrap
+
 ```
