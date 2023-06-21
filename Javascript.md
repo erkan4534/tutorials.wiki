@@ -2613,7 +2613,7 @@ addAll();
 
 ## Array splice() Method
 
-<p> <b>Array splice()</b> metodu array'e eleman ekleme veya silme için kullanılan bir metotdur.Üçtane parametresi vardır.İlk parametre index dir,ekleme yapılacak veya silinecek index'i belirtir.Eğer silme yapılacaksa remove_count parametresine verilen index'den başlanarak silinecek eleman sayısı belirtilir.Eğer sıfır verilirse hiç bir silme olmaz,item_list parametresinede eklenecek yeni elemanlar virgülle belirtilir ve belirtilen index başlanarak eleman eklenir.</p>
+<p> <b>Array splice()</b> metodu array'e eleman ekleme veya silme için kullanılan bir metotdur.Üçtane parametresi vardır.İlk parametre index dir,ekleme yapılacak veya silinecek index'i belirtir.Eğer silme yapılacaksa remove_count parametresine verilen index'den başlanarak silinecek eleman sayısı belirtilir.Eğer sıfır verilirse hiç bir silme olmaz,item_list parametresinede eklenecek yeni elemanlar virgülle belirtilir ve belirtilen index başlanarak eleman eklenir.<b>splice()</b> metodu ile yapılan işlemlerde yeni bir array dönmez var olan array modifiye edilir.</p>
 
 <b>Array.splice( index, remove_count, item_list )</b>
 
