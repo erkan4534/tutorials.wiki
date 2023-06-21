@@ -2637,3 +2637,27 @@ JS
 HTML,CSS,PHP,React,React_Native,Bootstrap
 */
 ```
+
+```javascript
+let languages = ['C++', 'Java', 'Html', 'Python', 'C'];
+ 
+console.log(languages);
+ 
+// Add 'Julia' and 'Php' after removing 'Html'.
+let removed = languages.splice(2, 1, 'Julia', 'Php')
+ 
+console.log(languages);
+console.log(removed);
+ 
+// No Removing only Insertion from 2nd index from the ending
+languages.splice(-2, 0, 'Pascal')
+console.log(languages)
+
+/*
+Output:
+C++,Java,Html,Python,C
+C++,Java,Julia,Php,Python,C
+Html
+C++,Java,Julia,Php,Pascal,Python,C 
+*/
+```
