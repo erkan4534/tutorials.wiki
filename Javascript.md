@@ -2611,3 +2611,4 @@ addAll();
 ## Fetch
 <p> <b>fetch()</b> asekran olarak network sorguları yapmamızı sağlan bir fonksiyondur ve bize bir promise döner.</p>
 
+## JavaScript Array splice() Method
