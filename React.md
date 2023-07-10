@@ -325,7 +325,7 @@ this.setState((state)=>({movies:newMovieList})) //call back fonsiyonu kullanılm
 
 ## Event
 
-<p>Event olarak kullanılan metodun kullanım şekli iki şekilde dir.Comment olarak gerekli açakılama aşağıdaki örneklerde açıklanmıştır.</p>
+<p>Event olarak kullanılan metodun kullanım şekli iki şekilde dir.Comment olarak gerekli açıklama aşağıdaki örneklerde açıklanmıştır.</p>
 
 1. 
 ```javascript
