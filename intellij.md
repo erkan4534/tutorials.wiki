@@ -7,3 +7,4 @@
 * ctrl+P=constructor için info verir
 * ctrl+G=go to line
 * ctrl+alt+O=kullanılmaya import'ları temizler
+* ctrl+w = imlecin olduğu yeter seçim yapmaya yarar.
