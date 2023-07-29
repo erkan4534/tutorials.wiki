@@ -9,3 +9,4 @@
 * ctrl+alt+O=kullanılmaya import'ları temizler
 * ctrl+w = imlecin olduğu yeter seçim yapmaya yarar.
 * ctrl+alt+v=seçim yapılan string veya integer'ı otomatik olarak değişkene taşır.Seçim yapılmadan imleci kodun sonuna getirerek ctrl+alt+v dersekte yine olur.
+* alt+insert = bir çok seçenek sunar böylelik hızlı bir şekilde bazı işlemleri(getter,setter vb.) yapmamıza kolaylık sağlar.
