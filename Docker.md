@@ -11,8 +11,8 @@
 * docker version
 * docker top --help
 * docker run xxx  -->
-* docker container start -> name or id
-* docker container stop  -> name or id
+* docker container start(docker start) -> name or id
+* docker container stop (docker stop) -> name or id
 **ubuntu kurulumu**
 
 docker run -it ubuntu
