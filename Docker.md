@@ -15,7 +15,7 @@
 * docker container stop (docker stop) -> name or id
 * docker rm  -->id ile container lar silinir
 * docker rmi   --> id image silinir.
-
+* docker container prune  --> durdurulmuş olan tüm containerları siler
 
 
 
