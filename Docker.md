@@ -10,8 +10,9 @@
 * docker run hello-world
 * docker version
 * docker top --help
-* docker run xxx  --> 
-
+* docker run xxx  -->
+* docker container start -> name or id
+* docker container stop  -> name or id
 **ubuntu kurulumu**
 
 docker run -it ubuntu
