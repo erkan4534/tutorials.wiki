@@ -12,7 +12,7 @@
 * docker top --help
 * docker run xxx  --> 
 
-ubuntu kurulumu
+**ubuntu kurulumu**
 docker run -it ubuntu
 
 
