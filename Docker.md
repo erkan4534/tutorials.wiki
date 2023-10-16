@@ -13,6 +13,7 @@
 * docker run xxx  --> 
 
 **ubuntu kurulumu**
+
 docker run -it ubuntu
 
 
