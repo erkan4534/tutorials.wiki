@@ -10,6 +10,7 @@
 * docker run hello-world
 * docker version
 * docker top --help
+* docker run xxx  --> 
 
 
 
