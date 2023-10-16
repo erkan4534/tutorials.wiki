@@ -14,7 +14,7 @@
 * docker container start(docker start) -> name or id
 * docker container stop (docker stop) -> name or id
 * docker rm  -->id ile container lar silinir
-
+* docker rmi   --> id image silinir.
 
 
 
