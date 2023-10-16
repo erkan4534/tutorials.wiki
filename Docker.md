@@ -16,7 +16,7 @@
 * docker rm  -->id ile container lar silinir
 * docker rmi   --> id image silinir.
 * docker container prune  --> durdurulmuş olan tüm containerları siler
-
+* docker build -t erkan . --> erkan isminde bir image oluşturur
 
 
 **ubuntu kurulumu**
