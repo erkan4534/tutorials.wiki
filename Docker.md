@@ -13,9 +13,16 @@
 * docker run xxx  -->
 * docker container start(docker start) -> name or id
 * docker container stop (docker stop) -> name or id
-**ubuntu kurulumu**
+* docker rm  -->id ile container lar silinir
 
+
+
+
+
+**ubuntu kurulumu**
 docker run -it ubuntu
+
+
 
 
 
