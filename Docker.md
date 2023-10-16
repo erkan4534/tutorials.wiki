@@ -1,0 +1,12 @@
+
+docker images
+docker ps
+docker ps -a
+docker ls
+docker ls -a
+docker images
+docker container ps
+docker container ps -a
+
+
+
