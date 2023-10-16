@@ -17,7 +17,7 @@
 * docker rmi   --> id image silinir.
 * docker container prune  --> durdurulmuş olan tüm containerları siler
 * docker build -t erkan . --> erkan isminde bir image oluşturur
-
+* docker push --> iamge ismi verilerek docker hub'a push'lama yapılır.
 
 **ubuntu kurulumu**
 docker run -it ubuntu
