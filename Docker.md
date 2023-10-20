@@ -29,7 +29,7 @@
 
 * docker top --help
 
-* docker run hello-world  ==  docker contaniner run hello-world**  eğe localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
+* docker run hello-world  ==  docker contaniner run hello-world  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
 
 * docker container start(docker start) -> name or id
 
