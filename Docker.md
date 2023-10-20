@@ -5,27 +5,27 @@
 
 * **docker**
 
-* docker info 
+* **docker info** 
 
-* docker version
+* **docker version**
 
-* docker images
+* **docker images**
 
-* docker ps
+* **docker ps**
 
-* docker ps -a
+* **docker ps -a**
 
-* docker ls
+* **docker ls**
 
-* docker ls -a
+* **docker ls -a**
 
-* docker images
+* **docker images**
 
-* docker container ps
+* **docker container ps**
 
-* docker container ps -a
+* **docker container ps -a**
 
-* docker run hello-world
+* **docker run hello-world**
 
 * docker top --help
 
