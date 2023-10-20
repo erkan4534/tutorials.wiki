@@ -4,25 +4,45 @@
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/a9b1f702-59cc-4791-8c29-9820711e86fe)
 
 *** docker**
+
 *** docker info **
+
 *** docker version**
+
 *** docker images**
+
 *** docker ps**
+
 *** docker ps -a**
+
 *** docker ls**
+
 *** docker ls -a**
+
 *** docker images**
+
 *** docker container ps**
+
 *** docker container ps -a**
+
 *** docker run hello-world**
+
 *** docker top --help**
+
 *** docker run hello-world  ==  docker contaniner run hello-world**  eğe localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
+
 *** docker container start(docker start) -> name or id**
+
 *** docker container stop (docker stop) -> name or id**
+
 *** docker rm  -->**id ile container lar silinir
+
 *** docker rmi   -->** id image silinir.
+
 *** docker container prune  -->** durdurulmuş olan tüm containerları siler
+
 *** docker build -t erkan . -->** erkan isminde bir image oluşturur
+
 *** docker push -->** iamge ismi verilerek docker hub'a push'lama yapılır.
 
 **ubuntu kurulumu**
