@@ -1,7 +1,9 @@
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/4a8cef74-f29b-4729-9038-2533a1810645)
 
-
+* docker
+* docker info 
+* docker version
 * docker images
 * docker ps
 * docker ps -a
@@ -11,7 +13,6 @@
 * docker container ps
 * docker container ps -a
 * docker run hello-world
-* docker version
 * docker top --help
 * docker run xxx  -->
 * docker container start(docker start) -> name or id
