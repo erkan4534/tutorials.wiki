@@ -50,7 +50,8 @@
 **docker run -it ubuntu**
 
 * docker container run -d -p 80:80  --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.
-
+* docker ile container taratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz.
+örnek: docker container run --name denemecon 80:80 ozgurozturknet/adanzyedocker
 
 
 
