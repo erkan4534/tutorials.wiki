@@ -1,6 +1,9 @@
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/4a8cef74-f29b-4729-9038-2533a1810645)
 
+![image](https://github.com/erkan4534/tutorials/assets/8522891/a9b1f702-59cc-4791-8c29-9820711e86fe)
+
+
 * docker
 * docker info 
 * docker version
@@ -14,7 +17,7 @@
 * docker container ps -a
 * docker run hello-world
 * docker top --help
-* docker run xxx  -->
+* docker run hello-world  ==  docker contaniner run hello-world  eğe localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
 * docker container start(docker start) -> name or id
 * docker container stop (docker stop) -> name or id
 * docker rm  -->id ile container lar silinir
