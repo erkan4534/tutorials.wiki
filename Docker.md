@@ -45,7 +45,8 @@
 
 * **docker push**--> iamge ismi verilerek docker hub'a push'lama yapılır.
 
-* ubuntu kurulumu
+* _ubuntu kurulumu_
+
 **docker run -it ubuntu**
 
 
