@@ -51,10 +51,9 @@
 
 * docker container run -d -p 80:80  --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.
 
-* docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz. <pre>**örnek:**  docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker</pre>
+* docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz. <pre>**örnek:** docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker</pre>
 
 * **container exec -it containerName sh**
 
-docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.
-<pre>**örnek:** docker container exec -it websunucu sh</pre>
+docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.<pre>**örnek:** docker container exec -it websunucu sh</pre>
 
