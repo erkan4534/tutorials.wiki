@@ -51,7 +51,7 @@
 
 * docker container run -d -p 80:80  --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.
 
-* docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz.n/**örnek:**  docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker
+* docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz./n**örnek:**  docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker
 
 * **container exec -it containerName sh**
 
