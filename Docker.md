@@ -56,6 +56,7 @@
 **örnek:**  docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker
 
 * **container exec -it containerName sh**
+
 docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.
 
 **örnek:** docker container exec -it websunucu sh
