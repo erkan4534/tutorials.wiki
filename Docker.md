@@ -53,6 +53,6 @@
 * docker ile container taratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz.
 
 **örnek:**  docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker
-
-
+docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.
+**docker container exec -it websunucu sh**
 
