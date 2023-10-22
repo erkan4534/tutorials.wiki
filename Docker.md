@@ -45,6 +45,8 @@
 
 * **docker container prune**  -->durdurulmuş olan tüm containerları siler
 
+* **docker image prune -a**  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.
+
 * **docker build -t erkan**--> erkan isminde bir image oluşturur
 
 * **docker push**--> iamge ismi verilerek docker hub'a push'lama yapılır.
