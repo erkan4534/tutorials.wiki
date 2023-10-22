@@ -5,6 +5,7 @@
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/12b378fc-156e-4dfc-bc58-0f0c63966d43)
 
+<p>Docker image!ı üç katmandan oluşur ve readonly şeklindedir.Bir container oluşturulunca bu üç katmanın üstüne bir tane daha katman oluşur,her container yaratılınca bir katman oluşuru ve her contrainer aynı image'ı kullanır.</p>
 
 * **docker**
 
