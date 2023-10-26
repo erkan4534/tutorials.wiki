@@ -71,3 +71,5 @@ docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun a
 <p>Volume yaratılınca default olarak docker'ın kurulduğu yerde yaratılır istersek cloud da veya uzak bir sistemde de volume yaratılabilir.</p>
 
 <pre>docker volume ls--> volume'leri listeler</pre>
+
+<pre>docker container run -it -v ilkvolume:/uygulama alpine sh ---> -v parametresine yaratılan volume belirtilir.</pre>
