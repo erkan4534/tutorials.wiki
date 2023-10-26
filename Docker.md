@@ -66,3 +66,6 @@ docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun a
 * **Volume**
 <p>Volume bir docker objesidir.Container silince container üzerindeki  dataların volume'e kopyalanarak dataların kaybolmaması sağlanır.</p>
 <pre>docker volume create ilkvolume  -->volume oluşturur</pre>
+
+<pre>docker volume inspect ilkvolume -->yaratılan volume hakkında bilgi almamazı sağlar.</pre>
+<p>Volume yaratılınca default olarak docker'ın kurulduğu yerde yaratılır istersek cloud da veya uzak bir sistemde de volume yaratılabilir.</p>
