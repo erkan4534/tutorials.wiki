@@ -63,3 +63,6 @@
 
 docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.<pre>**örnek:** docker container exec -it websunucu sh</pre>
 
+* **Volume**
+<p>Volume bir docker objesidir.Container silince container üzerindeki  dataların volume'e kopyalanarak dataların kaybolmaması sağlanır.</p>
+docker volume create ilkvolume  -->volume oluşturur
