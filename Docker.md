@@ -75,6 +75,6 @@ docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun a
 <pre>docker container run -it -v ilkvolume:/uygulama alpine sh ---> -v parametresine yaratılan volume belirtilir.</pre>
 <p>Aynı volume birden çok container'da kullanılabilir.</p>
 
-<p>Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.</p>
+Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 <pre>docker container run -it -p 8090:8090 --name deneme -v ilkvolume:/uygulama3:ro alpine sh</pre>
 
