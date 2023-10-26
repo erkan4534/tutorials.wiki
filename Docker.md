@@ -73,3 +73,4 @@ docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun a
 <pre>docker volume ls--> volume'leri listeler</pre>
  **volume adı:container içindeki klasör**
 <pre>docker container run -it -v ilkvolume:/uygulama alpine sh ---> -v parametresine yaratılan volume belirtilir.</pre>
+<p>Aynı volume birden çok container'da kullanılabilir.</p>
