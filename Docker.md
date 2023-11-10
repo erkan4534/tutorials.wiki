@@ -78,17 +78,16 @@ docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun a
 Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 <pre>docker container run -it -p 8090:8090 --name deneme -v ilkvolume:/uygulama3:ro alpine sh</pre>
 
-<p>
 
-**1.** Eğer bir volume mount edildiği klasör mevcut değilse bu klasörü yaratır.Ve o anda volume içerisinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.Boşsa boş görürsünüz.
 
-**2.** Eğer bir volume imaj içerisinde bulunan mevcut bir klasöre mount edilirse:
+<p>**1.** Eğer bir volume mount edildiği klasör mevcut değilse bu klasörü yaratır.Ve o anda volume içerisinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.Boşsa boş görürsünüz.</p>
 
-&emsp; **A:** Klasör boşsa o anda volume içersinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.
+<p>**2.** Eğer bir volume imaj içerisinde bulunan mevcut bir klasöre mount edilirse:</p>
 
-&emsp; **B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.
+&emsp; <p>**A:** Klasör boşsa o anda volume içersinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.</p>
 
-&emsp; **C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne 
-- dosya varsa onu görürsünüz.
-</p>
+&emsp; <p>**B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.</p>
+
+&emsp; <p>**C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.</p>
+
 
