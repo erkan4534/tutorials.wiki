@@ -79,14 +79,16 @@ Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 <pre>docker container run -it -p 8090:8090 --name deneme -v ilkvolume:/uygulama3:ro alpine sh</pre>
 
 <p>
+
 **1.** Eğer bir volume mount edildiği klasör mevcut değilse bu klasörü yaratır.Ve o anda volume içerisinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.Boşsa boş görürsünüz.
 
 **2.** Eğer bir volume imaj içerisinde bulunan mevcut bir klasöre mount edilirse:
 
-**A:** Klasör boşsa o anda volume içersinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.
+   **A:** Klasör boşsa o anda volume içersinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.
 
-**B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.
+   **B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.
 
-**C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.
+   **C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.
+
 </p>
 
