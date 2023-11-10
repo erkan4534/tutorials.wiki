@@ -89,6 +89,6 @@ Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 &emsp; **B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.
 
 &emsp; **C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne 
-&ensp; dosya varsa onu görürsünüz.
+- dosya varsa onu görürsünüz.
 </p>
 
