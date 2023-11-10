@@ -80,14 +80,14 @@ Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 
 
 
-<p>**1.** Eğer bir volume mount edildiği klasör mevcut değilse bu klasörü yaratır.Ve o anda volume içerisinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.Boşsa boş görürsünüz.</p>
+<p> **1.** Eğer bir volume mount edildiği klasör mevcut değilse bu klasörü yaratır.Ve o anda volume içerisinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.Boşsa boş görürsünüz.</p>
 
-<p>**2.** Eğer bir volume imaj içerisinde bulunan mevcut bir klasöre mount edilirse:</p>
+<p> **2.** Eğer bir volume imaj içerisinde bulunan mevcut bir klasöre mount edilirse:</p>
 
-&emsp; <p>**A:** Klasör boşsa o anda volume içersinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.</p>
+* <p> **A:** Klasör boşsa o anda volume içersinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.</p>
 
-&emsp; <p>**B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.</p>
+* <p> **B:** Klasörde dosya varsa ve volume boşsa bu sefer o klasördeki dosyalar volume'e kopyalanır.</p>
 
-&emsp; <p>**C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.</p>
+* <p> **C:** Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.</p>
 
 
