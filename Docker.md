@@ -95,4 +95,8 @@ Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
  * <p>  <b> C: </b> Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.</p>
 
 ### Bind Mounts
+Bind mounts ile bir web sunucusu içeren bir container düşünelim.Sunucuya servis ettiğimiz kodlarımızı değiştirme değiştirmek istersek terar image oluşturup tekrar container yaratmamız gerekir.Bind mount ile container içersindeki sunucnun kodlarının olduğu klasörü local bilgisayarımıza bind mount ederek direk değişiklik yaptımızda sistemin yani container'ın görmesini sağlamış oluruz.Böylelikle bir daha image oluşturup container yaratmamıza gerek kalmaz.
+D:\docker_website  -->local bilgisayardaki kodların olduğu klasör.
+/usr/share/nginx/html --> container içerisindeki nginx server'ının kodları gördüğü klasör.
+<pre>docker container run -d -p 80:80 -v D:\docker_website:/usr/share/nginx/html --name ilkweb nginx</pre>
 
