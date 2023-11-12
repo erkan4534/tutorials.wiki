@@ -103,3 +103,4 @@ D:\docker_website  -->local bilgisayardaki kodların olduğu klasör.
 
 <pre>docker container run -d -p 80:80 -v D:\docker_website:/usr/share/nginx/html --name ilkweb nginx</pre>
 
+docker image prune -a ---> sistemde kullanılmayan tüm imageleri siler
