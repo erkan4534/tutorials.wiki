@@ -75,6 +75,9 @@ docker container'a yukarıdaki komut ile bağlanabiliriz,yukarudaki komutun anla
 <pre>docker volume inspect ilkvolume -->yaratılan volume hakkında bilgi almamazı sağlar.</pre>
 <p>Volume yaratılınca default olarak docker'ın kurulduğu yerde yaratılır istersek cloud da veya uzak bir sistemde de volume yaratılabilir.</p>
 
+<pre>docker volume rm -->volume name yazılarak silme işlemi gerçekleştirilir.</pre>
+
+
 <pre>docker volume ls--> volume'leri listeler</pre>
  **volume adı:container içindeki klasör**
 <pre>docker container run -it -v ilkvolume:/uygulama alpine sh ---> -v parametresine yaratılan volume belirtilir.</pre>
