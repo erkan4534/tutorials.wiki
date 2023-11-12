@@ -39,7 +39,7 @@
 
 * **docker container stop (docker stop)** -> name or id
 
-* **docker rm** -->id ile container lar silinir
+* **docker rm** -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.
 
 * **docker rmi**   -->id image silinir.
 
