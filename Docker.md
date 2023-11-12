@@ -118,3 +118,6 @@ Her iki komut ile container loglarına bakılabilir.
 <pre><b>docker container logs</b> ---> id veya container name yazılarak ilgili container'ın logları görünür.</pre>
 
 <pre><b>docker logs</b> ---> id veya container name yazılarak ilgili container'ın logları görünür.</pre>
+
+### -it interraktif terminal
+<pre>docker container run --name birinci -it -v alistirma1:/test alpine</pre>
