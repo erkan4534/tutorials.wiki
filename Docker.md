@@ -66,7 +66,7 @@ docker container stop (docker stop) -> name or id
 ### detach (-d)
 docker container run -d -p 80:80  --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.
 
-* docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz. <pre>**örnek:** docker container run alpine ls   --> burada varsayılan komut değil ls isimli komut çalışarak klasörler listelenecektir.</pre>
+* docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz. <pre>**örnek:** docker container run alpine ls   --> burada varsayılan komut değil ls isimli komut çalışarak klasörler listelenecektir.Örnekte görüldüğü gibi başka bir komut çalışması için image de sonra bir boşluk bırakılıp çalışacak komut yazılır.</pre>
 
 ### container exec -it containerName sh
 docker container'a yukarıdaki komut ile bağlanabiliriz,yukarudaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.<pre>**örnek:** docker container exec -it websunucu sh</pre>
