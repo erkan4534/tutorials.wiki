@@ -65,9 +65,8 @@ docker container stop (docker stop) -> name or id
 
 * docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz. <pre>**örnek:** docker container run --name denemecon -p:80:80 ozgurozturknet/adanzyedocker</pre>
 
-* **container exec -it containerName sh**
-
-docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.<pre>**örnek:** docker container exec -it websunucu sh</pre>
+### container exec -it containerName sh**
+docker container'a yukarıdaki komut ile bağlanabiliriz,yukarudaki komutun anlamı şudur,exec ile websunucu isimli container'a sh ile bağlan demektir.Eğer yazılan image ubuntu olsaydı bash olurdu veya windows olsaydı power shell olurdu.<pre>**örnek:** docker container exec -it websunucu sh</pre>
 
 ### Volume
 <p>Volume bir docker objesidir.Container silince container üzerindeki  dataların volume'e kopyalanarak dataların kaybolmaması sağlanır.</p>
@@ -83,8 +82,6 @@ docker container'a aşağıdaki komut ile bağlanabiliriz,aşağıdaki komutun a
 
 Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 <pre>docker container run -it -p 8090:8090 --name deneme -v ilkvolume:/uygulama3:ro alpine sh</pre>
-
-
 
 <p> <b> 1. </b>  Eğer bir volume mount edildiği klasör mevcut değilse bu klasörü yaratır.Ve o anda volume içerisinde hangi dosyalar varsa bu klasörde de o dosyaları görürsünüz.Boşsa boş görürsünüz.</p>
 
