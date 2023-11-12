@@ -106,4 +106,4 @@ D:\docker_website  -->local bilgisayardaki kodların olduğu klasör.
 <pre>docker image prune -a ---> sistemde kullanılmayan tüm imageleri siler.</pre>
 
 ###  docker container logs
-docker container logs ---> id yazılarak ilgili container'ın logları görünür.
+docker container logs ---> id veya container name yazılarak ilgili container'ın logları görünür.
