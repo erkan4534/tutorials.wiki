@@ -9,33 +9,33 @@
 
 * **docker**
 
-* ### docker info** 
+### docker info
 
-* **docker version**
+### docker version
 
-* **docker images**
+### docker images
 
-* **docker ps**
+### docker ps
 
-* **docker ps -a**
+### docker ps -a
 
-* **docker ls**
+### docker ls
 
-* **docker ls -a**
+### docker ls -a
 
-* **docker images**
+### docker images
 
-* **docker container ps**
+### docker container ps
 
-* **docker container ps -a**
+### docker container ps -a
 
-* **docker run hello-world**
+### docker run hello-world
 
-* **docker top --help**
+### docker top --help
 
 * **docker run hello-world  ==  docker contaniner run hello-world**  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
 
-* **docker container start(docker start)** -> name or id
+### docker container start(docker start)** -> name or id
 
 * **docker container stop (docker stop)** -> name or id
 
