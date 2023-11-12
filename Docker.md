@@ -14,7 +14,7 @@
 ### docker version
 
 ### docker images
-
+<p>docker image ls ve docker images ile sistemdeki imageler listelenir.</p>
 ### docker ps
 
 ### docker ps -a
