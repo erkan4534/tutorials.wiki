@@ -77,6 +77,7 @@ docker container'a yukarıdaki komut ile bağlanabiliriz,yukarudaki komutun anla
 
 <pre>docker volume rm -->volume name yazılarak volume silme işlemi gerçekleştirilir.</pre>
 
+<pre>docker volume prune -->sistemde kullanılmayan tüm volume'leri siler.</pre>
 
 <pre>docker volume ls--> volume'leri listeler</pre>
  **volume adı:container içindeki klasör**
