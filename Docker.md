@@ -94,4 +94,5 @@ Aşağıdaki örnekte **:ro** parametresi ile readonly bir klasör oluşturulur.
 
  * <p>  <b> C: </b> Klasörde dosya var ya da yok fakat volume'de dosyalar varsa yani volume boş değilse,bu sefer siz o klasörün içersinde volume'de ne dosya varsa onu görürsünüz.</p>
 
+### Bind Mounts
 
