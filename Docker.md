@@ -31,14 +31,16 @@
 
 ### docker run hello-world
 
-* **docker run hello-world  ==  docker contaniner run hello-world**  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
+**docker run hello-world  ==  docker contaniner run hello-world**  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
 
 ### docker top --help
 
 ### docker container start(docker start)
+
 docker container start(docker start) -> name or id
 
 ### docker container stop (docker stop)
+
 docker container stop (docker stop) -> name or id
 
 * **docker rm** -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.
