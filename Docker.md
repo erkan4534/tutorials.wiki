@@ -15,6 +15,7 @@
 
 ### docker images
 <p>docker image ls ve docker images ile sistemdeki imageler listelenir.</p>
+
 ### docker ps
 
 ### docker ps -a
@@ -22,8 +23,6 @@
 ### docker ls
 
 ### docker ls -a
-
-### docker images
 
 ### docker container ps
 
