@@ -7,7 +7,7 @@
 
 <p>Docker image'i üç katmandan oluşur ve readonly şeklindedir.Bir container oluşturulunca bu üç katmanın üstüne bir tane daha katman oluşur,her container yaratılınca bir katman oluşur ve her contrainer aynı image'ı kullanır yani imageler kopyalanmaz bir container içerisinde dosya değiştirilince o dosyanın kopyasını kendi bünyesinde kopyalar ve onu kullanır.Örnek abc.txt gibi.Docker iamge'ı katmanlı bir yapısır en üstteki katman container çalışınca çalışacak uygulanmayı gösterir.Eğer başka bir image sisteme yüklenir ardından başka imagede sisteme yüklendiğini düşünelim ve bu imagalerin ortak layer'ı varsa her iki image de aynı layer kullanır yani ayrı ayrı layer'lar oluşmaz.</p>
 
-* **docker**
+### docker
 
 ### docker info
 
@@ -43,17 +43,23 @@ docker container start(docker start) -> name or id
 
 docker container stop (docker stop) -> name or id
 
-* **docker rm** -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.
+### docker rm
+**docker rm** -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.
 
-* **docker rmi**   -->id image silinir.
+### docker rmi
+**docker rmi** -->id image silinir.
 
-* **docker container prune**  -->durdurulmuş olan tüm containerları siler
+### docker container prune
+**docker container prune**  -->durdurulmuş olan tüm containerları siler
 
-* **docker image prune -a**  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.
+### docker image prune -a
+**docker image prune -a**  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.
 
-* **docker build -t erkan**--> erkan isminde bir image oluşturur
+### docker build -t erkan
+**docker build -t erkan**--> erkan isminde bir image oluşturur
 
-* **docker push**--> iamge ismi verilerek docker hub'a push'lama yapılır.
+### docker push
+**docker push**--> iamge ismi verilerek docker hub'a push'lama yapılır.
 
 * _ubuntu kurulumu_
 
