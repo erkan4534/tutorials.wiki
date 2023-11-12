@@ -46,7 +46,10 @@ docker container stop (docker stop) -> name or id
 **docker rmi** -->id image silinir.
 
 ### docker container prune
-**docker container prune**  -->durdurulmuş olan tüm containerları siler
+**docker container prune**  -->durdurulmuş olan tüm containerları siler.
+
+### docker image pull
+**docker image pull** --> komutu ile image name verilerek docker hub'dan image pull edilir.
 
 ### docker image prune -a
 **docker image prune -a**  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.
