@@ -38,7 +38,7 @@
 <pre>docker container stop (docker stop) -> name or id</pre>
 
 ### docker rm
-**docker rm** -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.
+<pre><b>docker rm</b> -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.</pre>
 
 ### docker rmi
 <pre><b>docker rmi</b> -->id image silinir.</pre>
@@ -47,10 +47,10 @@
 <pre><b>docker container prune</b>  -->durdurulmuş olan tüm containerları siler.</pre>
 
 ### docker image pull
-**docker image pull** --> komutu ile image name verilerek docker hub'dan image pull edilir.
+<pre><b>docker image pull></b> --> komutu ile image name verilerek docker hub'dan image pull edilir.</pre>
 
 ### docker image prune -a
-**docker image prune -a**  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.
+<pre><b>docker image prune -a</b>  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.</pre>
 
 ### docker build -t erkan
 <pre><b>docker build -t erkan</b>--> erkan isminde bir image oluşturur.</pre>
@@ -62,7 +62,7 @@
 <pre>docker run -it ubuntu</pre>
 
 ### detach (-d)
-docker container run -d -p 80:80  --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.
+<pre>docker container run -d -p 80:80 --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.</pre>
 
 * docker ile container yaratılırken image'ın varsayılan programını çalıştırmak zorunda değiliniz image içersindeki başka bir programı container yaratırken çalıştırabiliriz. <pre>**örnek:** docker container run alpine ls   --> burada varsayılan komut değil ls isimli komut çalışarak klasörler listelenecektir.Örnekte görüldüğü gibi başka bir komut çalışması için image de sonra bir boşluk bırakılıp çalışacak komut yazılır.</pre>
 
