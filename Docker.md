@@ -164,8 +164,7 @@ Docker dünyasında network objesi yaratmak için beş tane driver kullanılmakt
 
 ##### docker network inspect 
 <TextBlock><pre>
-docker network inspect -->docker üzerindeki networkler hakkında bilgi verir.
-inspect den sonra network adı yazılarak çalıştırılır.
+docker network inspect -->docker üzerindeki networkler hakkında bilgi verir.inspect den sonra network adı yazılarak çalıştırılır.
 <TextBlock/></pre>
 
 <pre><b>Örnek:</b>docker network inspect bridge</pre>
