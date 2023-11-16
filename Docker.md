@@ -161,3 +161,6 @@ Docker dünyasında network objesi yaratmak için beş tane driver kullanılmakt
 #### network komutları
 ##### docker network ls
 <pre>docker network ls -->docker üzerindeki network driver'ları listeler.</pre>
+
+##### docker network inspect 
+<pre>docker network inspect -->docker üzerindeki networkler hakkında bilgi verir.inspect den sonra network adı yazılarak çalıştırılır.<b>Örnek:</b>docker network inspect bridge</pre>
