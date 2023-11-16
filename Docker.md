@@ -27,7 +27,7 @@
 ### docker container ps -a
 
 ### docker run hello-world
- **docker run hello-world  ==  docker contaniner run hello-world**  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır.
+<pre> <b>docker run hello-world  ==  docker contaniner run hello-world</b>  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır. </pre>
 
 ### docker top --help
 
