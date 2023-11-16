@@ -144,3 +144,8 @@ Docker dünyasında network objesi yaratmak için beş tane driver kullanılmakt
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/b9d74aae-12c7-4561-a152-dc5323f455ea)
 
 Eğer container'ın bağlı olduğu makinanın host'una direk bağlanmak istersek kullanılan driver <b>host</b> dur.
+
+##### MacVlan
+Bu driver ile oluşturuluan network objerleri sayesinde contanierlar fiziksel ağlara kendi mac adreslerine sahip birer fiziksel ağ adaptörüne sahipmişçesine bağlanabilirler.
+
+![image](https://github.com/erkan4534/tutorials/assets/8522891/41912ec2-81ae-4103-8086-67ac9ab812ed)
