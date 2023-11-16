@@ -136,3 +136,9 @@ Docker dünyasında network objesi yaratmak için beş tane driver kullanılmakt
 * Her Docker kurulu host üstünde bridge driver ile yartılmış <b>Bridge</b> adında bir network bulunur ve container yaratıldığında aksi belirtilmediği sürece varsayılan olarak buna bağlanır.
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/f7a076a8-2945-4826-afbe-132575c82bde)
+
+##### Host
+* Her sistemde host driver ile yaratılmış <b>Host</b> adında bir network bulunur.
+* Bu network'e bağlı contanier'da network izolasyonu olmaz.Sanki o host üstünde çalışan bir process gibi host'un ağ kaynaklarını kullanır.
+
+![image](https://github.com/erkan4534/tutorials/assets/8522891/b9d74aae-12c7-4561-a152-dc5323f455ea)
