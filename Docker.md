@@ -149,3 +149,10 @@ Eğer container'ın bağlı olduğu makinanın host'una direk bağlanmak isterse
 Bu driver ile oluşturuluan network objerleri sayesinde contanierlar fiziksel ağlara kendi mac adreslerine sahip birer fiziksel ağ adaptörüne sahipmişçesine bağlanabilirler.Bu şekilde container'lar network de birer fiziksel cihaz gibi davranırlar.
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/41912ec2-81ae-4103-8086-67ac9ab812ed)
+
+##### None
+Contaner hiçbir şekilde ağ bağlantısına sahip olmasın istenirse bu driver ile yaratılan network'e bağlanır.
+
+![image](https://github.com/erkan4534/tutorials/assets/8522891/3fe7feab-cf19-4295-a519-ccddd800ee3c)
+
+
