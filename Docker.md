@@ -142,3 +142,5 @@ Docker dünyasında network objesi yaratmak için beş tane driver kullanılmakt
 * Bu network'e bağlı contanier'da network izolasyonu olmaz.Sanki o host üstünde çalışan bir process gibi host'un ağ kaynaklarını kullanır.
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/b9d74aae-12c7-4561-a152-dc5323f455ea)
+
+Eğer container'ın bağlı olduğu host'a direk bağlanmak istersek kullanılan driver <b>host</b> dur.
