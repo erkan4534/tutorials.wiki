@@ -32,19 +32,19 @@
 ### docker top --help
 
 ### docker container start(docker start)
-<pre> docker container start(docker start) -> name or id </pre>
+<pre>docker container start(docker start) -> name or id</pre>
 
 ### docker container stop (docker stop)
-<pre> docker container stop (docker stop) -> name or id </pre>
+<pre>docker container stop (docker stop) -> name or id</pre>
 
 ### docker rm
 **docker rm** -->id ile container lar silinir.Eğer container ayakta direk silme yapılamaz.-f parametresi ile force'layarak container silinir.
 
 ### docker rmi
-**docker rmi** -->id image silinir.
+<pre><b>docker rmi</b> -->id image silinir.</pre>
 
 ### docker container prune
-**docker container prune**  -->durdurulmuş olan tüm containerları siler.
+<pre><b>docker container prune</b>  -->durdurulmuş olan tüm containerları siler.</pre>
 
 ### docker image pull
 **docker image pull** --> komutu ile image name verilerek docker hub'dan image pull edilir.
@@ -53,13 +53,13 @@
 **docker image prune -a**  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.
 
 ### docker build -t erkan
-**docker build -t erkan**--> erkan isminde bir image oluşturur
+<pre><b>docker build -t erkan</b>--> erkan isminde bir image oluşturur.</pre>
 
 ### docker push
-**docker push**--> iamge ismi verilerek docker hub'a push'lama yapılır.
+<pre><b>docker push</b>--> iamge ismi verilerek docker hub'a push'lama yapılır.</pre>
 
 ### ubuntu kurulumu
-**docker run -it ubuntu**
+<pre>docker run -it ubuntu</pre>
 
 ### detach (-d)
 docker container run -d -p 80:80  --> -d container'ın arkada planda çalışmasını sağlar log basmaz -p ise port vermemizi sağlar.
