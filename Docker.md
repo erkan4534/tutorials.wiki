@@ -121,3 +121,13 @@ Her iki komut ile container loglarına bakılabilir.
 
 ### -it interraktif terminal
 <pre>docker container run --name birinci -it -v alistirma1:/test alpine</pre>
+
+### network
+Docker dünyasında network objesi yaratmak için beş tane driver kullanılmaktadır.
+
+* Bridge
+* Host
+* Macvlan
+* None
+* Overlay
+
