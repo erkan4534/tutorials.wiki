@@ -52,6 +52,8 @@
 ### docker image inspect
 <pre><b>docker image inspect</b> --> komutu image hakkında bilgi almamızı sağlar.Hangi image hakkında bilgi alınacaksa inspect den sonra image adı yazılır.</pre>
 
+<pre><b>Örnek:</b>docker image inspect dpage/pgadmin4</pre>
+
 ### docker image prune -a
 <pre><b>docker image prune -a</b>  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.</pre>
 
