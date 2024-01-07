@@ -47,7 +47,7 @@
 <pre><b>docker container prune</b>  -->durdurulmuş olan tüm containerları siler.</pre>
 
 ### docker image pull
-<pre><b>docker image pull></b> --> komutu ile image name verilerek docker hub'dan image pull edilir.</pre>
+<pre><b>docker image pull</b> --> komutu ile image name verilerek docker hub'dan image pull edilir.</pre>
 
 ### docker image prune -a
 <pre><b>docker image prune -a</b>  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.</pre>
