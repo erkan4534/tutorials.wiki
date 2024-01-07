@@ -29,6 +29,13 @@
 ### docker run hello-world
 <pre> <b>docker run hello-world  ==  docker contaniner run hello-world</b>  eğer localde hello-word isimli bir image yoksa gider onu docker hub dan alır sonrasında onda container oluşturur ardından çalıştırır. </pre>
 
+### docker container inspect
+<pre><b>docker container inspect</b> --> komutu container hakkında bilgi almamızı sağlar.Hangi container hakkında bilgi alınacaksa inspect den sonra container adı veya container id yazılır.</pre>
+
+<pre><b>Örnek:</b>docker container inspect zipkin</pre>
+
+<pre><b>Örnek:</b>docker container inspect 620ba13a7c6f</pre>
+
 ### docker top --help
 
 ### docker container start(docker start)
