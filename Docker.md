@@ -49,6 +49,9 @@
 ### docker image pull
 <pre><b>docker image pull</b> --> komutu ile image name verilerek docker hub'dan image pull edilir.</pre>
 
+### docker image inspect
+<pre><b>docker image inspect</b> --> komutu image hakkında bilgi almamızı sağlar.Hangi image hakkında bilgi alınacaksa inspect den sonra image adı yazılır.</pre>
+
 ### docker image prune -a
 <pre><b>docker image prune -a</b>  --> kullanılmayan bütüm image'ları siler -a demeliyiz aksi takdir sadece bir amaca hizmet etmeyen image'leri(dangling) siler.</pre>
 
