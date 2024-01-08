@@ -187,6 +187,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.docker engine bridge network'ü için docker0 adı altında bir interface kurar ve container bu interface üzerinden haberleşemeyi sağlar.
 
 <b>ctrl + PQ</b> = container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.
+<b>exit</b> = container dan bağlantıyı kesmek için kullanılan bir diğer komut exitdir.
 Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 
