@@ -181,7 +181,14 @@ inspect den sonra network adı yazılarak çalıştırılır.
 </pre>
 
 <pre><b>Örnek:</b>docker network inspect bridge</pre>
-
+##### Bridge network genel
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/e5be5f57-d934-48ea-a02d-867ff942e92a)
+
+Bir docker engine kurulunca bridge,overlay ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.
+
+
+
+
+ 
 
 
