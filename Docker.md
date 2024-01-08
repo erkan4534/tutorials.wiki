@@ -181,3 +181,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 </pre>
 
 <pre><b>Örnek:</b>docker network inspect bridge</pre>
+
+![image](https://github.com/erkan4534/tutorials/assets/8522891/e5be5f57-d934-48ea-a02d-867ff942e92a)
+
+
