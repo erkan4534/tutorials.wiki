@@ -184,10 +184,8 @@ inspect den sonra network adı yazılarak çalıştırılır.
 ##### Bridge network genel
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/e5be5f57-d934-48ea-a02d-867ff942e92a)
 
-Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.docker engine bridge network'ü için docker0 adı altında bir interface kurar ve container bu interface üzerinden haberleşemeyi sağlar.
+Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.docker engine bridge network'ü için docker0 adı altında bir interface kurar ve container bu interface üzerinden haberleşemeyi sağlar.Briden birden fazla ağdan tek bir birleşik bir ağa yaratmayı sağlıyor.
 
-<b>ctrl + PQ</b> = container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.
-<b>exit</b> = container dan bağlantıyı kesmek için kullanılan bir diğer komut exitdir.
 Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 
