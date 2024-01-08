@@ -130,7 +130,7 @@ Her iki komut ile container loglarına bakılabilir.
 <pre><b>docker logs</b> ---> id veya container name yazılarak ilgili container'ın logları görünür.</pre>
 
 ### -it interraktif terminal
-<pre>docker container run --name birinci -it -v alistirma1:/test alpine</pre>
+<pre>docker container run --name birinci -it -v alistirma1:/test alpine---> -it ile container yaratıldıktan sonra contanier içerisinide olmamızı sağlar.</pre>
 
 ### network
 Docker dünyasında network objesi yaratmak için beş tane driver kullanılmaktadır.
