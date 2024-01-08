@@ -184,7 +184,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 ##### Bridge network genel
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/e5be5f57-d934-48ea-a02d-867ff942e92a)
 
-Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.
+Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.docker engine docker0 adı altında bir interface kurar ve container bu interface üzerinden haberleşemeyi sağlar.
 
 
 
