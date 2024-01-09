@@ -180,9 +180,13 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/41912ec2-81ae-4103-8086-67ac9ab812ed)
 
 ##### None
-* Contaner hiçbir şekilde ağ bağlantısına sahip olmasın istenirse bu driver ile yaratılan network'e bağlanır.
+* Contaner hiçbir şekilde ağ bağlantısına sahip olmaması istenirse none driver ile yaratılan network ile container yaratılır.
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/3fe7feab-cf19-4295-a519-ccddd800ee3c)
+
+* none network ile container yaratmak için container yaratılırken --net parametresi ile none network olacağı belirtilmelidir eğer belirtilmez ise default bridge network yaratlır. 
+
+<pre><b>Örnek:</b> docker container run -it --name deneme3 --net none ozgurozturknet/adanzyedocker sh</pre>
 
 ##### Overlay
 * Ayrı hostlar üstündeki containerların aynı ağda çalışıyormuş gibi çalışması istendiği zaman <b>Overlay</b> networkler devreye girer.
