@@ -158,6 +158,12 @@ Docker dünyasında network objesi yaratmak için beş tane driver kullanılmakt
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/f7a076a8-2945-4826-afbe-132575c82bde)
 
+![image](https://github.com/erkan4534/tutorials/assets/8522891/e5be5f57-d934-48ea-a02d-867ff942e92a)
+
+Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.docker engine bridge network'ü için docker0 adı altında bir interface kurar ve container bu interface üzerinden haberleşemeyi sağlar.Briden birden fazla ağdan tek bir birleşik bir ağa yaratmayı sağlıyor.
+
+Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
+
 ##### Host
 * Her sistemde host driver ile yaratılmış <b>Host</b> adında bir network bulunur.
 * Bu network'e bağlı contanier'da network izolasyonu olmaz.Sanki o host üstünde çalışan bir process gibi host'un ağ kaynaklarını kullanır.
@@ -193,11 +199,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 
 <pre><b>Örnek:</b>docker network inspect bridge</pre>
 ##### Bridge network genel
-![image](https://github.com/erkan4534/tutorials/assets/8522891/e5be5f57-d934-48ea-a02d-867ff942e92a)
 
-Bir docker engine kurulunca bridge,host ve none default kurulu gelir.Eğer bir container yaratılırken network belirtmezsek bridge network default olarak container üzerine kurulu gelir.docker engine bridge network'ü için docker0 adı altında bir interface kurar ve container bu interface üzerinden haberleşemeyi sağlar.Briden birden fazla ağdan tek bir birleşik bir ağa yaratmayı sağlıyor.
-
-Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 
 
