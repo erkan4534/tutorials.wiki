@@ -1,9 +1,10 @@
 
 ### Shortcut
+| Komut(command)   | Explain       
+| -------------    |:-------------:|
+| ctrl + PQ        | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.  |                                 
+| exit             | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.  |
 
-| Komut(command)                | Explain       
-| -------------                 |:-------------:|
-| <b>ctrl + PQ</b>              | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.                                  | <b>exit</b>                   | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.  
 
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/4a8cef74-f29b-4729-9038-2533a1810645)
