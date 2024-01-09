@@ -184,7 +184,7 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/3fe7feab-cf19-4295-a519-ccddd800ee3c)
 
-* none network ile container yaratmak için container yaratılırken --net parametresi ile none network olacağı belirtilmelidir eğer belirtilmez ise default bridge network yaratlır. 
+* none network ile container yaratmak için container yaratılırken --net parametresi ile none network olacağı belirtilmelidir eğer belirtilmez ise default bridge network yaratılır. 
 
 <pre><b>Örnek:</b> docker container run -it --name deneme3 --net none ozgurozturknet/adanzyedocker sh</pre>
 
