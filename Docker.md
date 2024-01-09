@@ -2,9 +2,9 @@
 ### shortcut
 | Komut(command)   | Explain       
 | -------------    |:-------------:|
-| ctrl + PQ        | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.|                                 
-| exit             | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut.|
-
+| ctrl + PQ        | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut|                                 
+| exit             | container dan bağlatıyı kesmek yani container içinden çıkmak için kullanılan komut|
+| ifconfig         | container veya linux makinanın ip adresi öğrenmek için kullanılan bir komuttur.|
 
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/4a8cef74-f29b-4729-9038-2533a1810645)
