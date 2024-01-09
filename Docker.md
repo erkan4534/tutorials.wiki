@@ -172,6 +172,8 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 * Eğer container'ın bağlı olduğu makinanın host'una direk bağlanmak istersek kullanılan driver <b>host</b> dur.
 
+<pre><b>Örnek:</b>docker container run -it --name deneme1 --net host ozgurozturknet/adanzyedocker sh</pre>
+
 ##### MacVlan
 * Bu driver ile oluşturuluan network objerleri sayesinde contanierlar fiziksel ağlara kendi mac adreslerine sahip birer fiziksel ağ adaptörüne sahipmişçesine bağlanabilirler.Bu şekilde container'lar network de birer fiziksel cihaz gibi davranırlar.
 
