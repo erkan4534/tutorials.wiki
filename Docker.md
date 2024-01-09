@@ -171,7 +171,7 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/b9d74aae-12c7-4561-a152-dc5323f455ea)
 
 * Eğer container'ın bağlı olduğu makinanın host'una direk bağlanmak istersek kullanılan driver <b>host</b> dur.
-* Eğer host network ile container yaratmak istiyorsak --net komutu ile host olduğunu belirtmek durumundayız eğer belirtmezsek eğer default bridge network ile container oluşturulur.
+* Eğer host network ile container yaratmak istiyorsak --net komutu ile host olduğunu belirtmek durumundayız eğer belirtmezsek default bridge network ile container oluşturulur.
 <pre><b>Örnek:</b>docker container run -it --name deneme1 --net host ozgurozturknet/adanzyedocker sh</pre>
 
 ##### MacVlan
