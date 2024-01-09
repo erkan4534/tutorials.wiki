@@ -188,7 +188,7 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 <pre><b>Örnek:</b> docker container run -it --name deneme3 --net none ozgurozturknet/adanzyedocker sh</pre>
 
-*ifconfig komutu ile ip lerine bakacak olursak sadece Loopback adaptörü olacağını göreceksiniz.
+* ifconfig komutu ile ip lerine bakacak olursak sadece Loopback adaptörü olacağını göreceksiniz.
 <img width="797" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/70fd0b30-6aa4-4ef7-b7f5-6ad027a5ac22">
 
 
