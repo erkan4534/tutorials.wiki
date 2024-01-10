@@ -220,7 +220,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 
 <pre><b>Örnek:</b>docker run -it --publish 1453:80 nginx</pre>
 
-<p>Container'larda bir dış bir de iç port şeklinde port tanımı yapılır.İç port host portunu belirtir,dış port ise container'ın portunu belirtir.([HOST PORT]:[CONTAINER PORT]).</p>
+<p>Container'larda bir dış bir de iç port şeklinde port tanımı yapılır.İç port host portunu belirtir,dış port ise container'ın portunu belirtir.(<b>[HOST PORT]:[CONTAINER PORT]</b>).</p>
 
 
 
