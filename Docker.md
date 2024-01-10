@@ -213,8 +213,12 @@ inspect den sonra network adı yazılarak çalıştırılır.
 
 <pre><b>Örnek:</b>docker network inspect bridge</pre>
 
+### Publish(port)
+<p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
 
+<pre><b>Örnek:</b>docker run -it -p 1453:80 nginx</pre>
 
+<p>Container'larda bir dış bir de iç port şeklinde port tanımı yapılır.İç port host portunu belirtir,dış port ise container'ın portunu belirtir.</p>
 
 
 
