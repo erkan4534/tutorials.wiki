@@ -222,6 +222,8 @@ inspect den sonra network adı yazılarak çalıştırılır.
 
 <p>Tarayıcıdan <b>http://localhost:1453/</b> adresine gidilir.<p>
 
+<p> İmajın kullandığı 80 portuna 1453 ile erişim sağlanır.<p>
+
 <p>Container'larda bir dış bir de iç port şeklinde port tanımı yapılır.İç port, host portunu belirtir,dış port ise container'ın portunu belirtir.(<b>[HOST PORT]:[CONTAINER PORT]</b>).</p>
 
 
