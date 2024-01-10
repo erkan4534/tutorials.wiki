@@ -228,6 +228,8 @@ inspect den sonra network adı yazılarak çalıştırılır.
 
 <p>Container yaratılırken tanımlanan port default tcp dir.Eğer portu tcp değilde udp olarak tanımlamak istersek <b>-p 8080:80/udp</b> veya <b>--puhlish 8080:80/udp</b> şeklinde belirtmek gerekir.
 
+<p>Container yaratılırken birden çok port tanımlanabilir.<p>
+<pre><b>Örnek:</b>docker run -it -p 1453:80 -p 1455:81 nginx</pre>
 
 
 
