@@ -214,7 +214,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 <pre><b>Örnek:</b>docker network inspect bridge</pre>
 #### Network yaratma
 
-<p>444</p>
+<p>Bridge network'ü üzerinde dns çözümlemesi yok yani dns ismi ile erişilemez ip ile erişilebilir.</p>
 
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
