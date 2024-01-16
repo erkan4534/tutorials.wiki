@@ -220,7 +220,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 ##### Kullanıcı Tanımlı Bridge
 * Default olarak gelen bridge network de aynı network'de olan containerlar dns adı ile birbirlerine erişim sağlayamazlar ip ile  erişilebilir fakat kendi yarattığımız bridge network'ler de aynı network'de olan container'lar dns adı ile birbirlerine erişim sağlayabilirler.
 <img width="686" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/e174d71e-3738-4430-a1c1-29542840dbd6">
-* Default bridge network ile yaratılan bridge network'ün connetion'nı kaparılamaz fakat kullanıcı tanımılı bridge network'lerde network connection koparılabilir.
+* Default bridge network ile yaratılan bridge network'ün connection'nı kaparılamaz veya yeni bir network connection oluşturulamaz fakat kullanıcı tanımılı bridge network'lerde network connection koparılabilir veya yeni bir connection kurulabilir.
 
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
