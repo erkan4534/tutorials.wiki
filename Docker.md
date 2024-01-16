@@ -218,7 +218,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 <p>İstersek kendimizde default olarak gelen network'lerden hariç kendimiz de network yaratabiliriz.</p>
 
 ##### Kullanıcı Tanımlı Bridge
-* Default olarak gelen bridge network de aynı network'de olan containerlar dns adı ile birbirlerine erişim sağlayamazlar ip ile  erişilebilir fakat kendi yarattığımız bridge network'ler de aynı nwtwork'de olan container'lar dns adı ile birbirlerine erişim sağlayabilirler.
+* Default olarak gelen bridge network de aynı network'de olan containerlar dns adı ile birbirlerine erişim sağlayamazlar ip ile  erişilebilir fakat kendi yarattığımız bridge network'ler de aynı network'de olan container'lar dns adı ile birbirlerine erişim sağlayabilirler.
 <img width="686" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/e174d71e-3738-4430-a1c1-29542840dbd6">
   
 
