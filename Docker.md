@@ -201,7 +201,7 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 ![image](https://github.com/erkan4534/tutorials/assets/8522891/6e1fbb5b-1bf8-4e0c-9599-3f1a6f1406f5)
 
-#### network komutları
+#### Network komutları
 ##### docker network ls
 <pre><b>docker network ls</b> -->docker üzerindeki network driver'ları listeler.</pre>
 
