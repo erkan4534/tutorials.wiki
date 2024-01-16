@@ -224,7 +224,7 @@ inspect den sonra network adı yazılarak çalıştırılır.
 
 <pre>
 <b>docker network create</b>  -->Yeni bir network yaratmak için kullanılan komut
-<b>Örnek:</b>docker network create kopru1  --><b>kopru1</b> isimli yeni bir network yaratılır.
+<b>Örnek:</b>docker network create kopru1  --><b>kopru1</b> isimli yeni bir network yaratılır.Başka bir parmetre belirtmediğim için default bridge network yaratılır. 
 </pre>
 
 ### Publish(port)
