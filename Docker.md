@@ -223,7 +223,6 @@ inspect den sonra network adı yazılarak çalıştırılır.
 * Default bridge network ile yaratılan bridge network'ün connection'nı kaparılamaz veya yeni bir network connection oluşturulamaz fakat kullanıcı tanımılı bridge network'lerde network connection koparılabilir veya yeni bir connection kurulabilir.
 
 <b>docker network create</b>  -->Yeni bir network yaratmak için kullanılan komut
-
 <pre><b>Örnek:</b>docker network create kopru1  --><b>kopru1</b> isimli yeni bir network yaratılır.</pre>
 
 ### Publish(port)
