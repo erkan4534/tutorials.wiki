@@ -166,6 +166,8 @@ Aynı bridge network'une baglı containerlar birbirleri ile haberleşebilirler.
 
 * Bridge network'ü ile container taratılınca bir network izolosyonu olacağını göreceksiniz.
 
+* Aynı network de olan container'lar port publish etmeden haberleşebilirler.
+
 <img width="716" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/c91d8acf-40f4-4a9f-8de4-0c66e009cdec">
 
 ##### Host
