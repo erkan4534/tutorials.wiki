@@ -227,6 +227,19 @@ inspect den sonra network adı yazılarak çalıştırılır.
 <b>Örnek:</b>docker network create kopru1  --><b>kopru1</b> isimli yeni bir network yaratılır.Başka bir parmetre belirtmediğim için default bridge network yaratılır. 
 </pre>
 
+Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
+
+<b>Örnek:</b>
+<pre>
+   docker network create kopru1  -->kopru1 isimli bridge bir network yaratılır.
+
+   docker container run -dit --name websunucu --net kopru1 ozgurozturknet/adanzyedocker sh  -->-dit parametresi ile hem detach hemde terminal 
+   bağlantı sağlaması koyulmaktasır,--net parametresi ile container'ın hangi network ile yaratılacağı belirtilmekte.
+
+   docker container run -dit --name database --net kopru1 ozgurozturknet/adanzyedocker sh
+</pre>
+
+
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
 
