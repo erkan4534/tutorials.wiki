@@ -240,6 +240,11 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
    <b>docker attach websunucu<b> --> -dit veya -it parametresi ile bir container yaratılırsa bağlanmak için <b>attach</b> komutu kullanılır.
 </pre>
+
+<p>Daha sonra aşağıdaki ekran görüntüsünde göründüğü gibi <b>docker attach websunucu </b> ile websunucu isimli container'a bağlanıp <b>ping database</b> komutu ile database isimli container'a dns adı ile erişilebildiğini görmekteyiz.</p>
+
+<img width="553" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/ff7eb808-70f8-4de9-bd1d-6a19fb7901bb">
+
 <p>Yukarıdaki örnekte görüldüğü gibi kullanıcı tanımlı bridge network ile yaratılan container'lar kendi içerisinde dns adı ile haberleşebilirler eğer default bridge network kullanılsaydı bu mümkü değildi sadece ip ile haberleşebilirlerdi.</p>
 
 ### Publish(port)
