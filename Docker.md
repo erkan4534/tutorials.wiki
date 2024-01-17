@@ -240,7 +240,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
    <b>docker attach websunucu<b> --> -dit veya -it parametresi ile bir container yaratılırsa bağlanmak için <b>attach</b> komutu kullanılır.
 </pre>
-<p>Yukarıdaki örnekte görüldüğü gibi kullanıcı tanımlı bridge network ile yaratılan container'lar kendi içerisinde dns adı ile haberleşebilirler eğer defaut bridge network kullanılsaydı bu mümküdeğildi sadece ip ile haberleşebilirlerdi.</p>
+<p>Yukarıdaki örnekte görüldüğü gibi kullanıcı tanımlı bridge network ile yaratılan container'lar kendi içerisinde dns adı ile haberleşebilirler eğer default bridge network kullanılsaydı bu mümkü değildi sadece ip ile haberleşebilirlerdi.</p>
 
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
