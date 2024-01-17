@@ -234,7 +234,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
    docker network create kopru1  -->kopru1 isimli bridge bir network yaratılır.
 
    docker container run -dit --name websunucu --net kopru1 ozgurozturknet/adanzyedocker sh  -->-dit parametresi ile hem detach hemde terminal 
-   bağlantı sağlaması koyulmaktasır,--net parametresi ile container'ın hangi network ile yaratılacağı belirtilmekte.
+   bağlantı sağlar,--net parametresi ile container'ın hangi network ile yaratılacağı belirtilir.
 
    docker container run -dit --name database --net kopru1 ozgurozturknet/adanzyedocker sh
 </pre>
