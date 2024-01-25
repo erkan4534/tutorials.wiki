@@ -239,7 +239,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
    <b>docker container run -dit --name database --net kopru1 ozgurozturknet/adanzyedocker sh </b>
 
-   <b>docker attach websunucu<b> --> -dit veya -it parametresi ile bir container yaratılırsa bağlanmak için <b>attach</b> komutu kullanılır.
+   <b>docker attach websunucu<b> --> -dit veya -it parametresi ile bir container yaratılırsa eğer bağlanmak için <b>attach</b> komutu kullanılır.
 </pre>
 
 <p>Daha sonra aşağıdaki ekran görüntüsünde göründüğü gibi <b>docker attach websunucu </b> ile websunucu isimli container'a bağlanıp <b>ping database</b> komutu ile database isimli container'a dns adı ile erişilebildiğini görmekteyiz.</p>
