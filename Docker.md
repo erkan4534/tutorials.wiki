@@ -248,6 +248,16 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
 <p>Yukarıdaki örnekte görüldüğü gibi kullanıcı tanımlı bridge network ile yaratılan container'lar kendi içerisinde dns adı ile haberleşebilirler eğer default bridge network kullanılsaydı bu mümkü değildi sadece ip ile haberleşebilirlerdi.</p>
 
+<pre>
+ <b>--driver</b> parmetresi ile istersek başka networklerde yaratılabilir.Örneğin --driver=net şeklinde net tipinde networkde yaratılabilir.
+ <b>--subnet,</b> parametresi ile subnet verilebilir.
+ <b>--ip-range</b> parametresi ile ip range aralığı verilerek yaratılacak container'lara verilecek ip'ler belirlenebilir.Eğer ip aralığı 
+ verilmeseydi subnet hem de ip aralığı olacaktı.
+ <b>--gateway</b> parametresi ile gateway verilerek container'larında hangi gateway de olacağı belirlenir.
+
+ docker network create --driver=bridge --subnet=10.10.0.0/16 --ip-range=10.10.10.0/24 --gateway=10.10.10.10 kopru2
+</pre>
+
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
 
