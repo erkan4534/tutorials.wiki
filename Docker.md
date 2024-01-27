@@ -300,7 +300,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 <p>Container yaratılırken birden çok port tanımlanabilir.<p>
 <pre><b>Örnek:</b>docker run -it -p 1453:80 -p 1455:81 nginx</pre>
 
-
+### Logging
 
 
  
