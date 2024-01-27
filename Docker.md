@@ -267,6 +267,14 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
   <b>Örnek:</b> docker network connect kopru2 database ---><b>kopru2</b> isimli network <b>database</b> isimli container'a bu kommut ile bağlanır. 
 </pre>
 
+######  docker network disconnect
+<pre>
+  <b>docker network disconnect</b>--->disconnect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'dan network bağlantısı kesilmiş olur.
+
+ <b>Örnek:</b> docker network disconnect kopru2 database ---><b>kopru2</b> isimli network <b>database</b> isimli container'dan bu kommut ile bağlantı kesilir.
+</pre>
+
+
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
 
