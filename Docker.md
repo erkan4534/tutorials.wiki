@@ -302,6 +302,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
 ### Logging
 
+<img width="875" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/e147d9f1-1bc9-4901-bb46-e0e32dd7be1f">
 
  
 
