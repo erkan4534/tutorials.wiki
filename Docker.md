@@ -261,9 +261,9 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 <p>Kullancı tanımlı bridge network'lerini bir diğer özelliği container'ların çalışıyorken bunlara bağlanabiliyor olabilmesidir.</p>
 
 <pre>
-  <p>docker network connect</p>--->connect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'a network eklenebilir.
-  <p>Örnek:</p> docker network connect kopru2 database ---><p>kopru2</p> isimli network <p>database</p> isimli container'a bu kommut ile bağlanır. 
+  <b>docker network connect</b>--->connect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'a network eklenebilir.
 
+  <b>Örnek:</b> docker network connect kopru2 database ---><b>kopru2</b> isimli network <b>database</b> isimli container'a bu kommut ile bağlanır. 
 </pre>
 
 ### Publish(port)
