@@ -269,9 +269,16 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
 ######  docker network disconnect
 <pre>
-  <b>docker network disconnect</b>--->disconnect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'dan network bağlantısı kesilmiş olur.
+  <b>docker network disconnect</b> --->disconnect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'dan network bağlantısı kesilmiş olur.
 
   <b>Örnek:</b> docker network disconnect kopru2 database ---><b>kopru2</b> isimli network <b>database</b> isimli container'dan bu kommut ile bağlantı kesilir.
+</pre>
+
+###### docker network rm
+<pre>
+<b>docker network rm</b> -->rm sonra network adı yazılarak herhangi bir container'a bağlı olmayan network silinir eğer silinecek network bir container'a bağlıysa hata verir silme işlemi gerçekleşmez.Bir network'ü silmek istiyorsak o network'ü bir container'a bağlı olmaması lazım.
+
+<b>Örnek:</b>docker network rm kopru2  --> Bu komut ile kopru2 isimli network silinir.
 </pre>
 
 
