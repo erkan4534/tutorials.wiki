@@ -260,6 +260,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 
 <p>Kullancı tanımlı bridge network'lerini bir diğer özelliği container'ların çalışıyorken bunlara bağlanabiliyor olabilmesidir.</p>
 
+###### docker network connect
 <pre>
   <b>docker network connect</b>--->connect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'a network eklenebilir.
 
