@@ -258,6 +258,9 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
  docker network create --driver=bridge --subnet=10.10.0.0/16 --ip-range=10.10.10.0/24 --gateway=10.10.10.10 kopru2
 </pre>
 
+<p>Kullancı tanımlı network'lerini bir diğer özelliği konteynerların çalışıyorken bunlara bağlanıyor olabilmesidir.</p>
+
+
 ### Publish(port)
 <p>Container'lara -p veya --publish parametreleri ile port tahsis edilerek container'ların dış dünya açılması sağlanabilir.<p>
 
