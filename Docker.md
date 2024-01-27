@@ -271,7 +271,7 @@ Yukarıdaki açıklamalara örnek olarak aşağıdaki örneğimizi inceleyeniz.
 <pre>
   <b>docker network disconnect</b>--->disconnect den sonra network adı yazılır ardından da container adı veya id'si eklenerek çalışan bir container'dan network bağlantısı kesilmiş olur.
 
- <b>Örnek:</b> docker network disconnect kopru2 database ---><b>kopru2</b> isimli network <b>database</b> isimli container'dan bu kommut ile bağlantı kesilir.
+  <b>Örnek:</b> docker network disconnect kopru2 database ---><b>kopru2</b> isimli network <b>database</b> isimli container'dan bu kommut ile bağlantı kesilir.
 </pre>
 
 
