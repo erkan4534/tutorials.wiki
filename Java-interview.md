@@ -805,20 +805,19 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
 #### synchronizedList
 
 <p>ArrayList ve LinkedList thread safe değildir.Bu collectionları thread safe yapabilmek için <b>Collections</b> içerisindeki <b>synchronizedList</b> metodu kullabılır.</p>
+
 ```java
  public static void main(String[] args) {
-        // Normal LinkedList and ArrayList are not thread safe.
-        ArrayList<String> waiters = new ArrayList<>();
+  // Normal LinkedList and ArrayList are not thread safe.
+  ArrayList<String> waiters = new ArrayList<>();
 
-       List<String> actors=Collections.synchronizedList(new ArrayList<>());
-       // The  same principle applies to LinkedList.
-        List<String> singers=Collections.synchronizedList(new LinkedList<>());
+  List<String> actors=Collections.synchronizedList(new ArrayList<>());
+  // The  same principle applies to LinkedList.
+  List<String> singers=Collections.synchronizedList(new LinkedList<>());
 
-
-
-        actors.add("Tom Welling");
-        actors.add("Male Gibson");
-        actors.add("Brad Pitt");
+ actors.add("Tom Welling");
+ actors.add("Male Gibson");
+ actors.add("Brad Pitt");
 }
 ```
 
