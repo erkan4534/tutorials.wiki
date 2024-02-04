@@ -771,3 +771,4 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
  LinkedList<String> linkedList = new LinkedList<String>();
  //<prev element next>----->  <------[prev element next]
 ```
+<p>LinkList, arraylist gibi elemanları sıralı tutmadığından dolayı eğer bir elemana erişmek istiyorsak elimizde head var onun üzerinden sıralı olarak bir sonraki node'a geçerek istenilen elemente ulaşana kadar next next diyerek erişim sağlanır.
