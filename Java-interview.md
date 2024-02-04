@@ -767,3 +767,7 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
 
 <img width="491" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/0b504a63-afcc-43e5-b202-1043b24d48ab">
 
+```java
+ LinkedList<String> linkedList = new LinkedList<String>();
+        //<prev element next>----->  <------[prev element next]
+```
