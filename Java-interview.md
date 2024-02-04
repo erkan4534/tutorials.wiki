@@ -764,3 +764,6 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
 
 #### LinkList
 <p>LinkList, arrayList gibi arka tarafta bir object array tutmaz.Node yapısı vardır her node element'in referans adresini ,bir önceki ve bir sonraki elementin adresini tutar.Böylece bir önceki bir sonraki elementenlerin değeri öğrenilebilir.</p>
+
+<img width="491" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/0b504a63-afcc-43e5-b202-1043b24d48ab">
+
