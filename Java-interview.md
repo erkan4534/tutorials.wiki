@@ -795,7 +795,7 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
 
 #### Vector
 
-<p>Vector thread safe dir.add,remove gibi operasyon metotları synchronized dır.Multi thread uygulamalarında istekleri sıraya koyar.<p>
+<p>Vector thread safe'dir.add,remove gibi operasyon metotları synchronized'dır.Multi thread uygulamalarında istekleri sıraya koyar.ArrayList'e göre metotları synchronized olduğundan dolayı daha yavaştır.<p>
 
 ```java
  List<String> days = new Vector<>();
