@@ -769,5 +769,5 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
 
 ```java
  LinkedList<String> linkedList = new LinkedList<String>();
-        //<prev element next>----->  <------[prev element next]
+ //<prev element next>----->  <------[prev element next]
 ```
