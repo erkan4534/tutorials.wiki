@@ -792,3 +792,13 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
  }
 ```
 <img width="334" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/0fe2ff63-9fb7-4522-9632-170dddf6ba2c">
+
+#### Vector
+
+<p>Vector thread safe dir.add,remove gibi operasyon metotları synchronized dır.Multi thread uygulamalarında istekleri sıraya koyar.<p>
+
+```java
+ List<String> days = new Vector<>();
+ days.add("mondays");
+ days.add(null);
+```
