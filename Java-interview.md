@@ -761,3 +761,4 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
 
 #### ArrayList
 <p>ArrayList arka tarafta objelerin referanslarını tutar bu yüzden primitive değer tutmaz primitive değerlerin wrap halleri veya kendi bellirttiğimiz objerin referanslarını tutar.Bir arraylist yaratılınca arka tarafta size'ı 10 olan yani initial capacity'si 10 olan object array (Object[]) yarattılır.Daha sonra bu kapasite aşılırsa yeni bir array daha yaratılır ve bir önceki array deki değerler yeni array'e aktarılır bu şekilde size'ı iki katına çıkarılmış olur.ArrayList normal array'e göre daha yavaştır.Array'in çalışma şekli bu şekildedir.</p>
+#### LinkList
