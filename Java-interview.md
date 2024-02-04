@@ -772,3 +772,23 @@ Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir ver
  //<prev element next>----->  <------[prev element next]
 ```
 <p>LinkList, arraylist gibi elemanları sıralı tutmadığından dolayı eğer bir elemana erişmek istiyorsak elimizde head var onun üzerinden sıralı olarak bir sonraki node'a geçerek istenilen elemente ulaşana kadar next next diyerek erişim sağlanır.</p>
+
+```java
+ public static void main(String[] args) {
+  LinkedList <String> l_list = new LinkedList <String> ();
+  // use add() method to add values in the linked list
+  l_list.add("Red");
+  l_list.add("Green");
+  l_list.add("Black");
+  l_list.add("Pink");
+  l_list.add("orange");
+
+  // print the list
+  System.out.println("The Original linked list: " + l_list);
+
+  // Remove the element in third position from the said linked list
+  l_list.remove(2);
+  System.out.println("The New linked list: " + l_list);
+ }
+```
+<img width="334" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/0fe2ff63-9fb7-4522-9632-170dddf6ba2c">
