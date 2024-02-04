@@ -757,5 +757,7 @@ Partition, kabaca tabloların ve indexlerin parçalara bölünmesi işlemidir. �
 Tabloyu ay ay partition yaptığımızı düşünelim. Üçüncü aydaki bir veriye ulaşmaya çalıştığımızda sadece üçüncü aydaki partition’a erişeceğimiz için veriye daha hızlı erişebileceğiz.
 
 ### Collection
+<img width="881" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/969bab2b-de08-450d-a8cf-4b1cc77cf1c4">
+
 #### ArrayList
 <p>ArrayList arka tarafta objelerin referanslarını tutar bu yüzden primitive değer tutmaz primitive değerlerin wrap halleri veya kendi bellirttiğimiz objerin referanslarını tutar.Bir arraylist yaratılınca arka tarafta size'ı 10 olan yani initial capacity'si 10 olan object array (Object[]) yarattılır.Daha sonra bu kapasite aşılırsa yeni bir array daha yaratılır ve bir önceki array deki değerler yeni array'e aktarılır.Array'in çalışma şekli bu şekildedir.</p>
