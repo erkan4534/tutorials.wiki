@@ -1429,7 +1429,7 @@ student={       // hata verir  --->Uncaught SyntaxError: Invalid shorthand prope
 
 console.log(student);
 ```
-<p>const değişkenleri hosting özelliği yoktur.</p>
+<p>const değişkenlerin hosting özelliği yoktur.Ayrıca const değişkenleri tanımlandığı scope içerisinde kullanılabilir.</p>
 
 ### Object freeze
 
