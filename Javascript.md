@@ -1354,7 +1354,7 @@ console.log("resultThree="+y); //resultThree=1
 ```
 ### Hosting
 
-javascript kodu okumaya başlayınca önce var değişkenlerine <b>undefined</b> atıyor sonra var değerleri atıyor. Ama let'de böyle bir durum yok var gibi önce undefined atanmıyor aşağıdaki örneklerde bu durumu görebilirsiniz. Bu duruma hosting denir.
+javascript kodu okumaya başlayınca önce var değişkenlerine <b>undefined</b> atıyor sonra var değerleri atıyor. Ama let'de böyle bir durum yok var gibi önce undefined atanmıyor aşağıdaki örneklerde bu durumu görebilirsiniz. Yani javascript var değişkenleri yukarıya taşıyor ve undefined yapıyor.Bu duruma hosting denir.
 
 ```javascript
 console.log(y); //undefined
@@ -1429,6 +1429,8 @@ student={       // hata verir  --->Uncaught SyntaxError: Invalid shorthand prope
 
 console.log(student);
 ```
+<p>const değişkenleri hosting özelliği yoktur.</p>
+
 ### Object freeze
 
 <p>Eğer bir objenin içeriğini değiştirmek istemiyorsak <b>Object.freeze</b> metodunu kullanırız.</p>
