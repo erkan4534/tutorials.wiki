@@ -1336,7 +1336,7 @@ if(x===1){
 
 console.log("resultThree="+x); // resultThree=10
 
-//Bu örnekte x if bloğunda dır,functional scope içerisinde olmadığında dolayı X 'in global scope daki değerini if içerisinde 10 ile değiştirir. 
+//Bu örnekte x if bloğunda dır,functional scope içerisinde olmadığında dolayı X 'in global scope daki değeri if içerisinde 10 ile değiştirir. 
 ```
 <p>LET block scope'dur</p>
 
