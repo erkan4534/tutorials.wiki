@@ -307,6 +307,8 @@ console.log(student.examResult.call(student2));  //Kemal 0
 ```
 <b>Example<b/>
 
+<p>Javascript deki map fonksiyonunun hem normal function ile hem de arrow function ile kullanım örneği aşağıdaki gibidir</p>
+
 ```javascript
 const numbers = [1,2,3,4,5];
 
