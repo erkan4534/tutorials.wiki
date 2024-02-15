@@ -305,6 +305,23 @@ const student2 = {
 console.log(student.examResult.call(student1)); //Kemal 0
 console.log(student.examResult.call(student2));  //Kemal 0
 ```
+<b>Example<b/>
+
+```javascript
+const numbers = [1,2,3,4,5];
+
+const kareler1 = numbers.map(function(number){
+   return number * number
+});
+
+console.log(kareler1) //[1, 4, 9, 16, 25]
+
+
+const kareler2 = numbers.map(number => number*number);
+
+console.log(kareler2) //[1, 4, 9, 16, 25]
+```
+
 
 ### Short Method Syntax
 
