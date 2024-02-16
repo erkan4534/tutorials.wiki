@@ -2690,3 +2690,42 @@ Html
 C++,Java,Julia,Php,Pascal,Python,C 
 */
 ```
+## import and export
+
+<p>Javascript de bir değişken veya function başka js dosyalarında çağrılabilmesini istiyorsak export keywork'ünü kullanmalıyız.</p>
+
+<b>dosya1.js</b>
+
+```javascript
+export const name = "John";
+export const age = 30;
+
+
+export default function getKPS(){
+    return "text";
+}
+
+//export default function (){
+  //  return "text";
+//}
+
+
+//export default ()=>{
+  //  return "text";
+//}
+
+```
+
+<b>dosya2.js</b>
+
+```javascript
+import getKPS, {name,age} from "./dosya1.js";
+
+console.log(name);
+console.log(age); 
+
+const result = getKPS();
+console.log(result);
+
+```
+
