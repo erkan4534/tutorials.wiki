@@ -2701,16 +2701,16 @@ export const name = "Ali";
 export const age = 30;
 
 
-export default function getKPS(){
+export default function getKPS(){ //default kullanım şekli bir function bu şekilde kullanılabilir.
     return "text";
 }
 
-//export default function (){
+//export default function (){  //default kullanım şekli bir function bu şekilde de kullanılabilir.
   //  return "text";
 //}
 
 
-//export default ()=>{
+//export default ()=>{ //default kullanım şekli bir function bu şekilde de kullanılabilir.
   //  return "text";
 //}
 
@@ -2724,7 +2724,7 @@ import getKPS, {name,age} from "./dosya1.js";
 console.log(name); //Ali
 console.log(age);  //30
 
-const result = getKPS();
+const result = getKPS(); //getKPS yerine başka isimde yazsak çalışacaktır çünkü dosya1.js dosyasında default yapılmıştır.
 console.log(result); //text
 
 ```
