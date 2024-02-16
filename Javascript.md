@@ -2728,4 +2728,4 @@ const result = getKPS(); //getKPS yerine başka isimde yazsak çalışacaktır �
 console.log(result); //text
 
 ```
-
+<p>Bu şekilde export ve import ile modüler bir yapı sağlayarak gereksiz kod yazımının önüne geçmiş oluruz.</p>
