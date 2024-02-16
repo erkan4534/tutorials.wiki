@@ -2692,12 +2692,12 @@ C++,Java,Julia,Php,Pascal,Python,C
 ```
 ## import and export
 
-<p>Javascript de bir değişken veya function başka js dosyalarında çağrılabilmesini istiyorsak export keywork'ünü kullanmalıyız.</p>
+<p>Javascript de bir değişken veya function başka js dosyalarında çağrılabilmesini istiyorsak export keywork'ünü kullanmalıyız.Export edilen değişken veya function'lar, import etmek istediğimiz js dosyası içerisinde import ifadesi içerisinde değişken ve functionları kıvırcık({}) parantez içerisine yazmamız gerekir.Eğer export dosyası içerisinde default anahtar keywork'ünü bir function veya değişken başında kullanırsak  import ettiğimiz yerde kıvırcık parantez dışında belirtmeliyiz.Bir js dosyası içerisinde default anahtar keywork'ünü sadece bir kere kullanabiliriz.</p>
 
 <b>dosya1.js</b>
 
 ```javascript
-export const name = "John";
+export const name = "Ali";
 export const age = 30;
 
 
@@ -2721,11 +2721,11 @@ export default function getKPS(){
 ```javascript
 import getKPS, {name,age} from "./dosya1.js";
 
-console.log(name);
-console.log(age); 
+console.log(name); //Ali
+console.log(age);  //30
 
 const result = getKPS();
-console.log(result);
+console.log(result); //text
 
 ```
 
