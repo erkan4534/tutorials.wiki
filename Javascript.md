@@ -2701,16 +2701,16 @@ export const name = "Ali";
 export const age = 30;
 
 
-export default function getKPS(){ //default kullanım şekli bir function bu şekilde kullanılabilir.
+export default function getKPS(){ //default kullanım şekli bir function'da bu şekilde kullanılabilir.
     return "text";
 }
 
-//export default function (){  //default kullanım şekli bir function bu şekilde de kullanılabilir.
+//export default function (){  //default kullanım şekli bir function'da bu şekilde de kullanılabilir.
   //  return "text";
 //}
 
 
-//export default ()=>{ //default kullanım şekli bir function bu şekilde de kullanılabilir.
+//export default ()=>{ //default kullanım şekli bir function'da bu şekilde de kullanılabilir.
   //  return "text";
 //}
 
