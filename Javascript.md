@@ -2214,7 +2214,7 @@ const newUser = {
   age:25  
 };
 
-console.log("newUser",newUser);
+console.log("newUser",newUser); //newUser {name: 'Ali', surname: 'Keser', age: 25}
 ```
 
 
