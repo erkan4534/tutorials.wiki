@@ -2125,6 +2125,17 @@ const books = [
  Sultanın Korsanları: Emrah Safa Gürcan: 296
 */
 ```
+* <b>Example</b>
+
+Diziler için destructuring, dizinin öğelerini tek tek ele almak yerine, dizinin öğelerini tek bir deyim kullanarak ele almanızı sağlar. Aşağıdaki örnekte, bir dizinin öğelerini destructuring kullanarak ele alıyoruz:
+
+```javascript
+const colors = ['red', 'blue', 'green'];
+const [firstColor, secondColor, thirdColor] = colors;
+console.log(firstColor); // Output: red
+console.log(secondColor); // Output: blue
+console.log(thirdColor); // Output: green
+```
 ### Spread Operator in Object Literals
 
 <p>Spread operator'ü sayesinde biz ya var olan bir nesnenin özelliklerini kopyalamada veya nesneleri birleştirmede kullanırız.</p>
