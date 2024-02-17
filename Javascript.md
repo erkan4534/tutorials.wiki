@@ -2191,6 +2191,7 @@ console.log(newObje2);
 /*{name: 'Ali', surname: 'Kemal', school: 'Marmara üniversitesi', job: 'Student', age: '40'}*/
 
 ```
+* <b>Example</b>
 
 ```javascript
 let numbers = [1,2,3,4];
@@ -2199,6 +2200,23 @@ console.log("newNumers1",newNumers1); //(5) [1, 2, 3, 4, 5]
 let newNumers2 = [5,...numbers];
 console.log("newNumers2",newNumers2);//(5) [5, 1, 2, 3, 4]
 ```
+* <b>Example</b>
+
+```javascript
+const user = {
+   name:"Ali",
+   surname:"Keser"
+};
+
+
+const newUser = {
+  ...user,
+  age:25  
+};
+
+console.log("newUser",newUser);
+```
+
 
 ### Rest Operator in Object Literals
 
