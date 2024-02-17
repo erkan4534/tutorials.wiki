@@ -1649,6 +1649,33 @@ console.log(ali);
 
 ```
 
+## Private ve public
+<p>Javascript de class yapısında # işareti property'lerin veya metotların başına kullanılırsa private yapmış oluruz bu şekilde sacede class içerisinde erişilenilir dışarıda nerişilemez.</p> 
+
+```javascript
+
+class Araba {
+    #renk;
+    constructor(renk) {
+        this.#renk = renk;
+    }
+    getRenk() {
+        return this.#renk;
+    }
+    setRenk(renk) {
+        this.#renk = renk;
+    }
+    hızlandır() {
+        this.hız += 10;
+    }
+}
+let araba = new Araba("siyah");
+console.log(araba.getRenk()); // "siyah"
+araba.setRenk("kırmızı");
+console.log(araba.getRenk()); // "kırmızı"
+araba.hızlandır();
+
+```
 
 ***
 ## Prototype
