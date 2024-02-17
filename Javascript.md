@@ -2240,6 +2240,7 @@ console.log(name); //John
 console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
 ```
 <p>Aşağıdaki örnekte ...srgs ismindeki rest operatörü ile aynı dizi gibi istediğimiz kadar eleman gönderebiliriz.Rerst operatörlerini dizi işlemleri gibi kullanabiliriz.</p>
+
 ```javascript
 let sum = (...args)=>{
    return args.reduce((acc,current)=>acc+current);
