@@ -2136,6 +2136,40 @@ console.log(firstColor); // Output: red
 console.log(secondColor); // Output: blue
 console.log(thirdColor); // Output: green
 ```
+* <b>Example</b>
+
+```javascript
+const person = {
+    
+  name:"Ali Keser",
+  age:30,
+  location:"Sivas"
+};
+
+const newPerson = {
+   ...person
+};
+
+console.log(newPerson);//{name: 'Ali Keser', age: 30, location: 'Sivas'}
+
+const {name,...person3}=person;
+
+console.log(name);//Ali Keser
+
+console.log(person3);//{age: 30, location: 'Sivas'}
+
+const person2 = {
+   name,
+   age:25,
+   location:"Sivas" 
+};
+
+console.log(person2);//'Ali Keser', age: 25, location: 'Sivas'}
+
+```
+
+
+
 ### Spread Operator in Object Literals
 
 <p>Spread operator'ü sayesinde biz ya var olan bir nesnenin özelliklerini kopyalamada veya nesneleri birleştirmede kullanırız.</p>
