@@ -2239,6 +2239,14 @@ console.log(name); //John
 
 console.log(rest); //{surname: 'Doe', age: 40, fullName: ƒ}
 ```
+```javascript
+let sum = (...args)=>{ //...srgs ismindeki rest operatörü ile aynı dizi gibi istediğimiz kadar eleman gönderebiliriz.
+   return args.reduce((acc,current)=>acc+current);
+};
+
+console.log(sum(10,20,30,40));//100
+```
+
 ### Object Values - Object Entries
 
 <p>Bir object'teki key ve value değerlerininiz array olarak bize veren javascript'i fonksiyonlarıdır. Üç çeşiti vardır :</p>
