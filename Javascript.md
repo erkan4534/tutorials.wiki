@@ -2939,3 +2939,41 @@ console.log(result); //text
 
 ```
 <p>Bu şekilde export ve import ile modüler bir yapı sağlayarak gereksiz kod yazımının önüne geçmiş oluruz.</p>
+
+##  Reference ve Primitive Tipler
+
+<p>Javascript de Primitive Types, temel veri türleridir ve değer ataması yapılırken değerin kendisi atanır. Javascript Reference Types, nesne, dizi gibi veri türleridir ve değer ataması yapılırken referans atanır. Yani, değişkenin içindeki değer değişebilir ve bu değişiklik diğer değişkenlere de yansıyabilir.</p>
+<p>Aşağıdaki örnek, Javascript'de Reference ve Primitive Types (Referans ve Basit Türler) arasındaki farkı gösterir.</p>
+
+```javascript
+// Primitive Type: Number
+let primitiveNum = 10;
+let primitiveNum2 = primitiveNum;
+
+primitiveNum2 = 20;
+console.log(primitiveNum); // 10
+console.log(primitiveNum2); // 20
+
+// Reference Type: Object
+let object = {value: 10};
+let object2 = object;
+
+object2.value = 20;
+console.log(object.value); // 20
+console.log(object2.value); // 20
+```
+<p>Bu örnekte, primitiveNum değişkeni basit bir tür olan Number türünde tanımlanır ve primitiveNum2 değişkenine atanır. object ise, object2'ye atanır ve value property'si atanır. Primitive türler, atama işlemi sonucu yeni bir değer oluştururlar. Ancak, reference türler ise, atama işlemi sonucu aynı nesnenin referansını içerir ve her iki değişken de aynı nesnenin değerine erişebilir.</p>
+
+<p>Burada Reference Type sorununu spread operatörü kullanılarak çözebiliriz:</p>
+
+```javascript
+// Reference Type: Object
+let object = {value: 10};
+let object2 = {...object};
+
+object2.value = 20;
+console.log(object.value); // 10
+console.log(object2.value); // 20
+```
+
+<p>Burada, object2 için spread operatörü kullanılarak object nesnesinin kopyası oluşturuldu. Böylece, her iki değişken de farklı nesnelere referans eder ve değer değiştirilirken birbirlerine etkilemezler.</p>
