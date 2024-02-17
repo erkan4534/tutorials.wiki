@@ -1649,6 +1649,52 @@ console.log(ali);
 
 ```
 
+<p>JavaScript'de Polymorphism (çok biçimlilik), aynı metodun farklı tipte nesneler için farklı işlevler yerine getirebildiği bir kavramdır. Bu sayede, kodun daha esnek ve genel olarak kullanılabilir hale gelmesi sağlanır.
+
+JavaScript'de polymorphism için "overriding" ve "overloading" gibi yöntemler kullanılabilir.
+
+Overriding: Bir sınıfın alt sınıfı, alt sınıfın ihtiyacına göre aynı isimli bir metodu farklı bir şekilde tanımlayabilir. Bu sayede, alt sınıfın metodu üst sınıfın metodunu geçersiz kılar ve kullanıcının beklentilerine göre daha uygun bir işlev yerine getirir.</p>
+
+
+### Polymorphism (Çok Biçimlilik)
+
+```javascript
+
+class Shape {
+    draw() {
+        console.log("Şekil çiziliyor.");
+    }
+}
+class Circle extends Shape {
+    draw(radius) {
+        console.log(`${radius} radiuslu bir daire çiziliyor.`);
+    }
+}
+let shape = new Shape();
+let circle = new Circle();
+shape.draw(); // "Şekil çiziliyor."
+circle.draw(5); // "5 radiuslu bir daire çiziliyor."
+
+```
+<p>Overloading: Aynı metod adı ile farklı parametre sayısı veya tipi ile metodlar tanımlanabilir. Bu sayede metodun farklı ihtiyaçlar için farklı işlevler yerine getirebildiği gibi, kodun daha okunaklı ve anlaşılır hale gelir. JavaScript dilinde bu özellik yer almaz ancak yazılımcılar kendileri bu yöntemi kullanabilir. Örnek olarak:</p>
+
+```javascript
+class Calculator {
+    add(a, b) {
+        return a + b;
+    }
+    add(a, b, c) {
+        return a + b + c;
+    }
+}
+
+let calculator = new Calculator();
+console.log(calculator.add(1, 2)); // Output: 3
+console.log(calculator.add(1, 2, 3)); // Output: 6
+```
+
+<p>JavaScript polymorphism özellikleri ile, kodun daha esnek ve genel olarak kullanılabilir hale gelmesi sağlanır. Bu sayede kodun okunaklılığı ve anlaşılırlığı arttırılır.<p>
+
 ## Private , public ve Encapsulation (Kapsülleme)
 <p>Javascript de class yapısında # işareti property'lerin veya metotların başına kullanılırsa private yapmış oluruz bu şekilde sacede class içerisinde erişilenilir dışarıda nerişilemez.Nesnelerin özelliklerinin ve metotlarının dışarıdan erişilmemesi için kullanılan yapıdır. Bu sayede nesnenin özellikleri ve metotları güvenli bir şekilde kullanılabilir. JavaScript'te encapsulation, "private" ve "public" anahtar sözcükleri ile uygulanabilir. Örneğin, aşağıdaki kod bloğunda "Araba" sınıfı "renk" özelliği için "private" ve "hızlandır" metodu için "public" tanımlaması yapılmıştır</p> 
 
