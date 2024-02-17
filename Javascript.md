@@ -1649,8 +1649,8 @@ console.log(ali);
 
 ```
 
-## Private ve public
-<p>Javascript de class yapısında # işareti property'lerin veya metotların başına kullanılırsa private yapmış oluruz bu şekilde sacede class içerisinde erişilenilir dışarıda nerişilemez.</p> 
+## Private , public ve Encapsulation (Kapsülleme)
+<p>Javascript de class yapısında # işareti property'lerin veya metotların başına kullanılırsa private yapmış oluruz bu şekilde sacede class içerisinde erişilenilir dışarıda nerişilemez.Nesnelerin özelliklerinin ve metotlarının dışarıdan erişilmemesi için kullanılan yapıdır. Bu sayede nesnenin özellikleri ve metotları güvenli bir şekilde kullanılabilir. JavaScript'te encapsulation, "private" ve "public" anahtar sözcükleri ile uygulanabilir. Örneğin, aşağıdaki kod bloğunda "Araba" sınıfı "renk" özelliği için "private" ve "hızlandır" metodu için "public" tanımlaması yapılmıştır</p> 
 
 ```javascript
 
