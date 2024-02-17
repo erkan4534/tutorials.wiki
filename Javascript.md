@@ -1694,6 +1694,43 @@ console.log(calculator.add(1, 2, 3)); // Output: 6
 
 <p>JavaScript polymorphism özellikleri ile, kodun daha esnek ve genel olarak kullanılabilir hale gelmesi sağlanır. Bu sayede kodun okunaklılığı ve anlaşılırlığı arttırılır.<p>
 
+### Abstraction (Soyutlama)
+<p>Sınıfların, nesnelerin oluşturulduğu sınıfın sadece gerekli olan özelliklerini ve metotlarını göstermesidir. Örnek olarak;</p>
+
+```javascrip
+class Database {
+    constructor(data) {
+        this._data = data;
+    }
+    getData() {
+        return this._data;
+    }
+    setData(value) {
+        this._data = value;
+    }
+}
+
+class DataController extends Database {
+    constructor(data) {
+        super(data);
+    }
+    getData() {
+        return "Data: " + super.getData();
+    }
+}
+
+let dataController = new DataController("Database Data");
+console.log(dataController.getData()); // "Data: Database Data"
+```
+<p>
+Bu örnekte, Database sınıfı içerisinde sadece _data özelliği ve getData ve setData metotları tanımlanmıştır. DataController sınıfı ise bu sınıftan kalıtım almıştır ve sadece getData metodunu kendine özgü olarak tanımlamıştır. Bu özellikle, sadece gerekli olan özellikleri ve metotları göstererek sınıflar arasındaki bağımlılığı azaltmıştır.
+
+Abstraction, sınıfların sadece gerekli olan özelliklerini ve metotlarını göstermesi ile elde edilen bir yapıdır. Bu sayede kodun okunabilirliği ve anlaşılabilirliği arttırılır. Bu yapı ile sınıflar arasında daha az bağımlılık oluşur ve sadece gerekli olan özellikler ve metotlar kullanılır.
+
+Bu terimler JavaScript'te OOP kavramlarının temelini oluşturur ve nesne yönelimli programlamada sıklıkla kullanılır.
+</p>
+
+
 ## Private , public ve Encapsulation (Kapsülleme)
 <p>Javascript de class yapısında # işareti property'lerin veya metotların başına kullanılırsa private yapmış oluruz bu şekilde sacede class içerisinde erişilenilir dışarıda nerişilemez.Nesnelerin özelliklerinin ve metotlarının dışarıdan erişilmemesi için kullanılan yapıdır. Bu sayede nesnenin özellikleri ve metotları güvenli bir şekilde kullanılabilir. JavaScript'te encapsulation, "private" ve "public" anahtar sözcükleri ile uygulanabilir. Örneğin, aşağıdaki kod bloğunda "Araba" sınıfı "renk" özelliği için "private" ve "hızlandır" metodu için "public" tanımlaması yapılmıştır</p> 
 
