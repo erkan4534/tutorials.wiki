@@ -656,7 +656,7 @@ login(email,password);
 
 ### Constructor(Yapıcı)
 
-<p>Constructor ile iki şekilde nesne üretilir.</p>
+<p>Constructor ile iki şekilde nesne üretilir.JavaScript'te ES5 versiyonunda sınıflar function ve prototype kullanarak tanımlanır. Constructor fonksiyonu, sınıfın tanımlandığı function içerisinde tanımlanır</p>
 
 **1-)** <p>Fonksiyon içerisinde obj ismindeki objeyi genişleterek constructor üzerinden obje üretmek. Bu tarz fonksiyonlara constructor fonksiyon denir.</p>
 
