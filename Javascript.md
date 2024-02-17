@@ -1978,7 +1978,7 @@ console.log(myObjTwo);//{name: 'Deniz'}
 ```
 ### Object Destructuring
 
-<p>Obje parçalama işlemi demektir. Yani bir objenin içerisindeki property'lerin değişkenlere aktarılması işlemine denir. Aşağıdaki örnekte önce eski yöntemde nasıl parçalandığını göstereceğim sonra destructuring yöntemine örneğimizi evireceğim.</p>
+<p>Destructuring, diziler ve objeler gibi veri yapılarının öğelerini ayırmak için kullanılabilir. Yani bir objenin ve dizinin içerisindeki property'lerin değişkenlere aktarılması işlemine denir. Aşağıdaki örnekte önce eski yöntemde nasıl parçalandığını göstereceğim sonra destructuring yöntemine örneğimizi evireceğim.</p>
 
 ```javascript
 
