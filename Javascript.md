@@ -2191,6 +2191,15 @@ console.log(newObje2);
 /*{name: 'Ali', surname: 'Kemal', school: 'Marmara üniversitesi', job: 'Student', age: '40'}*/
 
 ```
+
+```javascript
+let numbers = [1,2,3,4];
+let newNumers1 = [...numbers,5];
+console.log("newNumers1",newNumers1);
+let newNumers2 = [5,...numbers];
+console.log("newNumers2",newNumers2);
+```
+
 ### Rest Operator in Object Literals
 
 <p>Rest operatörü ile object destructuring ile kalan özelliklerin başka bir nesneye dönüştürmeye yarar.</p>
