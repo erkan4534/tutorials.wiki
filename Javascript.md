@@ -1697,7 +1697,7 @@ console.log(calculator.add(1, 2, 3)); // Output: 6
 ### Abstraction (Soyutlama)
 <p>Sınıfların, nesnelerin oluşturulduğu sınıfın sadece gerekli olan özelliklerini ve metotlarını göstermesidir. Örnek olarak;</p>
 
-```javascrip
+```javascript
 class Database {
     constructor(data) {
         this._data = data;
