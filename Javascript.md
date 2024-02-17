@@ -2942,7 +2942,7 @@ console.log(result); //text
 
 ##  Reference ve Primitive Tipler
 
-<p>Javascript de Primitive Types, temel veri türleridir ve değer ataması yapılırken değerin kendisi atanır. Javascript Reference Types, nesne, dizi gibi veri türleridir ve değer ataması yapılırken referans atanır. Yani, değişkenin içindeki değer değişebilir ve bu değişiklik diğer değişkenlere de yansıyabilir.</p>
+<p>Javascript de iki tip vardır.Biri reference tip diğeri primitive tip'dir.Javascript de Primitive Types, temel veri türleridir ve değer ataması yapılırken değerin kendisi atanır. Javascript Reference Types, nesne, dizi gibi veri türleridir ve değer ataması yapılırken referans atanır. Yani, değişkenin içindeki değer değişebilir ve bu değişiklik diğer değişkenlere de yansıyabilir.</p>
 <p>Aşağıdaki örnek, Javascript'de Reference ve Primitive Types (Referans ve Basit Türler) arasındaki farkı gösterir.</p>
 
 ```javascript
