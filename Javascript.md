@@ -707,6 +707,25 @@ console.log(person1.fullName()); //John Doe
 console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, fullName: ƒ}
 
 ```
+**3-)**
+
+```javascript
+function Araba(renk) {
+    this.renk = renk;
+    this.hız = 0;
+}
+
+Araba.prototype.hızlandır = function() {
+    this.hız += 10;
+};
+
+let araba = new Araba("siyah");
+console.log(araba.renk); // "siyah"
+console.log(araba.hız); // 
+
+```
+
+
 
 ### built in new Object
 
