@@ -1649,14 +1649,13 @@ console.log(ali);
 
 ```
 
+### Polymorphism (Çok Biçimlilik)
+
 <p>JavaScript'de Polymorphism (çok biçimlilik), aynı metodun farklı tipte nesneler için farklı işlevler yerine getirebildiği bir kavramdır. Bu sayede, kodun daha esnek ve genel olarak kullanılabilir hale gelmesi sağlanır.
 
 JavaScript'de polymorphism için "overriding" ve "overloading" gibi yöntemler kullanılabilir.
 
 Overriding: Bir sınıfın alt sınıfı, alt sınıfın ihtiyacına göre aynı isimli bir metodu farklı bir şekilde tanımlayabilir. Bu sayede, alt sınıfın metodu üst sınıfın metodunu geçersiz kılar ve kullanıcının beklentilerine göre daha uygun bir işlev yerine getirir.</p>
-
-
-### Polymorphism (Çok Biçimlilik)
 
 ```javascript
 
