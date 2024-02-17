@@ -2195,9 +2195,9 @@ console.log(newObje2);
 ```javascript
 let numbers = [1,2,3,4];
 let newNumers1 = [...numbers,5];
-console.log("newNumers1",newNumers1);
+console.log("newNumers1",newNumers1); //(5) [1, 2, 3, 4, 5]
 let newNumers2 = [5,...numbers];
-console.log("newNumers2",newNumers2);
+console.log("newNumers2",newNumers2);//(5) [5, 1, 2, 3, 4]
 ```
 
 ### Rest Operator in Object Literals
