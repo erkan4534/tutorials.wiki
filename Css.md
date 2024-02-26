@@ -1,6 +1,6 @@
 
 **Css nedir?**
-<p>Html elemanlarının Css ile stillendirmesini sağlar.</p>
+<p>Html elemanlarının stillendirmesinde kullanılan yazılım diline css denir.</p>
 
 ## Margin
 
