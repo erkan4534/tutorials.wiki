@@ -1,11 +1,6 @@
 
-[Margin](#margin)
-
-[Padding](#padding)
-
-[Table Css (hover,nth-child,vertical-align,text-align,border-collapse,border) ](#Table-Css)
-
-[input focus](#input-focus)
+**Css nedir?**
+<p>Html elemanlarının Css ile stillendirmesini sağlar.</p>
 
 ## Margin
 
