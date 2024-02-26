@@ -221,7 +221,9 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
-***
+## text-transform
+
+<p>Html elemanlarının(buton gibi) üzerine yazılan yazının harflerinin hepsini büyük yapmaya veya küçük yapmaya yarar.<p/>
 
 ```html
 <style>
@@ -231,7 +233,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
     border: 1px #065fd4 solid;
     width: 72px;
     height: 37px;
-    text-transform: uppercase;
+    text-transform: uppercase;  //html elemanı olan buton'nun üzerindeki yazının harflerini büyük yapar veya "lowercase" ile de küçük yapar.Başka özelliklerde var internet'den bakabilirsiniz.
     border-radius: 2px;
     cursor: pointer;
   }
