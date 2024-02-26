@@ -222,3 +222,21 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
 ***
+
+```html
+<style>
+  button {
+    color: #065fd4;
+    background-color: rgb(0, 0, 0);
+    border: 1px #065fd4 solid;
+    width: 72px;
+    height: 37px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    cursor: pointer;
+  }
+</style>
+
+<button>Katıl</button>
+```
+<img width="62" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/04850d60-acda-45dc-994d-4f54526f0b58">
