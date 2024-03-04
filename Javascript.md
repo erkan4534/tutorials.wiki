@@ -584,7 +584,7 @@ console.log(person.age);//40
 
 ```javascript
 
-javascript'de objenin özelliklerine aşağıdaki gibi <b>bracket Notation</b> ile erişilebilmektedir.
+javascript'de objenin özelliklerine aşağıdaki gibi bracket Notation ile erişilebilmektedir.
 
 console.log(person['age']); //40
 
