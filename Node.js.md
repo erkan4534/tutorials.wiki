@@ -1,11 +1,20 @@
-
-
 ```node.js
 
 const add = (a, b) => {
   return a + b;
 };
 
-module.exports = add;
+module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü başka bir yerde kullanmak istiyorsak export etmeliyiz.
 
 ```
+
+```node.js
+const add = require("./add");
+const sum1 = add(10, 50);
+console.log(sum1);
+
+const addFunction = require("./add");
+const sum2 = addFunction (10, 40);
+console.log(sum2);
+```
+
