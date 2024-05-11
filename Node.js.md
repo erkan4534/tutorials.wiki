@@ -1,5 +1,7 @@
 ```node.js
 
+add.js dosyası
+
 const add = (a, b) => {
   return a + b;
 };
@@ -9,12 +11,16 @@ module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü ba
 ```
 
 ```node.js
+
+index.js
+
 const add = require("./add");
-const sum1 = add(10, 50);
+const sum1 = add(10, 50); //60
 console.log(sum1);
 
 const addFunction = require("./add");
-const sum2 = addFunction (10, 40);
+const sum2 = addFunction (10, 40); //50
 console.log(sum2);
+
 ```
 
