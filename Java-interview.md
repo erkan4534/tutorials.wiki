@@ -303,7 +303,9 @@ if(d3.equals(d4)) {
 ### Tree-Algorithm
 
 <p align="center">
-  <img  src="https://github.com/erkan4534/tutorials/blob/main/tree.JPG">
+  
+<img width="362" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/9192d8eb-95b3-4e94-8b07-b317fa5b68f1">
+
 </p>
 
 ```java
