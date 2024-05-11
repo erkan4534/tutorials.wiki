@@ -143,7 +143,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
   </body>
 </html>
 ```
-![](https://github.com/erkan4534/tutorials/blob/main/table_css.JPG)
+<img width="617" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/bc6bc000-3e31-4842-9d33-67c71b70311f">
 
 [[https://embed.plnkr.co/plunk/rg0jEQKB7NSXXYif]]
 
