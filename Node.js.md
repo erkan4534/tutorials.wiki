@@ -12,7 +12,7 @@ module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü ba
 
 ```node.js
 
-index.js
+index.js dosyası
 
 const add = require("./add");
 const sum1 = add(10, 50); //60
