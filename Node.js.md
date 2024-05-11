@@ -28,4 +28,20 @@ const sum2 = addFunction (10, 40); //50
 console.log(sum2);
 
 ```
+### iife
+
+```node.js
+(function (message) {
+  const superHero = " Batman";
+  console.log(message + superHero);
+})("Hello");
+
+(function (message) {
+  const superHero = " Superman";
+  console.log(message + superHero);
+})("Hi");
+
+```
+
+
 
