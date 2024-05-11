@@ -13,6 +13,7 @@ module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü ba
                       //bir yerde kullanmak istiyorsak export etmeliyiz.
 
 ```
+<p>Export edilen modülü istediğimiz yerde require ile belirterek kullanabiliriz.</p>
 
 ```node.js
 
