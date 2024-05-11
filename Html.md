@@ -124,4 +124,5 @@
 </form>
 
 ```
-![](https://github.com/erkan4534/tutorials/blob/main/form.JPG)
+<img width="512" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/0cd53c96-81c3-43b1-aea4-fb72d52214af">
+
