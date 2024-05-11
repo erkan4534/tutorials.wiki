@@ -217,7 +217,8 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
   </body>
 </html>
 ```
-![](https://github.com/erkan4534/tutorials/blob/main/input-focus.jpg)
+
+<img width="193" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/5e8982d2-a7d6-4cef-ba89-2906c576649e">
 
 [[https://embed.plnkr.co/plunk/1S0Szwkgesxp6bvk]]
 
