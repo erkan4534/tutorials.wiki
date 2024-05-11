@@ -1,6 +1,6 @@
 
 
-```javascript
+```node.js
 
 const add = (a, b) => {
   return a + b;
