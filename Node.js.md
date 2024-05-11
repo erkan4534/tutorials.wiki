@@ -6,7 +6,8 @@ const add = (a, b) => {
   return a + b;
 };
 
-module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü başka bir yerde kullanmak istiyorsak export etmeliyiz.
+module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü başka 
+                      //bir yerde kullanmak istiyorsak export etmeliyiz.
 
 ```
 
