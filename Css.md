@@ -37,7 +37,7 @@ Margin verilen element üstteki, alttaki, soldaki ve sağdaki element ile arası
 
 ```
 
-![](https://github.com/erkan4534/tutorials/blob/main/margin.JPG)
+<img width="517" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/aef19f9c-7b88-463d-a5c5-643ce6fdc6e8">
 
 ***
 ## Padding
