@@ -28,7 +28,7 @@
   </body>
 </html>
 ```
-![](https://github.com/erkan4534/tutorials/blob/main/format.JPG)
+<img width="268" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/217c1290-bc83-4ae7-a123-0e6dc223ba75">
 
 ***
 ## Layout
