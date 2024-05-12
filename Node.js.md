@@ -152,6 +152,35 @@ console.log("beklemeden çalıştım!");
 //İşlem tamamlandı!
 
 ```
+### async await
+
+```node.js
+
+async function myFunction() {
+  try {
+    const res = await fetch("https://jsonplaceholder.typicode.com/todos");
+    const jsonRes = await res.json();
+    console.log(jsonRes);
+  } catch (error) {
+    console.log(error);
+  } finally {
+    console.log("İşlem tamamlandı!");
+  }
+}
+
+myFunction();
+
+/*
+ { userId: 1, id: 1, title: 'delectus aut autem', completed: false },
+  {
+    userId: 1,
+    id: 2,
+    title: 'quis ut nam facilis et officia qui',
+    completed: false
+  }
+İşlem tamamlandı!
+*/
+```
 
 ### Module exports
 
