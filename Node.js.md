@@ -117,6 +117,10 @@ myPromise
     console.log("İşlem tamamlandı!");
   });
 
+//İşlem başarılı!
+//Erkan
+//İşlem tamamlandı!
+
 ```
 
 ### Module exports
