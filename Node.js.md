@@ -1,6 +1,6 @@
-```node.js
 ### JavaScript ES6+ Array Metotları
 
+```node.js
 //! Array form
 const string = "hello";
 const arrayFromString = Array.from(string);
