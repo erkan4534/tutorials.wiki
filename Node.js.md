@@ -218,6 +218,8 @@ console.log(sum2);
 ```
 ### iife
 
+<p>Node.js de modul'ler iife ile oluşturulmaktadır.Dolayısla aynı değişken adının başka bir module' de kullanılmasına olanak sağlar.</p>
+
 ```node.js
 (function (message) {
   const superHero = " Batman";
