@@ -316,4 +316,16 @@ const superman = new SuperHero("Superman");
 console.log(superman.getName()); //Superman
 
 ```
+### import JSON ve watch mode
 
+```node.js
+
+//index.js
+
+const data = require("./data.json");
+
+console.log(data);
+
+// node --watch index.j
+
+```
