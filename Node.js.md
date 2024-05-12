@@ -320,12 +320,28 @@ console.log(superman.getName()); //Superman
 
 ```node.js
 
+//data.json
+
+{
+  "name": "Emin Başbayan",
+  "address": {
+    "country": "Turkey",
+    "city": "İstanbul"
+  }
+}
+
+
+```
+
+```node.js
+
 //index.js
 
 const data = require("./data.json");
 
 console.log(data);
 
-// node --watch index.j
+// node --watch index.js
 
 ```
+<p>node --watch index.js medotu ile dosyalarda değişiklik olunca sistem otomatik olarak algılar ve update edilir,bu metot ile programdaki değişikliği görmek için restart'a gerek duyulmaz.</p>
