@@ -187,6 +187,8 @@ myFunction();
 
 ### Module exports
 
+<p>Node js de her dosya bir modul'dür.</p>
+
 ```node.js
 
 add.js dosyası
