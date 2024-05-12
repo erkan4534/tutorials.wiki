@@ -106,15 +106,15 @@ const myPromise = new Promise((resolve, refect) => {
 
 myPromise
   .then((value) => {
-    console.log(value);
+    console.log(value); //İşlem başarılı!
     return "Erkan";
   })
   .then((value) => {
-    console.log(value);
+    console.log(value); //Erkan
   })
   .catch((error) => console.log(error))
   .finally(() => {
-    console.log("İşlem tamamlandı!");
+    console.log("İşlem tamamlandı!"); ///İşlem tamamlandı!
   });
 
 //İşlem başarılı!
