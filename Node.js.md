@@ -84,9 +84,9 @@ console.log(keys); //[ 'name', 'age' ]
 
 ```node.js
  console.log(1);
- setTimeout(() => { //()=> callback bir fonksiyondur.Callback fonksiyon en son çalışır.Callback fonksiyon asekron bir yapı sağlar.Kullanım olaraka                        
-  console.log(2);   //eskidir.Artık callback yerine promise veya async await yapısı kullanılmaktadır.
- }, 1000);
+ setTimeout(() => { //()=> callback bir fonksiyondur.Callback fonksiyon en son çalışır.Callback                                         
+  console.log(2);   //fonksiyon asekron bir yapı sağlar.Kullanım olarak eskidir.          
+ }, 1000);          //Artık callback yerine promise veya async await yapısı kullanılmaktadır.    
  console.log(3);
 //1
 //3
