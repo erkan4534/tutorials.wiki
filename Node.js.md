@@ -218,7 +218,7 @@ console.log(sum2);
 ```
 ### iife
 
-<p>Node.js de modul'ler iife ile oluşturulmaktadır.Dolayısla aynı değişken adının başka bir module' de kullanılmasına olanak sağlar.</p>
+<p>Node.js de modul'ler iife ile oluşturulmaktadır.Dolayısla aynı değişken adının başka bir module' de kullanılmasına olanak sağlar.Node.js modül kodlarını kendi kpasamında çalıştırmak için IIFE (immediately invoked Function Expression) desenini kullanır.Bu her modülün bir fonksiyon içerisinde sarılı olduğu ve bu fonksiyonun hemen çağrıldığı anlamına gelir.Bu yüntem, her modülün kendi özel kapsamını oluşturulmasını sağlar.Node.js'de her modül,kendi özel kapsamına sahiptir.Bu modüller arasında değişken ve fonksiyon adı çakışmalarını önler.</p>
 
 ```node.js
 (function (message) {
