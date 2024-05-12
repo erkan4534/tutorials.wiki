@@ -123,6 +123,36 @@ myPromise
 
 ```
 
+```node.js
+
+const myPromise = new Promise((resolve, refect) => {
+  const condition = true;
+  if (condition) {
+    resolve("İşlem başarılı!");
+  } else {
+    refect("İşlem başarısız!");
+  }
+});
+
+const numbers = [1, 2, 3, 4, 5, 6];
+myPromise
+  .then((value) => numbers.filter((number) => number > 2))
+  .then(() => "Erkan")
+  .then((value) => {
+    console.log(value);
+  })
+  .catch((error) => console.log(error))
+  .finally(() => {
+    console.log("İşlem tamamlandı!");
+  });
+console.log("beklemeden çalıştım!");
+
+//beklemeden çalıştım!
+//Erkan
+//İşlem tamamlandı!
+
+```
+
 ### Module exports
 
 ```node.js
