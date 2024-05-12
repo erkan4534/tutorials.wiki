@@ -232,7 +232,27 @@ console.log(sum2);
 })("Hi");
 
 ```
+<p>Node js modülü ile birlikte aşağıdaki beş parametere otomatik olarak gelmektedir.</p>
 
+```node.js
+
+(function(exports, require, module, __filename, __dirname) {
+    // Modül kodu burada yer alır
+});
+
+```
+
+Bu parametrelerin her biri, modülün işlevselliği için önemlidir:
+
+exports: Modülün dışa aktardığı öğeleri tanımlar.
+
+require: Diğer modülleri yüklemek için kullanılır.
+
+module: Mevcut modülle ilgili bilgileri içerir.
+
+__filename: Modülün dosya yolunu verir.
+
+__dirname: Modülün bulunduğu dizinin yolunu verir.
 
 
 
