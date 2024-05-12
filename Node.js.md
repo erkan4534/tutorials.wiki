@@ -78,6 +78,18 @@ const keys = Object.keys(user);
 console.log(keys); //[ 'name', 'age' ]
 
 ```
+### template literals
+
+```node.js
+
+const isim = "Erkan";
+
+const selamlama = `Merhaba, ${isim}`;
+
+console.log(selamlama); //Merhaba Erkan
+
+```
+
 ### Promise
 
 <p>javascript single thread'dir.</p>
