@@ -55,7 +55,8 @@
 </footer>
 
 ```
-![](https://github.com/erkan4534/tutorials/blob/main/layout.JPG)
+<img width="170" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/4873ab3d-2f48-4826-acd7-b2f35e35e513">
+
 ***
 
 ## Form Tag
