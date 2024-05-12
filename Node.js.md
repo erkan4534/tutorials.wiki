@@ -308,9 +308,12 @@ module.exports = SuperHero;
 ```node.js
 
 // index.js güncellenmiş versiyonu
-const SuperHero = require('./super-hero');
+const SuperHero = require("./super-hero");
 const batman = new SuperHero("Batman");
+batman.setName("erkan");
+
 const superman = new SuperHero("Superman");
+console.log(superman.getName()); //Superman
 
 ```
 
