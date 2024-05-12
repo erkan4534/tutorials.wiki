@@ -244,15 +244,15 @@ console.log(sum2);
 
 Bu parametrelerin her biri, modülün işlevselliği için önemlidir:
 
-exports: Modülün dışa aktardığı öğeleri tanımlar.
+<b>exports:</b> Modülün dışa aktardığı öğeleri tanımlar.
 
-require: Diğer modülleri yüklemek için kullanılır.
+<b>require:</b> Diğer modülleri yüklemek için kullanılır.
 
-module: Mevcut modülle ilgili bilgileri içerir.
+<b>module:</b> Mevcut modülle ilgili bilgileri içerir.
 
-__filename: Modülün dosya yolunu verir.
+<b>__filename:</b> Modülün dosya yolunu verir.
 
-__dirname: Modülün bulunduğu dizinin yolunu verir.
+<b>__dirname:</b> Modülün bulunduğu dizinin yolunu verir.
 
 
 
