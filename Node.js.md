@@ -257,3 +257,28 @@ Bu parametrelerin her biri, modülün işlevselliği için önemlidir:
 ### Module Caching
 
 <p>Node.js'de bir modül ilk kez require ile çağrıldığında, modülün içeriği yüklenir ve önbelleğe alınır. Bu, modül tekrar çağrıldığında, Node.js'in daha önce önbelleğe alınan sürümü kullanmasını sağlar. Bu durum, modülün her seferinde yeniden yüklenmesini engeller, böylece performansı artırır.</p>
+
+```node.js
+class SuperHero {
+    constructor(name) {
+        this.name = name;
+    }
+    getName() {
+        return this.name;
+    }
+    setName(name) {
+        this.name = name;
+    }
+}
+module.exports = new SuperHero("Batman");
+
+// index.js
+const superHero = require('./super-hero');
+console.log(superHero.getName()); // Batman
+superhero.setName("Superman");
+console.log(superHero.getName()); // Superman
+
+const newSuperHero = require('./super-hero');
+console.log(newSuperHero.getName()); // Superman
+```
+
