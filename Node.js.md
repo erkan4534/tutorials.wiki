@@ -39,9 +39,9 @@ const squaredNumber = numbers.map((number) => number * number);
 console.log(squaredNumber); //[ 1, 4, 9, 16, 25 ]
 
 //! forEach
-let newMyUsers = [];
+let newMyUsers = [];  //forEach dizi dönmez
 const forEachVal = numbers.forEach((number) => {
-  // newMyUsers.push(number * number);
+  // newMyUsers.push(number * number); //push eski bir yöntem onun yerine spread operatörü ile dizi doldurulur.
   newMyUsers = [...newMyUsers, number * number];
 });
 
