@@ -1,4 +1,83 @@
+```node.js
+### JavaScript ES6+ Array Metotları
 
+//! Array form
+const string = "hello";
+const arrayFromString = Array.from(string);
+console.log(string); //hello
+console.log(arrayFromString); //[ 'h', 'e', 'l', 'l', 'o' ]
+
+//! find()
+const ages = [3, 10, 18, 20, 22, 26];
+const adult = ages.find((age) => {
+  return age >= 18;
+});
+console.log(adult); //18
+
+//! filter() yeni dizi döner
+const agesFilter = [3, 10, 18, 20, 22, 26];
+const adultFilter = ages.filter((age) => age >= 18);
+console.log(adultFilter); //[ 18, 20, 22, 26 ]
+
+//! filter() yeni dizi döner
+const agesFilterEven = [3, 10, 18, 20, 22, 26];
+const adultFilterEven = ages.filter((age) => age % 2 === 0);
+console.log(adultFilterEven); //[ 10, 18, 20, 22, 26 ]
+
+//! findIndex()
+const agesFindIndex = [3, 10, 18, 20, 22, 26];
+const adultFindIndex = ages.findIndex((age) => age > 18);
+console.log(adultFindIndex); //3
+
+//! includes()
+const fruits = ["apple", "banana", "mango"];
+console.log(fruits.includes("mango")); //true
+
+//! map() map yeni dizi döner
+const numbers = [1, 2, 3, 4, 5];
+const squaredNumber = numbers.map((number) => number * number);
+console.log(squaredNumber); //[ 1, 4, 9, 16, 25 ]
+
+//! forEach
+let newMyUsers = [];
+const forEachVal = numbers.forEach((number) => {
+  // newMyUsers.push(number * number);
+  newMyUsers = [...newMyUsers, number * number];
+});
+
+console.log(newMyUsers); //[ 1, 4, 9, 16, 25 ]
+
+//! reduce
+const reduceNumbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const sum = reduceNumbers.reduce((previousValue, currentValue) => {
+  return previousValue + currentValue;
+}, 0);
+console.log(sum); //55
+
+const str = "Hello World!";
+console.log(str.startsWith("Hello")); //true
+console.log(str.startsWith("World", 6)); //true
+
+console.log(str.endsWith("World!")); //true
+console.log(str.endsWith("orld!")); //true
+
+console.log(str.includes("llo")); //true
+
+//! repeat
+const strRepeat = "Hello ";
+console.log(strRepeat.repeat(5));
+
+const user = { name: "Ahmet", age: 30 };
+const entries = Object.entries(user);
+console.log(entries); //[ [ 'name', 'Ahmet' ], [ 'age', 30 ] ]
+
+const values = Object.values(user);
+console.log(values); //[ 'Ahmet', 30 ]
+
+const keys = Object.keys(user);
+console.log(keys); //[ 'name', 'age' ]
+
+```
 ### Module exports
 
 ```node.js
@@ -42,6 +121,7 @@ console.log(sum2);
 })("Hi");
 
 ```
+
 
 
 
