@@ -81,6 +81,7 @@ console.log(keys); //[ 'name', 'age' ]
 ### Promise
 
 <p>javascript single thread'dir.</p>
+<p>Promise metodunu içerisi sekrondur fakat metodun çağrıldığı yer asekrondur yani kodu akışını etkilemez.</p>
 
 ```node.js
  console.log(1);
@@ -153,6 +154,8 @@ console.log("beklemeden çalıştım!");
 
 ```
 ### async await
+
+<p>async metodunu içerisi sekrondur fakat metodun çağrıldığı yer asekrondur yani kodu akışını etkilemez.</p>
 
 ```node.js
 
