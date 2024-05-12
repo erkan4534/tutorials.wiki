@@ -285,4 +285,32 @@ console.log(newSuperHero.getName()); // Superman
 
 <p>Modül önbelleğe alma, performans açısından yararlı olsa da, bazı durumlarda farklı modül örnekleri oluşturmak isteyebiliriz. Bunu başarmak için, sınıfı doğrudan dışa aktarabilir ve her require çağrısında yeni bir örnek oluşturabiliriz.</p>
 
+```node.js
+
+class SuperHero {
+  constructor(name) {
+    this.name = name;
+  }
+
+  getName() {
+    return this.name;
+  }
+
+  setName(name) {
+    this.name = name;
+  }
+}
+
+module.exports = SuperHero;
+
+```
+
+```node.js
+
+// index.js güncellenmiş versiyonu
+const SuperHero = require('./super-hero');
+const batman = new SuperHero("Batman");
+const superman = new SuperHero("Superman");
+
+```
 
