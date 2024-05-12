@@ -282,3 +282,7 @@ const newSuperHero = require('./super-hero');
 console.log(newSuperHero.getName()); // Superman
 ```
 <p>Bu örnekte, super-hero modülünün name özelliği "Batman" olarak başlar, daha sonra "Superman" olarak değiştirilir. newSuperHero ile modülü yeniden içe aktardığımızda, değiştirilmiş "Superman" ismini alırız. Bu, modülün önbelleğe alındığının ve aynı örneğin kullanıldığının bir göstergesidir.</p>
+
+<p>Modül önbelleğe alma, performans açısından yararlı olsa da, bazı durumlarda farklı modül örnekleri oluşturmak isteyebiliriz. Bunu başarmak için, sınıfı doğrudan dışa aktarabilir ve her require çağrısında yeni bir örnek oluşturabiliriz.</p>
+
+
