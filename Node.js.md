@@ -93,6 +93,31 @@ console.log(keys); //[ 'name', 'age' ]
 //2
 
 ```
+```node.js
+
+const myPromise = new Promise((resolve, refect) => {
+  const condition = true;
+  if (condition) {
+    resolve("İşlem başarılı!");
+  } else {
+    refect("İşlem başarısız!");
+  }
+});
+
+myPromise
+  .then((value) => {
+    console.log(value);
+    return "Erkan";
+  })
+  .then((value) => {
+    console.log(value);
+  })
+  .catch((error) => console.log(error))
+  .finally(() => {
+    console.log("İşlem tamamlandı!");
+  });
+
+```
 
 ### Module exports
 
