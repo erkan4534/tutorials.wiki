@@ -281,4 +281,4 @@ console.log(superHero.getName()); // Superman
 const newSuperHero = require('./super-hero');
 console.log(newSuperHero.getName()); // Superman
 ```
-
+<p>Bu örnekte, super-hero modülünün name özelliği "Batman" olarak başlar, daha sonra "Superman" olarak değiştirilir. newSuperHero ile modülü yeniden içe aktardığımızda, değiştirilmiş "Superman" ismini alırız. Bu, modülün önbelleğe alındığının ve aynı örneğin kullanıldığının bir göstergesidir.</p>
