@@ -254,5 +254,6 @@ Bu parametrelerin her biri, modülün işlevselliği için önemlidir:
 
 <b>__dirname:</b> Modülün bulunduğu dizinin yolunu verir.
 
+### Module Caching
 
-
+<p>Node.js'de bir modül ilk kez require ile çağrıldığında, modülün içeriği yüklenir ve önbelleğe alınır. Bu, modül tekrar çağrıldığında, Node.js'in daha önce önbelleğe alınan sürümü kullanmasını sağlar. Bu durum, modülün her seferinde yeniden yüklenmesini engeller, böylece performansı artırır.</p>
