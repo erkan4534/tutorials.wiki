@@ -78,7 +78,7 @@ const keys = Object.keys(user);
 console.log(keys); //[ 'name', 'age' ]
 
 ```
-### template literals
+### Template Literals
 
 <p>Template literals string birleştirme işlemleri için kullanılmaktadır.</p>
 
