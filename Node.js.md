@@ -345,3 +345,5 @@ console.log(data);
 
 ```
 <p>node --watch index.js medotu ile dosyalarda değişiklik olunca sistem otomatik olarak algılar ve update edilir,bu metot ile programdaki değişikliği görmek için restart'a gerek duyulmaz.</p>
+
+### Path Modülü
