@@ -73,8 +73,7 @@ Padding verilen element içerdiği elemente, yazıya vb. objelere kedisi ile ara
 </html>
 
 ```
-
-![](https://github.com/erkan4534/tutorials/blob/main/margin.JPG)
+<img width="489" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/4d79f015-3e16-46d3-a080-497ece9e41ed">
 
 ***
 ## Table Css
