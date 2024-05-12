@@ -81,6 +81,7 @@ console.log(keys); //[ 'name', 'age' ]
 ### Promise
 
 <p>javascript single thread'dir.</p>
+
 ```node.js
  console.log(1);
  setTimeout(() => { //()=> callback bir fonksiyondur.Callback fonksiyon en son çalışır
@@ -105,8 +106,8 @@ const add = (a, b) => {
 
 module.exports = add; //Node js'de her fonksiyon bir modüldür.Eğer modulü başka 
                       //bir yerde kullanmak istiyorsak export etmeliyiz.
-
 ```
+
 <p>Export edilen modülü istediğimiz yerde require ile belirterek kullanabiliriz.</p>
 
 ```node.js
