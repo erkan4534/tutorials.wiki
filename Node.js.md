@@ -80,6 +80,8 @@ console.log(keys); //[ 'name', 'age' ]
 ```
 ### template literals
 
+<p>Template literals string birleştirme işlemleri için kullanılmaktadır.</p>
+
 ```node.js
 
 const isim = "Erkan";
