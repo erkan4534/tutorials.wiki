@@ -643,7 +643,7 @@ fs.unlink("./file3.txt", (err) => {
 
 ### Buffers
 
-<p>Buffer ön bellekte dataları tutar ve parça parça okuma yapar.</p>
+<p>Buffer ön bellekte dataları tutar ve parça parça okuma yapar.Buffer default olarak dataları hexa decimal olarak tutmaktadır.</p>
 
 ```node.js
 
