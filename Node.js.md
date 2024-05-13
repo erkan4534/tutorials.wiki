@@ -96,7 +96,6 @@ console.log(selamlama); //Merhaba Erkan
 ```node.js
 
 const sayilar = [1,2,3];
-
 const [bir,iki,uc]=sayilar;
 
 console.log(bir); //1
@@ -104,7 +103,6 @@ console.log(iki); //2
 console.log(uc);  //3
 
 ```
-
 ```node.js
 
 const sayilar = [1,2,3];
@@ -112,6 +110,13 @@ const [bir,,uc]=sayilar;
 
 console.log(bir); //1
 console.log(uc);  //3
+
+```
+```node.js
+
+const sayilar = [1,2,3];
+const [bir]=sayilar;
+console.log(bir); //1
 
 ```
 
