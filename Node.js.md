@@ -477,7 +477,9 @@ console.log(path.join("/folder1", "//folder2", "folder3", "index.html")); //\fol
 console.log(path.join("/folder1", "//folder2", "folder3", "../index.html")); //\folder1\folder2\index.html
 
 ```
-### EventEmitter 
+### EventEmitter
+
+<b>Example</b>
 
 ```node.js
 
@@ -495,6 +497,8 @@ eventEmitter.on("hello", () => {
 eventEmitter.emit("hello");
 
 ```
+<b>Example</b>
+
 ```node.js
 const EventEmitter = require("node:events");
 
@@ -514,5 +518,72 @@ eventEmitter.on("orderPizza", (size)=>{
 })
 
 eventEmitter.emit("orderPizza", "large", "mantar, sucuk, sosis, mısır", 5);
+
+```
+<b>Example</b>
+
+```node.js 
+
+//drink-machine.js
+
+class DrinkMachine {
+  serveDrink(size) {
+    if (size === "large") {
+      console.log("Ücretsiz içecek servisi yapıldı!");
+    }
+  }
+}
+
+module.exports = DrinkMachine;
+
+```
+
+```node.js
+
+//pizza-shop.js
+
+const EventEmitter = require("node:events");
+
+class PizzaShop extends EventEmitter {
+  constructor() {
+    super();
+    this.orderNumber = 0;
+  }
+
+  order(size, topping, quantity) {
+    this.orderNumber++;
+    this.emit("orderPizza", size, topping, quantity);
+  }
+
+  displayOrderNumber() {
+    console.log(`Mevcut sipariş numarısı : ${this.orderNumber}`);
+  }
+}
+
+module.exports = PizzaShop;
+
+```
+
+```node.js
+
+//index.js
+
+const PizzaShop = require("./pizza-shop.js");
+const DrinkMachine = require("./drink-machine.js");
+
+const pizzaShop = new PizzaShop();
+const drinkMachine = new DrinkMachine();
+
+pizzaShop.on("orderPizza", (size, topping, quantity) => {
+  console.log(
+    `${quantity} adet ${size} boyutunda pizza sipariş verildi. İçindekiler: ${topping}`
+  );
+  drinkMachine.serveDrink(size);
+});
+
+pizzaShop.order("large", "mantar", 5);
+pizzaShop.order("small", "mısır", 2);
+pizzaShop.displayOrderNumber();
+
 
 ```
