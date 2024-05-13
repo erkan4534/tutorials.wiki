@@ -132,6 +132,20 @@ console.log(name); //Kaya
 console.log(age);  //30
 
 ```
+```node.js
+
+const person = {
+   name:"Kaya",
+   age:30
+}
+
+const {name:ad,age:yas}=person
+
+console.log(ad);  //Kaya
+console.log(yas); //30
+
+```
+
 
 ### Promise
 
