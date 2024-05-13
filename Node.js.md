@@ -682,4 +682,23 @@ readableStream.on("data", (chunk) => {
 
 ```
 
+#### pipes
+
+```node.js
+
+const fs = require("node:fs");
+
+const readableStream = fs.createReadStream("./file.txt", {
+  encoding: "utf-8",
+  highWaterMark: 2,
+});
+
+const writeableStream = fs.createWriteStream("./file3.txt");
+
+readableStream.pipe(writeableStream); //burada pipe write gibi yazma işlemi yapar.
+
+```
+
+
+
 
