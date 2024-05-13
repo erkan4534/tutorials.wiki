@@ -105,6 +105,16 @@ console.log(uc);  //3
 
 ```
 
+```node.js
+
+const sayilar = [1,2,3];
+const [bir,,uc]=sayilar;
+
+console.log(bir); //1
+console.log(uc);  //3
+
+```
+
 ### Promise
 
 <p>javascript single thread'dir.</p>
