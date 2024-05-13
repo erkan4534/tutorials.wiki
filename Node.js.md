@@ -119,6 +119,19 @@ const [bir]=sayilar;
 console.log(bir); //1
 
 ```
+```node.js
+
+const person = {
+   name:"Kaya",
+   age:30
+}
+
+const {name,age}=person
+
+console.log(name); //Kaya
+console.log(age);  //30
+
+```
 
 ### Promise
 
