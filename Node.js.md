@@ -589,7 +589,8 @@ pizzaShop.displayOrderNumber();
 
 ### fs module
 
-```
+```node.js
+
 const fs = require("node:fs");
 
 //! Senkron dosya okuma
