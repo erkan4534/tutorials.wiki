@@ -148,6 +148,8 @@ console.log(yas); //30
 
 ### Spread Operator
 
+<p>Dizi birleştirme işlemlerinde kullanılan bir yöntemdir.</p>
+
 ```node.js
 
 const firstArray = [1,2,3];
