@@ -659,3 +659,25 @@ console.log(buffer.toJSON());
 
 ```
 <img width="542" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/239f21e9-5329-4015-b059-44c5122a640b">
+
+### Sreams
+
+```node.js
+
+const fs = require("node:fs");
+
+const readableStream = fs.createReadStream("./file.txt", {
+  encoding: "utf-8",
+  highWaterMark: 2,
+});
+
+const writeableStream = fs.createWriteStream("./file3.txt");
+
+readableStream.on("data", (chunk) => {
+  console.log(chunk);
+  writeableStream.write(chunk);
+});
+
+```
+
+
