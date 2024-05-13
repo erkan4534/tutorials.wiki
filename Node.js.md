@@ -662,7 +662,7 @@ console.log(buffer.toJSON());
 
 ### Streams
 
-<p>Stream ile datalar parçalı parçalı okuma ve yazma yapılır.Böylece performans kazanımı olur.</p>
+<p>Stream ile datalar parçalı parçalı okuma ve yazma yapılır.Bu işleme chuck teknoloji denmektedir.Böylece performans kazanımı olur.</p>
 
 ```node.js
 
