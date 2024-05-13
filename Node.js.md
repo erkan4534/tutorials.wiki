@@ -168,6 +168,19 @@ const personInfo = {...person,...address};
 console.log(personInfo); //{name: 'Kaya', age: 40, city: 'istanbul', country: 'Türkiye'}
 
 ```
+### Rest Operator
+
+<p>Rest operator'ü ile dizi gibi işlemler yapılabilir.</p>
+
+```node.js
+
+function sum(...numbers){
+  return numbers.reduce((total,number)=>total+number,0);
+}
+
+console.log(sum(1,2,3,4,5,6,7)); //28
+
+```
 
 ### Promise
 
