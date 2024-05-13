@@ -132,6 +132,7 @@ console.log(name); //Kaya
 console.log(age);  //30
 
 ```
+
 ```node.js
 
 const person = {
@@ -148,7 +149,7 @@ console.log(yas); //30
 
 ### Spread Operator
 
-<p>Dizi birleştirme işlemlerinde kullanılan bir yöntemdir.</p>
+<p>Hem Dizi hem de obje birleştirme işlemlerinde kullanılan bir yöntemdir.</p>
 
 ```node.js
 
