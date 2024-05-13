@@ -146,6 +146,16 @@ console.log(yas); //30
 
 ```
 
+### Spread Operator
+
+```node.js
+
+const firstArray = [1,2,3];
+const secondArray = [4,5,6];
+
+console.log(...firstArray,...secondArray); //1 2 3 4 5 6
+
+```
 
 ### Promise
 
