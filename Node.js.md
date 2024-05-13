@@ -751,5 +751,14 @@ console.log("Dosya adı:", path.basename(dosyaYolu));
 console.log("Dosya uzantısı:", path.extname(dosyaYolu));
 
 ```
+### node server oluşturma
 
+```node.js
 
+const http = require("node:http");
+
+const server = http.createServer((request, response) => {
+  response.writeHead(200, { "Content-Type": "text/plain" });
+  response.end("Hello World!");
+
+```
