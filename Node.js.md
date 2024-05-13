@@ -496,6 +496,7 @@ eventEmitter.emit("hello");
 
 ```
 ```node.js
+const EventEmitter = require("node:events");
 
 const eventEmitter = new EventEmitter();
 
