@@ -451,3 +451,30 @@ console.log(data);
 <p>node --watch index.js medotu ile dosyalarda değişiklik olunca sistem otomatik olarak algılar ve update edilir,bu metot ile programdaki değişikliği görmek için restart'a gerek duyulmaz.</p>
 
 ### Path Module
+
+```node.js
+
+const path = require("node:path");
+
+console.log(path.basename(__filename)); //index.js
+console.log(path.basename(__dirname));  //2024-2-nodejs-bootcamp
+
+console.log(path.extname(__filename)); //.js
+console.log(path.extname(__dirname));
+
+console.log(path.parse(__filename)); 
+console.log(path.format(path.parse(__filename))); //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp\index.js
+
+console.log(__filename); //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp\index.js
+console.log(__dirname);  //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp
+
+console.log(
+  path.join(__dirname, "folder1", "folder2", "folder3", "index.html") //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp\folder1\folder2\folder3\index.html
+);
+
+console.log(path.join("/folder1", "folder2", "folder3", "index.html")); //\folder1\folder2\folder3\index.html
+console.log(path.join("/folder1", "//folder2", "folder3", "index.html")); //\folder1\folder2\folder3\index.html
+console.log(path.join("/folder1", "//folder2", "folder3", "../index.html")); //\folder1\folder2\index.html
+
+
+```
