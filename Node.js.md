@@ -158,6 +158,15 @@ const secondArray = [4,5,6];
 console.log(...firstArray,...secondArray); //1 2 3 4 5 6
 
 ```
+```node.js
+
+const person = {name:"Kaya",age:40};
+const address= {city:"istanbul",country:"Türkiye"}
+
+const personInfo = {...person,...address};
+console.log(personInfo); //{name: 'Kaya', age: 40, city: 'istanbul', country: 'Türkiye'}
+
+```
 
 ### Promise
 
