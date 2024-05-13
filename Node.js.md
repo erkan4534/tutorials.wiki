@@ -476,5 +476,22 @@ console.log(path.join("/folder1", "folder2", "folder3", "index.html")); //\folde
 console.log(path.join("/folder1", "//folder2", "folder3", "index.html")); //\folder1\folder2\folder3\index.html
 console.log(path.join("/folder1", "//folder2", "folder3", "../index.html")); //\folder1\folder2\index.html
 
+```
+### EventEmitter 
+
+```node.js
+
+const EventEmitter = require("node:events");
+
+// Yeni bir event yayıncısı (emitter) oluştur
+const eventEmitter = new EventEmitter();
+
+// Özel bir event dinleyicisi ekleyin
+eventEmitter.on("hello", () => {
+  console.log("Hello World!");
+});
+
+// "hello" eventini tetikle
+eventEmitter.emit("hello");
 
 ```
