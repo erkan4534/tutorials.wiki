@@ -643,6 +643,8 @@ fs.unlink("./file3.txt", (err) => {
 
 ### Buffers
 
+<p>Buffer ön bellekte dataları tutar ve parça parça okuma yapar.</p>
+
 ```node.js
 
 const buffer = new Buffer("BilGen");
