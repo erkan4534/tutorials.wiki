@@ -824,4 +824,40 @@ server.listen(3000, () => {
 });
 
 ```
+#### html template
 
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Node.js Eğitimi</title>
+  </head>
+  <body>
+    <h1>Hello {{name}}, welcome to Node.js</h1>
+  </body>
+</html>
+
+```
+
+```node.js
+
+const http = require("node:http");
+const fs = require("node:fs");
+
+const server = http.createServer((request, response) => {
+  const name = "Arda";
+
+  response.writeHead(200, { "Content-Type": "text/html" });
+  let html = fs.readFileSync("./index.html", "utf-8");
+  html = html.replace("{{name}}", name);
+  response.end(html);
+});
+
+server.listen(3000, () => {
+  console.log("Server runnig on port 3000");
+});
+
+```
