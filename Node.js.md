@@ -684,6 +684,8 @@ readableStream.on("data", (chunk) => {
 
 #### pipes
 
+<p>Node.js'deki pipes, veri akışlarını yönetmek için güçlü ve esnek bir araçtır. Otomatik akış yönetimi, hafıza optimizasyonu ve hata yönetimi ile pipes, büyük veri setleri ve karmaşık akış işlemleri için idealdir. readableStream.on("data", callback) yöntemi ise daha düşük seviyeli bir kontrol sağlar ve özel durumlarda kullanışlı olabilir. Her iki yöntem de farklı ihtiyaçlara hizmet eder ve Node.js uygulamalarında verimli veri işleme için önemlidir.</p>
+
 ```node.js
 
 const fs = require("node:fs");
