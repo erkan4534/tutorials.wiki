@@ -914,3 +914,124 @@ server.listen(PORT, () => {
 });
 
 ```
+### Express Api and Middlewear
+
+```node.js
+
+const express = require("express");
+const fs = require("fs");
+const app = express();
+const path = require("node:path");
+
+
+app.use(express.json()); //json'ni javascript'e çevirir.
+
+const filePath = "data.json";
+
+const readData = () => {
+  const jsonData = fs.readFileSync(filePath);
+  return JSON.parse(jsonData);
+};
+
+const writeData = (users) => {
+  fs.writeFileSync(filePath, JSON.stringify(users, null, 2));
+};
+
+//read
+app.get("/", (req, res) => {
+  const data = readData();
+  res.json(data);
+});
+
+//create
+app.post("/", (req, res) => {
+  const newUser = req.body;
+  let users = readData();
+  users = [...users, newUser];
+  writeData(users);
+  res.status(201).json(users);
+});
+
+//update
+app.put("/:id", (req, res) => {
+  const { id } = req.params;
+  const updateData = req.body;
+  let users = readData();
+
+  users = users.map((user) =>
+    user.id === Number(id) ? { ...user, ...updateData } : user
+  );
+  writeData(users);
+  res.json(users);
+});
+
+//delete
+app.delete("/:id", (req, res) => {
+  const id = req.params.id;
+  let users = readData();
+  users = users.filter((user) => user.id !== Number(id));
+  writeData(users);
+  res.status(204).json(users);
+});
+
+app.get("^/$|index(.html)?", (req, res) => {
+  res.status(200).sendFile(path.join(__dirname, "views", "index.html"));
+});
+
+app.get("/products(.html)?", (req, res) => {
+  res.status(200).sendFile(path.join(__dirname, "views", "products.html"));
+});
+
+app.get("/new-page.html", (req, res) => {
+  res.status(200).sendFile(path.join(__dirname, "views", "new-page.html"));
+});
+
+app.get("/old-page", (req, res) => {
+  res.redirect(301, "/new-page.html");
+});
+
+app.get("/api/customers", (req, res) => {
+  res.status(200).json([
+    {
+      name: "Emin Başbayan",
+      address: {
+        country: "Turkey",
+        city: "İstanbul",
+      },
+    },
+  ]);
+});
+
+app.get(
+  "/admin.html",
+  (req, res, next) => {
+    req.customData = "Erkan Yildirim";
+    next();
+  },
+  (req, res, next) => {
+    console.log(req.customData);
+    next();
+  },
+  (req, res) => {
+    res.send("Finish!");
+  }
+);
+
+//app.use((req, res) => {
+//res.status(404).send("Page not found!");
+//});
+
+app.all("*", (req, res) => {
+  res.status(404).sendFile(path.join(__dirname, "views", "404.html"));
+});
+
+const port = 3000;
+app.listen(port, () => {
+  console.log(`Server running on port ${port}`);
+});
+
+
+```
+
+
+
