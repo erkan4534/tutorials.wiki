@@ -101,6 +101,8 @@ console.log(keys); //[ 'name', 'age' ]
 ```
 ```node.js
 
+//index.js
+
 const toggleButton = document.getElementById("toggleButton");
 
 toggleButton.addEventListener("click", function () {
