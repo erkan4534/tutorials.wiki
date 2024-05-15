@@ -78,6 +78,45 @@ const keys = Object.keys(user);
 console.log(keys); //[ 'name', 'age' ]
 
 ```
+### addEventListener
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Göster/Gizle Örneği</title>
+  </head>
+  <body>
+    <button id="toggleButton">Göster/Gizle</button>
+    <p id="content" style="display: none">
+      Bu metin gösterilecek veya gizlenecek.
+    </p>
+    <script src="index.js"></script>
+  </body>
+</html>
+
+```
+```node.js
+
+const toggleButton = document.getElementById("toggleButton");
+
+toggleButton.addEventListener("click", function () {
+  const content = document.getElementById("content");
+  if (content.style.display === "none") {
+    content.style.display = "block";
+  } else {
+    content.style.display = "none";
+  }
+});
+
+console.log(document);
+
+
+```
+
 ### Template Literals
 
 <p>Template literals string birleştirme işlemleri için kullanılmaktadır.</p>
