@@ -1320,4 +1320,8 @@ module.exports = {
 
 
 ```
+<b><i>const data = {};
+data.products = require("../models/products.json");</i></b>
+
+<p>require ifadesi, belirtilen JSON dosyasını okuyup otomatik olarak parse eder ve bir JavaScript nesnesi olarak yükler.</p>
 
