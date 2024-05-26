@@ -1325,7 +1325,7 @@ data.products = require("../models/products.json");</i></b>
 
 <p><b>require</b> ifadesi, belirtilen JSON dosyasını okuyup otomatik olarak parse eder ve bir JavaScript nesnesi olarak yükler.</p>
 
-#### errorHandler
+#### errorHandler.js
 
 ```node.js
 
