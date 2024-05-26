@@ -1325,3 +1325,67 @@ data.products = require("../models/products.json");</i></b>
 
 <p><b>require</b> ifadesi, belirtilen JSON dosyasını okuyup otomatik olarak parse eder ve bir JavaScript nesnesi olarak yükler.</p>
 
+#### errorHandler
+
+```node.js
+
+//errorHandler.js
+
+const logEvents = require("./logEvents");
+
+const errorHandler = (err, req, res, next) => {
+  logEvents(`${err.name}: ${err.message}`, "errLog.txt");
+  next();
+};
+
+module.exports = errorHandler;
+
+```
+#### logEvents.js
+
+```node.js
+
+//logEvents.js
+
+const { v4: uuid } = require("uuid");
+const { format } = require("date-fns");
+
+const fs = require("node:fs");
+const fsPromises = require("node:fs/promises");
+const path = require("node:path");
+
+const logEvents = async (message, fileName) => {
+  const dateTime = `${format(new Date(), "yyyyMMdd\tHH:mm:ss")}`;
+  const logItem = `\n${dateTime}\t${uuid()}\t${message}`;
+  try {
+    if (!fs.existsSync(path.join(__dirname, "..", "logs"))) {
+      await fsPromises.mkdir(path.join(__dirname, "..", "logs"));
+    }
+    await fsPromises.appendFile(
+      path.join(__dirname, "..", "logs", fileName),
+      logItem
+    );
+  } catch (error) {
+    console.log(error);
+  }
+};
+
+module.exports = logEvents;
+
+```
+#### reqHandler.js
+
+```node.js 
+
+//reqHandler.js
+
+const logEvents = require("./logEvents");
+
+const reqHandler = (req, res, next) => {
+  logEvents(`${req.method}\t${req.headers.origin}\t${req.url}`, "reqLog.txt");
+  next();
+};
+
+module.exports = reqHandler;
+
+```
