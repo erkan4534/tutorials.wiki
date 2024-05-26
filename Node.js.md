@@ -1255,6 +1255,8 @@ router.route("/:productId").get(getProductById);
 module.exports = router;
 
 ```
+#### productsController.js
+
 ```javascript
 
 //productsController.js
