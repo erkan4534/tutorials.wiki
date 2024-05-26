@@ -1380,6 +1380,14 @@ const logEvents = async (message, fileName) => {
 module.exports = logEvents;
 
 ```
+
+<p>
+
+<b>logItem</b>, loglanacak olan mesajı formatlayarak belirli bir dosyaya eklemeyi amaçlayan bir değişkendir. Bu değişken, loglama işlemi sırasında kaydedilecek olan tüm bilgileri içeren bir string oluşturur. Bu string, tarih ve saat bilgisi, benzersiz bir kimlik (UUID) ve log mesajını içerir. <b>logItem</b>, dosyaya yazılacak olan log kaydını temsil eder.
+
+</p>
+
+
 #### reqHandler.js
 
 ```node.js 
