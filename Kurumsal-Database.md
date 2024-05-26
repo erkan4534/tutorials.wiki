@@ -39,6 +39,9 @@ Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolo
 
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N1.png)
 
+<img width="510" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/8f7d03cf-109a-496c-a16f-c000e2579aba">
+
+
 **2N Kuralı**
 
 Kavramsal olarak farklı olan datalar ayrı tablolarda tutulmalıdır.
