@@ -64,8 +64,7 @@ Veri tekrarını azaltamak için many to many ilişki yapmak için tablolar olu�
 
 Null sorunun çözmek için ilişki tablolar yaratılma devam edilerek sorun çözülür.
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N5.png)
-
+<img width="560" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/f1104db8-f0f0-48fd-8df3-91faedfd5d28">
 
 **OLTP ve OPLAP arasındaki farklar aşağıdaki gibidir.**
 
