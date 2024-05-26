@@ -58,7 +58,7 @@ Veri tekrarını azaltamak için many to many ilişki yapmak için tablolar olu�
 
 <img width="509" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/d8f32fa2-0a03-4415-8496-6dfd47ba9b93">
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N4_2.png)
+<img width="529" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/d4ec0c4d-cf61-40eb-9465-9d0138e42ccc">
 
 **5N Kuralı**
 
