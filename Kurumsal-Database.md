@@ -35,7 +35,7 @@ Toplam 5 normal forma vardır. Her biri insert,update ve delete işlemlerimizi k
 
 Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolonlara yazılmalıdır. Birden fazla bilgi tek sütunda(column) olmamalıdır.Örneğin ad soyad bilgisi ayrı ayrı kolonda olmalıdır
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/atomic.png)
+<img width="514" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/c449fac0-0aa9-40b7-a595-53a0e40517f0">
 
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N1.png)
 
