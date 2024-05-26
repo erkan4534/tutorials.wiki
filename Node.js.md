@@ -1238,6 +1238,9 @@ router.delete("/api/users/:id", (req, res) => {
 module.exports = router;
 
 ```
+
+<p>res.json metodu, JavaScript nesnesini JSON formatına dönüştürerek HTTP yanıtının gövdesine ekler. Bu metot, Express.js içinde sıkça kullanılır ve otomatik olarak yanıtın Content-Type başlığını application/json olarak ayarlar.</p>
+
 #### products.js
 
 ```node.js
