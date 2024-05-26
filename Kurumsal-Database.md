@@ -23,8 +23,7 @@ Primary key default clustered index olarak oluşur.
 
 ![database_question](https://github.com/erkan4534/tutorials/blob/main/database_question.png)
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/kurumsal_database_mimari.JPG)
-
+<img width="737" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/039dfa85-2620-4739-a2ec-f8bfb7c4b57b">
 
 ### Normalizasyon kuralları
 
