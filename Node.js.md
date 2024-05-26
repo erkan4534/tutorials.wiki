@@ -1257,6 +1257,8 @@ module.exports = router;
 ```
 ```node.js
 
+//productsController.js
+
 const data = {};
 data.products = require("../models/products.json");
 
