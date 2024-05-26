@@ -1164,7 +1164,7 @@ app.listen(port, () => {
 
 <b><i>app.use(errorHandler);</i></b>
 
-<p>Eğer herhangi bir middleware içinde veya route tanımlarında bir hata meydana gelirse, Express bu hatayı yakalar ve errorHandler middleware'ine iletir. Express.js middleware zincirinde bir middleware'in hata işleyici olarak tanınması için dört argümana sahip olması gerekmektedir: err, req, res ve next. Bu dört argüman, middleware'in bir hata işleyici olduğunu belirtir ve yalnızca bir hata meydana geldiğinde çağrılır. Diğer middleware'ler ise genellikle üç argümana sahiptir: req, res ve next.</p>
+<p>Eğer herhangi bir middleware içinde veya route tanımlarında bir hata meydana gelirse, Express bu hatayı yakalar ve <b>errorHandler</b> middleware'ine iletir. <b>Express.js</b> middleware zincirinde bir middleware'in hata işleyici olarak tanınması için dört argümana sahip olması gerekmektedir: <b>err, req, res ve next</b>. Bu dört argüman, middleware'in bir hata işleyici olduğunu belirtir ve yalnızca bir hata meydana geldiğinde çağrılır. Diğer middleware'ler ise genellikle üç argümana sahiptir: <b>req, res ve next</b>.</p>
 
 #### route.js
 
@@ -1242,7 +1242,6 @@ router.delete("/api/users/:id", (req, res) => {
 module.exports = router;
 
 ```
-
 <p><b>res.json</b> metodu, JavaScript nesnesini JSON formatına dönüştürerek HTTP yanıtının gövdesine ekler. Bu metot, Express.js içinde sıkça kullanılır ve otomatik olarak yanıtın Content-Type başlığını application/json olarak ayarlar.</p>
 
 #### products.js
