@@ -44,7 +44,7 @@ Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolo
 
 Kavramsal olarak farklı olan datalar ayrı tablolarda tutulmalıdır.
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N2.png)
+<img width="530" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/469affba-1754-4fee-83ae-09d6880c5aa3">
 
 **3N Kuralı**
 
