@@ -1102,3 +1102,204 @@ app.listen(port, () => {
 ```
 ### Route
 
+```node.js
+
+const path = require("node:path");
+const express = require("express");
+const cors = require("cors");
+const fs = require("fs");
+const app = express();
+const errorHandler = require("./middleware/errorHandler");
+const reqHandler = require("./middleware/reqHandler");
+
+const whiteList = [
+  "https://www.google.com.tr",
+  "https://bilgisayargenetigi.com",
+  "http://localhost:3000",
+  "http://127.0.0.1:5500",
+];
+
+app.use(reqHandler);
+
+const corsOptions = {
+  origin: (origin, callback) => {
+    if (whiteList.indexOf(origin) !== -1 || !origin) {
+      callback(null, true);
+    } else {
+      callback(new Error("Bu adrese izin verilmedi!"));
+    }
+  },
+};
+
+// Middleware to parse JSON bodies
+app.use(express.json());
+
+// Cross Origin Resource Sharing (CORS)
+app.use(cors(corsOptions));
+
+// form verilerini ayrıştırmak için middleware
+app.use(express.urlencoded({ extended: false }));
+
+// routes
+app.use("/", require("./routes/route.js"));
+app.use("/products", require("./routes/api/products.js"));
+
+app.all("*", (req, res) => {
+  res.status(404).sendFile(path.join(__dirname, "views", "404.html"));
+});
+
+app.use(errorHandler);
+
+const port = 3000;
+app.listen(port, () => {
+  console.log(`Server runnig on port ${port}`);
+});
+
+
+```
+
+```node.js
+
+const express = require("express");
+const router = express.Router();
+
+const fs = require("fs");
+const path = require("path");
+
+const filePath = "data.json";
+
+const readData = () => {
+  const jsonData = fs.readFileSync(filePath);
+  return JSON.parse(jsonData);
+};
+
+const writeData = (users) => {
+  fs.writeFileSync(filePath, JSON.stringify(users, null, 2));
+};
+
+// index.html dosyasını işleyen route
+router.get("/", (req, res) => {
+  res.status(200).sendFile(path.join(__dirname, "..", "views", "index.html"));
+});
+
+// form verilerini işleyen route
+router.post("/submit-form", (req, res) => {
+  const username = req.body.username;
+  const password = req.body.password;
+  res.send(`Username: ${username}, Password: ${password}`);
+});
+
+//! CRUD
+
+// read
+router.get("/api/users/get-all", (req, res) => {
+  const data = readData();
+  res.json(data);
+});
+
+// create
+router.post("/api/users/create", (req, res) => {
+  const newUser = req.body;
+  let users = readData();
+  users = [...users, newUser];
+  fs.writeFileSync(filePath, JSON.stringify(users, null, 2));
+  res.status(201).json(users);
+});
+
+// update
+router.put("/api/users/:id", (req, res) => {
+  const { id } = req.params;
+  const updatedData = req.body;
+  let users = readData();
+  users = users.map((user) =>
+    user.id === Number(id) ? { ...user, ...updatedData } : user
+  );
+  writeData(users);
+  res.json(users);
+});
+
+// delete
+router.delete("/api/users/:id", (req, res) => {
+  const id = req.params.id;
+  let users = readData();
+  users = users.filter((user) => user.id !== Number(id));
+  writeData(users);
+  res.status(204).json(users);
+});
+
+module.exports = router;
+
+```
+
+```node.js
+
+const express = require("express");
+const {
+  getAllProducts,
+  createNewProduct,
+  updateProduct,
+  getProductById,
+  deleteProduct,
+} = require("../../controllers/productsController");
+const router = express.Router();
+
+router
+  .route("/")
+  .get(getAllProducts)
+  .post(createNewProduct)
+  .put(updateProduct)
+  .delete(deleteProduct);
+
+router.route("/:productId").get(getProductById);
+
+module.exports = router;
+
+```
+```node.js
+
+const data = {};
+data.products = require("../models/products.json");
+
+const getAllProducts = (req, res) => {
+  res.json(data.products);
+};
+
+const createNewProduct = (req, res) => {
+  res.json({
+    productName: req.body.productName,
+    categoryName: req.body.categoryName,
+  });
+};
+
+const updateProduct = (req, res) => {
+  res.json({
+    productName: req.body.productName,
+    categoryName: req.body.categoryName,
+  });
+};
+
+const deleteProduct = (req, res) => {
+  res.json({
+    id: req.body.id,
+  });
+};
+
+const getProductById = (req, res) => {
+  const productId = req.params.productId;
+  const findProduct = data.products.find(
+    (item) => item.id === Number(productId)
+  );
+  res.json(findProduct);
+};
+
+module.exports = {
+  getAllProducts,
+  createNewProduct,
+  updateProduct,
+  deleteProduct,
+  getProductById,
+};
+
+
+```
+
