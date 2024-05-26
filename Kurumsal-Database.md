@@ -37,8 +37,6 @@ Bir tablodaki atomik datalardan kaçınılmalıdır. Bu datalar ayrı ayrı kolo
 
 <img width="514" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/c449fac0-0aa9-40b7-a595-53a0e40517f0">
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N1.png)
-
 <img width="510" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/8f7d03cf-109a-496c-a16f-c000e2579aba">
 
 
