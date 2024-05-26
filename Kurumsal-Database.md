@@ -56,7 +56,7 @@ Veri tekrarını azaltmak için tanım tabloları oluşturulur
 
 Veri tekrarını azaltamak için many to many ilişki yapmak için tablolar oluşturulur.
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N4_1.png)
+<img width="509" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/d8f32fa2-0a03-4415-8496-6dfd47ba9b93">
 
 ![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N4_2.png)
 
