@@ -1158,7 +1158,7 @@ app.listen(port, () => {
 });
 
 ```
-<b>app.use(express.urlencoded({ extended: false }));</b>
+<b><i>app.use(express.urlencoded({ extended: false }));</i></b>
 
 <p>Bu middleware, gelen POST isteklerinde URL kodlamalı verileri ayrıştırır ve req.body nesnesine ekler. Örneğin, form gönderildiğinde username ve password alanları req.body nesnesinde erişilebilir hale gelir.</p>
 
