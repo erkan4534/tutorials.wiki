@@ -1166,6 +1166,10 @@ app.listen(port, () => {
 
 <p>Eğer herhangi bir middleware içinde veya route tanımlarında bir hata meydana gelirse, Express bu hatayı yakalar ve <b>errorHandler</b> middleware'ine iletir. <b>Express.js</b> middleware zincirinde bir middleware'in hata işleyici olarak tanınması için dört argümana sahip olması gerekmektedir: <b>err, req, res ve next</b>. Bu dört argüman, middleware'in bir hata işleyici olduğunu belirtir ve yalnızca bir hata meydana geldiğinde çağrılır. Diğer middleware'ler ise genellikle üç argümana sahiptir: <b>req, res ve next</b>.</p>
 
+<b><i>app.use(express.json());</i></b>
+
+<p>İstemciden gelen POST, PUT veya diğer HTTP isteklerinde gönderilen JSON verilerini ayrıştırmak için <b>app.use(express.json())</b> kullanılır. Bu middleware, gelen JSON verilerini JavaScript nesnesine dönüştürür ve req.body nesnesine ekler. Bu sayede, sunucu tarafında gelen verileri işleyebilir ve kullanabilirsiniz.</p>
+
 #### route.js
 
 ```node.js
