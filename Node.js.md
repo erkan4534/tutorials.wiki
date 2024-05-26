@@ -1230,8 +1230,11 @@ router.delete("/api/users/:id", (req, res) => {
 module.exports = router;
 
 ```
+#### products.js
 
 ```node.js
+
+//products.js
 
 const express = require("express");
 const {
