@@ -1162,6 +1162,10 @@ app.listen(port, () => {
 
 <p>Bu middleware, gelen POST isteklerinde URL kodlamalı verileri ayrıştırır ve req.body nesnesine ekler. Örneğin, form gönderildiğinde username ve password alanları req.body nesnesinde erişilebilir hale gelir.</p>
 
+<b><i>app.use(errorHandler);</i></b>
+
+<p>Eğer herhangi bir middleware içinde veya route tanımlarında bir hata meydana gelirse, Express bu hatayı yakalar ve errorHandler middleware'ine iletir. Express.js middleware zincirinde bir middleware'in hata işleyici olarak tanınması için dört argümana sahip olması gerekmektedir: err, req, res ve next. Bu dört argüman, middleware'in bir hata işleyici olduğunu belirtir ve yalnızca bir hata meydana geldiğinde çağrılır. Diğer middleware'ler ise genellikle üç argümana sahiptir: req, res ve next.</p>
+
 #### route.js
 
 ```node.js
