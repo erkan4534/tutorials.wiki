@@ -50,7 +50,7 @@ Kavramsal olarak farklı olan datalar ayrı tablolarda tutulmalıdır.
 
 Veri tekrarını azaltmak için tanım tabloları oluşturulur
 
-![database_schema_image](https://github.com/erkan4534/tutorials/blob/main/N3.png)
+<img width="516" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/7085c9ea-8569-48ad-9ae9-34e5e36f09ea">
 
 **4N Kuralı**
 
