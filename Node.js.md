@@ -1486,6 +1486,21 @@ module.exports = router;
 
 #### authController.js
 
+
+===Another Wiki Format===
+<pre>
+{| class="wikitable"
+  |+ Caption
+|-
+  ! Heading 1!! Heading 2
+|-
+  | A || B
+|-
+  | C || D
+|}
+</pre>
+
+
 ```node.js
 
 //authController.js
