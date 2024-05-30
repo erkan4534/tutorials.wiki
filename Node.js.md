@@ -1495,6 +1495,8 @@ module.exports = router;
 
 _**const bcrypt = require("bcrypt");**_ şifreleme işlemleri için kullanılan bir yapıdır.<b>npm i bcrypt</b> komutu ile sisteme indirilmelidir.
 
+_**const match = await bcrypt.compare(pwd, foundUser.password);**_  bcrypt.compare, pwd değişkeni ile girilen hash'li şifre karşılaştırılması yapılmaktadır.
+
 ```node.js
 
 //authController.js
