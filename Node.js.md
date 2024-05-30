@@ -1493,6 +1493,8 @@ module.exports = router;
 
 #### authController.js
 
+_**const bcrypt = require("bcrypt");**_ şifreleri hashlemek için kullanılan bir yapıdır.<b>npm i bcrypt</b> komutu ile sisteme indirilmelidir.
+
 ```node.js
 
 //authController.js
