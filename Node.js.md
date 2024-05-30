@@ -1404,3 +1404,4 @@ const reqHandler = (req, res, next) => {
 module.exports = reqHandler;
 
 ```
+### Authentication
