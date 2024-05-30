@@ -1412,6 +1412,8 @@ module.exports = reqHandler;
 | npm i cors    | https://www.npmjs.com/package/cors  |
 | npm i date-fns    | https://www.npmjs.com/package/date-fns  |
 | npm i uuid    | https://www.npmjs.com/package/uuid  |
+| npm i express    | https://www.npmjs.com/package/express  |
+| npm i nodemon   | https://www.npmjs.com/package/nodemon |
 
 #### server.js
 
