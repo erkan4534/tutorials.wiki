@@ -1487,18 +1487,10 @@ module.exports = router;
 #### authController.js
 
 
-===Another Wiki Format===
-<pre>
-{| class="wikitable"
-  |+ Caption
-|-
-  ! Heading 1!! Heading 2
-|-
-  | A || B
-|-
-  | C || D
-|}
-</pre>
+| First Header  | Second Header |
+| ------------- | ------------- |
+| npm i bcrypt  | [Content Cell](https://www.npmjs.com/package/bcrypt)  |
+| npm i cors  |[ Content Cell](https://www.npmjs.com/package/cors)  |
 
 
 ```node.js
