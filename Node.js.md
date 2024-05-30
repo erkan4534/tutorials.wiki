@@ -1406,6 +1406,8 @@ module.exports = reqHandler;
 ```
 ### Authentication
 
+npm i bcrypt
+
 #### server.js
 
 ```node.js
