@@ -1406,7 +1406,7 @@ module.exports = reqHandler;
 ```
 ### Authentication
 
-| First Header  | Second Header |
+| npm  | url |
 | ------------- | ------------- |
 | npm i bcrypt  | https://www.npmjs.com/package/bcrypt  |
 | npm i cors    | https://www.npmjs.com/package/cors  |
