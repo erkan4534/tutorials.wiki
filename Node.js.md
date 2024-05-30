@@ -1406,7 +1406,12 @@ module.exports = reqHandler;
 ```
 ### Authentication
 
-npm i bcrypt
+| First Header  | Second Header |
+| ------------- | ------------- |
+| npm i bcrypt  | https://www.npmjs.com/package/bcrypt  |
+| npm i cors    | https://www.npmjs.com/package/cors  |
+| npm i date-fns    | https://www.npmjs.com/package/date-fns  |
+| npm i uuid    | https://www.npmjs.com/package/uuid  |
 
 #### server.js
 
@@ -1485,13 +1490,6 @@ module.exports = router;
 ```
 
 #### authController.js
-
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| npm i bcrypt  | [Content Cell](https://www.npmjs.com/package/bcrypt)  |
-| npm i cors  |[ Content Cell](https://www.npmjs.com/package/cors)  |
-
 
 ```node.js
 
