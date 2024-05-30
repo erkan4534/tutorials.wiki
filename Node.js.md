@@ -1493,9 +1493,9 @@ module.exports = router;
 
 #### authController.js
 
-<p>_**const bcrypt = require("bcrypt");**_ şifreleme işlemleri için kullanılan bir yapıdır.<b>npm i bcrypt</b> komutu ile sisteme indirilmelidir.</p>
+_**const bcrypt = require("bcrypt");**_ şifreleme işlemleri için kullanılan bir yapıdır.<b>npm i bcrypt</b> komutu ile sisteme indirilmelidir.
 
-<p>_**const match = await bcrypt.compare(pwd, foundUser.password);**_  bcrypt.compare, pwd değişkeni ile girilen hash'li şifre karşılaştırması yapmaktadır.</p>
+_**const match = await bcrypt.compare(pwd, foundUser.password);**_  bcrypt.compare, pwd değişkeni ile girilen hash'li şifre karşılaştırması yapmaktadır.
 
 ```node.js
 
@@ -1561,7 +1561,7 @@ module.exports = router;
 
 #### registerController.js
 
-<p>_**const hashedPwd = await bcrypt.hash(pwd, 10);**_ pwd değişkeni ile girilen şifreyi 10 hassasiyetinde hash'li şifre üretmektedir.</p>
+_**const hashedPwd = await bcrypt.hash(pwd, 10);**_ pwd değişkeni ile girilen şifreyi 10 hassasiyetinde hash'li şifre üretmektedir.
 
 ```node.js
 
