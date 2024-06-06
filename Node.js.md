@@ -1625,6 +1625,7 @@ module.exports = {
 | npm  | url |
 | ------------- | ------------- |
 | npm i jsonwebtoken  | https://www.npmjs.com/package/jsonwebtoken  |
+| npm i dotenv  | https://www.npmjs.com/package/dotenv  |
 
 <b>require("crypto").randomBytes(32).toString('hex')</b>
 
