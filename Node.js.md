@@ -1746,3 +1746,24 @@ Amaç: Bu, oluşturulan token'ın ne kadar süreyle geçerli olacağını belirt
 Bu kod parçası, başarılı bir kimlik doğrulamasından sonra bir JWT oluşturur ve bu token'ı kullanıcıya döner. Token, kullanıcı bilgilerini (örneğin, kullanıcı adı) taşır ve belirtilen bir süre boyunca geçerlidir. Bu token, kullanıcı ile sunucu arasındaki iletişimde kimlik doğrulama ve yetkilendirme amacıyla kullanılır. Ayrıca, token'ın imzalanması, token'ın güvenliğini sağlar ve token'ın geçerli olduğunu doğrular.
 
 ### verifyJWT.js
+
+```node.js
+
+const jwt = require("jsonwebtoken");
+require("dotenv").config();
+
+const verifyToken = (req, res, next) => {
+  const authHeader = req.headers["authorization"];
+  if (!authHeader) return res.sendStatus(401);
+  const token = authHeader.split(" ")[1];
+  jwt.verify(token, process.env.ACCESS_TOKEN_SECRET, (err, decoded) => {
+    if (err) return res.sendStatus(403);
+    req.user = decoded.username;
+    next();
+  });
+};
+
+module.exports = verifyToken;
+
+
+```
