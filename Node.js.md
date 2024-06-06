@@ -1620,4 +1620,4 @@ module.exports = {
 
 
 ```
-### Access token secret & refresh token secret
+### Access token secret & Refresh token secret
