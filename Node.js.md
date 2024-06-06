@@ -1706,8 +1706,20 @@ module.exports = {
 
 ```
 
-#### JWT Amaç ve İşlev
+##### JWT Amaç ve İşlev
 
+```node.js
+
+const accessToken = jwt.sign(
+      { username: foundUser.username },
+      process.env.ACCESS_TOKEN_SECRET,
+      {
+        algorithm: "HS256",
+        expiresIn: "2m",
+      }
+    );
+
+```
 
 <b>1. JWT (JSON Web Token) Oluşturma:</b>
 
@@ -1733,15 +1745,4 @@ Amaç: Bu, oluşturulan token'ın ne kadar süreyle geçerli olacağını belirt
 <b>Özet</b>
 Bu kod parçası, başarılı bir kimlik doğrulamasından sonra bir JWT oluşturur ve bu token'ı kullanıcıya döner. Token, kullanıcı bilgilerini (örneğin, kullanıcı adı) taşır ve belirtilen bir süre boyunca geçerlidir. Bu token, kullanıcı ile sunucu arasındaki iletişimde kimlik doğrulama ve yetkilendirme amacıyla kullanılır. Ayrıca, token'ın imzalanması, token'ın güvenliğini sağlar ve token'ın geçerli olduğunu doğrular.
 
-```node.js
 
-const accessToken = jwt.sign(
-      { username: foundUser.username },
-      process.env.ACCESS_TOKEN_SECRET,
-      {
-        algorithm: "HS256",
-        expiresIn: "2m",
-      }
-    );
-
-```
