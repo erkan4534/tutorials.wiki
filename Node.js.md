@@ -1621,3 +1621,9 @@ module.exports = {
 
 ```
 ### Access token secret & Refresh token secret
+
+require("crypto").randomBytes(32).toString('hex')
+
+<img width="479" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/c624d7e3-7a99-4378-a5fc-6cef7790c6d8">
+
+
