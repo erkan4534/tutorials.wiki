@@ -1772,27 +1772,28 @@ module.exports = verifyToken;
 
 
 <b>jwt.verify Fonksiyonunun İşleyişi</b>
-Token Ayrıştırma:
+
+1. <b>Token Ayrıştırma:</b>
 
 JWT, üç parçadan oluşan bir dize olarak temsil edilir: header (başlık), payload (yük), ve signature (imza). jwt.verify fonksiyonu ilk olarak bu parçaları ayırır.
 JWT şu formattadır: header.payload.signature
 
-<b>Base64URL Çözümleme:</b>
+2. <b>Base64URL Çözümleme:</b>
 
 header ve payload Base64URL ile kodlanmıştır. jwt.verify bu parçaları Base64URL formatından çözümleyerek orijinal JSON nesnelerine dönüştürür.
 
-<b>İmza Doğrulama:</b>
+3. <b>İmza Doğrulama:</b>
 
 Token oluşturulurken kullanılan gizli anahtar (secret) ve algoritma ile token'ın imzasını tekrar hesaplar.
 Bu imza, token'ın header ve payload kısımlarının doğruluğunu garanti eder. jwt.verify, verilen secret (bu durumda process.env.ACCESS_TOKEN_SECRET) ve token'ın header kısmında belirtilen algoritmayı kullanarak token'ın imzasını doğrular.
 Eğer hesaplanan imza, token'ın içindeki imza ile eşleşmezse, token geçersiz sayılır ve hata döndürülür.
 
-<b>Kapsam ve Süre Kontrolü:</b>
+4. <b>Kapsam ve Süre Kontrolü:</b>
 
 JWT'nin payload kısmında genellikle token'ın süresinin dolup dolmadığını belirten bir exp (expiration) alanı bulunur. jwt.verify, bu alandaki zaman damgasını kontrol eder.
 Eğer token'ın süresi dolmuşsa, doğrulama başarısız olur ve bir hata döndürülür.
 
-<b>Ek Kriterler:</b>
+5. <b>Ek Kriterler:</b>
 
 Ayrıca, payload kısmında belirli kriterlere göre token'ın geçerliliği kontrol edilebilir. Örneğin, belirli bir kullanıcıya veya role ait olup olmadığı gibi.
 
