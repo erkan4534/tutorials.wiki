@@ -1769,3 +1769,30 @@ module.exports = verifyToken;
 
 ```
 <b>jwt.verify</b> fonksiyonu başarılı bir doğrulama işlemi gerçekleştirdiğinde, decoded değişkeni JWT'nin payload kısmındaki bilgileri içerir. Bu bilgiler, JWT oluşturulurken payload kısmına eklenen tüm verileri kapsar ve genellikle kimlik doğrulama ve yetkilendirme işlemlerinde kullanılır. Header ve signature bilgileri decoded değişkeninde yer almaz; bu bilgiler doğrulama işlemi sırasında kontrol edilir ancak doğrudan erişim sağlanmaz.
+
+
+<b>jwt.verify Fonksiyonunun İşleyişi</b>
+Token Ayrıştırma:
+
+JWT, üç parçadan oluşan bir dize olarak temsil edilir: header (başlık), payload (yük), ve signature (imza). jwt.verify fonksiyonu ilk olarak bu parçaları ayırır.
+JWT şu formattadır: header.payload.signature
+
+<b>Base64URL Çözümleme:</b>
+
+header ve payload Base64URL ile kodlanmıştır. jwt.verify bu parçaları Base64URL formatından çözümleyerek orijinal JSON nesnelerine dönüştürür.
+
+<b>İmza Doğrulama:</b>
+
+Token oluşturulurken kullanılan gizli anahtar (secret) ve algoritma ile token'ın imzasını tekrar hesaplar.
+Bu imza, token'ın header ve payload kısımlarının doğruluğunu garanti eder. jwt.verify, verilen secret (bu durumda process.env.ACCESS_TOKEN_SECRET) ve token'ın header kısmında belirtilen algoritmayı kullanarak token'ın imzasını doğrular.
+Eğer hesaplanan imza, token'ın içindeki imza ile eşleşmezse, token geçersiz sayılır ve hata döndürülür.
+
+<b>Kapsam ve Süre Kontrolü:</b>
+
+JWT'nin payload kısmında genellikle token'ın süresinin dolup dolmadığını belirten bir exp (expiration) alanı bulunur. jwt.verify, bu alandaki zaman damgasını kontrol eder.
+Eğer token'ın süresi dolmuşsa, doğrulama başarısız olur ve bir hata döndürülür.
+
+<b>Ek Kriterler:</b>
+
+Ayrıca, payload kısmında belirli kriterlere göre token'ın geçerliliği kontrol edilebilir. Örneğin, belirli bir kullanıcıya veya role ait olup olmadığı gibi.
+
