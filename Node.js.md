@@ -1745,4 +1745,4 @@ Amaç: Bu, oluşturulan token'ın ne kadar süreyle geçerli olacağını belirt
 <b>Özet</b>
 Bu kod parçası, başarılı bir kimlik doğrulamasından sonra bir JWT oluşturur ve bu token'ı kullanıcıya döner. Token, kullanıcı bilgilerini (örneğin, kullanıcı adı) taşır ve belirtilen bir süre boyunca geçerlidir. Bu token, kullanıcı ile sunucu arasındaki iletişimde kimlik doğrulama ve yetkilendirme amacıyla kullanılır. Ayrıca, token'ın imzalanması, token'ın güvenliğini sağlar ve token'ın geçerli olduğunu doğrular.
 
-
+### verifyJWT.js
