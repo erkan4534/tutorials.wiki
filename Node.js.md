@@ -1768,3 +1768,4 @@ module.exports = verifyToken;
 
 
 ```
+<b>jwt.verify</b> fonksiyonu başarılı bir doğrulama işlemi gerçekleştirdiğinde, decoded değişkeni JWT'nin payload kısmındaki bilgileri içerir. Bu bilgiler, JWT oluşturulurken payload kısmına eklenen tüm verileri kapsar ve genellikle kimlik doğrulama ve yetkilendirme işlemlerinde kullanılır. Header ve signature bilgileri decoded değişkeninde yer almaz; bu bilgiler doğrulama işlemi sırasında kontrol edilir ancak doğrudan erişim sağlanmaz.
