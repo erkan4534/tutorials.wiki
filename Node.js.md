@@ -1704,5 +1704,44 @@ module.exports = {
   handleLogin,
 };
 
+```
+
+#### JWT Amaç ve İşlev
+
+
+<b>1. JWT (JSON Web Token) Oluşturma:</b>
+
+Amaç: JWT, kullanıcıların kimliğini doğrulamak ve bu doğrulamanın sonucu olarak güvenli bir şekilde veri alışverişi yapmak için kullanılan kompakt, URL güvenli bir temsil biçimidir. Bu tokenlar, kullanıcının kimliğini ve diğer bilgileri içeren, güvenli bir şekilde imzalanmış ve opsiyonel olarak şifrelenmiş bir dizi JSON objesidir.
+Kullanıcı Bilgilerini Taşıma:
+
+<b>2. Kod: { username: foundUser.username }</b>
+
+Amaç: Bu kısım, JWT'nin payload (yük) bölümünde taşınacak kullanıcı bilgilerini tanımlar. Burada sadece kullanıcının kullanıcı adını taşıyan basit bir obje oluşturulmuştur. Bu obje, token'ı alan tarafa kullanıcının kimliğini doğrulamak için kullanılır.
+Gizli Anahtar Kullanma:
+
+<b>Kod: process.env.ACCESS_TOKEN_SECRET</b>
+Amaç: Bu, token'ı imzalamak için kullanılan gizli anahtardır. Bu anahtar, token'ın güvenliğini sağlar ve token'ın değiştirilmediğini doğrular. .env dosyasından alınan bu değer, uygulamanın güvenlik ayarlarına göre değişebilir ve kodda hard-coded edilmemesi önerilir.
+Algoritma Belirleme:
+
+<b>Kod: algorithm: "HS256"</b>
+Amaç: Bu, token'ı imzalamak için kullanılacak algoritmayı belirtir. HS256, HMAC-SHA256 (Hash-based Message Authentication Code with SHA-256) algoritmasını temsil eder ve JWT'nin imzasını oluşturmak için kullanılır.
+Geçerlilik Süresi Belirleme:
+
+<b>Kod: expiresIn: "2m"</b>
+Amaç: Bu, oluşturulan token'ın ne kadar süreyle geçerli olacağını belirtir. Bu örnekte, token 2 dakika geçerli olacaktır. Bu sürenin sonunda token geçerliliğini yitirir ve kullanıcının yeniden kimlik doğrulaması yapması gerekir.
+
+<b>Özet</b>
+Bu kod parçası, başarılı bir kimlik doğrulamasından sonra bir JWT oluşturur ve bu token'ı kullanıcıya döner. Token, kullanıcı bilgilerini (örneğin, kullanıcı adı) taşır ve belirtilen bir süre boyunca geçerlidir. Bu token, kullanıcı ile sunucu arasındaki iletişimde kimlik doğrulama ve yetkilendirme amacıyla kullanılır. Ayrıca, token'ın imzalanması, token'ın güvenliğini sağlar ve token'ın geçerli olduğunu doğrular.
+
+```node.js
+
+const accessToken = jwt.sign(
+      { username: foundUser.username },
+      process.env.ACCESS_TOKEN_SECRET,
+      {
+        algorithm: "HS256",
+        expiresIn: "2m",
+      }
+    );
 
 ```
