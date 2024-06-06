@@ -1628,6 +1628,10 @@ require("crypto").randomBytes(32).toString('hex')
 
 #### authController.js
 
+<b>require("dotenv").config()</b> ifadesi, Node.js uygulamalarında .env dosyasındaki çevresel değişkenleri yüklemek ve bu değişkenlere erişim sağlamak için kullanılır. Bu, özellikle hassas bilgilerin (örneğin, API anahtarları, veritabanı bağlantı bilgileri, gizli anahtarlar vb.) kodda doğrudan yer almasını önlemek amacıyla kullanılır.
+
+<b>require("dotenv").config()</b> ifadesi, .env dosyasını yükler ve bu dosyada tanımlanan tüm çevresel değişkenleri process.env nesnesine ekler. Bu sayede, kodunuzun herhangi bir yerinde bu değişkenlere erişebilirsiniz.
+
 ```node.js 
 
 const usersDB = {
