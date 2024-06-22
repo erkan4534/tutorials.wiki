@@ -1697,7 +1697,7 @@ const handleLogin = async (req, res) => {
       return person.username !== foundUser.username;
     });
 
-    const currentUser = { ...foundUser, refreshToken };
+    const currentUser = { ...foundUser, refreshToken }; //refreshToken users.json dosyasına yazılmaktadır.
     usersDB.setUsers([...otherUsers, currentUser]);
 
     await fsPromises.writeFile(
