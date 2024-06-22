@@ -1109,10 +1109,23 @@ app.listen(port, () => {
 const path = require("node:path");
 const express = require("express");
 const cors = require("cors");
-const fs = require("fs");
+const cookieParser = require("cookie-parser");
+const mongoose = require("mongoose");
 const app = express();
 const errorHandler = require("./middleware/errorHandler");
 const reqHandler = require("./middleware/reqHandler");
+const verifyJWT = require("./middleware/verifyJWT.js");
+
+require("dotenv").config();
+
+const mongoDbConnect = async () => {
+  try {
+    await mongoose.connect(process.env.MONGO_URI);
+    console.log("Connected to mongoDb!");
+  } catch (err) {
+    console.log(err);
+  }
+};
 
 const whiteList = [
   "https://www.google.com.tr",
@@ -1136,6 +1149,9 @@ const corsOptions = {
 // Middleware to parse JSON bodies
 app.use(express.json());
 
+// Middleware for cookies
+app.use(cookieParser());
+
 // Cross Origin Resource Sharing (CORS)
 app.use(cors(corsOptions));
 
@@ -1144,6 +1160,12 @@ app.use(express.urlencoded({ extended: false }));
 
 // routes
 app.use("/", require("./routes/route.js"));
+app.use("/register", require("./routes/register.js"));
+app.use("/auth", require("./routes/auth.js"));
+app.use("/logout", require("./routes/logout.js"));
+app.use("/refresh", require("./routes/refresh.js"));
+
+app.use(verifyJWT);
 app.use("/products", require("./routes/api/products.js"));
 
 app.all("*", (req, res) => {
@@ -1155,7 +1177,9 @@ app.use(errorHandler);
 const port = 3000;
 app.listen(port, () => {
   console.log(`Server runnig on port ${port}`);
+  mongoDbConnect();
 });
+
 
 ```
 <b><i>app.use(express.urlencoded({ extended: false }));</i></b>
