@@ -1847,8 +1847,9 @@ const handleRefreshToken = (req, res) => {
 
   jwt.verify(
     refreshToken,
-    process.env.REFRESH_TOKEN_SECRET,
-
+    process.env.REFRESH_TOKEN_SECRET,   //Belli bir süre sonra ACCESS_TOKEN_SECRET süresi bittiğinden dolayı sistemde refresh servisi ile refresh token 
+                                        // token üzerinden access token alınır.
+                       
     (err, decoded) => {
       if (err || foundUser.username !== decoded.username) {
         return res.sendStatus(403);
