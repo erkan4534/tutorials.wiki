@@ -1932,8 +1932,8 @@ Libuv, çok platformlu (cross-platform) ve açık kaynak kodlu bir kütüphanedi
 
 Libuv'nin ismi, "library for Unix and V8" (Unix ve V8 için kütüphane) kelimelerinden gelmektedir. Bu isim, libuv'nin Node.js'nin ihtiyaçlarını karşılamak üzere tasarlandığını ve iki ana bileşene dayandığını ifade eder:
 
-1. Unix: Libuv, çok platformlu bir kütüphane olduğu için Unix tabanlı sistemlerle uyumludur. Bununla birlikte, Windows gibi diğer işletim sistemlerini de destekler. Bu çok platformlu desteği sayesinde, Node.js uygulamaları farklı işletim sistemlerinde tutarlı bir şekilde çalışabilir.
+<b>1.</b> Unix: Libuv, çok platformlu bir kütüphane olduğu için Unix tabanlı sistemlerle uyumludur. Bununla birlikte, Windows gibi diğer işletim sistemlerini de destekler. Bu çok platformlu desteği sayesinde, Node.js uygulamaları farklı işletim sistemlerinde tutarlı bir şekilde çalışabilir.
 
-2. V8: V8, Google tarafından geliştirilen ve Node.js'nin JavaScript motoru olarak kullanılan yüksek performanslı bir JavaScript motorudur. Libuv, V8 motorunun üzerinde çalışarak, Node.js'nin asenkron I/O işlemlerini yönetmesine olanak tanır. V8'in hızını ve verimliliğini kullanarak, Node.js'nin yüksek performanslı asenkron işlemleri gerçekleştirmesine yardımcı olur.
+<b>2.</b> V8: V8, Google tarafından geliştirilen ve Node.js'nin JavaScript motoru olarak kullanılan yüksek performanslı bir JavaScript motorudur. Libuv, V8 motorunun üzerinde çalışarak, Node.js'nin asenkron I/O işlemlerini yönetmesine olanak tanır. V8'in hızını ve verimliliğini kullanarak, Node.js'nin yüksek performanslı asenkron işlemleri gerçekleştirmesine yardımcı olur.
 
 Libuv, bu iki bileşenin ihtiyaçlarını karşılamak üzere tasarlanmış ve adını bu bileşenlerden almıştır. Bu isim, libuv'nin temel amaçlarını ve işlevlerini özetleyen bir nitelik taşır.
