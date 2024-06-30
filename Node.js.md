@@ -1982,7 +1982,7 @@ Event loop, bu adımları döngüsel olarak tekrarlar ve her bir adımda, sırad
 Thread Pool'daki bir iş tamamlandığında, sonuç libuv tarafından event loop'a geri bildirilir.
 Bu noktada, tamamlanmış işin geri çağırma fonksiyonu (callback) event loop kuyruğuna eklenir.
 
-* 4. Call Stack:
+**4. Call Stack:**
 
 * Event Loop, kuyruğundaki işleri birer birer alır ve çağrı yığınına (call stack) yerleştirir.
 * Çağrı yığınına eklenen iş, JavaScript tarafından işlenir ve sonlandırılır.
