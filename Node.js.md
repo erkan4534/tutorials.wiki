@@ -1952,16 +1952,16 @@ Thread pool, CPU'ya bağlı işlemlerin asenkron olarak yürütülmesini sağlar
 
 Event loop, Node.js'nin kalbinde yer alır ve tüm asenkron işlemleri yönetir. Olay döngüsü, işlemleri sıraya koyar ve uygun olduklarında çalıştırır. Bu döngü, sürekli olarak çalışır ve olay kuyruğunda bekleyen görevleri işler. Event loop'un temel çalışma adımları şu şekildedir:
 
-1. **Timers (Zamanlayıcılar):** setTimeout ve setInterval gibi zamanlayıcı işlevleri kontrol eder ve süresi dolanları yürütür.
+**1. Timers (Zamanlayıcılar):** setTimeout ve setInterval gibi zamanlayıcı işlevleri kontrol eder ve süresi dolanları yürütür.
 
-2. **I/O Callbacks (I/O Geri Aramaları):** Tamamlanan I/O işlemlerinin geri aramalarını yürütür.
+**2. I/O Callbacks (I/O Geri Aramaları):** Tamamlanan I/O işlemlerinin geri aramalarını yürütür.
 
-3. **Idle, Prepare:** İç işlemler için ayrılmış adımlardır.
+**3. Idle, Prepare:** İç işlemler için ayrılmış adımlardır.
 
-4. **Poll (Anket):** Yeni I/O olaylarını bekler ve mevcut I/O olaylarını işler.
+**4. Poll (Anket):** Yeni I/O olaylarını bekler ve mevcut I/O olaylarını işler.
 
-5. **Check:** setImmediate geri aramalarını yürütür.
+**5. Check:** setImmediate geri aramalarını yürütür.
 
-6. Close Callbacks (Kapatma Geri Aramaları): Kapatma olayları için geri aramaları işler, örneğin soket kapanışları.
+**6. Close Callbacks (Kapatma Geri Aramaları):** Kapatma olayları için geri aramaları işler, örneğin soket kapanışları.
 
 Event loop, bu adımları döngüsel olarak tekrarlar ve her bir adımda, sıradaki uygun görevleri işler. Bu sayede, Node.js tek bir iş parçacığında çalışırken bile yüksek performanslı asenkron işlemleri yönetebilir.
