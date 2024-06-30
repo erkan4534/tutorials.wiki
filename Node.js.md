@@ -1965,3 +1965,33 @@ Event loop, Node.js'nin kalbinde yer alır ve tüm asenkron işlemleri yönetir.
 **6. Close Callbacks (Kapatma Geri Aramaları):** Kapatma olayları için geri aramaları işler, örneğin soket kapanışları.
 
 Event loop, bu adımları döngüsel olarak tekrarlar ve her bir adımda, sıradaki uygun görevleri işler. Bu sayede, Node.js tek bir iş parçacığında çalışırken bile yüksek performanslı asenkron işlemleri yönetebilir.
+
+
+**1. Event Loop Kuyruğu (Event Loop Queue):**
+
+* Event Loop, bir kuyruk (queue) ile çalışır. Bu kuyrukta farklı görevler (örneğin, I/O işlemleri, zamanlayıcılar, vs.) sıraya konur.
+
+**2. Thread Pool:**
+
+* Engelleyici (blocking) I/O işlemleri veya CPU yoğun işlemler event loop tarafından libuv'nin thread pool'una gönderilir.
+* libuv, bu işlemleri havuzdaki iş parçacıklarından (threads) birine atar.
+
+**3. İşlem Tamamlandığında:**
+
+Thread Pool'daki bir iş tamamlandığında, sonuç libuv tarafından event loop'a geri bildirilir.
+Bu noktada, tamamlanmış işin geri çağırma fonksiyonu (callback) event loop kuyruğuna eklenir.
+
+* 4. Call Stack:
+
+* Event Loop, kuyruğundaki işleri birer birer alır ve çağrı yığınına (call stack) yerleştirir.
+* Çağrı yığınına eklenen iş, JavaScript tarafından işlenir ve sonlandırılır.
+
+Bu süreç, aşağıdaki adımlar halinde özetlenebilir:
+
+* Event Loop kuyruğundaki bir iş alınır.
+* Eğer iş engelleyici bir I/O işlemi gerektiriyorsa, bu iş libuv'nin thread pool'una aktarılır.
+* Thread pool'daki bir iş tamamlandığında, sonuç event loop'a geri bildirilir ve ilgili geri çağırma fonksiyonu event loop kuyruğuna eklenir.
+* Event Loop, kuyruğundaki geri çağırma fonksiyonunu çağrı yığınına yerleştirir ve yürütülmesini sağlar.
+
+Bu mekanizma sayesinde Node.js, tek bir iş parçacığı üzerinde çalışırken yüksek performanslı ve ölçeklenebilir uygulamalar geliştirilmesine olanak tanır.
+
