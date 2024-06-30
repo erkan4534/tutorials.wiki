@@ -1926,4 +1926,4 @@ Node.js, hızlı ve ölçeklenebilir ağ uygulamaları oluşturmak için kullan�
 Libuv, çok platformlu (cross-platform) ve açık kaynak kodlu bir kütüphanedir. Başlangıçta Node.js için geliştirilmiş olsa da, diğer projelerde de yaygın olarak kullanılmaktadır. Libuv'nin temel amacı, asenkron I/O işlemlerini (girdi/çıktı işlemleri) yönetmek ve bu işlemlerin işletim sistemi düzeyindeki karmaşıklığını uygulama geliştiricilerinden gizlemektir. Libuv, bu karmaşıklığı yönetmek için iki ana mekanizma kullanır: Thread pool (iş parçacığı havuzu) ve event loop (olay döngüsü).
 </p>
 
-<img width="395" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/edfe6879-c579-43db-a39c-2ed288c54099">
+<img width="399" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/6d518dcd-9ef8-4014-95c0-17e0f80b147d">
