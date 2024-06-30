@@ -1966,6 +1966,7 @@ Event loop, Node.js'nin kalbinde yer alır ve tüm asenkron işlemleri yönetir.
 
 Event loop, bu adımları döngüsel olarak tekrarlar ve her bir adımda, sıradaki uygun görevleri işler. Bu sayede, Node.js tek bir iş parçacığında çalışırken bile yüksek performanslı asenkron işlemleri yönetebilir.
 
+#### Asekro işlemleri çalışma şekli aşağıdaki gibidir.
 
 **1. Event Loop Kuyruğu (Event Loop Queue):**
 
@@ -1995,3 +1996,5 @@ Bu süreç, aşağıdaki adımlar halinde özetlenebilir:
 
 Bu mekanizma sayesinde Node.js, tek bir iş parçacığı üzerinde çalışırken yüksek performanslı ve ölçeklenebilir uygulamalar geliştirilmesine olanak tanır.
 
+
+***
