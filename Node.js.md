@@ -1917,3 +1917,5 @@ module.exports = {
 <p>Eğer JavaScript bu kadar kısıtlayıcı ise, fs.readFile veya http.createServer gibi yöntemlerin asenkron davranışını nasıl açıklarız? Bu noktada, sadece JavaScript'in kendisi bu asenkron davranışı açıklamak için yeterli değildir. Node.js, JavaScript'in dışında yeni parçalara ihtiyaç duyar ve bu parçalardan biri de harici bağımlılık olan libuv'dir.</p>
 
 <p>Libuv, Node.js'nin asenkron olay tabanlı mimarisinin temelini oluşturur. Bu kütüphane, asenkron I/O işlemlerini yönetir ve Node.js'nin yüksek performanslı, ölçeklenebilir uygulamalar geliştirmesine olanak tanır. Libuv, olay döngüsü yönetimi, asenkron I/O işlemleri ve diğer düşük seviyeli görevleri yerine getirir.</p>
+
+#### Node.js libuv Nedir ve Nasıl Çalışır?
