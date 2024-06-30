@@ -1908,4 +1908,12 @@ module.exports = {
 
 <b>libuv:</b> Asenkron I/O işlemleri ve olay döngüsü yönetimi gibi düşük seviyeli görevleri yerine getiren bir kütüphanedir. libuv, Node.js'nin asenkron olay tabanlı mimarisini mümkün kılarak, yüksek verimli ve ölçeklenebilir uygulamalar geliştirilmesine olanak tanır.
 
+<b>C++ Özellikleri:</b>
 
+<p>Node.js, düşük seviyeli sistem görevlerini gerçekleştirmek için C++ ile yazılmış bazı özelliklere sahiptir. Bu özellikler arasında dosya sistemi erişimi, ağ işlemleri ve diğer sistem kaynaklarına erişim bulunur. Bu sayede, Node.js JavaScript kütüphanesi üzerinden bu özelliklere erişim sağlanabilir.</p>
+
+<b>Node.js ve Asenkron Davranış</b>
+
+Eğer JavaScript bu kadar kısıtlayıcı ise, fs.readFile veya http.createServer gibi yöntemlerin asenkron davranışını nasıl açıklarız? Bu noktada, sadece JavaScript'in kendisi bu asenkron davranışı açıklamak için yeterli değildir. Node.js, JavaScript'in dışında yeni parçalara ihtiyaç duyar ve bu parçalardan biri de harici bağımlılık olan libuv'dir.
+
+Libuv, Node.js'nin asenkron olay tabanlı mimarisinin temelini oluşturur. Bu kütüphane, asenkron I/O işlemlerini yönetir ve Node.js'nin yüksek performanslı, ölçeklenebilir uygulamalar geliştirmesine olanak tanır. Libuv, olay döngüsü yönetimi, asenkron I/O işlemleri ve diğer düşük seviyeli görevleri yerine getirir.
