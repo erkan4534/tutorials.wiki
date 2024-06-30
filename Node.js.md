@@ -1941,3 +1941,5 @@ Libuv, bu iki bileşenin ihtiyaçlarını karşılamak üzere tasarlanmış ve a
 #### libuv Nasıl Çalışır?
 
 <p>Libuv'nin çalışma prensibi, iki ana bileşen üzerine kuruludur: thread pool ve event loop. Bu iki bileşen, asenkron işlemleri yönetmenin temel yollarını sağlar.</p>
+
+<img width="572" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/3ed6fe4f-2799-404a-af0a-b59c1f91a2cd">
