@@ -1899,3 +1899,13 @@ module.exports = {
 
 ```
 ### Libuz
+
+<b>Node.js çalışma zamanı, JavaScript programlarını tarayıcı dışında çalıştırmak için gerekli tüm bileşenleri sağlayan bir ortamdır.Bu ortamın temel bileşenleri şunlardır:</b>
+
+<img width="278" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/0760bddf-45c8-4e40-ae47-00de8427e3e5">
+
+<b>V8:</b> Google tarafından geliştirilen ve JavaScript kodunu makine koduna dönüştüren bir JavaScript motorudur. V8, yüksek performanslı JavaScript yürütmesi sağlar ve Node.js'nin çekirdek bileşenlerinden biridir.
+
+<b>libuv:</b> Asenkron I/O işlemleri ve olay döngüsü yönetimi gibi düşük seviyeli görevleri yerine getiren bir kütüphanedir. libuv, Node.js'nin asenkron olay tabanlı mimarisini mümkün kılarak, yüksek verimli ve ölçeklenebilir uygulamalar geliştirilmesine olanak tanır.
+
+
