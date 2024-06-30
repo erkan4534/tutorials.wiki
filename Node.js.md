@@ -1943,3 +1943,25 @@ Libuv, bu iki bileşenin ihtiyaçlarını karşılamak üzere tasarlanmış ve a
 <p>Libuv'nin çalışma prensibi, iki ana bileşen üzerine kuruludur: thread pool ve event loop. Bu iki bileşen, asenkron işlemleri yönetmenin temel yollarını sağlar.</p>
 
 <img width="572" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/3ed6fe4f-2799-404a-af0a-b59c1f91a2cd">
+
+<b>Thread Pool</b>
+
+Thread pool, CPU'ya bağlı işlemlerin asenkron olarak yürütülmesini sağlar. Özellikle, dosya sistemi işlemleri, DNS sorguları ve bazı kriptografik işlemler gibi zaman alan işlemler, thread pool tarafından yönetilir. Bu işlemler, ana iş parçacığını bloke etmeden arka planda yürütülür. Thread pool, belirli sayıda iş parçacığından oluşur ve bu iş parçacıkları, görev kuyruğundan aldıkları işleri sırayla işler. Böylece, yoğun CPU işlemleri bile ana iş parçacığını bloke etmeden gerçekleştirilebilir.
+
+<b>Event Loop</b>
+
+Event loop, Node.js'nin kalbinde yer alır ve tüm asenkron işlemleri yönetir. Olay döngüsü, işlemleri sıraya koyar ve uygun olduklarında çalıştırır. Bu döngü, sürekli olarak çalışır ve olay kuyruğunda bekleyen görevleri işler. Event loop'un temel çalışma adımları şu şekildedir:
+
+1. **Timers (Zamanlayıcılar):** setTimeout ve setInterval gibi zamanlayıcı işlevleri kontrol eder ve süresi dolanları yürütür.
+
+2. **I/O Callbacks (I/O Geri Aramaları):** Tamamlanan I/O işlemlerinin geri aramalarını yürütür.
+
+3. **Idle, Prepare:** İç işlemler için ayrılmış adımlardır.
+
+4. **Poll (Anket):** Yeni I/O olaylarını bekler ve mevcut I/O olaylarını işler.
+
+5. **Check:** setImmediate geri aramalarını yürütür.
+
+6. Close Callbacks (Kapatma Geri Aramaları): Kapatma olayları için geri aramaları işler, örneğin soket kapanışları.
+
+Event loop, bu adımları döngüsel olarak tekrarlar ve her bir adımda, sıradaki uygun görevleri işler. Bu sayede, Node.js tek bir iş parçacığında çalışırken bile yüksek performanslı asenkron işlemleri yönetebilir.
