@@ -1997,7 +1997,28 @@ Bu süreç, aşağıdaki adımlar halinde özetlenebilir:
 Bu mekanizma sayesinde Node.js, tek bir iş parçacığı üzerinde çalışırken yüksek performanslı ve ölçeklenebilir uygulamalar geliştirilmesine olanak tanır.
 
 
-***
-
 #### Network I/O
+
+<p>Node.js, dosya okuma/yazma (readFile) ve şifreleme (pbkdf2) gibi işlemleri yürütmek için Libuv'un thread pool mekanizmasını kullanır. Bu işlemler, Node.js'in ana iş parçacığının bloklanmasını önlemek için Libuv'un thread pool'unda, yani ayrı iş parçacıklarında gerçekleştirilir.</p>
+
+<p>Ancak, https.request gibi network I/O işlemlerinde durum farklıdır. Node.js, bu tür işlemleri gerçekleştirirken Libuv'un thread pool'unu kullanmaz. Bunun yerine, network I/O işlemleri, işletim sisteminin çekirdeğine (kernel) devredilir ve bu çekirdek, işlemleri asenkron olarak yönetir.</p>
+
+
+```node.js
+
+const https = require("node:https");
+
+const CALL_LIMIT = 12;
+
+const start = Date.now();
+for (let i = 0; i < CALL_LIMIT; i++) {
+  https.request("https://www.google.com", (res) => {
+    res.on("data", () => {});
+    res.on("end", () => {
+      console.log(`Request: ${i + 1}`, Date.now() - start);
+    })
+  }).end();
+}
+
+```
 
