@@ -1898,7 +1898,7 @@ module.exports = {
 
 
 ```
-### Libuz
+### Libuv
 
 <p>Node.js çalışma zamanı, JavaScript programlarını tarayıcı dışında çalıştırmak için gerekli tüm bileşenleri sağlayan bir ortamdır.Bu ortamın temel bileşenleri şunlardır:</p>
 
