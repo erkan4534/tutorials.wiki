@@ -2044,5 +2044,5 @@ console.log("bitiş");
 
 <p>Node.js, ağ I/O işlemlerinde Libuv'un thread pool'unu kullanmaktan ziyade, işletim sisteminin asenkron I/O mekanizmalarına güvenir. Bu yaklaşım, ağ isteklerinin ve yanıtlarının yüksek verimlilikle işlenmesini sağlar ve Node.js'in ana iş parçacığının bu süreçte bloklanmadan diğer görevlere devam etmesine olanak tanır. Bu özellik, Node.js'in ağ tabanlı uygulamalar için ideal bir platform olmasının temel nedenlerinden biridir. CPU yoğun işlemler ve dosya I/O işlemleri için Libuv thread pool kullanılırken, network I/O gibi işlemler için işletim sisteminin yerleşik asenkron özellikleri tercih edilir. Bu, Node.js uygulamalarının performansını ve ölçeklenebilirliğini artıran önemli bir faktördür.</p>
 
-
+<p>İşletim sistemlerinin asenkron I/O mekanizmaları, genellikle düşük seviyede etkin ve verimli şekilde çalışır ve bu, iş parçacıkları açmak yerine I/O olaylarını (events) yönetmeye odaklanır.</p>
 
