@@ -2008,17 +2008,22 @@ Bu mekanizma sayesinde Node.js, tek bir iş parçacığı üzerinde çalışırk
 
 const https = require("node:https");
 
-const CALL_LIMIT = 12;
+const CALL_LIMIT = 30;
 
 const start = Date.now();
+
 for (let i = 0; i < CALL_LIMIT; i++) {
-  https.request("https://www.google.com", (res) => {
-    res.on("data", () => {});
-    res.on("end", () => {
-      console.log(`Request: ${i + 1}`, Date.now() - start);
+  https
+    .request("https://google.com", (res) => {
+      res.on("data", () => {});
+      res.on("end", () => {
+        console.log(`Request: ${i + 1}: ${Date.now() - start} ms`);
+      });
     })
-  }).end();
+    .end();
 }
+
+console.log("bitiş");
 
 ```
 
