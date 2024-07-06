@@ -2022,3 +2022,22 @@ for (let i = 0; i < CALL_LIMIT; i++) {
 
 ```
 
+##### İşletim Sistemlerine Özgü Asenkron Mekanizmalar
+
+İşletim sistemleri, network I/O işlemleri için kendi asenkron mekanizmalarını kullanır:
+
+* Linux: epoll, yüksek sayıda ağ bağlantısını etkin bir şekilde yönetebilen bir I/O olay bildirim mekanizmasıdır.
+
+* macOS: kqueue, çeşitli türde olayları izlemek için kullanılan bir mekanizmadır.
+
+* Windows: I/O Tamamlama Bağlantı Noktaları (I/O Completion Ports - IOCP), yüksek performanslı I/O işlemleri için bir model sunar
+
+
+<img width="584" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/d12365bb-9a07-4842-91c6-d327222f165e">
+
+<p>Bu mekanizmalar, Node.js uygulamalarının ağ I/O işlemlerini verimli bir şekilde yönetmesini ve ölçeklendirmesini sağlar. İşletim sistemi çekirdeğinin bu asenkron işlemleri yönetmesi, Node.js uygulamalarının yüksek trafikli durumlarda bile hızlı ve verimli kalmasını sağlar.</p>
+
+<p>Node.js, ağ I/O işlemlerinde Libuv'un thread pool'unu kullanmaktan ziyade, işletim sisteminin asenkron I/O mekanizmalarına güvenir. Bu yaklaşım, ağ isteklerinin ve yanıtlarının yüksek verimlilikle işlenmesini sağlar ve Node.js'in ana iş parçacığının bu süreçte bloklanmadan diğer görevlere devam etmesine olanak tanır. Bu özellik, Node.js'in ağ tabanlı uygulamalar için ideal bir platform olmasının temel nedenlerinden biridir. CPU yoğun işlemler ve dosya I/O işlemleri için Libuv thread pool kullanılırken, network I/O gibi işlemler için işletim sisteminin yerleşik asenkron özellikleri tercih edilir. Bu, Node.js uygulamalarının performansını ve ölçeklenebilirliğini artıran önemli bir faktördür.</p>
+
+
+
