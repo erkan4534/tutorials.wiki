@@ -1998,3 +1998,6 @@ Bu mekanizma sayesinde Node.js, tek bir iş parçacığı üzerinde çalışırk
 
 
 ***
+
+#### Network I/O
+
