@@ -2155,4 +2155,14 @@ Promise.resolve().then(() => {
 });
 Promise.resolve().then(() => console.log("Promise.resolve 3"));
 
+/*
+process.nextTick 1
+process.nextTick 2
+process.nextTick 3
+next tick içinde iç next tick
+Promise.resolve 1
+Promise.resolve 2
+Promise.resolve 3
+Promise then bloğu içinde iç next tick
+*/
 ```
