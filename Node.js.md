@@ -2090,4 +2090,10 @@ Bu adımlar, her event loop döngüsünde tekrarlanır. Yeni görevler eklendik�
 
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://res.cloudinary.com/bg-forum/image/upload/v1705746409/bg-forum/rmdavp89kncvw3fc0ldj.gif)
 
+Event loop queue ları aşağıdaki sırada işler.
 
+1-)microtask queue
+2-)timer gueue
+3-)I/O queue
+4-)check queue
+5-)close queue
