@@ -2047,3 +2047,14 @@ console.log("bitiş");
 <p>İşletim sistemlerinin asenkron I/O mekanizmaları, genellikle düşük seviyede etkin ve verimli şekilde çalışır ve bu, iş parçacıkları açmak yerine I/O olaylarını (events) yönetmeye odaklanır.</p>
 
 #### Event Loop: Merkezi Koordinatör
+
+Event Loop, Node.js’in kalbinde yer alır ve senkron ve asenkron kodların düzgün bir şekilde çalışmasını sağlayan merkezi bir mekanizmadır. JavaScript'in tek iş parçacıklı yapısı nedeniyle, Event Loop, bu tek iş parçacığı üzerinde asenkron işlemleri koordine ederek verimli bir şekilde çalıştırır.
+
+##### Event Loop’un Görevleri:
+
+* Koordinasyon: Event loop, senkron ve asenkron görevlerin ne zaman ve nasıl yürütüleceğini koordine eder.
+
+* Callback Yürütme: Kuyruklarda bekleyen callback fonksiyonlarını yürütür.
+
+* Görev Planlama: Asenkron görevlerin çalışma sırasını belirler ve uygun kuyruklara yerleştirir.
+
