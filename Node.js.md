@@ -2087,8 +2087,6 @@ Bu adımlar, her event loop döngüsünde tekrarlanır. Yeni görevler eklendik�
 
 
 
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://res.cloudinary.com/bg-forum/image/upload/v1705746409/bg-forum/rmdavp89kncvw3fc0ldj.gif)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/bg-forum/image/upload/v1705746409/bg-forum/rmdavp89kncvw3fc0ldj.gif">
-</picture>
 
