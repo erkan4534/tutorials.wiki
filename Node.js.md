@@ -2133,4 +2133,26 @@ Mikro görev kuyrukları, next queue ve promise queue olarak ikiye ayrılır. Bu
 
 <b>Kullanımı:</b> Promise.resolve().then(callbackFonksiyonu)
 
+<b>Example:</b>
 
+```node.js
+
+process.nextTick(() => console.log("process.nextTick 1"));
+process.nextTick(() => {
+    console.log("process.nextTick 2");
+    process.nextTick(() =>
+        console.log("next tick içinde iç next tick")
+    );
+});
+
+process.nextTick(() => console.log("process.nextTick 3"));
+Promise.resolve().then(() => console.log("Promise.resolve 1"));
+Promise.resolve().then(() => {
+    console.log("Promise.resolve 2");
+    process.nextTick(() =>
+        console.log("Promise then bloğu içinde iç next tick")
+    );
+});
+Promise.resolve().then(() => console.log("Promise.resolve 3"));
+
+```
