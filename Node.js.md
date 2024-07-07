@@ -2170,3 +2170,6 @@ Promise then bloğu içinde iç next tick
 <p>
 Sonuç: İlk olarak, process.nextTick içindeki callback fonksiyonları çalıştırılır. İç içe olan process.nextTick fonksiyonları, dıştakiler tamamlanana kadar çalıştırılmaz. Sonrasında, Promise.resolve().then içindeki callback fonksiyonları çalıştırılır. Bu durum, next tick kuyruğunun promise kuyruğuna göre öncelikli olduğunu bir kez daha doğrular.
 </p>
+
+
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://res.cloudinary.com/bg-forum/image/upload/v1705755064/bg-forum/wuaa1lfopgmlcjq0xzzq.gif)
