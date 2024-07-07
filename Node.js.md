@@ -2060,6 +2060,8 @@ Event Loop, Node.js’in kalbinde yer alır ve senkron ve asenkron kodların dü
 
 <img width="582" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/b4c7b5de-d391-42ed-bec0-8ec8c299e15f">
 
+<img width="583" alt="image" src="https://github.com/erkan4534/tutorials/assets/8522891/101c1ab0-2664-40cc-8adc-468a41c2d221">
+
 
 ##### Event Loop’un İşleyişi:
 
