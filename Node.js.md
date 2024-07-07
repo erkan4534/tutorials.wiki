@@ -2173,3 +2173,15 @@ Promise then bloğu içinde iç next tick
 
 
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://res.cloudinary.com/bg-forum/image/upload/v1705755064/bg-forum/wuaa1lfopgmlcjq0xzzq.gif)
+
+
+<b>Önemli Notlar:</b>
+
+<b>process.nextTick</b>'in aşırı kullanımı, event loop’un diğer bölümlerinin çalışmasını engelleyebilir. Bu, I/O kuyruğunun çalışmasını engelleyerek performans sorunlarına yol açabilir. process.nextTick, iki ana amaç için kullanılmalıdır:
+
+1. Kullanıcıların hataları işlemesine, gereksiz kaynakları temizlemesine veya isteği yeniden denemesine izin vermek.
+
+2. Çağrı yığını çözüldükten ancak event loop devam etmeden önce bir callback çalıştırmak.
+
+
+
