@@ -2046,3 +2046,4 @@ console.log("bitiş");
 
 <p>İşletim sistemlerinin asenkron I/O mekanizmaları, genellikle düşük seviyede etkin ve verimli şekilde çalışır ve bu, iş parçacıkları açmak yerine I/O olaylarını (events) yönetmeye odaklanır.</p>
 
+#### Event Loop: Merkezi Koordinatör
