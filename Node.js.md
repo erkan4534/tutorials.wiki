@@ -2092,8 +2092,8 @@ Bu adımlar, her event loop döngüsünde tekrarlanır. Yeni görevler eklendik�
 
 Event loop queue ları aşağıdaki sırada işler.
 
-1-)microtask queue
-2-)timer gueue
-3-)I/O queue
-4-)check queue
-5-)close queue
+1. Microtask queue
+2. Timer gueue
+3. I/O queue
+4. Check queue
+5. Close queue
