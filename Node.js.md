@@ -2086,5 +2086,5 @@ Microtask Queue: process.nextTick ve Promise callback'leri işlenir.
 Bu adımlar, her event loop döngüsünde tekrarlanır. Yeni görevler eklendikçe, event loop bu görevleri uygun kuyruklara ekler ve sırasıyla işler.
 
 
-![image](https://github.com/erkan4534/tutorials/assets/8522891/2ea2b864-b689-4484-a51a-3ff4c23b5d4d)
+https://res.cloudinary.com/bg-forum/image/upload/v1705746409/bg-forum/rmdavp89kncvw3fc0ldj.gif
 
