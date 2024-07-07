@@ -2097,3 +2097,22 @@ Event loop queue ları aşağıdaki sırada işler.
 3. I/O queue
 4. Check queue
 5. Close queue
+
+
+Node.js Event Loop Yapısı:
+
+Node.js event loop, farklı türde görevlerin yürütüldüğü altı ana kuyruktan oluşur:
+
+1. Next Queue: process.nextTick tarafından oluşturulan görevlerin saklandığı kuyruk.
+
+2. Promise Queue: Promise.resolve().then ile oluşturulan görevlerin saklandığı kuyruk.
+
+3. Timer Queue: setTimeout ve setInterval gibi zamanlayıcı fonksiyonları tarafından oluşturulan görevlerin saklandığı kuyruk.
+
+4. Input-Output (I/O) Queue: I/O işlemleri için kullanılan kuyruk.
+
+5. Check Queue: setImmediate tarafından oluşturulan görevlerin saklandığı kuyruk.
+
+6. Close Queue: close event'lerinin işlenmesi için kullanılan kuyruk.
+
+Bu kuyruklar, event loop içerisinde belirli bir sırayla işlenir ve her biri farklı türde görevleri işler.
