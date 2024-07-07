@@ -2067,21 +2067,21 @@ Event Loop, Node.js uygulamanız çalıştığı sürece sürekli dönen bir dö
 
 Microtask Queue: process.nextTick ve Promise callback'leri işlenir.
 
-1. Timer Queue: Zamanlayıcı (setTimeout, setInterval) callback'leri yürütülür.
+<b>1.</b> Timer Queue: Zamanlayıcı (setTimeout, setInterval) callback'leri yürütülür.
 
-2. Microtask Queue: Timer görevlerinden sonra tekrar kontrol edilir.
+<b>2.</b> Microtask Queue: Timer görevlerinden sonra tekrar kontrol edilir.
 
-3. IO Queue: Asenkron I/O operasyonlarının callback'leri yürütülür.
+<b>3.</b> IO Queue: Asenkron I/O operasyonlarının callback'leri yürütülür.
 
-4. Microtask Queue: I/O görevlerinden sonra tekrar kontrol edilir.
+<b>4.</b> Microtask Queue: I/O görevlerinden sonra tekrar kontrol edilir.
 
-5. Check Queue: setImmediate fonksiyonunun callback'leri yürütülür.
+<b>5.</b> Check Queue: setImmediate fonksiyonunun callback'leri yürütülür.
 
-6. Microtask Queue: Check görevlerinden sonra tekrar kontrol edilir.
+<b>6.</b> Microtask Queue: Check görevlerinden sonra tekrar kontrol edilir.
 
-7. Close Queue: Asenkron görevlerin kapanış olaylarına bağlı callback'ler yürütülür.
+<b>7.</b> Close Queue: Asenkron görevlerin kapanış olaylarına bağlı callback'ler yürütülür.
 
-8. Microtask Queue: Döngü sonunda tekrar kontrol edilir.
+<b>8.</b> Microtask Queue: Döngü sonunda tekrar kontrol edilir.
 
 Bu adımlar, her event loop döngüsünde tekrarlanır. Yeni görevler eklendikçe, event loop bu görevleri uygun kuyruklara ekler ve sırasıyla işler.
 
