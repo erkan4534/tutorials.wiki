@@ -2123,14 +2123,14 @@ Bu kuyruklar, event loop içerisinde belirli bir sırayla işlenir ve her biri f
 
 Mikro görev kuyrukları, next queue ve promise queue olarak ikiye ayrılır. Bu kuyruklar, event loop'un belirli aşamalarında öncelikli olarak işlenir. Mikro görev kuyrukları, özellikle yüksek öncelikli küçük görevlerin hızlı bir şekilde işlenmesi için kullanılır.
 
-Process.nextTick ve Promise.resolve:
+<b>Process.nextTick ve Promise.resolve:</b>
 
-process.nextTick: Bu yöntem, bir callback fonksiyonunu next tick kuyruğuna ekler. process.nextTick, event loop'un bir sonraki aşamasına geçmeden önce çalıştırılacak küçük görevleri tanımlamak için kullanılır.
+<b>process.nextTick:</b> Bu yöntem, bir callback fonksiyonunu next tick kuyruğuna ekler. process.nextTick, event loop'un bir sonraki aşamasına geçmeden önce çalıştırılacak küçük görevleri tanımlamak için kullanılır.
 
-Kullanımı: process.nextTick(callbackFonksiyonu)
+<b>Kullanımı:</b> process.nextTick(callbackFonksiyonu)
 
-Promise.resolve().then: Bu yöntem, bir callback fonksiyonunu promise kuyruğuna ekler. Promise.resolve().then, Promise'ların tamamlanmasının ardından çalıştırılacak görevleri tanımlar.
+<b>Promise.resolve().then:</b> Bu yöntem, bir callback fonksiyonunu promise kuyruğuna ekler. Promise.resolve().then, Promise'ların tamamlanmasının ardından çalıştırılacak görevleri tanımlar.
 
-Kullanımı: Promise.resolve().then(callbackFonksiyonu)
+<b>Kullanımı:</b> Promise.resolve().then(callbackFonksiyonu)
 
 
