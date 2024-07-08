@@ -2227,10 +2227,11 @@ setImmediate(() => {
 nextTick
 Promise
 setTimeout
-setImmediate
+setImmediate 
 readFile
 */
 ```
+<p>setImmediate , readFile de önce çalışmasını sebebi check queue lar io işlemi tamamlandıktan sonra polling kontrol ediyor callback'i callstack'e atıyor callback çalıştırılmadan önce setImmediate çalışır ,bu yüzden readFile dan önce çalışır.</p>
 
 <b>Example:</b>
 
