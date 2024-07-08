@@ -2237,3 +2237,30 @@ ReadFile içinde Promise Callback
 ReadFile içinde Set Immediate Callback
 */
 ```
+<b>Example:</b>
+
+```node.js
+
+setImmediate(() => console.log("Set Immediate Callback 1"));
+
+setImmediate(() => {
+  console.log("Set Immediate Callback 2");
+  process.nextTick(() => {
+    console.log("Set Immediate 2 içinde Next Tick Callback");
+  });
+
+  Promise.resolve().then(() => {
+    console.log("Set Immediate 2 içinde Promise Callback");
+  });
+});
+
+setImmediate(() => console.log("Set Immediate Callback 3"));
+
+/*
+Set Immediate Callback 1
+Set Immediate Callback 2
+Set Immediate 2 içinde Next Tick Callback
+Set Immediate 2 içinde Promise Callback
+Set Immediate Callback 3
+*/
+```
