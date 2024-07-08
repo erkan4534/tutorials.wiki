@@ -2264,3 +2264,5 @@ Set Immediate 2 içinde Promise Callback
 Set Immediate Callback 3
 */
 ```
+
+#### Close Queue
