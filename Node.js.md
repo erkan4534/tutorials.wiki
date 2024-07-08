@@ -2184,4 +2184,4 @@ Promise then bloğu içinde iç next tick
 2. Çağrı yığını çözüldükten ancak event loop devam etmeden önce bir callback çalıştırmak.
 
 
-
+#### I/O Polling
