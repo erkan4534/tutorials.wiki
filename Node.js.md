@@ -2188,4 +2188,11 @@ Promise then bloğu içinde iç next tick
 
 <p>I/O polling, Node.js'in I/O operasyonlarını nasıl yönettiğini anlamak için kritik bir kavramdır. Olay döngüsü, I/O kuyruğuna ulaştığında, tamamlanmış I/O operasyonları için callback'leri kuyruğa eklemek üzere polling yapar. Polling işlemi, I/O işlemlerinin tamamlanıp tamamlanmadığını kontrol eder ve tamamlanmış işlemler için callback'leri kuyruğa ekler.</p>
 
+#### Check Kuyruğu ve setImmediate
+Check kuyruğu, olay döngüsünün check aşamasında yürütülen callback'leri içerir. setImmediate fonksiyonu, bu kuyruğa bir callback eklemek için kullanılır. setImmediate, mevcut I/O operasyonları tamamlandıktan hemen sonra yürütülmek üzere bir callback ekler. Bu, zamanlamanın kritik olduğu durumlarda kullanışlıdır ve genellikle process.nextTick ile karşılaştırılır.
 
+<b>setImmediate ve process.nextTick arasındaki farklar:</b>
+
+1. <b>process.nextTick:</b> Bu fonksiyon, mevcut operasyon tamamlandıktan hemen sonra çalıştırılacak bir callback ekler. Micro task kuyruğunda yer alır ve Promise callback'leriyle birlikte işlenir.
+
+2. <b>setImmediate:</b> Bu fonksiyon, olay döngüsünün check aşamasında çalıştırılacak bir callback ekler. Check kuyruğunda yer alır ve I/O operasyonları tamamlandıktan sonra işlenir.
