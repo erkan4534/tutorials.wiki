@@ -2203,6 +2203,41 @@ Check kuyruğu, olay döngüsünün check aşamasında yürütülen callback'ler
 
 const fs = require("fs");
 
+process.nextTick(() => {
+  console.log("nextTick");
+});
+
+Promise.resolve().then(() => {
+  console.log("Promise");
+});
+
+setTimeout(() => {
+  console.log("setTimeout");
+}, 0);
+
+fs.readFile(__filename, (err, data) => {
+  console.log("readFile");
+});
+
+setImmediate(() => {
+  console.log("setImmediate");
+});
+
+/*
+nextTick
+Promise
+setTimeout
+setImmediate
+readFile
+*/
+```
+
+<b>Example:</b>
+
+```node.js
+
+const fs = require("fs");
+
 fs.readFile(__filename, (err, data) => {
   console.log("Read File Callback");
   setImmediate(() => console.log("ReadFile içinde Set Immediate Callback"));
