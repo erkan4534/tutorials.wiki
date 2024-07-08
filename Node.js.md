@@ -2196,3 +2196,44 @@ Check kuyruğu, olay döngüsünün check aşamasında yürütülen callback'ler
 1. <b>process.nextTick:</b> Bu fonksiyon, mevcut operasyon tamamlandıktan hemen sonra çalıştırılacak bir callback ekler. Micro task kuyruğunda yer alır ve Promise callback'leriyle birlikte işlenir.
 
 2. <b>setImmediate:</b> Bu fonksiyon, olay döngüsünün check aşamasında çalıştırılacak bir callback ekler. Check kuyruğunda yer alır ve I/O operasyonları tamamlandıktan sonra işlenir.
+
+<b>Example:</b>
+
+```node.js
+
+const fs = require("fs");
+
+fs.readFile(__filename, (err, data) => {
+  console.log("Read File Callback");
+  setImmediate(() => console.log("ReadFile içinde Set Immediate Callback"));
+  process.nextTick(() => {
+    console.log("ReadFile içinde Next Tick Callback");
+  });
+
+  Promise.resolve().then(() => {
+    console.log("ReadFile içinde Promise Callback");
+  });
+});
+
+process.nextTick(() => {
+  console.log("Next Tick Callback");
+});
+
+Promise.resolve().then(() => {
+  console.log("Promise Callback");
+});
+
+setTimeout(() => {
+  console.log("Set Timeout Callback");
+}, 0);
+
+/*
+Next Tick Callback
+Promise Callback
+Set Timeout Callback
+Read File Callback
+ReadFile içinde Next Tick Callback
+ReadFile içinde Promise Callback
+ReadFile içinde Set Immediate Callback
+*/
+```
