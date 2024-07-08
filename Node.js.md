@@ -2356,3 +2356,5 @@ Event Loop, her döngüsünde aşağıdaki adımları izler:</b>
 **6.** **Check Queue:** setImmediate ile kuyruklanan callback'ler çalıştırılır.
 
 **7.** **Close Queue:** Close event'leri ile kuyruklanan callback'ler çalıştırılır.
+
+Note: Bazı durumlarda readFile işlemi 1 saniyenin altında olunca timeout dan önce çalışabilir.Çok az gerçekleşen bir durumdur.
