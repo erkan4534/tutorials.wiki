@@ -2307,16 +2307,16 @@ readableStream close event callback
 <b>Event Loop ve Kuyrukların Yürütülme Sırası
 Event Loop, her döngüsünde aşağıdaki adımları izler:</b>
 
-**1.** Call Stack'in Boşaltılması: İlk olarak, call stack'teki tüm senkron kodlar çalıştırılır.
+**1.** **Call Stack'in Boşaltılması:** İlk olarak, call stack'teki tüm senkron kodlar çalıştırılır.
 
-**2.** Next Tick Queue: process.nextTick ile kuyruklanan callback'ler çalıştırılır.
+**2.** **Next Tick Queue:** process.nextTick ile kuyruklanan callback'ler çalıştırılır.
 
-**3.** Promise Queue: Promise'lerin resolve veya reject edilmesiyle kuyruklanan callback'ler çalıştırılır.
+**3.** **Promise Queue:** Promise'lerin resolve veya reject edilmesiyle kuyruklanan callback'ler çalıştırılır.
 
-**4.** Timer Queue: setTimeout ve setInterval ile kuyruklanan callback'ler çalıştırılır.
+**4.** **Timer Queue:** setTimeout ve setInterval ile kuyruklanan callback'ler çalıştırılır.
 
-**5.** IO Queue: Asenkron IO operasyonları tamamlandığında kuyruklanan callback'ler çalıştırılır.
+**5.** **IO Queue:** Asenkron IO operasyonları tamamlandığında kuyruklanan callback'ler çalıştırılır.
 
-**6.** Check Queue: setImmediate ile kuyruklanan callback'ler çalıştırılır.
+**6.** **Check Queue:** setImmediate ile kuyruklanan callback'ler çalıştırılır.
 
-**7.** Close Queue: Close event'leri ile kuyruklanan callback'ler çalıştırılır.
+**7.** **Close Queue:** Close event'leri ile kuyruklanan callback'ler çalıştırılır.
