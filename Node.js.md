@@ -2266,3 +2266,40 @@ Set Immediate Callback 3
 ```
 
 #### Close Queue
+
+<p>
+Close Queue, bir kaynak (örneğin bir dosya veya ağ bağlantısı) kapandığında tetiklenen callback fonksiyonlarının kuyruklandığı yerdir. Close Queue'nun en önemli özelliklerinden biri, diğer tüm kuyruklar boşaldıktan sonra çalıştırılmasıdır. Bu, kaynakların temizlenmesi ve kapanma işlemlerinin diğer tüm işlemler tamamlandıktan sonra yapılmasını sağlar.
+</p>
+
+```node.js
+
+const fs = require("fs");
+
+// Readable stream oluşturuluyor
+const readableStream = fs.createReadStream(__filename);
+
+// Stream kapatılıyor
+readableStream.close();
+
+// Close event dinleniyor
+readableStream.on("close", () => {
+  console.log("readableStream close event callback");
+});
+
+// Diğer asenkron metotlar
+setImmediate(() => console.log("setImmediate 1"));
+setTimeout(() => console.log("setTimeout 1"), 0);
+Promise.resolve().then(() => console.log("Promise.resolve 1"));
+process.nextTick(() => console.log("process.nextTick 1"));
+
+/*
+
+process.nextTick 1
+Promise.resolve 1
+setTimeout 1
+setImmediate 1
+readableStream close event callback
+
+*/
+
+```
