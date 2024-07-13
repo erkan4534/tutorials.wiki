@@ -2389,7 +2389,7 @@ Yukarıdaki kod aşağıdaki komut ile çalıştırılcak.
 
 <b>D:\project\nodejs\2024-2-nodejs-bootcamp\socket>node --watch server.js</b>
 
-Sonrasında postmandan aşağıdaki gibi new butonuna basıp çıkap ekrandan wesoket seçilerek ws://localhost:3001 yazılır ve Connet butonuna basılarak bağlantı sağlanır.
+Sonrasında postmandan aşağıdaki gibi new butonuna basıp çıkap ekrandan websoket seçilerek <b>ws://localhost:3001</b> yazılır ve Connet butonuna basılarak bağlantı sağlanır.
 
 <img width="952" alt="image" src="https://github.com/user-attachments/assets/60325ad3-8833-448a-8661-8b7751571812">
 
