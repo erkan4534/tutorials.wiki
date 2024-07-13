@@ -2358,3 +2358,5 @@ Event Loop, her döngüsünde aşağıdaki adımları izler:</b>
 **7.** **Close Queue:** Close event'leri ile kuyruklanan callback'ler çalıştırılır.
 
 Note: Bazı durumlarda readFile işlemi 1 saniyenin altında olunca timeout dan önce çalışabilir.Çok az gerçekleşen bir durumdur. setTimeout'a bir zaman vermezseniz default da 1 dir.Zamana 0 verirsenizde 1 dir.Böyle durumlarda file işlemi 1 saniye altında olursa setTimeout dan önce çalışabilir.
+
+### Soket
