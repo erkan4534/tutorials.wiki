@@ -2361,6 +2361,9 @@ Note: Bazı durumlarda readFile işlemi 1 saniyenin altında olunca timeout dan 
 
 ### Socket
  #### WebSocket
+
+<b>npm i ws</b> komutu ile önce ws modulü sisteme yüklenir.
+
 ```node.js
 
 const express = require("express");
