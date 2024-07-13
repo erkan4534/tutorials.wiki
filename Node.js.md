@@ -2429,7 +2429,7 @@ Daha sonra aşağıdaki html bloğu yazılır ardından websoket server ayağa k
   <body>
     <script>
       document.addEventListener("DOMContentLoaded", () => {
-        const socket = new WebSocket(`ws://localhost:3001`);
+        const socket = new WebSocket(`ws://${window.location.host}`);
 
         socket.addEventListener("open", () => {
           console.log("Bağlanti açildi!");
