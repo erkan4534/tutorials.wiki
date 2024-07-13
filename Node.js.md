@@ -2411,3 +2411,33 @@ Sonrasında postmandan aşağıdaki gibi new butonuna basıp çıkap ekrandan we
 
 <img width="952" alt="image" src="https://github.com/user-attachments/assets/60325ad3-8833-448a-8661-8b7751571812">
 
+Daha sonra aşağıdaki html bloğu yazılır ardından websoket server ayağa kaldırılır ve sonrasında html'ın olduğu dizine gidilice html browserdan çağrılınca bir kullanıcı bağlandı yazısı görülecektir.
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebSocket Project</title>
+  </head>
+  <body>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const socket = new WebSocket(`ws://localhost:3001`);
+
+        socket.addEventListener("open", () => {
+          console.log("Bağlanti açildi!");
+        });
+
+        socket.addEventListener("close", () => {
+          console.log("Bağlanti kapandi!");
+        });
+      });
+    </script>
+  </body>
+</html>
+
+
+```
