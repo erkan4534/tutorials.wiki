@@ -2385,6 +2385,21 @@ server.listen(PORT, () => {
 });
 
 ```
+Websoket için mutlaka öncesinde bir server kurulmalı.http.createServer ile http server kurulacak sonrasında WebSocket.Server'a bu yaratılan server parametre olarak gönderilecek.Sonrasında da server.listen ile port dinlenerek bağlantı kurulacak.
+
+```node.js
+
+wss.on("connection", (ws) => {       //connection yapılınca bu metot çalışır.
+  console.log("Bir kullanici bağlandi!");
+
+  ws.on("close", () => { //connection kapatılınca bu metot çalışır.
+    console.log("Bir kullanici ayrildi!");
+  });
+});
+
+```
+
+
 Yukarıdaki kod aşağıdaki komut ile çalıştırılcak.
 
 <b>D:\project\nodejs\2024-2-nodejs-bootcamp\socket>node --watch server.js</b>
