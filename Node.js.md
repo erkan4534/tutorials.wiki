@@ -2522,8 +2522,107 @@ Postmandan aşağıdaki gibi new butonuna basıp çıkap ekrandan socket.io seç
 
 ```
 
+<b>Example:<b/>
+
+```node.js
+
+const express = require("express");
+const http = require("http");
+const { Server } = require("socket.io");
+
+const app = express();
+const server = http.createServer(app);
+const io = new Server(server);
+
+app.get("/", (req, res) => {
+  res.sendFile(`${__dirname}/index.html`);
+});
+
+io.on("connection", (socket) => {
+  console.log("Bir kullanici bağlandi!");
+
+  socket.on("message", (message) => {
+    console.log(`Mesaj: ${message}`);
+    io.emit("message", message);
+  });
+
+  socket.on("disconnect", () => {
+    console.log("Bir kullanici ayrildi!");
+  });
+});
+
+const PORT = process.env.PORT || 3001;
+server.listen(PORT, () => {
+  console.log(`Sunucu ${PORT} portunda çalışıyor.`);
+});
 
 
+```
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebSocket Project</title>
+    <style>
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+      li {
+        padding: 8px;
+        margin-bottom: 10px;
+        background-color: #f4f4f4;
+      }
+      input {
+        padding: 10px;
+        width: 300px;
+      }
+      button {
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <form id="form">
+      <input id="input" type="text" autocomplete="off" />
+      <button>Gönder</button>
+    </form>
+
+    <ul id="messages"></ul>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const socket = io();
+
+        socket.on("message", (message) => {
+          const item = document.createElement("li");
+          item.textContent = message;
+          document.getElementById("messages").appendChild(item);
+        });
+
+        const form = document.getElementById("form");
+        const input = document.getElementById("input");
+
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (!input.value.trim()) {
+            return;
+          }
+          socket.emit("message", input.value);
+          input.value = "";
+        });
+      });
+    </script>
+  </body>
+</html>
+
+
+```
 
 
 
