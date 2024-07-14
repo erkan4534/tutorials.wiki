@@ -2543,9 +2543,9 @@ app.get("/", (req, res) => {
 io.on("connection", (socket) => {
   console.log("Bir kullanici bağlandi!");
 
-  socket.on("message", (message) => {
+  socket.on("message", (message) => { //frontend emit edilen mesajlar socket.on metodunda yakalanır.
     console.log(`Mesaj: ${message}`);
-    io.emit("message", message);
+    io.emit("message", message); //browser dan bu socket'e connect olan tüm client'lar frontend den yazılan mesajları görebilimesini sağlar.
   });
 
   socket.on("disconnect", () => {
@@ -2602,7 +2602,7 @@ server.listen(PORT, () => {
       document.addEventListener("DOMContentLoaded", () => {
         const socket = io();
 
-        socket.on("message", (message) => {
+        socket.on("message", (message) => {  //socket.io üzerinde yazılan tüm mesajları tüm clientlar görür.
           const item = document.createElement("li");
           item.textContent = message;
           document.getElementById("messages").appendChild(item);
@@ -2616,7 +2616,7 @@ server.listen(PORT, () => {
           if (!input.value.trim()) {
             return;
           }
-          socket.emit("message", input.value);
+          socket.emit("message", input.value); //input değerleri socket.on metoduna iletilir.
           input.value = "";
         });
       });
