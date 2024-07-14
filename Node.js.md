@@ -2545,8 +2545,9 @@ io.on("connection", (socket) => {
 
   socket.on("message", (message) => { //frontend emit edilen mesajlar socket.on metodunda yakalanır.
     console.log(`Mesaj: ${message}`);
-    io.emit("message", message); //browser dan bu socket'e connect olan tüm client'lar frontend den yazılan mesajları görebilimesini sağlar.
-  });
+    io.emit("message", message); //browser dan bu socket'e connect olan tüm client'lar frontend den yazılan mesajları görebilimesini sağlar.Mesajlar                                                   
+  });                           //cliet tarafındaki on.socket metoduna iletilir ve mesajları tüm client'lar görür.
+
 
   socket.on("disconnect", () => {
     console.log("Bir kullanici ayrildi!");
