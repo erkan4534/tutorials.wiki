@@ -2496,7 +2496,15 @@ server.listen(PORT, () => {
 });
 
 ```
-<p>Frontend den gönderilen mesajlar socket.on metodunda "message" keyword'ü ile aşağıdaki code örneğindeki gibi event tetiklenir.<p>
+<p>Yukarıdaki code aşağıdaki gibi çalıştırılır.</p>
+
+<b>D:\project\nodejs\2024-2-nodejs-bootcamp\socket>node --watch server.js</b>
+
+Postmandan aşağıdaki gibi new butonuna basıp çıkap ekrandan socket.io seçilerek <b>ws://localhost:3001</b> yazılır ve Connet butonuna basılarak bağlantı sağlanır.
+
+<img width="1021" alt="image" src="https://github.com/user-attachments/assets/48ff81a1-40dc-475d-985a-62dd99fd06e5">
+
+<p>Frontend den gönderilen mesajlar socket.on metodunda "message" keyword'ü ile aşağıdaki code örneğindeki gibi event tetiklenir.</p>
 
 ```node.js
 
@@ -2513,3 +2521,10 @@ server.listen(PORT, () => {
   });
 
 ```
+
+
+
+
+
+
+
