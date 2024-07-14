@@ -2466,3 +2466,33 @@ Daha sonra aşağıdaki html bloğu yazılır ardından websoket server ayağa k
 <b>npm install express socket.io
 </b>
 
+<b>Example:</b>
+
+```node.js
+
+const express = require("express");
+const http = require("http");
+const { Server } = require("socket.io");
+
+const app = express();
+const server = http.createServer(app);
+const io = new Server(server);
+
+io.on("connection", (socket) => {
+  console.log("Bir kullanici bağlandi!");
+
+  socket.on("message", (message) => {
+    console.log(`Mesaj: ${message}`);
+  });
+
+  socket.on("disconnect", () => {
+    console.log("Bir kullanici ayrildi!");
+  });
+});
+
+const PORT = process.env.PORT || 3001;
+server.listen(PORT, () => {
+  console.log(`Sunucu ${PORT} portunda çalışıyor.`);
+});
+
+```
