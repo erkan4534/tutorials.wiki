@@ -2447,6 +2447,8 @@ Daha sonra aşağıdaki html bloğu yazılır ardından websoket server ayağa k
 
 #### Socket.IO
 
+https://socket.io/
+
 ##### Socket.IO Nedir?
 
 <p>Socket.IO, Node.js tabanlı uygulamalarda gerçek zamanlı, çift yönlü iletişim sağlamak için kullanılan güçlü bir kütüphanedir. İstemci ve sunucu arasında düşük gecikmeli ve güvenilir bir bağlantı kurar. Özellikle sohbet uygulamaları, canlı veri akışı ve anlık bildirimler gibi senaryolar için idealdir.</p>
