@@ -2526,6 +2526,8 @@ Postmandan aşağıdaki gibi new butonuna basıp çıkap ekrandan socket.io seç
 
 ```node.js
 
+//server.js
+
 const express = require("express");
 const http = require("http");
 const { Server } = require("socket.io");
@@ -2560,6 +2562,7 @@ server.listen(PORT, () => {
 ```
 
 ```html
+<!--index.html-->
 
 <!DOCTYPE html>
 <html lang="en">
