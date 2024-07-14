@@ -2450,3 +2450,12 @@ Daha sonra aşağıdaki html bloğu yazılır ardından websoket server ayağa k
 ##### Socket.IO Nedir?
 
 <p>Socket.IO, Node.js tabanlı uygulamalarda gerçek zamanlı, çift yönlü iletişim sağlamak için kullanılan güçlü bir kütüphanedir. İstemci ve sunucu arasında düşük gecikmeli ve güvenilir bir bağlantı kurar. Özellikle sohbet uygulamaları, canlı veri akışı ve anlık bildirimler gibi senaryolar için idealdir.</p>
+
+##### Socket.IO'nun Avantajları
+
+1. **Çift Yönlü İletişim:** Hem sunucudan istemciye hem de istemciden sunucuya veri gönderebilir.
+2. **Olay Tabanlı Mimari:** Belirli olaylar üzerine tetiklenen fonksiyonlar yazılabilir.
+3. **Otomatik Bağlantı Yönetimi:** Bağlantı kesildiğinde otomatik olarak yeniden bağlanır.
+4. **Geniş Tarayıcı Desteği:** Eski tarayıcılar dahil olmak üzere geniş bir tarayıcı yelpazesinde çalışır.
+5. **Düşük Gecikme:** Gerçek zamanlı uygulamalar için optimize edilmiştir.
+
