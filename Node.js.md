@@ -2476,16 +2476,16 @@ const { Server } = require("socket.io");
 
 const app = express();
 const server = http.createServer(app);
-const io = new Server(server);
+const io = new Server(server);         //server kurulur
 
-io.on("connection", (socket) => {
+io.on("connection", (socket) => {    
   console.log("Bir kullanici bağlandi!");
 
   socket.on("message", (message) => {
     console.log(`Mesaj: ${message}`);
   });
 
-  socket.on("disconnect", () => {
+  socket.on("disconnect", () => {  
     console.log("Bir kullanici ayrildi!");
   });
 });
@@ -2494,5 +2494,22 @@ const PORT = process.env.PORT || 3001;
 server.listen(PORT, () => {
   console.log(`Sunucu ${PORT} portunda çalışıyor.`);
 });
+
+```
+<p>Frontend den gönderilen mesajlar socket.on metodunda "message" keyword'ü ile aşağıdaki code örneğindeki gibi event tetiklenir.<p>
+
+```node.js
+
+  socket.on("message", (message) => {
+    console.log(`Mesaj: ${message}`);
+  });
+
+```
+<p>Frontend den bağlantı koparılması için socket.on metoduna "disconnect" keyword'ü gönderilerek event tetiklenir. </p>
+
+```node.js
+  socket.on("disconnect", () => {  
+    console.log("Bir kullanici ayrildi!");
+  });
 
 ```
