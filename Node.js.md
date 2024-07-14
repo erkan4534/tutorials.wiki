@@ -2459,3 +2459,10 @@ Daha sonra aşağıdaki html bloğu yazılır ardından websoket server ayağa k
 4. **Geniş Tarayıcı Desteği:** Eski tarayıcılar dahil olmak üzere geniş bir tarayıcı yelpazesinde çalışır.
 5. **Düşük Gecikme:** Gerçek zamanlı uygulamalar için optimize edilmiştir.
 
+##### Sunucu Kurulumu
+
+İlk olarak, Socket.IO'nun sunucu tarafı için gerekli olan paketler kurulmalıdır.
+
+<b>npm install express socket.io
+</b>
+
