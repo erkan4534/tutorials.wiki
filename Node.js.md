@@ -2598,7 +2598,7 @@ server.listen(PORT, () => {
 
     <ul id="messages"></ul>
 
-    <script src="/socket.io/socket.io.js"></script>
+    <script src="/socket.io/socket.io.js"></script>  <!--node module altındaki socket io'u direk görür-->
     <script>
       document.addEventListener("DOMContentLoaded", () => {
         const socket = io();
