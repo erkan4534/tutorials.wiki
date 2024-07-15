@@ -2634,7 +2634,7 @@ server.listen(PORT, () => {
 
 <p>Bir klasör oluşturun ve bu klasörde terminal veya komut istemcisini açın. Aşağıdaki komutu girerek yeni bir Node.js projesi başlatın:<p>
 
-```node.js
+```npm
 
 npm init -y
 
