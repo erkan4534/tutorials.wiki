@@ -2642,7 +2642,7 @@ npm init -y
 
 <p>Bu komut, varsayılan ayarlarla package.json dosyasını oluşturacaktır.</p>
 
-```node.js
+```npm
 
 npm install express
 
