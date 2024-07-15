@@ -2647,3 +2647,21 @@ npm init -y
 npm install express
 
 ```
+
+<p>Bu komut, Express.js kütüphanesini projenize ekler ve node_modules klasörü altında yer almasını sağlar.</p>
+
+```node.js
+
+const express = require('express');
+const app = express();
+const port = 3000;
+
+app.get('/', (req, res) => {
+  res.send('Merhaba Dünya!');
+});
+
+app.listen(port, () => {
+  console.log(`Uygulama <http://localhost>:${port} adresinde çalışıyor.`);
+});
+
+```
