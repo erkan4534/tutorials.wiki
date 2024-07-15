@@ -2665,3 +2665,12 @@ app.listen(port, () => {
 });
 
 ```
+<p>Son olarak, oluşturduğunuz uygulamayı çalıştırmak için terminal veya komut istemcisine aşağıdaki komutu girin:</p>
+
+```npm
+
+node app.js
+
+```
+
+<p>Tarayıcınızda <b>http://localhost:3000</b> adresine giderek uygulamanızın çalıştığını görebilirsiniz.</p>
