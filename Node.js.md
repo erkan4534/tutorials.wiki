@@ -2677,6 +2677,8 @@ node app.js
 
 ### Stripe
 
+**payment.html**
+
 ```html
 
 <!DOCTYPE html>
@@ -2765,6 +2767,8 @@ node app.js
 
 ```
 
+**stripeController.js**
+
 ```node.js
 
 const dotenv = require("dotenv");
@@ -2804,8 +2808,9 @@ const createCheckoutSession = async (req, res) => {
 
 module.exports = { createCheckoutSession };
 
-
 ```
+
+**stripe.js**
 
 ```node.js
 
@@ -2818,6 +2823,7 @@ router.post("/", createCheckoutSession);
 module.exports = router;
 
 ```
+**stripe.js**
 
 ```node.js
 
