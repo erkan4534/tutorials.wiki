@@ -2680,15 +2680,10 @@ node app.js
 | Referans siteler |
 | ------------- |
 | https://docs.stripe.com/api/checkout/sessions/create |
-
 | https://dashboard.stripe.com/test/dashboard |
-
 | https://docs.stripe.com/stripe-js/react |
-
 | https://docs.stripe.com/get-started |
-
 | https://www.npmjs.com/package/stripe |
-
 | https://js.stripe.com/v3/ |
 
 
