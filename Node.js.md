@@ -2799,8 +2799,8 @@ const createCheckoutSession = async (req, res) => {
   }));
 
   try {
-    const session = await stripe.checkout.sessions.create({
-      customer_email: user.email,
+    const session = await stripe.checkout.sessions.create({ //stripe'ın create metodu json formatına ilgili datalar gönderilir eğer işlem başarılı olursa                                                             
+      customer_email: user.email,                          //session id üretilir, bu session id ile frontend stripe ödeme ekranına yönlendirilir.
       payment_method_types: ["card"],
       line_items: lineItems,
       mode: "payment",
@@ -2818,6 +2818,7 @@ const createCheckoutSession = async (req, res) => {
 module.exports = { createCheckoutSession };
 
 ```
+<p>stripe'ın create metodu json formatına ilgili datalar gönderilir eğer işlem başarılı olursa session id üretilir, bu session id ile frontend stripe ödeme ekranına yönlendirilir.</p>
 
 **stripe.js**
 
