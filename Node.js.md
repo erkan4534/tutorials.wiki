@@ -2676,3 +2676,222 @@ node app.js
 <p>Tarayıcınızda <b>http://localhost:3000</b> adresine giderek uygulamanızın çalıştığını görebilirsiniz.</p>
 
 ### Stripe
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Page</title>
+    <style>
+      .product-container {
+        width: 300px;
+        margin: 0 auto;
+        text-align: center;
+        border: 1px solid #ddd;
+        padding: 20px;
+        border-radius: 5px;
+      }
+
+      .product-container img {
+        width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="product-container">
+      <img src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg" />
+      <div class="product-details">
+        <h2>Product Name</h2>
+        <p>$10.00</p>
+      </div>
+      <div class="checkout">
+        <button class="btn btn-lg" id="checkout-button">Buy Now</button>
+      </div>
+    </div>
+
+    <script src="https://js.stripe.com/v3/"></script>
+    <script>
+      const stripePublicKey =
+        "pk_test_51Q46CsGYfdyxym3qvC7rnJZKwbOjZWjMkXUJC3ZyhgaVfaWZDuhXtxYtimXYTWHrnBerualVjjZ3kBCjWfhfacCv00SJpWcr6q";
+      const apiUrl = "http://localhost:3000";
+
+      const checkoutButton = document.getElementById("checkout-button");
+
+      const product = { name: "Çanta", price: 10000, quantity: 1 };
+
+      const stripe = Stripe(stripePublicKey);
+
+      checkoutButton.addEventListener("click", async () => {
+        const body = {
+          products: [product],
+          user: { email: "customer@example.com" },
+        };
+
+        debugger;
+
+        try {
+          const res = await fetch(`${apiUrl}/stripe`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body),
+          });
+
+          if (!res.ok) {
+            alert("Payment Failed.");
+            return;
+          }
+
+          const session = await res.json();
+
+          const result = await stripe.redirectToCheckout({
+            sessionId: session.id,
+          });
+
+          if (result.error) {
+            throw new Error(result.error.message);
+          }
+        } catch (error) {
+          console.log(error);
+          alert("Payment Failed.");
+        }
+      });
+    </script>
+  </body>
+</html>
+
+```
+
+```node.js
+
+const dotenv = require("dotenv");
+dotenv.config();
+const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
+
+const createCheckoutSession = async (req, res) => {
+  const { products, user } = req.body;
+
+  const lineItems = products.map((product) => ({
+    price_data: {
+      currency: "usd",
+      product_data: {
+        name: product.name,
+      },
+      unit_amount: Math.round(product.price * 100),
+    },
+    quantity: product.quantity,
+  }));
+
+  try {
+    const session = await stripe.checkout.sessions.create({
+      customer_email: user.email,
+      payment_method_types: ["card"],
+      line_items: lineItems,
+      mode: "payment",
+      success_url: `${process.env.CLIENT_DOMAIN}/success`,
+      cancel_url: `${process.env.CLIENT_DOMAIN}/cancel`,
+    });
+
+    res.status(200).json({ id: session.id });
+  } catch (error) {
+    console.log(error);
+    res.status(500).json({ error: "Server error." });
+  }
+};
+
+module.exports = { createCheckoutSession };
+
+
+```
+
+```node.js
+
+const express = require("express");
+const router = express.Router();
+const { createCheckoutSession } = require("../controllers/stripeController");
+
+router.post("/", createCheckoutSession);
+
+module.exports = router;
+
+```
+
+```node.js
+
+const path = require("node:path");
+const express = require("express");
+const cors = require("cors");
+const cookieParser = require("cookie-parser");
+const mongoose = require("mongoose");
+const app = express();
+const errorHandler = require("./middleware/errorHandler");
+const reqHandler = require("./middleware/reqHandler");
+const verifyJWT = require("./middleware/verifyJWT.js");
+
+require("dotenv").config();
+
+const mongoDbConnect = async () => {
+  try {
+    await mongoose.connect(process.env.MONGO_URI);
+    console.log("Connected to mongoDb!");
+  } catch (err) {
+    console.log(err);
+  }
+};
+
+const whiteList = [
+  "https://www.google.com.tr",
+  "https://bilgisayargenetigi.com",
+  "http://localhost:3000",
+  "http://127.0.0.1:5500",
+  "null",
+];
+
+app.use(reqHandler);
+
+const corsOptions = {
+  origin: (origin, callback) => {
+    if (whiteList.indexOf(origin) !== -1 || !origin) {
+      callback(null, true);
+    } else {
+      callback(new Error("Bu adrese izin verilmedi!"));
+    }
+  },
+};
+
+// Middleware to parse JSON bodies
+app.use(express.json());
+
+// Middleware for cookies
+app.use(cookieParser());
+
+// Cross Origin Resource Sharing (CORS)
+app.use(cors(corsOptions));
+
+// form verilerini ayrıştırmak için middleware
+app.use(express.urlencoded({ extended: false }));
+
+// routes
+app.use("/stripe", require("./routes/stripe.js"));
+
+
+app.use(verifyJWT);
+app.use("/products", require("./routes/api/products.js"));
+
+app.all("*", (req, res) => {
+  res.status(404).sendFile(path.join(__dirname, "views", "404.html"));
+});
+
+app.use(errorHandler);
+
+const port = 3000;
+app.listen(port, () => {
+  console.log(`Server runnig on port ${port}`);
+  mongoDbConnect();
+});
+
+
+```
