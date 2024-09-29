@@ -2823,7 +2823,7 @@ router.post("/", createCheckoutSession);
 module.exports = router;
 
 ```
-**stripe.js**
+**server.js**
 
 ```node.js
 
