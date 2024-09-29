@@ -2677,18 +2677,21 @@ node app.js
 
 ### Stripe
 
+| Referans siteler |
+| ------------- |
 
-https://docs.stripe.com/api/checkout/sessions/create
+|https://docs.stripe.com/api/checkout/sessions/create|
 
-https://dashboard.stripe.com/test/dashboard
+|https://dashboard.stripe.com/test/dashboard|
 
-https://docs.stripe.com/stripe-js/react
+|https://docs.stripe.com/stripe-js/react|
 
-https://docs.stripe.com/get-started
+|https://docs.stripe.com/get-started|
 
-https://www.npmjs.com/package/stripe
+|https://www.npmjs.com/package/stripe|
 
-https://js.stripe.com/v3/
+|https://js.stripe.com/v3/|
+
 
 **payment.html**
 
