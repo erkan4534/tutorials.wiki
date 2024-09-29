@@ -2677,6 +2677,7 @@ node app.js
 
 ### Stripe
 
+
 https://docs.stripe.com/api/checkout/sessions/create
 
 https://dashboard.stripe.com/test/dashboard
