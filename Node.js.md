@@ -2731,9 +2731,7 @@ node app.js
         const body = {
           products: [product],
           user: { email: "customer@example.com" },
-        };
-
-        debugger;
+        };   
 
         try {
           const res = await fetch(`${apiUrl}/stripe`, {
