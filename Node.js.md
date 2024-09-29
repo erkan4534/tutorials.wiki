@@ -2674,3 +2674,5 @@ node app.js
 ```
 
 <p>Tarayıcınızda <b>http://localhost:3000</b> adresine giderek uygulamanızın çalıştığını görebilirsiniz.</p>
+
+### Stripe
