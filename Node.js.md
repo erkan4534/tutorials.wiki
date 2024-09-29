@@ -2747,7 +2747,7 @@ node app.js
 
           const session = await res.json();
 
-          const result = await stripe.redirectToCheckout({ //backend'de stripe'dan gelen session redirectToCheckout metodunu parametre olarak gönderilir
+          const result = await stripe.redirectToCheckout({ //backend'de stripe'dan gelen session redirectToCheckout metoduna parametre olarak gönderilir
             sessionId: session.id,                         //stripe ın alışveriş ekranına yönlendirilir.
           });
 
