@@ -2901,3 +2901,16 @@ app.listen(port, () => {
 
 
 ```
+**.env**
+
+```json
+
+ACCESS_TOKEN_SECRET=11368cfd425605ced68379d1d5a1caeb820287f2d268738c4815c5fb9fe1f607
+REFRESH_TOKEN_SECRET=adb4cbf6638966233aa6be46876871f5a971e4698da9bb8d1d128557e6f49e44
+MONGO_URI=mongodb+srv://erkan1234:fKpJKOqL1PeICvhG@cluster0.s7cztiv.mongodb.net/nodejs-tutorial
+
+CLIENT_DOMAIN=http://localhost:3000
+
+STRIPE_SECRET_KEY=sk_test_51Q46CsGYfdyxym3qTzZwf4FOwCj6HctxLBxVLPzrlXKbkBg1MoMrA08jaZQiLEDkANudRGmlnfiT62NSaaN5cZM100jotdun06
+
+```
