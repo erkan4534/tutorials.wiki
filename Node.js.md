@@ -2726,9 +2726,9 @@ node app.js
     </div>
 
     <script src="https://js.stripe.com/v3/"></script>
-    <script>
+    <script> 
       const stripePublicKey =
-        "pk_test_51Q46CsGYfdyxym3qvC7rnJZKwbOjZWjMkXUJC3ZyhgaVfaWZDuhXtxYtimXYTWHrnBerualVjjZ3kBCjWfhfacCv00SJpWcr6q";
+        "pk_test_51Q46CsGYfdyxym3qvC7rnJZKwbOjZWjMkXUJC3ZyhgaVfaWZDuhXtxYtimXYTWHrnBerualVjjZ3kBCjWfhfacCv00SJpWcr6q"; 
       const apiUrl = "http://localhost:3000";
 
       const checkoutButton = document.getElementById("checkout-button");
@@ -2774,6 +2774,7 @@ node app.js
 </html>
 
 ```
+<p> Stripe sitesinden public key ve secret key  alınır, public key  frontend tarafına koyulur, secret key backend tarafında .env dosyasına koyulur, böylelikle frontend ve backend arasında strip'ın anlayacağı bir bağlantı kurulmuş olur. </p>
 
 **stripeController.js**
 
