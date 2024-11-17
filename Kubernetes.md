@@ -37,9 +37,13 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 **İçerisinde şunlar çalışır:**
 
 **API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
+
 **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
+
 **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
+
 **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
+
 
 **Worker Node (Çalışan Düğüm):**
 
