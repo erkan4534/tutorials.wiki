@@ -10,3 +10,11 @@ Kubernetes, konteynerleşmiş uygulamaları otomatik olarak yönetmek, ölçekle
 
 ![image](https://github.com/user-attachments/assets/45b1b8b1-ab0f-4988-a32f-3826b6f00e44)
 
+### Konterner Orkestrasyonu'nun Temel Özellikleri
+
+1. Planlama ve Yerleştirme
+2. Dağıtım ve Ölçeklenebilirlik
+3. Yük Dengeleme
+4. Sağlık Kontrolleri
+5. Otomatik Yeniden Başlatma
+6. Güncellemeler ve Rollback 
