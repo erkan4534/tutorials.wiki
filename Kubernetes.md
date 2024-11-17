@@ -51,6 +51,29 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 Kubernetes’te etcd, cluster’ın "beyni" olarak adlandırılır çünkü cluster durumunu saklar, kubernetes’teki tüm kaynakların (podlar, servisler, config map'ler, vs.) durum bilgisi etcd içinde tutulur. Cluster'ın çalışmasını sürdürebilmesi için gerekli tüm veriler burada saklanır.Kubernetes, etcd'de kayıtlı olan "istenilen durumu" okur ve cluster'ı bu duruma getirmek için çalışır.Planlama, yeniden başlatma, ölçeklendirme ve hata durumlarında kullanılmak üzere gerekli olan tüm veriler etcd'de yer alır. Bu veri olmadan Kubernetes cluster düzgün çalışamaz.Kısacası, etcd, Kubernetes'in tüm beyin işlevlerini yürütebilmesi için temel olan veriyi saklayan merkezi bileşendir.
 
 
+Etcd, genellikle Kubernetes cluster'ında dağıtık bir yapı olarak çalışır. Bu yapı, yüksek erişilebilirlik ve güvenilirlik sağlamak için tasarlanmıştır.
+
+<ins>**etcd'nin Dağıtık Cluster Yapısı(Dağıtık Mimari)**</ins>
+
+Etcd, birden fazla node'a yayılarak çalışır. Bu node'lar birlikte bir etcd cluster oluşturur.Veriler, bu cluster üzerindeki tüm node'larda çoğaltılır (replication), böylece bir node'un çökmesi durumunda veriler kaybolmaz.
+
+<ins>**Raft Konsensus Algoritması:**</ins>
+
+Etcd, verilerin tutarlılığını sağlamak için Raft konsensus algoritmasını kullanır.Bu algoritma, cluster içinde lider seçimini ve veri çoğaltmayı yönetir.
+Lider ve Follower Node'lar:
+
+**Lider:** Tüm yazma işlemleri lider node üzerinden gerçekleştirilir. Lider, işlemi diğer follower node'lara çoğaltır.
+**Follower:** Sadece okuma işlemlerini destekler ve liderden veri senkronize eder.
+
+**Yüksek Erişilebilirlik:**
+
+**Quorum Mekanizması:** etcd, veri tutarlılığı sağlamak için bir quorum mekanizması kullanır. Örneğin, 3 node'lu bir etcd cluster'da, en az 2 node'un aktif olması gerekir.
+
+**Yedeklilik ve Hata Toleransı:**
+
+Veriler birden fazla node'da saklandığı için herhangi bir etcd node'u çökerse cluster çalışmaya devam eder.
+Ancak quorum (çoğunluk) kaybolursa cluster yönetimi durur.
+
 <ins>**Worker Node (Çalışan Düğüm):**</ins>
 
 Uygulamaların çalıştırıldığı düğümlerdir.
