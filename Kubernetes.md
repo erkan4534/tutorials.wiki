@@ -48,8 +48,7 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 
 **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
 
-
-**Worker Node (Çalışan Düğüm):**
+<ins>**Worker Node (Çalışan Düğüm):**</ins>
 
 Uygulamaların çalıştırıldığı düğümlerdir.
 
@@ -63,4 +62,3 @@ Uygulamaların çalıştırıldığı düğümlerdir.
 
 Kısaca, master node yönetim işlerini yaparken, worker node'lar uygulamaları çalıştırır. Bir cluster, bu düğümlerin bir araya gelmesiyle oluşur.
 
-***
