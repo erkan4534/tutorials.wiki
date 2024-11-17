@@ -65,3 +65,6 @@ Kısaca, master node yönetim işlerini yaparken, worker node'lar uygulamaları 
 **Kuberate içerisindeki bir cluster yapısı aşağıdaki gibidir.**
 
 ![image](https://github.com/user-attachments/assets/89858f2d-5318-4cfa-aab0-e9ade21e4434)
+
+![image](https://github.com/user-attachments/assets/19e31a69-ddb4-4179-9186-c744e5c91bdd)
+
