@@ -71,8 +71,7 @@ Lider ve Follower Node'lar:
 
 **Yedeklilik ve Hata Toleransı:**
 
-Veriler birden fazla node'da saklandığı için herhangi bir etcd node'u çökerse cluster çalışmaya devam eder.
-Ancak quorum (çoğunluk) kaybolursa cluster yönetimi durur.
+Veriler birden fazla node'da saklandığı için herhangi bir etcd node'u çökerse cluster çalışmaya devam eder.Ancak quorum (çoğunluk) kaybolursa cluster yönetimi durur. Quorum, birden fazla lider seçilmesini veya iki farklı veri kümesinin oluşmasını engeller.(**Split-Brain**)
 
 <ins>**Worker Node (Çalışan Düğüm):**</ins>
 
