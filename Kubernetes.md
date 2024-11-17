@@ -73,6 +73,8 @@ Lider ve Follower Node'lar:
 
 Veriler birden fazla node'da saklandığı için herhangi bir etcd node'u çökerse cluster çalışmaya devam eder.Ancak quorum (çoğunluk) kaybolursa cluster yönetimi durur. Quorum, birden fazla lider seçilmesini veya iki farklı veri kümesinin oluşmasını engeller.(**Split-Brain**)
 
+4 node'lu bir cluster kurmak teknik olarak mümkün olsa da, quorum mekanizması açısından verimsizdir.Eğer quorum kaybolursa, etcd cluster'ı lider seçemez ve veri yazma işlemleri durur.En iyi uygulama olarak 3 veya 5 node'lu bir etcd cluster tercih edilir.
+
 <ins>**Worker Node (Çalışan Düğüm):**</ins>
 
 Uygulamaların çalıştırıldığı düğümlerdir.
