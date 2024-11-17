@@ -6,4 +6,7 @@ Kubernetes, konteynerleşmiş uygulamaları otomatik olarak yönetmek, ölçekle
 
 ![image](https://github.com/user-attachments/assets/f27f02a5-9c8b-4084-8543-e0b729f3edd4)
 
+### Docker'a alternatif diğer docker teknolojiler
+
+![image](https://github.com/user-attachments/assets/45b1b8b1-ab0f-4988-a32f-3826b6f00e44)
 
