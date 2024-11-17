@@ -62,4 +62,6 @@ Uygulamaların çalıştırıldığı düğümlerdir.
 
 Kısaca, master node yönetim işlerini yaparken, worker node'lar uygulamaları çalıştırır. Bir cluster, bu düğümlerin bir araya gelmesiyle oluşur.
 
+**Kuberate içerisindeki bir cluster yapısı aşağıdaki gibidir.**
+
 ![image](https://github.com/user-attachments/assets/89858f2d-5318-4cfa-aab0-e9ade21e4434)
