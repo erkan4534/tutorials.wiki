@@ -42,11 +42,15 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
 
 **Worker Node (Çalışan Düğüm):**
+
 Uygulamaların çalıştırıldığı düğümlerdir.
 
 **Her worker node üzerinde şunlar bulunur:**
 
 **Kubelet:** Master node ile iletişim kurar, pod'ların çalışmasını kontrol eder.
+
 **Container Runtime:** Pod'ları oluşturan konteynerleri çalıştırır (ör. Docker, containerd).
+
 **Kube Proxy:** Ağ iletişimini yönetir ve yük dengeleme sağlar.
+
 Kısaca, master node yönetim işlerini yaparken, worker node'lar uygulamaları çalıştırır. Bir cluster, bu düğümlerin bir araya gelmesiyle oluşur.
