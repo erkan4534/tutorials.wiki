@@ -38,7 +38,7 @@ pod'lar Kubernetes'in en küçük dağıtım birimidir ve içinde bir veya birde
 Cluster yönetiminden sorumlu merkezi bileşendir.
 Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer düğümlerle iletişim kurmaktır.
 
-**İçerisinde şunlar çalışır:**
+**Master Node İçerisinde şunlar çalışır:**
 
 **API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
 
@@ -62,3 +62,5 @@ Uygulamaların çalıştırıldığı düğümlerdir.
 **Kube Proxy:** Ağ iletişimini yönetir ve yük dengeleme sağlar.
 
 Kısaca, master node yönetim işlerini yaparken, worker node'lar uygulamaları çalıştırır. Bir cluster, bu düğümlerin bir araya gelmesiyle oluşur.
+
+***
