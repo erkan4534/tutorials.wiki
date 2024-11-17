@@ -26,17 +26,15 @@ Kubernetes, konteynerleşmiş uygulamaları otomatik olarak yönetmek, ölçekle
 ### Kubernetes Node, Cluster ve Master Node Kavramları
 
 #### Cluster (Küme):
-
 Kubernetes'in temel yapı taşıdır. Bir Kubernetes kümesi (cluster), iş yüklerini çalıştıran ve yönetim görevlerini koordine eden bir grup düğümden (node) oluşur.Bir kümede genellikle master node (kontrol düzlemi) ve birden fazla worker node (çalışan düğüm) bulunur.
 
 #### Node (Düğüm):
 Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Node'lar, Kubernetes tarafından yönetilen uygulama iş yüklerini çalıştırır. Her node, pod'ları çalıştırmak için gerekli olan bir **kubelet**, bir container runtime ve bir **kube-proxy** içerir.
 
-#### Pod
+#### Pod:
 pod'lar Kubernetes'in en küçük dağıtım birimidir ve içinde bir veya birden fazla container (konteyner) barındırabilir.
 
 #### Master Node:
-
 Cluster yönetiminden sorumlu merkezi bileşendir.
 Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer düğümlerle iletişim kurmaktır.
 
