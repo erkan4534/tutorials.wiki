@@ -53,7 +53,7 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 
 Uygulamaların çalıştırıldığı düğümlerdir.
 
-**Her worker node üzerinde şunlar bulunur:**
+<ins>**Her worker node üzerinde aşağıdaki yapılar bulunur:**</ins>
 
 **Kubelet:** Master node ile iletişim kurar, pod'ların çalışmasını kontrol eder.
 
