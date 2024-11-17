@@ -22,3 +22,31 @@ Kubernetes, konteynerleşmiş uygulamaları otomatik olarak yönetmek, ölçekle
 ### 10 popüler orkestrasyon tool'ları aşağıdaki gibidir.
 
 ![image](https://github.com/user-attachments/assets/9ef048cc-f360-40d6-98d6-da8eef3ce1af)
+
+### Kubernetes Node, Cluster ve Master Node Kavramları
+
+#### Cluster (Küme):
+
+Kubernetes'in temel yapı taşıdır. Bir Kubernetes kümesi (cluster), iş yüklerini çalıştıran ve yönetim görevlerini koordine eden bir grup düğümden (node) oluşur.Bir kümede genellikle master node (kontrol düzlemi) ve birden fazla worker node (çalışan düğüm) bulunur.
+
+#### Master Node:
+
+Cluster yönetiminden sorumlu merkezi bileşendir.
+Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer düğümlerle iletişim kurmaktır.
+
+**İçerisinde şunlar çalışır:**
+
+**API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
+**Scheduler:** Pod'ları uygun düğümlere yerleştirir.
+**Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
+**etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
+
+**Worker Node (Çalışan Düğüm):**
+Uygulamaların çalıştırıldığı düğümlerdir.
+
+**Her worker node üzerinde şunlar bulunur:**
+
+**Kubelet:** Master node ile iletişim kurar, pod'ların çalışmasını kontrol eder.
+**Container Runtime:** Pod'ları oluşturan konteynerleri çalıştırır (ör. Docker, containerd).
+**Kube Proxy:** Ağ iletişimini yönetir ve yük dengeleme sağlar.
+Kısaca, master node yönetim işlerini yaparken, worker node'lar uygulamaları çalıştırır. Bir cluster, bu düğümlerin bir araya gelmesiyle oluşur.
