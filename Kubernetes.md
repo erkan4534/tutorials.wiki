@@ -42,6 +42,8 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 
 **API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
 
+![image](https://github.com/user-attachments/assets/f5d35041-c571-41e1-9474-105795027ae1)
+
 **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
 
 **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
