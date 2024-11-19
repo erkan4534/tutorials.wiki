@@ -34,6 +34,15 @@ Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Nod
 ##### Node Bileşenleri
 ###### 1. Kublet
 
+
+Kubelet, Kubernetes'in her bir node'unda çalışan ve node üzerindeki container'ların yaşam döngüsünü yöneten bir ajandır.
+
+<ins>**Kısaca İşlevi:**</ins>
+API Server’dan Talimat Alır,API Server üzerinden aldığı pod tanımlarını (manifest) okur ve bu pod’ları çalıştırmak için gerekli adımları atar.
+Container’ları Çalıştırır,Pod içerisindeki container'ları çalıştırmak için bir container runtime (örn. Docker, containerd) kullanır.
+Çalışan pod'ların ve container'ların durumunu düzenli olarak kontrol eder.Bu bilgileri API Server'a gönderir, böylece Kubernetes cluster'ı node’un durumu hakkında bilgi sahibi olur.Node’un sağlığı ve kaynak kullanımı (CPU, bellek vb.) gibi bilgileri izler ve Kubernetes'e raporlar.
+Kendi node’unda çalıştırılması gereken pod'ların doğru bir şekilde başlatıldığından, çalıştığından ve gerekirse durdurulduğundan emin olur.
+
 **a. Pod Yaşam Döngüsü Yönetimi:** Pod'ların node üzerinde çalışmasını sağlama, izleme ve gerektiğinde yeniden başlatma.
 
 **b. Container Yeniden Başlatma:** Container'ları pod'un restart policy değerine göre yeniden başlatır.
