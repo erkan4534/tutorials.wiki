@@ -108,8 +108,10 @@ Bu döngünün sonunda Scheduler, pod'u belirli bir node'a bağlamak için hazı
 * **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
 
 **4. Binding Cycle (Bağlama Döngüsü):**
+
 Scheduler, seçilen node ile pod'u bağlamak için aşağıdaki adımları takip eder:
-**PreBind: **Son kontroller yapılır.
+
+**PreBind:** Son kontroller yapılır.
 
 **Bind:** Pod, seçilen node'a bağlanır.
 
