@@ -111,7 +111,12 @@ Scheduler, seçilen node ile pod'u bağlamak için aşağıdaki adımları takip
 
 **Bind:** Pod, seçilen node'a bağlanır.
 
-PostBind: Bağlama işlemi sonrası temizleme veya son adımlar gerçekleştirilir.
+**PostBind**: Bağlama işlemi sonrası temizleme veya son adımlar gerçekleştirilir.
+
+<ins>Genel Akış:</ins>
+Pod önce zamanlama kuyruğuna alınır.Scheduler, uygun bir node bulmak için bir dizi filtreleme ve puanlama adımını gerçekleştirir.Uygun node bulunduğunda, pod o node'a bağlanır.
+
+***
 
 * **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
 
