@@ -85,6 +85,20 @@ Trafiği yönlendirmek için iptables veya IPVS gibi ağ kurallarını kullanır
 Cluster içindeki pod'ların birbirleriyle iletişim kurmasını sağlar.
 Cluster dışından gelen trafiğin (örneğin LoadBalancer veya NodePort üzerinden) doğru pod'lara ulaşmasını sağlar.
 
+Örnek:
+* Bir servis app-service adında 3 pod'u temsil ediyor:
+
+Pod 1: 10.1.1.1
+Pod 2: 10.1.1.2
+Pod 3: 10.1.1.3
+
+* Kullanıcı app-service'e bir istek gönderdiğinde:
+
+&nbsp;&nbsp;&nbsp;* Kube-proxy, gelen trafiği alır.
+&nbsp;&nbsp;&nbsp;* Bu trafiği uygun bir pod'a (örneğin Pod 1) yönlendirir.
+&nbsp;&nbsp;&nbsp;* Pod'un çalışmadığı bir durumda, başka bir pod'u seçer.
+
+***
 
 #### Pod:
 pod'lar Kubernetes'in en küçük dağıtım birimidir ve içinde bir veya birden fazla container (konteyner) barındırabilir.
