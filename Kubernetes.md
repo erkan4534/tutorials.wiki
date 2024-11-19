@@ -123,11 +123,12 @@ Pod önce zamanlama kuyruğuna alınır.Scheduler, uygun bir node bulmak için b
 Controller Manager, Kubernetes'te cluster'ın istenen durumu ile mevcut durumu arasında uyumu sağlayan bileşendir.
 
 <ins>Kısaca İşlevi:</ins>
-
 Kubernetes'in Controller adı verilen süreçlerini çalıştırır. Her controller, belirli bir kaynağın (ör. Pod, ReplicaSet, Service) doğru şekilde çalışmasını sağlar.
+
 <ins>Örneğin:</ins>
 Bir pod ölürse, Replication Controller yeni bir pod oluşturur.
 Node Controller, node'ların durumunu izler ve arızalı node'ları işaretler.
+
 <ins>Örnek Görevler:</ins>
 Yeni pod’ların başlatılması.
 Node’ların sağlığını izleme.
