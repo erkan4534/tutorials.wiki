@@ -34,7 +34,6 @@ Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Nod
 ##### Node Bileşenleri
 ###### 1. Kublet
 
-
 Kubelet, Kubernetes'in her bir node'unda çalışan ve node üzerindeki container'ların yaşam döngüsünü yöneten bir ajandır.
 
 <ins>**Kısaca İşlevi:**</ins>
@@ -62,6 +61,30 @@ Container’ları Çalıştırır,Pod içerisindeki container'ları çalıştır
 **h. Node Sağlığı İzleme:** Node'un sağlığını izler ve sorun durumunda API Server’a rapor verir.
 
 ###### 2. Kube-Proxy
+
+Kube-proxy, Kubernetes'te servislerin ağ trafiğini pod'lara yönlendirmesini sağlayan bir bileşendir. Kubernetes servisleri, pod'lar için sabit bir erişim noktası sunar, ve kube-proxy, bu servislerin trafiği doğru pod'lara iletmesini sağlar.
+
+<ins>**Kube-proxy'nin Görevleri:**</ins>
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Servis Trafiğini Yönlendirme:**
+
+Bir servis üzerinden gelen trafiği, ilgili pod'lara doğru bir şekilde yönlendirir.
+Örneğin, bir kullanıcı bir NodePort servisi üzerinden cluster'a eriştiğinde, kube-proxy bu isteği doğru pod'a taşır.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Yük Dengeleme (Load Balancing):**
+
+Eğer bir servis birden fazla pod'u destekliyorsa, kube-proxy gelen trafiği bu pod'lar arasında dengeler.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Ağ Kuralları Uygulama:**
+
+Servislerin IP'lerini ve portlarını yönetir.
+Trafiği yönlendirmek için iptables veya IPVS gibi ağ kurallarını kullanır.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**İç ve Dış Trafik Yönetimi:**
+
+Cluster içindeki pod'ların birbirleriyle iletişim kurmasını sağlar.
+Cluster dışından gelen trafiğin (örneğin LoadBalancer veya NodePort üzerinden) doğru pod'lara ulaşmasını sağlar.
+
 
 #### Pod:
 pod'lar Kubernetes'in en küçük dağıtım birimidir ve içinde bir veya birden fazla container (konteyner) barındırabilir.
