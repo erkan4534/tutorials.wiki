@@ -73,6 +73,29 @@ Bu süreç, Kubernetes'teki tüm isteklerin doğruluk, güvenlik ve politikalara
 
 * **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
 
+
+<img width="981" alt="image" src="https://github.com/user-attachments/assets/dea76ef5-c8dd-429d-b226-feca37247962">
+
+Scheduler, yeni bir pod'un hangi node'da çalıştırılacağını belirlemek için birden fazla adım ve kontrol mekanizması kullanır.Yukarıdaki görsel bunu açıklamaktadır.
+
+**1. PreEnqueue (Ön Kuyruk):**
+Yeni oluşturulan pod'lar, bir kuyrukta sıralanmadan önce PreEnqueue Pluginleri tarafından kontrol edilir.Bu adımda pod'ların bazı kriterleri karşılayıp karşılamadığı kontrol edilir ve uygun olanlar zamanlama kuyruğuna alınır.
+
+**2. Scheduling Queue (Zamanlama Kuyruğu):**
+Uygun pod'lar bu sırada zamanlama kuyruğuna alınır ve burada önceliklendirilir (sort işlemi).
+Scheduler, sırayla bu kuyruğa alınan pod'lar için bir node seçme işlemine başlar.
+
+**3. Scheduling Cycle (Zamanlama Döngüsü):**
+Scheduler, pod'u hangi node'a yerleştireceğine karar verirken aşağıdaki adımları takip eder:
+**PreFilter:** Pod'un temel gereksinimlerinin kontrolü yapılır (örneğin, kaynak talepleri).
+**Filter:** Node'lar arasından pod'un çalıştırılabileceği uygun node'lar filtrelenir.
+**PreScore: **Filtrelenmiş node'lar arasında bir sıralama için hazırlık yapılır.
+**Score:** Uygun node'lar puanlanır (örn. kaynak uygunluğu, pod affinity/anti-affinity).
+**Normalize Score:** Node'lar arasında puanlar normalize edilir (örneğin, 0-100 arasında).
+**Reserve: **Pod için seçilen node, geçici olarak pod'a rezerve edilir.
+**Permit:** Eğer bu adıma özel bir izin gerekiyorsa, pod bu adımdan geçer.
+Bu döngünün sonunda Scheduler, pod'u belirli bir node'a bağlamak için hazır hale getirir
+
 * **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
 
 * **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
