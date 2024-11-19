@@ -69,6 +69,8 @@ Kullanıcının veya servisin ilgili işlemi yapmaya yetkisi var mı, buna bakı
 Kabul edilen istek, cluster'ın durum bilgisini saklayan etcd'ye yazılır. Örneğin, "pod oluştur" isteği burada kayıt altına alınır.
 Bu süreç, Kubernetes'teki tüm isteklerin doğruluk, güvenlik ve politikalara uygunluk açısından kontrol edilmesini sağlar. API Server, bu işlerin merkezinde yer alır ve hiçbir işlemi doğrudan yapmaz, diğer bileşenlere yaptırır.
 
+***
+
 **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
 
 **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
