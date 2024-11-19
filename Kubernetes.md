@@ -40,7 +40,7 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 
 <ins>**Master Node İçerisindeki bileşenler aşağıdaki gibidir:**</ins>
 
-**API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
+* **API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
 
 API Server, Kubernetes'te bir yönlendirme merkezi gibidir.Kendi başına işleri yapmaz.Gelen istekleri alır, gerekli bilgileri **etcd**'ye yazar ve bu işleri diğer bileşenlere yaptırır.Örneğin, bir pod oluşturma isteği geldiğinde, bu isteği alır, **etcd**'ye kaydeder ve pod'u çalıştırması için Scheduler ve kubelet gibi bileşenlere haber verir.Yani, işleri düzenler ve kontrol eder, ama doğrudan kendisi yapmaz.
 
@@ -71,11 +71,11 @@ Bu süreç, Kubernetes'teki tüm isteklerin doğruluk, güvenlik ve politikalara
 
 ***
 
-**Scheduler:** Pod'ları uygun düğümlere yerleştirir.
+* **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
 
-**Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
+* **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
 
-**etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
+* **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
 
 Kubernetes’te etcd, cluster’ın "beyni" olarak adlandırılır çünkü cluster durumunu saklar, kubernetes’teki tüm kaynakların (podlar, servisler, config map'ler, vs.) durum bilgisi etcd içinde tutulur. Cluster'ın çalışmasını sürdürebilmesi için gerekli tüm veriler burada saklanır.Kubernetes, etcd'de kayıtlı olan "istenilen durumu" okur ve cluster'ı bu duruma getirmek için çalışır.Planlama, yeniden başlatma, ölçeklendirme ve hata durumlarında kullanılmak üzere gerekli olan tüm veriler etcd'de yer alır. Bu veri olmadan Kubernetes cluster düzgün çalışamaz.Kısacası, etcd, Kubernetes'in tüm beyin işlevlerini yürütebilmesi için temel olan veriyi saklayan merkezi bileşendir.
 
