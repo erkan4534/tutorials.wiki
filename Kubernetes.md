@@ -89,9 +89,11 @@ Cluster dışından gelen trafiğin (örneğin LoadBalancer veya NodePort üzeri
 
 * Bir servis app-service adında 3 pod'u temsil ediyor:
 
-Pod 1: 10.1.1.1
-Pod 2: 10.1.1.2
-Pod 3: 10.1.1.3
+&nbsp;&nbsp;&nbsp; Pod 1: 10.1.1.1
+
+&nbsp;&nbsp;&nbsp; Pod 2: 10.1.1.2
+
+&nbsp;&nbsp;&nbsp; Pod 3: 10.1.1.3
 
 * Kullanıcı app-service'e bir istek gönderdiğinde:
 
