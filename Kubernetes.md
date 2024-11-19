@@ -42,9 +42,28 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 
 **API Server:** Cluster ile iletişim noktasıdır. Kullanıcıların ve diğer bileşenlerin komutlarını alır.
 
+API Server, Kubernetes'te bir yönlendirme merkezi gibidir.Kendi başına işleri yapmaz.Gelen istekleri alır, gerekli bilgileri **etcd**'ye yazar ve bu işleri diğer bileşenlere yaptırır.Örneğin, bir pod oluşturma isteği geldiğinde, bu isteği alır, **etcd**'ye kaydeder ve pod'u çalıştırması için Scheduler ve kubelet gibi bileşenlere haber verir.Yani, işleri düzenler ve kontrol eder, ama doğrudan kendisi yapmaz.
+
 ![image](https://github.com/user-attachments/assets/f5d35041-c571-41e1-9474-105795027ae1)
 
-API Server, Kubernetes'te bir yönlendirme merkezi gibidir.Kendi başına işleri yapmaz.Gelen istekleri alır, gerekli bilgileri **etcd**'ye yazar ve bu işleri diğer bileşenlere yaptırır.Örneğin, bir pod oluşturma isteği geldiğinde, bu isteği alır, **etcd**'ye kaydeder ve pod'u çalıştırması için Scheduler ve kubelet gibi bileşenlere haber verir.Yani, işleri düzenler ve kontrol eder, ama doğrudan kendisi yapmaz.
+Yukarıdaki görsel, Kubernetes API Server'ın işleyişini ve veri akışını basitçe anlatıyor:
+
+**HTTP Client (kubectl):**
+
+Kullanıcıların Kubernetes'e komut gönderdiği araç (örneğin, pod oluşturma).
+Authentication (Kimlik Doğrulama):
+
+İsteği gönderen kişinin veya servisin kimliği kontrol edilir (şifre, token, sertifika ile).
+Authorization (Yetkilendirme):
+
+Kullanıcının veya servisin ilgili işlemi yapmaya yetkisi var mı, buna bakılır.
+Admission Control:
+
+İsteğin Kubernetes politikalarına uygun olup olmadığı kontrol edilir. Örneğin, kaynak sınırları veya erişim politikaları.
+etcd:
+
+Kabul edilen istek, cluster'ın durum bilgisini saklayan etcd'ye yazılır. Örneğin, "pod oluştur" isteği burada kayıt altına alınır.
+Bu süreç, Kubernetes'teki tüm isteklerin doğruluk, güvenlik ve politikalara uygunluk açısından kontrol edilmesini sağlar. API Server, bu işlerin merkezinde yer alır ve hiçbir işlemi doğrudan yapmaz, diğer bileşenlere yaptırır.
 
 **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
 
