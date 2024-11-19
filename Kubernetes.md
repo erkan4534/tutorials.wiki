@@ -51,16 +51,20 @@ Yukarıdaki görsel, Kubernetes API Server'ın işleyişini ve veri akışını 
 **HTTP Client (kubectl):**
 
 Kullanıcıların Kubernetes'e komut gönderdiği araç (örneğin, pod oluşturma).
-Authentication (Kimlik Doğrulama):
+
+**Authentication (Kimlik Doğrulama):**
 
 İsteği gönderen kişinin veya servisin kimliği kontrol edilir (şifre, token, sertifika ile).
-Authorization (Yetkilendirme):
+
+**Authorization (Yetkilendirme):**
 
 Kullanıcının veya servisin ilgili işlemi yapmaya yetkisi var mı, buna bakılır.
-Admission Control:
+
+**Admission Control**:
 
 İsteğin Kubernetes politikalarına uygun olup olmadığı kontrol edilir. Örneğin, kaynak sınırları veya erişim politikaları.
-etcd:
+
+**etcd:**
 
 Kabul edilen istek, cluster'ın durum bilgisini saklayan etcd'ye yazılır. Örneğin, "pod oluştur" isteği burada kayıt altına alınır.
 Bu süreç, Kubernetes'teki tüm isteklerin doğruluk, güvenlik ve politikalara uygunluk açısından kontrol edilmesini sağlar. API Server, bu işlerin merkezinde yer alır ve hiçbir işlemi doğrudan yapmaz, diğer bileşenlere yaptırır.
