@@ -32,8 +32,35 @@ Kubernetes'in temel yapı taşıdır. Bir Kubernetes kümesi (cluster), iş yük
 Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Node'lar, Kubernetes tarafından yönetilen uygulama iş yüklerini çalıştırır. Her node, pod'ları çalıştırmak için gerekli olan bir **kubelet**, bir container runtime ve bir **kube-proxy** içerir.
 
 ##### Node Bileşenleri
-###### Kublet
-###### Kube-Proxy
+###### 1. Kublet
+
+<ins>Pod Yaşam Döngüsü Yönetimi:</ins>
+Pod'ların node üzerinde çalışmasını sağlama, izleme ve gerektiğinde yeniden başlatma.
+
+<ins>Container Yeniden Başlatma:</ins>
+Container'ları pod'un restart policy değerine göre yeniden başlatır.
+
+<ins>Sağlık Kontrolleri:</ins>
+
+**Liveness Probe:** Pod'un çalışır durumda olup olmadığını kontrol eder.
+**Readiness Probe:** Pod'un trafiğe hazır olup olmadığını kontrol eder.
+
+Kaynak İzleme ve Yönetimi:
+Node'un CPU, bellek ve disk kaynaklarını izler; tükenme durumunda API Server’a bildirir.
+Pod Durumu ve Log İzleme:
+
+Pod'ların durumunu ve loglarını sürekli izler ve raporlar.
+Static Pods Yönetimi:
+
+Node'da API Server'dan bağımsız çalışan statik pod'ları destekler.
+Eviction (Pod Tahliye):
+
+Kaynak yetersizliği durumunda düşük öncelikli pod'ları otomatik olarak durdurur.
+Node Sağlığı İzleme:
+
+Node'un sağlığını izler ve sorun durumunda API Server’a rapor verir.
+
+###### 2. Kube-Proxy
 
 #### Pod:
 pod'lar Kubernetes'in en küçük dağıtım birimidir ve içinde bir veya birden fazla container (konteyner) barındırabilir.
