@@ -91,13 +91,13 @@ Scheduler, pod'u hangi node'a yerleştireceğine karar verirken aşağıdaki ad�
 
 **Filter:** Node'lar arasından pod'un çalıştırılabileceği uygun node'lar filtrelenir.
 
-**PreScore: ** Filtrelenmiş node'lar arasında bir sıralama için hazırlık yapılır.
+**PreScore:** Filtrelenmiş node'lar arasında bir sıralama için hazırlık yapılır.
 
 **Score:** Uygun node'lar puanlanır (örn. kaynak uygunluğu, pod affinity/anti-affinity).
 
 **Normalize Score:** Node'lar arasında puanlar normalize edilir (örneğin, 0-100 arasında).
 
-**Reserve: ** Pod için seçilen node, geçici olarak pod'a rezerve edilir.
+**Reserve:** Pod için seçilen node, geçici olarak pod'a rezerve edilir.
 
 **Permit:** Eğer bu adıma özel bir izin gerekiyorsa, pod bu adımdan geçer. 
 
