@@ -120,6 +120,21 @@ Pod önce zamanlama kuyruğuna alınır.Scheduler, uygun bir node bulmak için b
 
 * **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
 
+Controller Manager, Kubernetes'te cluster'ın istenen durumu ile mevcut durumu arasında uyumu sağlayan bileşendir.
+
+<ins>Kısaca İşlevi:</ins>
+
+Kubernetes'in Controller adı verilen süreçlerini çalıştırır. Her controller, belirli bir kaynağın (ör. Pod, ReplicaSet, Service) doğru şekilde çalışmasını sağlar.
+<ins>Örneğin:</ins>
+Bir pod ölürse, Replication Controller yeni bir pod oluşturur.
+Node Controller, node'ların durumunu izler ve arızalı node'ları işaretler.
+<ins>Örnek Görevler:</ins>
+Yeni pod’ların başlatılması.
+Node’ların sağlığını izleme.
+Replikasyon veya ölçeklendirme işlemleri.
+Controller Manager, sürekli olarak Kubernetes cluster'ını izler ve gerektiğinde aksiyon alarak otonom yönetim sağlar.
+Controller Manager, bu controller'ların hepsini bir arada çalıştırır ve koordine eder.
+
 * **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
 
 Kubernetes’te etcd, cluster’ın "beyni" olarak adlandırılır çünkü cluster durumunu saklar, kubernetes’teki tüm kaynakların (podlar, servisler, config map'ler, vs.) durum bilgisi etcd içinde tutulur. Cluster'ın çalışmasını sürdürebilmesi için gerekli tüm veriler burada saklanır.Kubernetes, etcd'de kayıtlı olan "istenilen durumu" okur ve cluster'ı bu duruma getirmek için çalışır.Planlama, yeniden başlatma, ölçeklendirme ve hata durumlarında kullanılmak üzere gerekli olan tüm veriler etcd'de yer alır. Bu veri olmadan Kubernetes cluster düzgün çalışamaz.Kısacası, etcd, Kubernetes'in tüm beyin işlevlerini yürütebilmesi için temel olan veriyi saklayan merkezi bileşendir.
