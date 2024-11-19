@@ -103,10 +103,6 @@ Scheduler, pod'u hangi node'a yerleştireceğine karar verirken aşağıdaki ad�
 
 Bu döngünün sonunda Scheduler, pod'u belirli bir node'a bağlamak için hazır hale getirir
 
-* **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
-
-* **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
-
 **4. Binding Cycle (Bağlama Döngüsü):**
 
 Scheduler, seçilen node ile pod'u bağlamak için aşağıdaki adımları takip eder:
@@ -116,6 +112,10 @@ Scheduler, seçilen node ile pod'u bağlamak için aşağıdaki adımları takip
 **Bind:** Pod, seçilen node'a bağlanır.
 
 PostBind: Bağlama işlemi sonrası temizleme veya son adımlar gerçekleştirilir.
+
+* **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
+
+* **etcd:** Cluster'ın durum bilgisini saklayan dağıtılmış anahtar-değer deposudur.
 
 Kubernetes’te etcd, cluster’ın "beyni" olarak adlandırılır çünkü cluster durumunu saklar, kubernetes’teki tüm kaynakların (podlar, servisler, config map'ler, vs.) durum bilgisi etcd içinde tutulur. Cluster'ın çalışmasını sürdürebilmesi için gerekli tüm veriler burada saklanır.Kubernetes, etcd'de kayıtlı olan "istenilen durumu" okur ve cluster'ı bu duruma getirmek için çalışır.Planlama, yeniden başlatma, ölçeklendirme ve hata durumlarında kullanılmak üzere gerekli olan tüm veriler etcd'de yer alır. Bu veri olmadan Kubernetes cluster düzgün çalışamaz.Kısacası, etcd, Kubernetes'in tüm beyin işlevlerini yürütebilmesi için temel olan veriyi saklayan merkezi bileşendir.
 
