@@ -89,19 +89,19 @@ Cluster dışından gelen trafiğin (örneğin LoadBalancer veya NodePort üzeri
 
 * Bir servis app-service adında 3 pod'u temsil ediyor:
 
-&nbsp;&nbsp;&nbsp; Pod 1: 10.1.1.1
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pod 1: 10.1.1.1
 
-&nbsp;&nbsp;&nbsp; Pod 2: 10.1.1.2
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pod 2: 10.1.1.2
 
-&nbsp;&nbsp;&nbsp; Pod 3: 10.1.1.3
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pod 3: 10.1.1.3
 
 * Kullanıcı app-service'e bir istek gönderdiğinde:
 
-&nbsp;&nbsp;&nbsp;* Kube-proxy, gelen trafiği alır.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Kube-proxy, gelen trafiği alır.
 
-&nbsp;&nbsp;&nbsp;* Bu trafiği uygun bir pod'a (örneğin Pod 1) yönlendirir.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Bu trafiği uygun bir pod'a (örneğin Pod 1) yönlendirir.
 
-&nbsp;&nbsp;&nbsp;* Pod'un çalışmadığı bir durumda, başka bir pod'u seçer.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Pod'un çalışmadığı bir durumda, başka bir pod'u seçer.
 
 ***
 
