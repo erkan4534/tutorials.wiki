@@ -34,24 +34,25 @@ Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Nod
 ##### Node Bileşenleri
 ###### 1. Kublet
 
-**Pod Yaşam Döngüsü Yönetimi:** Pod'ların node üzerinde çalışmasını sağlama, izleme ve gerektiğinde yeniden başlatma.
+**a. Pod Yaşam Döngüsü Yönetimi:** Pod'ların node üzerinde çalışmasını sağlama, izleme ve gerektiğinde yeniden başlatma.
 
-**Container Yeniden Başlatma:** Container'ları pod'un restart policy değerine göre yeniden başlatır.
+**b. Container Yeniden Başlatma:** Container'ları pod'un restart policy değerine göre yeniden başlatır.
 
-**Sağlık Kontrolleri:**
+**c. Sağlık Kontrolleri:**
 
 **Liveness Probe:** Pod'un çalışır durumda olup olmadığını kontrol eder.
+
 **Readiness Probe:** Pod'un trafiğe hazır olup olmadığını kontrol eder.
 
-**Kaynak İzleme ve Yönetimi:** Node'un CPU, bellek ve disk kaynaklarını izler; tükenme durumunda API Server’a bildirir.
+**d. Kaynak İzleme ve Yönetimi:** Node'un CPU, bellek ve disk kaynaklarını izler; tükenme durumunda API Server’a bildirir.
 
-**Pod Durumu ve Log İzleme:** Pod'ların durumunu ve loglarını sürekli izler ve raporlar.
+**e. Pod Durumu ve Log İzleme:** Pod'ların durumunu ve loglarını sürekli izler ve raporlar.
 
-**Static Pods Yönetimi:** Node'da API Server'dan bağımsız çalışan statik pod'ları destekler.
+**f. Static Pods Yönetimi:** Node'da API Server'dan bağımsız çalışan statik pod'ları destekler.
 
-**Eviction (Pod Tahliye):** Kaynak yetersizliği durumunda düşük öncelikli pod'ları otomatik olarak durdurur.
+**g. Eviction (Pod Tahliye):** Kaynak yetersizliği durumunda düşük öncelikli pod'ları otomatik olarak durdurur.
 
-**Node Sağlığı İzleme:** Node'un sağlığını izler ve sorun durumunda API Server’a rapor verir.
+**h. Node Sağlığı İzleme:** Node'un sağlığını izler ve sorun durumunda API Server’a rapor verir.
 
 ###### 2. Kube-Proxy
 
