@@ -31,6 +31,10 @@ Kubernetes'in temel yapı taşıdır. Bir Kubernetes kümesi (cluster), iş yük
 #### Node (Düğüm):
 Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Node'lar, Kubernetes tarafından yönetilen uygulama iş yüklerini çalıştırır. Her node, pod'ları çalıştırmak için gerekli olan bir **kubelet**, bir container runtime ve bir **kube-proxy** içerir.
 
+##### Node Bileşenleri
+###### Kublet
+###### Kube-Proxy
+
 #### Pod:
 pod'lar Kubernetes'in en küçük dağıtım birimidir ve içinde bir veya birden fazla container (konteyner) barındırabilir.
 
