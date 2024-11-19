@@ -40,9 +40,9 @@ Kubernetes kümesindeki her bir fiziksel veya sanal makineye verilen addır. Nod
 
 **c. Sağlık Kontrolleri:**
 
-     **Liveness Probe:** Pod'un çalışır durumda olup olmadığını kontrol eder.
+&nbsp;&nbsp;**Liveness Probe:** Pod'un çalışır durumda olup olmadığını kontrol eder.
 
-     **Readiness Probe:** Pod'un trafiğe hazır olup olmadığını kontrol eder.
+&nbsp;&nbsp;**Readiness Probe:** Pod'un trafiğe hazır olup olmadığını kontrol eder.
 
 **d. Kaynak İzleme ve Yönetimi:** Node'un CPU, bellek ve disk kaynaklarını izler; tükenme durumunda API Server’a bildirir.
 
