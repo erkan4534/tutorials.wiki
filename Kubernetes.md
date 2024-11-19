@@ -103,6 +103,14 @@ Cluster dışından gelen trafiğin (örneğin LoadBalancer veya NodePort üzeri
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Pod'un çalışmadığı bir durumda, başka bir pod'u seçer.
 
+**Örnek:**
+
+Bir web uygulamanız var ve bu uygulamayı çalıştıran 3 pod bulunuyor.Servis, bu pod'ları temsil eder ve uygulamanıza sabit bir IP verir. Böylece, kullanıcılar pod'ların değişen IP adresleriyle uğraşmadan sabit bir noktaya erişir.
+
+**Özet:**
+
+Kube-proxy, servislerin pod'lara bağlanmasını sağlayan bir ağ yönlendirme bileşenidir.Cluster içi ve dışı trafiği yönetir.Yük dengeleme ve ağ kuralları uygulama görevlerini yerine getirir.
+
 ***
 
 #### Pod:
