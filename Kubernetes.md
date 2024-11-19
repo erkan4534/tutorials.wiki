@@ -44,6 +44,8 @@ Temel işlevi, iş yüklerini planlamak, cluster durumunu yönetmek ve diğer d�
 
 ![image](https://github.com/user-attachments/assets/f5d35041-c571-41e1-9474-105795027ae1)
 
+API Server, Kubernetes'te bir yönlendirme merkezi gibidir.Kendi başına işleri yapmaz.Gelen istekleri alır, gerekli bilgileri **etcd**'ye yazar ve bu işleri diğer bileşenlere yaptırır.Örneğin, bir pod oluşturma isteği geldiğinde, bu isteği alır, **etcd**'ye kaydeder ve pod'u çalıştırması için Scheduler ve kubelet gibi bileşenlere haber verir.Yani, işleri düzenler ve kontrol eder, ama doğrudan kendisi yapmaz.
+
 **Scheduler:** Pod'ları uygun düğümlere yerleştirir.
 
 **Controller Manager:** Cluster durumunu izler ve istenen durumu korur.
