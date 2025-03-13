@@ -105,6 +105,7 @@ gg=G komutu yaml daki indentation hatalarını düzenler
 replicaset oluşturma adımları aşağıdaki gibidir.
 Öncelikle aşağıdaki gibi replicaset.yaml dosyası isimnde bir dosya oluşturulur.Dosya içerisine aşağıdaki yaml kopyalanır.
 
+```yaml
 apiVersion: apps/v1
 kind: ReplicaSet
 metadata:
@@ -126,6 +127,7 @@ spec:
       containers:
       - name: php-redis
         image: us-docker.pkg.dev/google-samples/containers/gke/gb-frontend:v5
+```
 
 Dağa sonra aşağıdaki komut çalıştırılarak replicaset oluşturulur.
 kubectl create -f replicaset.yaml 
@@ -138,6 +140,8 @@ kubectl describe replicasets.apps --> replicasetler hakkında bilgi verir.
 
 aşağıdaki komutdaki dry-run=client ile imperative bir komutu yaml formatına çevirir.
 controlplane $ kubectl create deployment robotdreams --image=nginx --port=80 --dry-run=client -o yaml > omer.yaml
+
+```yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -165,7 +169,7 @@ spec:
         resources: {}
 status: {}
 controlplane $ 
-
+```
 
 
 dry-run=client ile ayrıca işlem yapılan komutun doğru çalışıp çalışmadığı kontrol edilir.
@@ -180,6 +184,7 @@ deployment yaml ile aşağıdaki adımlarla pod oluşturma:
 
 1-)deployment.yaml isimnde bir yaml hazırlanır.
 
+```yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -201,6 +206,8 @@ spec:
         image: nginx:1.14.2
         ports:
         - containerPort: 80
+```
+
 2-)kubectl create -f deployment.yaml -->sonra bu komut çalıştırılarak deployment tamamlanır.
 
 
