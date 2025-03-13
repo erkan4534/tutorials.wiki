@@ -1,61 +1,70 @@
 
-kubectl create deployment web --image=nginx
+**kubectl create deployment web --image=nginx**
 
-kubectl get deployment
+**kubectl get deployment**
 
-kubectl logs nginx-bf5d5cf98-fz57g
+**kubectl logs nginx-bf5d5cf98-fz57g**
  
-kubectl get pods
-kubectl get pods -owide
+**kubectl get pods**
 
-kubectl describe deployment nginx
+**kubectl get pods -o wide**
 
-kubectl get nodes --->node ları listeler
-kubectl get nodes -owide -->node ları listeler daha geniş bilgi verir.
+**kubectl describe deployment nginx**
 
-kubectl delete deployment web
-kubectl delete pods nginx-bf5d5cf98-7kg94
+**kubectl get nodes** --->node ları listeler
 
-kubectl scale --replicas=5 deployment web
+**kubectl get nodes -o wide** -->node ları listeler daha geniş bilgi verir.
 
-kubectl edit deployment web
+**kubectl delete deployment web**
 
-kubectl apply -f .\web.yaml
+**kubectl delete pods nginx-bf5d5cf98-7kg94**
 
-create deployment web --image=nginx --dry-run=client -oyaml
-kubectl create deployment web --image=nginx --dry-run=client -oyaml > web.yaml
+**kubectl scale --replicas=5 deployment web**
 
-kubectl run app1 --image=nginx
-kubectl get pod app1 -oyaml
+**kubectl edit deployment web**
+
+**kubectl apply -f .\web.yaml**
+
+**create deployment web --image=nginx --dry-run=client -oyaml**
+
+**kubectl create deployment web --image=nginx --dry-run=client -oyaml > web.yaml**
+
+**kubectl run app1 --image=nginx**
+
+**kubectl get pod app1 -oyaml**
 
 
 pod lar kubernates'in en küçük birimidir, içerisinde bir veya daha var container barındırır.Eğer container'lar durursa podlar crash olur.Pod durmuş bir container'ı sürekli restart eder.
 
 
-kubectl run busy --image=busybox --command sleep 3600 ---> ortamatik olarak pod oluşturur.
+**kubectl run busy --image=busybox --command sleep 3600** ---> ortamatik olarak pod oluşturur.
 
-kubectl exec -ti busy -- sh  ->pod içerisine girer
+**kubectl exec -ti busy -- sh**  ->pod içerisine girer
 
-kubectl exec -ti web -c cache -- bash --> pod içerisindeki cache container'ına girer.
+**kubectl exec -ti web -c cache -- bash** --> pod içerisindeki cache container'ına girer.
  
-Eğer bir pod da bir den fazLA coontainer varsa direk pod giremezsiniz container belirtmeniz gerekir.
+Eğer bir pod da bir den fazlA coontainer varsa direk pod giremezsiniz container belirtmeniz gerekir.
 
-kubectl apply -f .\deployment.yaml
-kubectl get rs
+**kubectl apply -f .\deployment.yaml**
+**kubectl get rs**
 
-kubectl cluster-info
-kubectl get componentstatuses
-kubectl get nodes -o wide
-kubectl describe nodes controlplane --->controlplane nodu hakkında bilgi döndürür
+**kubectl cluster-info**
 
-kubectl get pods -n kube-system   --->kube system namespace'i altındaki pod'ları getirir.
-kubectl describe pod -n kube-system etcd-controlplane 
+**kubectl get componentstatuses**
 
-kubectl run test --image=nginx  ---> pod oluşturma
+**kubectl get nodes -o wide**
 
-kubectl describe nodes node01 -->node01 hakkında bilgi döndürür
+**kubectl describe nodes controlplane** --->controlplane nodu hakkında bilgi döndürür
 
-ssh node01 -->node01 isimli pod'a ssh ile içerisine girilir.
+**kubectl get pods -n kube-system**   --->kube system namespace'i altındaki pod'ları getirir.
+
+**kubectl describe pod -n kube-system etcd-controlplane** 
+
+**kubectl run test --image=nginx**  ---> pod oluşturma
+
+**kubectl describe nodes node01** -->node01 hakkında bilgi döndürür
+
+**ssh node01 **-->node01 isimli pod'a ssh ile içerisine girilir.
 
 systemctl status kubelet.service --> node01'e girdikten sonra kubelet servisini durumu gösterir.
 
