@@ -84,6 +84,7 @@ yaml olarak pod oluşturmak için aşağıdaki adımlar uygulanır
 
 pod.yaml adında dosya oluşturulur.
 
+---yaml
 apiVersion: v1
 kind: Pod
 metadata:
@@ -94,6 +95,7 @@ spec:
     image: nginx:1.14.2
     ports:
     - containerPort: 80
+---
 	
 sonrasında bu komut çalıştırılır  kubectl create -f pod.yaml
 
