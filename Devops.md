@@ -1,2 +1,622 @@
 
-[ders-1.pdf](https://github.com/user-attachments/files/18719078/ders-1.pdf)
+kubectl create deployment web --image=nginx
+
+kubectl get deployment
+
+kubectl logs nginx-bf5d5cf98-fz57g
+ 
+kubectl get pods
+kubectl get pods -owide
+
+kubectl describe deployment nginx
+
+kubectl get nodes --->node ları listeler
+kubectl get nodes -owide -->node ları listeler daha geniş bilgi verir.
+
+kubectl delete deployment web
+kubectl delete pods nginx-bf5d5cf98-7kg94
+
+kubectl scale --replicas=5 deployment web
+
+kubectl edit deployment web
+
+kubectl apply -f .\web.yaml
+
+create deployment web --image=nginx --dry-run=client -oyaml
+kubectl create deployment web --image=nginx --dry-run=client -oyaml > web.yaml
+
+kubectl run app1 --image=nginx
+kubectl get pod app1 -oyaml
+
+
+pod lar kubernates'in en küçük birimidir, içerisinde bir veya daha var container barındırır.Eğer container'lar durursa podlar crash olur.Pod durmuş bir container'ı sürekli restart eder.
+
+
+kubectl run busy --image=busybox --command sleep 3600 ---> ortamatik olarak pod oluşturur.
+
+kubectl exec -ti busy -- sh  ->pod içerisine girer
+
+kubectl exec -ti web -c cache -- bash --> pod içerisindeki cache container'ına girer.
+ 
+Eğer bir pod da bir den fazLA coontainer varsa direk pod giremezsiniz container belirtmeniz gerekir.
+
+kubectl apply -f .\deployment.yaml
+kubectl get rs
+
+kubectl cluster-info
+kubectl get componentstatuses
+kubectl get nodes -o wide
+kubectl describe nodes controlplane --->controlplane nodu hakkında bilgi döndürür
+
+kubectl get pods -n kube-system   --->kube system namespace'i altındaki pod'ları getirir.
+kubectl describe pod -n kube-system etcd-controlplane 
+
+kubectl run test --image=nginx  ---> pod oluşturma
+
+kubectl describe nodes node01 -->node01 hakkında bilgi döndürür
+
+ssh node01 -->node01 isimli pod'a ssh ile içerisine girilir.
+
+systemctl status kubelet.service --> node01'e girdikten sonra kubelet servisini durumu gösterir.
+
+curl -s http://localhost:10248/healthz --> node01'e girdikten sonra healthz  ile nodun durumu kontrol edilir bu komut sonunda ok çıktısı 
+görünecektir.
+
+crictl ps--> node01 içerisine girince bu komut ile çalışan container'lar listelenir.docker engine yerine crictl kullanılmış tüm container runtime 'ları komutları benzerdir.
+
+
+Liveness Probe: Pod'un hala çalışıp çalışmadığını kontrol eder. Eğer başarısız olursa, Kubernetes pod'u yeniden başlatır.
+
+Readiness Probe: Pod'un trafiği kabul etmeye hazır olup olmadığını kontrol eder. Eğer başarısız olursa, pod servisten çıkarılır ve trafik almaz.
+
+kubectl create deployment nginx-deployment --image=nginx --replicas=3  -->3 replicali nginx-deployment isimli deployment oluşturç
+kubectl expose deployment nginx-deployment --type=ClusterIP --port=80  --> nginx-deployment'ı 80 portu ile dışarıya açar aslında bir servis oluşturmuş olur.
+kubectl get endpoints nginx-deployment -->nginx-deployment isimli deployment'ın 80 portuna yönlendirilidiğini gösteren komut.
+
+kubectl describe nodes node01
+
+
+kubectl run nginx-pod --image=nginx
+kubectl get pods
+kubectl describe pod nginx-pod  ---> nginx-pod isimli pod hakkında bilgi döndürür.
+
+yaml olarak pod oluşturmak için aşağıdaki adımlar uygulanır
+
+pod.yaml adında dosya oluşturulur.
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-robotdreams
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.14.2
+    ports:
+    - containerPort: 80
+	
+sonrasında bu komut çalıştırılır  kubectl create -f pod.yaml
+
+gg=G komutu yaml daki indentation hatalarını düzenler
+
+
+replicaset oluşturma adımları aşağıdaki gibidir.
+Öncelikle aşağıdaki gibi replicaset.yaml dosyası isimnde bir dosya oluşturulur.Dosya içerisine aşağıdaki yaml kopyalanır.
+
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: frontend
+  labels:
+    app: guestbook
+    tier: frontend
+spec:
+  # modify replicas according to your case
+  replicas: 3
+  selector:
+    matchLabels:
+      tier: frontend
+  template:
+    metadata:
+      labels:
+        tier: frontend
+    spec:
+      containers:
+      - name: php-redis
+        image: us-docker.pkg.dev/google-samples/containers/gke/gb-frontend:v5
+
+Dağa sonra aşağıdaki komut çalıştırılarak replicaset oluşturulur.
+kubectl create -f replicaset.yaml 
+
+
+kubectl get replicasets.apps ---> oluşturulan replicaset'leri listeler.
+
+kubectl describe replicasets.apps --> replicasetler hakkında bilgi verir.
+
+
+aşağıdaki komutdaki dry-run=client ile imperative bir komutu yaml formatına çevirir.
+controlplane $ kubectl create deployment robotdreams --image=nginx --port=80 --dry-run=client -o yaml > omer.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: robotdreams
+  name: robotdreams
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: robotdreams
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: robotdreams
+    spec:
+      containers:
+      - image: nginx
+        name: nginx
+        ports:
+        - containerPort: 80
+        resources: {}
+status: {}
+controlplane $ 
+
+
+
+dry-run=client ile ayrıca işlem yapılan komutun doğru çalışıp çalışmadığı kontrol edilir.
+controlplane $ kubectl create deployment robotdreams --image=nginx --port=80 --dry-run=client
+deployment.apps/robotdreams created (dry run)
+controlplane $ 
+
+Not: aynı yaml oluşturma işlemi diğer yapılarla da yapılabilir, aşağıdaki örnekteki gibi serviceaccount yaml'ı oluşturulabilir.
+kubectl create serviceaccount test --dry-run=client -o yaml
+
+deployment yaml ile aşağıdaki adımlarla pod oluşturma:
+
+1-)deployment.yaml isimnde bir yaml hazırlanır.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+  labels:
+    app: nginx
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.14.2
+        ports:
+        - containerPort: 80
+2-)kubectl create -f deployment.yaml -->sonra bu komut çalıştırılarak deployment tamamlanır.
+
+
+
+controlplane $ kubectl get deployment.apps                  --->bu komut ile deploymentlar listelenir.
+NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+nginx-deployment   3/3     3            3           2m53s
+
+
+kubectl create deployment testomer --image=nginx --replicas=3  -->imperative olarak deployment oluşturma.
+
+
+controlplane $ kubectl scale deployment nginx-deployment --replicas=6  --> nginx-deployment ismindeki deployment'ın replic sayısını 6 yapar.deployment'ın sayısı anlı bu komutla arttırılabilir.
+
+deployment ile image versiyonu direk aşağıdaki gibi güncellenebilir.
+1️-)Mevcut Pod’lar ölmeden yeni Pod’lar oluşturulur.
+2️-)Yeni Pod’lar tamamen hazır olunca eski Pod’lar silinir (Rolling Update).
+3️-)Kesintisiz bir güncelleme sağlanır.
+kubectl set image deployment.v1.apps/nginx-deployment nginx=nginx:1.16.1 --> image'in sürümünü günceller.Güncelleme işlemini deloyment yaml da değişklik yapılarak da yapılabilir.
+
+Aşağıdaki komut ile deploymentlar listelenir.
+kubectl get deployments.app
+
+deployment'ın geçmiş sürümlerini listeler.
+kubectl rollout history deployment nginx-deployment
+
+Bu komut, nginx-deployment Deployment’ını bir önceki sürüme geri alır.
+kubectl rollout undo deployment nginx-deployment
+
+-------------------------------
+kube proxy örneği
+
+öncelikle 3 replicalı bir deployment yaptık.
+kubectl create deployment nginx-deployment --image=nginx --replicas=3  
+
+sonra nginx-deployment isiminde deployment'ı expose ederiz.
+controlplane:~$ kubectl expose deployment nginx-deployment --type=ClusterIP --port=80
+
+sonra podlara gönlendirilen expose porlarını aşağıdaki komutla görebilirsin
+kubectl get endpoints nginx-deployment
+
+sonra pod lara bağlanarak oluşturulan podlara index.html eklenir.
+kubectl exec -it $(kubectl get pod -l app=nginx-deployment -o jsonpath="{.items[0].metadata.name}") -- sh -c "echo 'pod1' > /usr/share/nginx/html/index.html"
+kubectl exec -it $(kubectl get pod -l app=nginx-deployment -o jsonpath="{.items[1].metadata.name}") -- sh -c "echo 'pod2' > /usr/share/nginx/html/index.html"
+kubectl exec -it $(kubectl get pod -l app=nginx-deployment -o jsonpath="{.items[2].metadata.name}") -- sh -c "echo 'pod3' > /usr/share/nginx/html/index.html"
+
+sonra aşağıdaki komut çalıştırılara pod oluşturulur ve bin/sh kabuğa girilir.
+kubectl run test-curl --image=radial/busyboxplus:curl -it --rm -- /bin/sh
+
+aşağıdaki komut çalıştırılarak kendisine gelen isteklerin kube proxy nin round robbing(sırayla) olarak nasıl yönlendirdiği görülür.
+while true; do curl -s nginx-deployment; sleep 1; done
+
+-------------------------------------
+
+ServiceAccount Pod’ların Kubernetes API ile iletişim kurmasını sağlayan kimlik doğrulama bileşenidir.
+her pod da default olarak atanır.
+
+
+----------------------------------------
+pod içinde veya bir nesne içerisinde bir şey araken grep komutu kullanılır.
+kubectl describe pod nginx-deployment-647677fc66-v8qpj | grep Image
+
+
+
+-------------------------------------
+Nodeport servis oluşturma adımları
+
+kubectl run robotdreams --image=onuromertunc/rd-helloworld:671
+
+kubectl expose pod robotcreams --type=NodePort --port=7000
+
+kubectl describe svc robotdreams
+
+--------------------------
+Aşağıdaki her iki komutla config dosyası görüntülenebilir config dosyası sayesini kubernates api'ye erişebiliyoruz.
+
+cat .kube/config
+kubectl config view
+
+----------------------------------
+RBAC
+
+iki çeşit role verme çeşiti vardır
+
+1-)roleBinding
+
+öncelikle role.yaml isimli bir dosya oluşturarak aşağıdaki bilgileri kaydediyorum ve create komutu çalıştırarak yaml içerisindeki komutları çalıştırıyorum.
+ 
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  namespace: default
+  name: pod-reader
+rules:
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list"]
+
+controlplane:~$ kubectl create -f role.yaml
+controlplane:~$ kubectl get role --> get role ile oluşturulan role'leri listeleriz.
+
+Sonra rolebinding.yaml isimli bir dosya oluşturarak aşağıdaki bilgliler kaydediyorum sonra create komutu çalıştırarak yaml içerisindeki komutları çalıştırıyorum tanımadığım kullanıcıları oluşturuyorum.
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: read-pods
+  namespace: default
+subjects:
+- kind: User
+  name: robotdreams
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: Role
+  name: pod-reader
+  apiGroup: rbac.authorization.k8s.io
+                                       
+controlplane:~$ kubectl create -f rolebinding.yaml 
+
+controlplane:~$ kubectl get rolebindings.rbac.authorization.k8s.io   -->roleBinding'ler listelenir.
+
+controlplane:~$ kubectl auth can-i get pods --as robotdreams -->komut ile role kontrolü yapılır yes çıkarsa robotdreans kullanıcısı pod ları listele no çıkarsa listeleyemez.
+
+controlplane:~$ kubectl can-i delete pods --as robotdreams -->komut ile role kontrolü yapılır yes çıkarsa robotdreans kullanıcısı pod ları listele no çıkarsa listeleyemez.
+
+controlplane:~$ kubectl get role pod-reader  -->pod-reader isimli rolü listeler.
+
+2-)Cluster Role
+
+ clusterrole.yaml dosyasında secret-reader isminde ClusterRole oluşturulur.
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: secret-reader
+rules:
+- apiGroups: [""]
+  resources: ["secrets"]
+  verbs: ["get", "watch", "list"]
+
+controlplane:~$ kubectl create -f clusterrole.yaml 
+
+kubectl get clusterrole--> yaratılan cluster role'ler bu komut ile listelenir.
+
+Daha sonra  clusterrolebind.yaml isimdeki yapılla secret-reader rolu manager group'una bind edilir.
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: robot-dreams
+subjects:
+- kind: Group
+  name: manager
+  apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: secret-reader
+  apiGroup: rbac.authorization.k8s.io
+
+controlplane:~$ kubectl create -f clusterrolebind.yaml
+
+controlplane:~$ kubectl get clusterrolebindings.rbac.authorization.k8s.io  --> clusterrolebinding'ler bu komut ile listelenir.
+
+
+ApiGroups, Kubernetes'te kaynakları (resources) organize etmek için kullanılan bir kavramdır. Kubernetes API'sindeki kaynaklar gruplar (API groups) halinde düzenlenmiştir.
+ApiGroups, Kubernetes'te kaynakları (resources) organize etmek için kullanılan bir kavramdır. Kubernetes API'sindeki kaynaklar gruplar (API groups) halinde düzenlenmiştir.Kubernates deki tüm nesneler api olarak hizmet vermektedir.
+
+kubectl api-resources -->kubernates deki api-resources'ları listeleyen komut.
+
+
+--------------------------------------------
+
+
+
+==networkpod.yaml
+
+#Network Policy Test Ortami Hazirlar
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: frontend
+  template:
+    metadata:
+      labels:
+        app: frontend
+    spec:
+      containers:
+      - name: frontend
+        image: busybox
+        command: ["/bin/sh", "-c", "httpd -f -p 80 && sleep 3600"]
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend-service
+spec:
+  selector:
+    app: frontend
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - name: backend
+        image: busybox
+        command: ["/bin/sh", "-c", "httpd -f -p 80 && sleep 3600"]
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend-service
+spec:
+  selector:
+    app: backend
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: database-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: database
+  template:
+    metadata:
+      labels:
+        app: database
+    spec:
+      containers:
+      - name: database
+        image: busybox
+        command: ["/bin/sh", "-c", "httpd -f -p 80 && sleep 3600"]
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: database-service
+spec:
+  selector:
+    app: database
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP
+
+kubectl create -f networkpod.yaml
+
+
+=vi networkpol.yaml=
+ 
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: database-pol
+  namespace: default
+spec:
+  podSelector:
+    matchLabels:
+      role: database
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          role: backend
+    ports:
+    - protocol: TCP
+      port: 80
+
+kubectl create -f networkpol.yaml
+
+
+kubectl get networkpolicies.networking.k8s.io -->network policies leri listeler.
+
+kubectl exec frontend-deployment-69c57967cf-prlpq -it -- sh
+
+nc -zv -w 3 database-service 80 (Netcat komutu)
+
+kubectl delete networkpolicies.networking.k8s.io database-pol
+
+-----------------------------
+
+configMap
+
+configmap1.yaml
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: my-app-config
+data:
+  APP_ENV: "production"
+  APP_PORT: "8080"
+  LOG_LEVEL: "info"
+
+kubectl create -f configmap1.yaml
+
+kubectl get configmaps ---> oluşturulan configmap'leri listeler.
+
+
+kubectl get configmaps my-app-config -o yaml -->config map'i yaml olarak listeler.
+
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-app
+spec:
+  containers:
+    - name: my-app
+      image: node:18
+      command: ["sh", "-c", "echo Running in $APP_ENV mode on port $APP_PORT with log level $LOG_LEVEL && sleep 3600"]
+      env:
+        - name: APP_ENV
+          valueFrom:
+            configMapKeyRef:
+              name: my-app-config
+              key: APP_ENV
+        - name: APP_PORT
+          valueFrom:
+            configMapKeyRef:
+              name: my-app-config
+              key: APP_PORT
+        - name: LOG_LEVEL
+          valueFrom:
+            configMapKeyRef:
+              name: my-app-config
+              key: LOG_LEVEL
+
+kubectl logs my-app -->my-app pod'nun logları görünür. (Running in production mode on port 8080 with log level info)
+ 
+#ConfigMap volume olarak pod icinde kullanimi...
+
+cm-yol.yaml
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: configmap-pod
+spec:
+  containers:
+    - name: busybox
+      image: busybox
+      command: ["sleep", "3600"]
+      volumeMounts:
+        - name: config-volume
+          mountPath: "/etc/config"
+  volumes:
+    - name: config-volume
+      configMap:
+        name: app-config
+        
+configmap-vol.yaml        
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  database_url: "postgres://user:password@db:5432/mydatabase"
+  api_key: "12345-abcde-67890-fghij"
+  log_level: "debug"
+
+kubectl exec -it configmap-pod -- sh
+cd /etc/config
+
+lrwxrwxrwx    1 root     root            14 Mar  5 18:51 api_key -> ..data/api_key
+lrwxrwxrwx    1 root     root            19 Mar  5 18:51 database_url -> ..data/database_url
+lrwxrwxrwx    1 root     root            16 Mar  5 18:51 log_level -> ..data/log_level
+
+------------------
+minikube root kullanıcı ile çalışmıyor 
+
+minikube'ü start vermek için minikube start --driver=docker komutu kullanılır.
+
+kubectl run firstdeploy --image=onuromertunc/rd-helloworld:671 --port=7000
+
+kubectl expose pod firstdeploy --type=NodePort --port=7000
+
+kubectl port-forward svc/firstdeploy 30157:7000 --address=0.0.0.0
+
+sudo lsof -i :30157 --->30157 üzerinde çalışan forward'ı öldürür.
+
+
+ 
