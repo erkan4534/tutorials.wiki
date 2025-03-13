@@ -386,6 +386,8 @@ kubectl api-resources -->kubernates deki api-resources'ları listeleyen komut.
 
 #Network Policy Test Ortami Hazirlar
 ---
+
+```yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -487,6 +489,7 @@ spec:
       port: 80
       targetPort: 80
   type: ClusterIP
+```
 
 kubectl create -f networkpod.yaml
 
