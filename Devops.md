@@ -655,4 +655,28 @@ minikube root kullanıcı ile çalışmıyor
 **sudo lsof -i :30157** --->30157 üzerinde çalışan forward'ı öldürür.
 
 #### Canary Deployment
+
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-stable
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx
+      version: stable
+  template:
+    metadata:
+      labels:
+        app: nginx
+        version: stable
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.18
+          ports:
+            - containerPort: 80
+```
  
