@@ -685,4 +685,6 @@ spec:
           ports:
             - containerPort: 80
 ```
- 
+
+daha sonra  kubectl create komutu ile çalıştırlır **kubectl create -f nginx-stable.yaml**
+
