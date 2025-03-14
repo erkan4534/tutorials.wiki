@@ -750,12 +750,12 @@ Aşağıdaki komut satırı çalıştırılarak app=nginx ve version=canary olan
 ```sh
 kubectl exec -it $(kubectl get pod -l app=nginx,version=canary -o jsonpath="{.items[0].metadata.name}") -- sh -c "echo '<h1>Canary Version</h1>' > /usr/share/nginx/html/index.html"
 ```
-Daha sonra Curl isimli bir pod oluşturularak test edilir.Bu pod içerisinde yarattağımız service çağrılar yapılır ve sonuçlar görülür.
+Daha sonra Curlpod isimli bir pod oluşturularak test edilir.Bu pod içerisinde yarattağımız service çağrılar yapılır ve sonuçlar görülür.
 
-**kubectl run curlpod --image=radial/busyboxplus:curl -i --tty**
+**kubectl run curlpod --image=radial/busyboxplus:curl -i --tty**  ->curlpod isimli bir pod oluşturulur.
 
-**kubectl exec curlpod -it -- sh**
+**kubectl exec curlpod -it -- sh**  -->curlpod içerisine girilir.
 
-**while true; do firstdeploy -s http://nginx-service:80; echo ""; sleep 1; done**
+**while true; do curl-s http://nginx-service:80; echo ""; sleep 1; done** -->daha sonra curlpod içerisine girildikten sonra bu komut çalıştırılarak hangi pod'lara gidildiği gözlemlenir
 
 
