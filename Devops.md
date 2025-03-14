@@ -46,6 +46,7 @@ pod lar kubernates'in en küçük birimidir, içerisinde bir veya daha var conta
 Eğer bir pod da bir den fazlA coontainer varsa direk pod giremezsiniz container belirtmeniz gerekir.
 
 **kubectl apply -f .\deployment.yaml**
+
 **kubectl get rs**
 
 **kubectl cluster-info**
@@ -64,7 +65,7 @@ Eğer bir pod da bir den fazlA coontainer varsa direk pod giremezsiniz container
 
 **kubectl describe nodes node01** -->node01 hakkında bilgi döndürür
 
-**ssh node01 ** -->node01 isimli pod'a ssh ile içerisine girilir.
+**ssh node01** -->node01 isimli pod'a ssh ile içerisine girilir.
 
 **systemctl status kubelet.service** --> node01'e girdikten sonra kubelet servisini durumu gösterir.
 
@@ -89,7 +90,7 @@ Readiness Probe: Pod'un trafiği kabul etmeye hazır olup olmadığını kontrol
 
 **kubectl get pods**
 
-**kubectl describe pod nginx-pod ** ---> nginx-pod isimli pod hakkında bilgi döndürür.
+**kubectl describe pod nginx-pod** ---> nginx-pod isimli pod hakkında bilgi döndürür.
 
 yaml olarak pod oluşturmak için aşağıdaki adımlar uygulanır
 
