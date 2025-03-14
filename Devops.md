@@ -686,7 +686,7 @@ spec:
             - containerPort: 80
 ```
 
-Daha sonra  kubectl create komutu ile çalıştırlır **kubectl create -f nginx-stable.yaml**
+Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f nginx-stable.yaml**
 
 **nginx-canary.yaml** isimli dosyaya aşağıdaki yaml bilgileri copy paste yapılır.
 
@@ -714,5 +714,6 @@ spec:
             - containerPort: 80
 ```
 
+Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f nginx-canary.yaml**
 
 
