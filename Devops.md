@@ -141,13 +141,11 @@ spec:
 ```
 
 Dağa sonra aşağıdaki komut çalıştırılarak replicaset oluşturulur.
-**kubectl create -f replicaset.yaml **
-
+**kubectl create -f replicaset.yaml**
 
 **kubectl get replicasets.apps** ---> oluşturulan replicaset'leri listeler.
 
 **kubectl describe replicasets.apps** --> replicasetler hakkında bilgi verir.
-
 
 aşağıdaki komutdaki dry-run=client ile imperative bir komutu yaml formatına çevirir.
 **controlplane $ kubectl create deployment robotdreams --image=nginx --port=80 --dry-run=client -o yaml > omer.yaml**
