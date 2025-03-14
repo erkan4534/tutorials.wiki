@@ -718,3 +718,23 @@ Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f ngin
 
 **kubectl get pods** ile oluşan pod'lar aşağıdaki gibi bir bakış atıyorum.
 <img width="553" alt="image" src="https://github.com/user-attachments/assets/d44000d9-08a2-4331-bd2a-36abda038cb5" />
+
+**svc.yaml** isimli dosyaya aşağıdaki yaml bilgileri copy paste yapılır.Bu yaml oluşacak olan servisi belirtir.Hangi pod lara akışı gideceğini servis belirler.
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+spec:
+  selector:
+    app: nginx
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: NodePort
+```
+
+
+
