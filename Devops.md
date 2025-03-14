@@ -536,7 +536,7 @@ spec:
 
 **kubectl create -f networkpol.yaml**
 
-**kubectl get networkpolicies.networking.k8s.io **-->network policies leri listeler.
+**kubectl get networkpolicies.networking.k8s.io** -->network policies leri listeler.
 
 **kubectl exec frontend-deployment-69c57967cf-prlpq -it -- sh**
 
