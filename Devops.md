@@ -735,6 +735,7 @@ spec:
       targetPort: 80
   type: NodePort
 ```
+Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f svc.yaml**
 
 
 
