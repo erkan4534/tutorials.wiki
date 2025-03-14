@@ -738,12 +738,15 @@ Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f svc.
 
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/4737792d-8435-4141-a8f9-3ecfa489ccc1" />
 
+
+Aşağıdaki komut satırı çalıştırılarak app=nginx ve version=stable olan pod'lara exec ile girer Stable Version tag'i ekler
 ```sh
 for pod in $(kubectl get pod -l app=nginx,version=stable -o jsonpath="{.items[*].metadata.name}"); do
   kubectl exec -it $pod -- sh -c "echo '<h1>Stable Version</h1>' > /usr/share/nginx/html/index.html"
 done
 ```
 
+Aşağıdaki komut satırı çalıştırılarak app=nginx ve version=canary olan pod'lara exec ile girer Canary Version tag'i ekler
 ```sh
 kubectl exec -it $(kubectl get pod -l app=nginx,version=canary -o jsonpath="{.items[0].metadata.name}") -- sh -c "echo '<h1>Canary Version</h1>' > /usr/share/nginx/html/index.html"
 ```
