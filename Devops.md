@@ -659,6 +659,7 @@ minikube root kullanıcı ile çalışmıyor
 <img width="679" alt="image" src="https://github.com/user-attachments/assets/9414295d-028b-4784-9c74-2da4977b2ac9" />
 
 
+
 ```yaml
 apiVersion: apps/v1
 kind: Deployment
