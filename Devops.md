@@ -737,5 +737,6 @@ spec:
 ```
 Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f svc.yaml**
 
+<img width="722" alt="image" src="https://github.com/user-attachments/assets/4737792d-8435-4141-a8f9-3ecfa489ccc1" />
 
 
