@@ -754,6 +754,8 @@ Daha sonra Curl isimli bir pod oluşturularak test edilir.Bu pod içerisinde yar
 
 **kubectl run curlpod --image=radial/busyboxplus:curl -i --tty**
 
+**kubectl exec curlpod -it -- sh**
 
+**while true; do firstdeploy -s http://nginx-service:80; echo ""; sleep 1; done**
 
 
