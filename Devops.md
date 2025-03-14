@@ -716,4 +716,5 @@ spec:
 
 Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f nginx-canary.yaml**
 
-
+**kubectl get pods** ile oluşan pod'lar aşağıdaki gibi bir bakış atıyorum.
+<img width="553" alt="image" src="https://github.com/user-attachments/assets/d44000d9-08a2-4331-bd2a-36abda038cb5" />
