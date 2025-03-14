@@ -750,5 +750,10 @@ Aşağıdaki komut satırı çalıştırılarak app=nginx ve version=canary olan
 ```sh
 kubectl exec -it $(kubectl get pod -l app=nginx,version=canary -o jsonpath="{.items[0].metadata.name}") -- sh -c "echo '<h1>Canary Version</h1>' > /usr/share/nginx/html/index.html"
 ```
+Daha sonra Curl isimli bir pod oluşturularak test edilir.Bu pod içerisinde yarattağımız service çağrılar yapılır ve sonuçlar görülür.
+
+**kubectl run curlpod --image=radial/busyboxplus:curl -i --tty**
+
+
 
 
