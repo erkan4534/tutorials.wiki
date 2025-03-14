@@ -660,6 +660,8 @@ minikube root kullanıcı ile çalışmıyor
 
 
 
+
+
 ```yaml
 apiVersion: apps/v1
 kind: Deployment
