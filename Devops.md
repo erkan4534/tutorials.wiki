@@ -742,7 +742,9 @@ Daha sonra  kubectl create komutu ile çalıştırlır. **kubectl create -f svc.
 for pod in $(kubectl get pod -l app=nginx,version=stable -o jsonpath="{.items[*].metadata.name}"); do
   kubectl exec -it $pod -- sh -c "echo '<h1>Stable Version</h1>' > /usr/share/nginx/html/index.html"
 done
+```
 
+```sh
 kubectl exec -it $(kubectl get pod -l app=nginx,version=canary -o jsonpath="{.items[0].metadata.name}") -- sh -c "echo '<h1>Canary Version</h1>' > /usr/share/nginx/html/index.html"
 ```
 
