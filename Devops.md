@@ -641,6 +641,9 @@ lrwxrwxrwx    1 root     root            19 Mar  5 18:51 database_url -> ..data/
 lrwxrwxrwx    1 root     root            16 Mar  5 18:51 log_level -> ..data/log_level
 
 ------------------
+
+## Minikube
+
 minikube root kullanıcı ile çalışmıyor 
 
 **minikube'ü start vermek için minikube start --driver=docker** komutu kullanılır.
