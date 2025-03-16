@@ -820,6 +820,7 @@ Aşağıdaki örnekte <b>superapp</b> isimli bir helm chart oluşturulur.
 
 <img width="654" alt="image" src="https://github.com/user-attachments/assets/0acdd401-66c8-406e-aadf-e54d6c191e4c" />
 
+3.)template klasörü altında vi editör ile deployment.yaml isminde dosyaya oluşturularak aşağıdaki yaml copy paste ile yapıştırılır.
 
 ```yaml
 
