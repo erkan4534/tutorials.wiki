@@ -766,5 +766,19 @@ Pod'ların yönlenme durumları aşağıdaki gibi olacaktır.
 
 <p>
 Helm, Kubernetes için bir paket yöneticisidir.Kubernetes uygulamalarını kolayca dağıtmak, yönetmek ve sürüm kontrolünü sağlamak amacıyla geliştirilmiştir.Helm, uygulamaları Chart adı verilen paketler halinde organize eder ve bu paketler aracılığıyla uygulamaları Kubernetes üzerinde çalıştırmanızı sağlar.Helm, uygulamaları basitleştiren ve otomasyonu artıran bir araçtır.Özellikle karmaşık Kubernetes uygulamaları için hızlı ve güvenli bir şekilde dağıtım yapmayı sağlar.
+
+Helm kurmak için kendi sistesinden bakarak kurabilirsiniz.
+
+https://helm.sh/docs/intro/install/
+
+Eğer ubuntu makinası kullanıyorsanız aşağıdaki komutları çalıştırarak helm kurabilirsiniz
 </p>
+
+```ubuntu
+
+curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3
+chmod 700 get_helm.sh
+./get_helm.sh
+
+```
 
