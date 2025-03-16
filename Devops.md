@@ -867,7 +867,7 @@ spec:
 
 <img width="301" alt="image" src="https://github.com/user-attachments/assets/b3148714-42e6-4130-8800-dfd64cd53c41" />
 
-5.)Daha sonra <b>vi value.yaml</b> komutu ile yani value dosyası oluşturulur ve aşağıdaki yaml bilgileri copy paste yapılarak kaydedilir.
+5.)Daha sonra <b>vi value.yaml</b> komutu ile yeni value dosyası oluşturulur ve aşağıdaki yaml bilgileri copy paste yapılarak kaydedilir.
 
 ```yaml
 
