@@ -758,7 +758,7 @@ Daha sonra curlpod isimli bir pod oluşturularak test edilir.Bu pod içerisinde 
 
 **while true; do curl-s http://nginx-service:80; echo ""; sleep 1; done** -->daha sonra curlpod içerisine girildikten sonra bu komut çalıştırılarak hangi pod'lara gidildiği gözlemlenir.
 
-Pod'ların yönlenme druumları aşağıdaki gibi olacaktır.
+Pod'ların yönlenme durumları aşağıdaki gibi olacaktır.
 
 <img width="149" alt="image" src="https://github.com/user-attachments/assets/9d538c92-7f11-4f04-9bc3-ccdb46df2a21" />
 
