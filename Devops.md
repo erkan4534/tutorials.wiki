@@ -890,7 +890,7 @@ service:
 
 ```
 
-6.)helm lint ./customapp komutu ile yaml dosyalarında söz dizimi hatası yapılmış mı kontrol edilir.
+6.)<b>helm lint ./customapp</b> komutu ile yaml dosyalarında söz dizimi hatası yapılmış mı kontrol edilir.
 
 <img width="319" alt="image" src="https://github.com/user-attachments/assets/0845d097-b0dd-454f-b971-e3a0b8bc9d79" />
 
