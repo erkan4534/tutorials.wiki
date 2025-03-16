@@ -762,4 +762,4 @@ Pod'ların yönlenme druumları aşağıdaki gibi olacaktır.
 
 <img width="149" alt="image" src="https://github.com/user-attachments/assets/9d538c92-7f11-4f04-9bc3-ccdb46df2a21" />
 
-### Helm
+#### Helm
