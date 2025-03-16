@@ -798,7 +798,7 @@ chmod 700 get_helm.sh
 
 <b>Örnek:</b>
 
-Aşağıdaki örnekte superapp isimli bir helm chart oluşturulur.
+Aşağıdaki örnekte <b>superapp</b> isimli bir helm chart oluşturulur.
 
 <b>helm create superapp</b>
 
