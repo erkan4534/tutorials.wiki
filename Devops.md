@@ -805,9 +805,13 @@ Aşağıdaki örnekte <b>superapp</b> isimli bir helm chart oluşturulur.
 <b>Not:</b> <b>rm -r -f *</b> komutu, bulunduğun dizindeki tüm dosya ve klasörleri zorla siler.
 
 <b>1.</b> rm → Dosya/silme komutu
+
 <b>2.</b> -r → Klasörleri ve içindekileri rekürsif (recursive) olarak siler
+
 <b>3.</b> -f → Zorla (force) silme, uyarı sormaz
-<b>4.</b>  * → Tüm dosya ve klasörleri hedefler 
+
+<b>4.</b>  * → Tüm dosya ve klasörleri hedefler
+
 
 
 
