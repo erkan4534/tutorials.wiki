@@ -765,6 +765,6 @@ Pod'ların yönlenme durumları aşağıdaki gibi olacaktır.
 ### Helm
 
 <p>
-Helm, Kubernetes için bir paket yöneticisidir. Kubernetes uygulamalarını kolayca dağıtmak,yönetmek ve sürüm kontrolünü sağlamak amacıyla geliştirilmiştir.Helm, uygulamaları Chart adı verilen paketler halinde organize eder ve bu paketler aracılığıyla uygulamaları Kubernetes üzerinde çalıştırmanızı sağlar.Helm, uygulamaları basitleştiren ve otomasyonu artıran bir araçtır. Özellikle karmaşık Kubernetes uygulamaları için hızlı ve güvenli bir şekilde dağıtım yapmayı sağlar.
+Helm, Kubernetes için bir paket yöneticisidir.Kubernetes uygulamalarını kolayca dağıtmak, yönetmek ve sürüm kontrolünü sağlamak amacıyla geliştirilmiştir.Helm, uygulamaları Chart adı verilen paketler halinde organize eder ve bu paketler aracılığıyla uygulamaları Kubernetes üzerinde çalıştırmanızı sağlar.Helm, uygulamaları basitleştiren ve otomasyonu artıran bir araçtır.Özellikle karmaşık Kubernetes uygulamaları için hızlı ve güvenli bir şekilde dağıtım yapmayı sağlar.
 </p>
 
