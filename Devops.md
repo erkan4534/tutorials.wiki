@@ -812,6 +812,55 @@ Aşağıdaki örnekte <b>superapp</b> isimli bir helm chart oluşturulur.
 
 <b>4.</b>  * → Tüm dosya ve klasörleri hedefler
 
+<b>Örnek:<b/> Bu örnekte customapp isminde bir heml chart oluşturacağız.
 
+1.)<b>helm create customapp<b/> komutu ile customapp isminde bir helm chart oluşturulur.
+
+2.)Otomatik oluşan template klasörünü altındaki herşeyi siliyoruz.
+
+<img width="654" alt="image" src="https://github.com/user-attachments/assets/0acdd401-66c8-406e-aadf-e54d6c191e4c" />
+
+
+```yaml
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx
+  labels:
+    app: nginx
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+      - name: nginx
+        image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}" #onuromertunc/rd-helloworld:671
+        ports:
+          - name: http
+            containerPort: {{ .Values.service.port }}
+            protocol: TCP
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+spec:
+  selector:
+    app: nginx
+  ports:
+  - protocol: TCP
+    port: {{ .Values.service.port }}
+    targetPort: 80
+  type: {{ .Values.service.type }}
+
+```
 
 
