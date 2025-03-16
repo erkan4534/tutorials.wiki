@@ -816,7 +816,7 @@ Aşağıdaki örnekte <b>superapp</b> isimli bir helm chart oluşturulur.
 
 1.)<b>helm create customapp<b/> komutu ile customapp isminde bir helm chart oluşturulur.
 
-2.)Otomatik oluşan template klasörünü altındaki herşeyi siliyoruz.
+2.)Otomatik oluşan template klasörünü altındaki her şeyi siliyoruz.
 
 <img width="654" alt="image" src="https://github.com/user-attachments/assets/0acdd401-66c8-406e-aadf-e54d6c191e4c" />
 
