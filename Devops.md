@@ -905,4 +905,7 @@ service:
 
 <img width="822" alt="image" src="https://github.com/user-attachments/assets/702b9eb3-5e5a-4281-ab89-7ed67856da7d" />
 
+9.)Daha sonra servisin port değiştirilerek aşağıdaki komut çalıştırılır.
+
+<b>helm upgrade customapp ./customapp/ </b>
 
