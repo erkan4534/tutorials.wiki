@@ -796,7 +796,10 @@ chmod 700 get_helm.sh
 | `helm repo add <name> <url>` | Yeni bir Chart deposu ekler. |
 | `helm search repo <keyword>` | Depodaki Chart’ları arar. |
 
+<b>Örnek:</b>
 
+Aşağıdaki örnekte superapp isimli bir helm chart oluşturulur.
+helm create superapp
 
 
 
