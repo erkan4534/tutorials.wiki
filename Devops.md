@@ -890,4 +890,9 @@ service:
 
 ```
 
+6.)<b>helm install customapp ./customapp/</b> komutu ile install edilir ve dağıtım tamamlanır.
+
+<img width="356" alt="image" src="https://github.com/user-attachments/assets/d22ee3e0-d389-4409-92f4-d1e343116665" />
+
+
 
