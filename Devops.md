@@ -782,4 +782,24 @@ chmod 700 get_helm.sh
 ./get_helm.sh
 
 ```
+En sık kullanılan helm komutları aşağıdaki gibidir:
+
+
+| Komut | Açıklama |
+|--------|---------|
+| `helm create <name>` | Yeni bir Chart oluşturur. |
+| `helm install <release> <chart>` | Bir Chart dağıtır. |
+| `helm upgrade <release> <chart>` | Bir dağıtımı günceller. |
+| `helm rollback <release> <rev>` | Eski bir sürüme geri döner. |
+| `helm list` | Mevcut dağıtımları listeler. |
+| `helm uninstall <release>` | Bir dağıtımı siler. |
+| `helm repo add <name> <url>` | Yeni bir Chart deposu ekler. |
+| `helm search repo <keyword>` | Depodaki Chart’ları arar. |
+
+
+
+
+
+
+
 
