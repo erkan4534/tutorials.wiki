@@ -653,7 +653,7 @@ minikube root kullanıcı ile çalışmıyor
 
 **sudo lsof -i :30157** --->30157 üzerinde çalışan forward'ı öldürür.
 
-### Canary Deployment
+## Canary Deployment
 
 <img width="679" alt="image" src="https://github.com/user-attachments/assets/9414295d-028b-4784-9c74-2da4977b2ac9" />
 
