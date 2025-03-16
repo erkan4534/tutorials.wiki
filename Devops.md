@@ -894,5 +894,8 @@ service:
 
 <img width="356" alt="image" src="https://github.com/user-attachments/assets/d22ee3e0-d389-4409-92f4-d1e343116665" />
 
+7.)<b>helm list</b> komutu ile listelenerek kontrol edilir.
+
+<img width="822" alt="image" src="https://github.com/user-attachments/assets/702b9eb3-5e5a-4281-ab89-7ed67856da7d" />
 
 
