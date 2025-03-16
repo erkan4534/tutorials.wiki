@@ -863,5 +863,7 @@ spec:
   type: {{ .Values.service.type }}
 
 ```
+4.)customapp altındaki value.yaml dosyası <b>rm value.yaml</b> komutu ile silinir.
 
+<img width="301" alt="image" src="https://github.com/user-attachments/assets/b3148714-42e6-4130-8800-dfd64cd53c41" />
 
