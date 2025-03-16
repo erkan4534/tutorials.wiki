@@ -890,11 +890,15 @@ service:
 
 ```
 
-6.)<b>helm install customapp ./customapp/</b> komutu ile install edilir ve dağıtım tamamlanır.
+6.)helm lint ./customapp komutu ile yaml dosyalarında söz dizimi hatası yapılmış mı kontrol edilir.
+
+<img width="319" alt="image" src="https://github.com/user-attachments/assets/0845d097-b0dd-454f-b971-e3a0b8bc9d79" />
+
+7.)<b>helm install customapp ./customapp/</b> komutu ile install edilir ve dağıtım tamamlanır.
 
 <img width="356" alt="image" src="https://github.com/user-attachments/assets/d22ee3e0-d389-4409-92f4-d1e343116665" />
 
-7.)<b>helm list</b> komutu ile listelenerek kontrol edilir.
+8.)<b>helm list</b> komutu ile listelenerek kontrol edilir.
 
 <img width="822" alt="image" src="https://github.com/user-attachments/assets/702b9eb3-5e5a-4281-ab89-7ed67856da7d" />
 
