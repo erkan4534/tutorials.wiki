@@ -869,6 +869,7 @@ spec:
 
 5.)Daha sonra <b>vi value.yaml</b> komutu ile yeni value dosyası oluşturulur ve aşağıdaki yaml bilgileri copy paste yapılarak kaydedilir.
 
+
 ```yaml
 
 replicaCount: 1
