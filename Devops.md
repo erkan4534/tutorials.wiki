@@ -773,7 +773,7 @@ https://helm.sh/docs/intro/install/
 
 </p>
 
-<b>Eğer ubuntu makinası kullanıyorsanız aşağıdaki komutları çalıştırarak helm'i kurabilirsiniz.</b>
+### Eğer ubuntu makinası kullanıyorsanız aşağıdaki komutları çalıştırarak helm'i kurabilirsiniz.
 
 ```ubuntu
 
