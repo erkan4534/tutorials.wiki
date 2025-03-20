@@ -966,7 +966,7 @@ Bu sayede hızlı ve kolay bir Kubernetes kurulumu sağlanır.
 
 ## Kubernates Otomatik Tamamlayıcı
 
-Aşağıdakigörüntüdeki komutlar kubectl komut tamamlama (autocomplete) özelliğini etkinleştirmek için kullanılır.
+Aşağıdaki görüntüdeki komutlar kubectl komut tamamlama (autocomplete) özelliğini etkinleştirmek için kullanılır.
 
 Komut Açıklamaları:
 echo 'source <(kubectl completion bash)' >> ~/.bashrc
