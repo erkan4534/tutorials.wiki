@@ -985,3 +985,7 @@ Bu işlemlerden sonra kubectl komutlarını yazarken TAB tuşuna basarak otomati
 echo 'source <(kubectl completion bash)' >> ~/.bashrc
 source ~/.bashrc
 ```
+
+### Kubeconfig dosya lokasyon
+
+
