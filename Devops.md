@@ -988,7 +988,7 @@ source ~/.bashrc
 
 ### Kubeconfig dosya lokasyon
 
-<b>Kubeconfig aşağıdaki lokasyondadır.</b>
+<p>Kubeconfig aşağıdaki lokasyondadır.</p>
 
 ```cmd
 cat /etc/rancher/k3s/k3s.yaml
