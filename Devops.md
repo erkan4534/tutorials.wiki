@@ -946,4 +946,5 @@ curl -sfL https://get.k3s.io | K3S_URL=https://192.168.1.48:6443 K3S_TOKEN=K10f8
 * K3S_URL=https://192.168.1.48:6443 → Master node'un API sunucusunun adresini belirtir.
 * K3S_TOKEN=... → Master node'dan alınan authentication token'ı kullanarak güvenli bağlantı sağlar.
 * --node-ip=192.168.1.49 → Worker node'un IP adresini açıkça belirtir.
+
 Bu komut çalıştırıldığında **192.168.1.49** IP'sine sahip makine **192.168.1.48** IP'li master node'a bir worker node olarak eklenecektir.
