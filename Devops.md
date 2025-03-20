@@ -926,6 +926,7 @@ K3s, Rancher Labs tarafından geliştirilen, hafif, binary dosya halinde gelen, 
 
 Master ve worker node'lar vagrant tarafından kurulduktan sonra, master node makinası girilir sonra aşağıdaki komut satırı çalıştırılarak master ile ilgili dökümanlar ve belgeler https://get.k3s.io sitesinden indirilir ve ayrıca master ip bilgileri bind edilir.
 
+```cmd
 curl -sfL https://get.k3s.io | sh -s - server --node-ip=192.168.1.48 --bind-address=192.168.1.48 --advertise-address=192.168.1.48 
-
+```
 
