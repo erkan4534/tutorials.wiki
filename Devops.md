@@ -958,7 +958,6 @@ https://get.k3s.io adresinden K3s'in yükleme betiği (install script) indirilir
 
 Bu sayede hızlı ve kolay bir Kubernetes kurulumu sağlanır.
 
-<b>systemctl status k3s-agent.service</b> komutu ile workernode'un durumu kontrol edilir.
-<br>
+<p><b>systemctl status k3s-agent.service</b> komutu ile workernode'un durumu kontrol edilir.</p><br/><br/>
 <img width="796" alt="image" src="https://github.com/user-attachments/assets/7096c828-fe7c-42f6-8936-b8d47295c718" />
 
