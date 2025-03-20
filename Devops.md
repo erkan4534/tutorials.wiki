@@ -914,7 +914,7 @@ service:
 <p>
 
 K3s Nedir?
-K3s, Rancher Labs tarafından geliştirilen, hafif, binary dosya halinde gelen, production seviyesinde bir Kubernetes dağıtımıdır. Standart Kubernetes’in (k8s) aksine, daha az kaynak tüketen ve daha hızlı kurulan bir yapıya sahiptir. CNCF tarafından sertifikalandırılmış bir Kubernetes dağıtımıdır ve tam uyumludur.
+K3s, Rancher Labs tarafından geliştirilen, hafif, binary dosya halinde gelen, production seviyesinde bir Kubernetes dağıtımıdır. Standart Kubernetes’in (k8s) aksine, daha az kaynak tüketen ve daha hızlı kurulan bir yapıya sahiptir. CNCF tarafından sertifikalandırılmış bir Kubernetes dağıtımıdır ve tam uyumludur.Gömülü bir SQLite veritabanı içerir, ancak istenirse etcd veya PostgreSQL ile de kullanılabilir.
 
 <a href="https://k3s.io/" target="_blank">K3s Resmi Sitesi</a>
 
