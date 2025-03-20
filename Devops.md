@@ -929,4 +929,7 @@ Master ve worker node'lar vagrant tarafından kurulduktan sonra, master node mak
 ```cmd
 curl -sfL https://get.k3s.io | sh -s - server --node-ip=192.168.1.48 --bind-address=192.168.1.48 --advertise-address=192.168.1.48 
 ```
+Daha sonra ekrandaki ekran görüntüsündeki dizine giderek token alınır, bu token master'a worker node'u dahil etmek için kullanılır.
+
+<img width="662" alt="image" src="https://github.com/user-attachments/assets/0b243465-d80b-4d25-a6bb-f0547c564d01" />
 
