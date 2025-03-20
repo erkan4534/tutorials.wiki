@@ -938,3 +938,5 @@ Yukarıdaki ekrandaki masterdan alınan token ile workernode makinasına gidip a
 ```cmd
 curl -sfL https://get.k3s.io | K3S_URL=https://192.168.1.48:6443 K3S_TOKEN=K10f87fd16f9d4b21f0c9ee548e495d8c9663cfe8a4b0e748e20b6d711a9f4fc9ea::server:605a5af05fd8adcd9a588bffcd07576e sh  -s - agent --node-ip=192.168.1.49
 ```
+
+<img width="782" alt="image" src="https://github.com/user-attachments/assets/dae0f714-d97f-4d9f-8c39-6867ce87b9b6" />
