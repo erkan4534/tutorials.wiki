@@ -948,3 +948,13 @@ curl -sfL https://get.k3s.io | K3S_URL=https://192.168.1.48:6443 K3S_TOKEN=K10f8
 * --node-ip=192.168.1.49 → Worker node'un IP adresini açıkça belirtir.
 
 Bu komut çalıştırıldığında **192.168.1.49** IP'sine sahip makine **192.168.1.48** IP'li master node'a bir worker node olarak eklenecektir.
+
+https://get.k3s.io adresinden K3s'in yükleme betiği (install script) indirilir. Bu betik, K3s'i otomatik olarak kurup başlatmak için kullanılır. curl -sfL https://get.k3s.io | sh - komutu çalıştırıldığında:
+
+* Sunucu (server) veya ajan (agent) rolüne göre K3s binary'sini indirir.
+* Gerekli sistem servislerini oluşturur.
+* K3s'i başlatır ve çalıştırır.
+
+Bu sayede hızlı ve kolay bir Kubernetes kurulumu sağlanır.
+
+
