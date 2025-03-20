@@ -933,3 +933,6 @@ Daha sonra aşağıdaki ekran görüntüsündeki dizine gidilerek token alınır
 
 <img width="662" alt="image" src="https://github.com/user-attachments/assets/0b243465-d80b-4d25-a6bb-f0547c564d01" />
 
+```cmd
+curl -sfL https://get.k3s.io | K3S_URL=https://192.168.1.48:6443 K3S_TOKEN=K10f87fd16f9d4b21f0c9ee548e495d8c9663cfe8a4b0e748e20b6d711a9f4fc9ea::server:605a5af05fd8adcd9a588bffcd07576e sh  -s - agent --node-ip=192.168.1.49
+```
