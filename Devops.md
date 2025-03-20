@@ -964,3 +964,11 @@ Bu sayede hızlı ve kolay bir Kubernetes kurulumu sağlanır.
 <p>Daha sonra <b>kubectl get nodes</b> komutu master node üzerinde çalıştırılınca aşağıdaki gibi bir master bir de worker node oluğunu görülür.</p>
 <img width="438" alt="image" src="https://github.com/user-attachments/assets/7d897dce-e72c-437b-b33b-63136d863c54" />
 
+## Kubernates Otomatik Tamamlayıcı
+
+![image](https://github.com/user-attachments/assets/5fbda731-8fa2-4e92-b0f8-1ac6fb9c32bc)
+
+```cmd
+echo 'source <(kubectl completion bash)' >> ~/.bashrc
+source ~/.bashrc
+```
