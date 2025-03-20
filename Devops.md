@@ -912,7 +912,9 @@ service:
 ## K3S
 
 <p>
-K3s, Rancher Labs tarafından geliştirilen, hafif ve minimalist bir Kubernetes dağıtımıdır. Standart Kubernetes'e kıyasla daha az sistem kaynağı tüketir ve daha hızlı kurulum sağlar. Özellikle IoT, edge computing ve küçük ölçekli Kubernetes kümeleri için idealdir. Tek bir binary dosyası ile çalışır ve gömülü bir SQLite veritabanı içerir, ancak istenirse etcd veya PostgreSQL ile de kullanılabilir.
+
+K3s Nedir?
+K3s, Rancher Labs tarafından geliştirilen, hafif, binary dosya halinde gelen, production seviyesinde bir Kubernetes dağıtımıdır. Standart Kubernetes’in (k8s) aksine, daha az kaynak tüketen ve daha hızlı kurulan bir yapıya sahiptir. CNCF tarafından sertifikalandırılmış bir Kubernetes dağıtımıdır ve tam uyumludur.
 
 <a href="https://k3s.io/" target="_blank">K3s Resmi Sitesi</a>
 
