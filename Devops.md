@@ -941,7 +941,7 @@ curl -sfL https://get.k3s.io | K3S_URL=https://192.168.1.48:6443 K3S_TOKEN=K10f8
 
 <img width="782" alt="image" src="https://github.com/user-attachments/assets/dae0f714-d97f-4d9f-8c39-6867ce87b9b6" />
 
-<br>
+<br><br>
 <b>Açıklamalar:</b>
 * curl -sfL https://get.k3s.io | sh -s - agent → K3s agent kurulumunu başlatır.
 * K3S_URL=https://192.168.1.48:6443 → Master node'un API sunucusunun adresini belirtir.
