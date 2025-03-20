@@ -964,16 +964,16 @@ Bu sayede hızlı ve kolay bir Kubernetes kurulumu sağlanır.
 <p>Daha sonra <b>kubectl get nodes</b> komutu master node üzerinde çalıştırılınca aşağıdaki gibi bir master bir de worker node oluğunu görülür.</p>
 <img width="438" alt="image" src="https://github.com/user-attachments/assets/7d897dce-e72c-437b-b33b-63136d863c54" />
 
-## Kubernates Otomatik Tamamlayıcı
+### Kubernates Otomatik Tamamlayıcı
 
 Aşağıdaki görüntüdeki komutlar kubectl komut tamamlama (autocomplete) özelliğini etkinleştirmek için kullanılır.
 
 <b>Komut Açıklamaları:</b>
 
-echo 'source <(kubectl completion bash)' >> ~/.bashrc
+<b>echo 'source <(kubectl completion bash)' >> ~/.bashrc</b>
 → kubectl otomatik tamamlama komutunu .bashrc dosyasına ekler (kalıcı hale getirir).
 
-source ~/.bashrc
+<b>source ~/.bashrc</b>
 → .bashrc dosyasındaki değişiklikleri geçerli shell oturumuna yükler.
 
 Bu işlemlerden sonra kubectl komutlarını yazarken TAB tuşuna basarak otomatik tamamlama özelliğini kullanabilirsin.
