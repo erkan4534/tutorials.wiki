@@ -961,3 +961,6 @@ Bu sayede hızlı ve kolay bir Kubernetes kurulumu sağlanır.
 <p><b>systemctl status k3s-agent.service</b> komutu ile workernode'un durumu kontrol edilir.</p><br/>
 <img width="796" alt="image" src="https://github.com/user-attachments/assets/7096c828-fe7c-42f6-8936-b8d47295c718" />
 
+<p>Daha sonra <b>kubectl get nodes</b> komutu master node üzerinde çalıştırılınca aşağıdaki gibi bir master bir de worker node oluğunu görülür.</p><br/>
+<img width="438" alt="image" src="https://github.com/user-attachments/assets/7d897dce-e72c-437b-b33b-63136d863c54" />
+
