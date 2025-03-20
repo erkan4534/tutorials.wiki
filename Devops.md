@@ -916,5 +916,9 @@ K3s, Rancher Labs tarafından geliştirilen, hafif ve minimalist bir Kubernetes 
 
 <a href="https://k3s.io/" target="_blank">K3s Resmi Sitesi</a>
 </p>
+
 <button onclick="window.open('https://k3s.io/', '_blank')">K3s Sitesini Aç</button>
+
+window.open("https://k3s.io/", "_blank");
+
 
