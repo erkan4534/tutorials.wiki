@@ -988,4 +988,11 @@ source ~/.bashrc
 
 ### Kubeconfig dosya lokasyon
 
+<b>Kubeconfig aşağıdaki lokasyondadır.</b>
+
+```cmd
+cat /etc/rancher/k3s/k3s.yaml
+```
+
+<img width="787" alt="image" src="https://github.com/user-attachments/assets/d1897672-5192-4dea-84fe-6499eb14b918" />
 
