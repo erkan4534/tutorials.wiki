@@ -988,7 +988,7 @@ source ~/.bashrc
 
 ### Kubeconfig dosya lokasyon
 
-<p>Kubeconfig aşağıdaki lokasyondadır.</p>
+<p>Kubeconfig aşağıdaki lokasyondadır.Herhangi bir CI/CD tool ile veya başka bir sistemle entegre etmek istediğiniz zaman bu kubeconfig kullanılır.</p>
 
 ```cmd
 cat /etc/rancher/k3s/k3s.yaml
