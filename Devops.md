@@ -1009,11 +1009,13 @@ cd /usr/local/bin
 <p>Master node da İlgili lokasyona girdikten sonra aşağıdaki sıra ile dosyalar çalıştırılır.</p>
 
 1-)k3s-killall.sh ile önce bütün servisler durdurulur.
+
 2-)k3s-uninstall.sh
 
 <p>Daha sonra workernode'da da aynı dizine gidilir.Yine aşağıdaki sıra ile dosyalar çalıştırılır.</p>
 
 1-)k3s-killall.sh ile önce bütün servisler durdurulur.
+
 2-)k3s-agent-uninstall.sh
 
 
