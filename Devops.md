@@ -996,4 +996,12 @@ cat /etc/rancher/k3s/k3s.yaml
 
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/d1897672-5192-4dea-84fe-6499eb14b918" />
 
-### k3s uninstall 
+### k3s uninstall
+
+Kubernates'i uninstall etmek isterseniz aşağıdaki lokasyona girmeniz gerekir.
+
+```cmd
+cd /usr/local/bin
+```
+
+<img width="404" alt="image" src="https://github.com/user-attachments/assets/325f7325-51b8-450d-be5b-56f03f991dae" />
