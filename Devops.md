@@ -1019,4 +1019,6 @@ cd /usr/local/bin
 2-)k3s-agent-uninstall.sh
 
 
+## Rancher UI
 
+<p>Rancher UI, Rancher'ın web tabanlı yönetim arayüzüdür ve Kubernetes kümelerini kolayca yönetmek için kullanılır. Rancher UI, Kubernetes kümelerinin kurulumu, yönetimi, güvenliği ve gözlemlenebilirliği gibi işlemleri görsel olarak yapmanıza olanak tanır.</p>
