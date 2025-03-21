@@ -998,7 +998,7 @@ cat /etc/rancher/k3s/k3s.yaml
 
 ### k3s uninstall
 
-Kubernates'i uninstall etmek isterseniz aşağıdaki lokasyona girmeniz gerekir.
+<p>Kubernates'i uninstall etmek isterseniz aşağıdaki lokasyona girmeniz gerekir.</p>
 
 ```cmd
 cd /usr/local/bin
