@@ -1039,3 +1039,15 @@ https://192.168.1.48:8443/dashboard/auth/login
 
 <img width="665" alt="image" src="https://github.com/user-attachments/assets/3d2bfb40-049a-43df-a389-35d022303c92" />
 
+<p>Yükleme yaptıktan sonra rancher ui url'ini girdiğiniz zaman açılan ekranda password'ü nasıl bulacağınız açıklanmış, açıklama ya göre password bulunabilir</p>
+
+<img width="467" alt="image" src="https://github.com/user-attachments/assets/b53880f2-b32a-4159-adb3-955940512047" />
+
+<p>Rancher'ın kurulan container'ını id'si aşağıdaki komuta girilerek password bulunur.</p>
+
+```cmd
+docker logs container-id 2>&1 | grep "Bootstrap Password:"
+```
+
+
+
