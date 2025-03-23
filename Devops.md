@@ -1022,3 +1022,12 @@ cd /usr/local/bin
 ## Rancher UI
 
 <p>Rancher UI, Rancher'ın web tabanlı yönetim arayüzüdür ve Kubernetes kümelerini kolayca yönetmek için kullanılır. Rancher UI, Kubernetes kümelerinin kurulumu, yönetimi, güvenliği ve gözlemlenebilirliği gibi işlemleri görsel olarak yapmanıza olanak tanır.</p>
+
+```cmd
+docker run -d --restart=unless-stopped \
+  -p 8080:80 -p 443:443 \
+  --privileged \
+  rancher/rancher:latest
+```
+
+
