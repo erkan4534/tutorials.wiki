@@ -1048,6 +1048,8 @@ https://192.168.1.48:8443/dashboard/auth/login
 ```cmd
 docker logs container-id 2>&1 | grep "Bootstrap Password:"
 ```
+<p>Örnek ekran görüntüsü aşağıdaki gibidir.</p>
 
+<img width="746" alt="image" src="https://github.com/user-attachments/assets/9d4338a6-0cba-40c8-afd6-b5c24e3564a2" />
 
 
