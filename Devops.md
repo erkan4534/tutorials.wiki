@@ -1023,6 +1023,10 @@ cd /usr/local/bin
 
 <p>Rancher UI, Rancher'ın web tabanlı yönetim arayüzüdür ve Kubernetes kümelerini kolayca yönetmek için kullanılır. Rancher UI, Kubernetes kümelerinin kurulumu, yönetimi, güvenliği ve gözlemlenebilirliği gibi işlemleri görsel olarak yapmanıza olanak tanır.</p>
 
+<p>Aşağıdaki link den docker komutu alınır ve docker olan bir makinadan kurumul gerçekleşitirilir.İstersen k3s kurulu olan makinaya kurulabilir.</p>
+
+https://ranchermanager.docs.rancher.com/getting-started/installation-and-upgrade/other-installation-methods/rancher-on-a-single-node-with-docker
+
 ```cmd
 docker run -d --restart=unless-stopped \
   -p 8080:80 -p 8443:443 \
@@ -1030,4 +1034,4 @@ docker run -d --restart=unless-stopped \
   rancher/rancher:latest
 ```
 
-
+https://192.168.1.48:8443/dashboard/auth/login
