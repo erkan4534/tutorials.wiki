@@ -1052,4 +1052,25 @@ docker logs container-id 2>&1 | grep "Bootstrap Password:"
 
 <img width="746" alt="image" src="https://github.com/user-attachments/assets/9d4338a6-0cba-40c8-afd6-b5c24e3564a2" />
 
+### Rancher Ui da kubernates cluster oluşturma adımları aşağıdaki gibidir.
+
+1-)Ana ekrandan Import Existing butona tıklanır
+
+<img width="946" alt="image" src="https://github.com/user-attachments/assets/c1f187d9-6c06-4dfb-8ac6-2d9395c0d212" />
+
+2-)Açıklan ekrandan <b>Import any Kubernetes cluster</b> paneline tıklanır.
+
+<img width="947" alt="image" src="https://github.com/user-attachments/assets/adfed11d-28d7-4ea3-83af-4146fecbab1a" />
+
+3-)Cluster Name yazan yere herhangi bir isim verilir.
+
+<img width="948" alt="image" src="https://github.com/user-attachments/assets/e44506a8-ca4c-47eb-afc2-e699ee4b8776" />
+
+4-) Açılam ekrandan kırmızı çerçevedeki komut alınarak master node'un kurulu olduğu makinada çalıştırılır.
+
+<img width="923" alt="image" src="https://github.com/user-attachments/assets/8ac6dbad-5634-4b6c-af6e-5ce57d15be68" />
+
+
+
+
 
