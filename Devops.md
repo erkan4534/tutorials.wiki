@@ -1033,5 +1033,6 @@ docker run -d --restart=unless-stopped \
   --privileged \
   rancher/rancher:latest
 ```
+<p>k3s kurulu olan makinanın ipsi aşağıdaki gibidir.Rancher ui  8443 lü ipye kurulmuştu.Aşağıdaki linkden erişebilirsiniz.</p>
 
 https://192.168.1.48:8443/dashboard/auth/login
