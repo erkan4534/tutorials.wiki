@@ -1043,7 +1043,7 @@ https://192.168.1.48:8443/dashboard/auth/login
 
 <img width="467" alt="image" src="https://github.com/user-attachments/assets/b53880f2-b32a-4159-adb3-955940512047" />
 
-<p>Rancher'ın kurulan container'ını id'si aşağıdaki komuta girilerek password bulunur.</p>
+<p>Rancher'ın kurulan container'ın id'si aşağıdaki komuta girilerek password bulunur.</p>
 
 ```cmd
 docker logs container-id 2>&1 | grep "Bootstrap Password:"
