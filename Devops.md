@@ -1066,11 +1066,11 @@ docker logs container-id 2>&1 | grep "Bootstrap Password:"
 
 <img width="948" alt="image" src="https://github.com/user-attachments/assets/e44506a8-ca4c-47eb-afc2-e699ee4b8776" />
 
-4-) Açılam ekrandan kırmızı çerçevedeki komut alınarak master node'un kurulu olduğu makinada çalıştırılır.
+4-) Açılan ekrandan kırmızı çerçevedeki komut alınarak master node'un kurulu olduğu makinada çalıştırılır.
 
 <img width="923" alt="image" src="https://github.com/user-attachments/assets/8ac6dbad-5634-4b6c-af6e-5ce57d15be68" />
 
-
+Bu komut çalışrılınca cluster'ınız rancher-ui'a eklenmiş olur
 
 
 
