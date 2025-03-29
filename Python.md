@@ -172,13 +172,13 @@ float(5) #5.0
 
 import string
 
-string.ascii_lowercase #'abcdefghijklmnopqrstuvwxyz'
+string.ascii_lowercase #'abcdefghijklmnopqrstuvwxyz'    String'lerde kullanılan küçük harf karakter kümelerini temsil eden sabitlerdir.
 
-string.ascii_uppercase #'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+string.ascii_uppercase #'ABCDEFGHIJKLMNOPQRSTUVWXYZ'    String'lerde kullanılan büyük harf karakter kümelerini temsil eden sabitlerdir.
 
-string.punctuation #'!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~'
+string.punctuation #'!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~' String'lerde kullanılan noktalama karakter kümelerini temsil eden sabitlerdir.
 
-string.digits #'0123456789'
+string.digits #'0123456789' String'lerde kullanılan sayısal karakter kümelerini temsil eden sabitlerdir.
 
 ```
 
