@@ -182,6 +182,8 @@ string.digits #'0123456789' String'lerde kullanılan sayısal karakter kümeleri
 
 ```
 
+## random, choice, choices, join, shuffle
+
 ```python
 
 import random
