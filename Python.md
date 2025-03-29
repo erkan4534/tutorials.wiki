@@ -28,7 +28,7 @@ len(isim) #5 olarak kararter uzunluğunu verir.
 
 ```
 
-## diziler,upper(),lower(),title(),replace(),title(),replace(),capitalize(),split(),
+## diziler,upper(),lower(),title(),replace(),title(),replace(),capitalize(),split()
 
 ```python
 
