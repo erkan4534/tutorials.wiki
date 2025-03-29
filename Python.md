@@ -114,11 +114,12 @@ dir(isim) #string ile ilgi tüm metotları döner
 ```
 
 
-## Matematiksel ifadeler
+## Matematiksel ifadeler +,-,*,**,pow(),/,//,%,==,!=,>,>=,<,<=,isnumeric(),int(),str(),float()
 
 ```python
 
 sayi1=1903
+
 sayi2 =7
 
 sayi1+sayi2 #1910
