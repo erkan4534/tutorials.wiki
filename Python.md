@@ -89,8 +89,30 @@ sorgu.content.count(' ') #content içerisinde kaçtane boşlu var onu döner.
 
 sorgu.content.count('Sivas')*100/sorgu.content.count(' ') #3.9349871685201028
 
+```
 
+## Matematiksel ifadeler
 
+```python
+
+sayi1=1903
+sayi2 =7
+
+sayi1+sayi2 #1910
+
+sayi1-sayi2 #1896
+
+sayi1*2 #3806
+
+5**2 #25 üst alma
+
+pow(5,2) #25
+
+10/5 #2.0
+
+11//5 #2 mod alır
+
+13%4 #1 mod alır
 
 ```
 
