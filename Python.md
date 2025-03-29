@@ -182,3 +182,16 @@ string.digits #'0123456789' String'lerde kullanılan sayısal karakter kümeleri
 
 ```
 
+```python
+
+import random
+
+random.choice("çağrı") #'ç'
+
+random.choices("çağrı",k=3) #['ç', 'ı', 'ı']
+
+a=random.choices("çağrı",k=3,weights=[1,1,20,1,1])
+",".join(a) #'ğ,ç,ğ' birleştirmeye yarar  
+
+```
+
