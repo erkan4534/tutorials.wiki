@@ -28,7 +28,7 @@ len(isim) #5 olarak kararter uzunluğunu verir.
 
 ```
 
-## diziler,upper(),lower(),title(),replace(),title(),replace(),capitalize(),split()
+## diziler,upper(),lower(),title(),replace(),title(),replace(),capitalize(),split(),in,not in
 
 ```python
 
@@ -67,6 +67,10 @@ cumle.split(" ") #['ali', 'ata', 'bak']
 cumle.count("ali") #1
 
 cumle[2:5] #i a
+
+"a" in "cağrı" #True
+
+"a" not in "çağrı" #False
 
 ```
 
