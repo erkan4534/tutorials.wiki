@@ -96,6 +96,22 @@ sorgu.content.count('Sivas')*100/sorgu.content.count(' ') #3.9349871685201028
 
 ```
 
+```python
+
+isim="çağrı"
+
+isim.isupper() #False
+
+isim.islower() #True
+
+isim.istitle() #False
+
+dir(isim) #string ile ilgi tüm metotları döner
+
+
+```
+
+
 ## Matematiksel ifadeler
 
 ```python
