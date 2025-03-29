@@ -27,3 +27,49 @@ type(isim) #str olarak değişkenin tipini verir.
 len(isim) #5 olarak kararter uzunluğunu verir.
 
 ```
+
+## Diziler
+
+```python
+
+isim="Çağrı"
+
+isim[0] #'Ç'
+
+isim[-1] #'ı'
+
+isim[0:2] #'Ça'
+
+isim[:2] #'Ça'
+
+isim[3:] #'rı'
+
+metin="rerererarara"
+
+metin[::2] #'rrrrrr'
+
+metin.upper() #RERERERARARA
+
+metin.lower() #rerererarara
+
+metin.title() #Rerererarara
+
+metin.replace("E","O") #RORORORARARA
+
+cumle="ali ata bak"
+cumle.title() #Ali Ata Bak
+
+cumle.capitalize() #Ali ata bak
+
+cumle.split(" ") #['ali', 'ata', 'bak']
+
+cumle.count("ali") #1
+
+cumle[2:5] #i a
+
+
+
+
+
+```
+
