@@ -28,7 +28,7 @@ len(isim) #5 olarak kararter uzunluğunu verir.
 
 ```
 
-## Diziler
+## Sık kullanılan diziler ve metotlar
 
 ```python
 
