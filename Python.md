@@ -151,5 +151,17 @@ sayi1>=sayi2 #True
 
 16**0.5 #4.0 karekök alır
 
+number="10"
+
+number.isnumeric() #True isnumeric sadece sayısal ifadeler var mı yok mu onu kontrol eder.
+
+number+number #'1010'
+
+int(number+number)*5 #5050
+
+str(5) #'5'
+
+float(5) #5.0
+
 ```
 
