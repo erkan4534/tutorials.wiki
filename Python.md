@@ -28,7 +28,7 @@ len(isim) #5 olarak kararter uzunluğunu verir.
 
 ```
 
-## diziler,upper(),lower(),title(),replace(),title(),replace(),capitalize(),split(),in,not in
+## diziler, upper(), lower(), title(), replace(), title(), replace(), capitalize(), split(), in, not in
 
 ```python
 
@@ -96,7 +96,7 @@ sorgu.content.count('Sivas')*100/sorgu.content.count(' ') #3.9349871685201028
 
 ```
 
-## isupper(),islower(),istitle(),dir()
+## isupper(), islower(), istitle(), dir()
 
 ```python
 
@@ -114,7 +114,7 @@ dir(isim) #string ile ilgi tüm metotları döner
 ```
 
 
-## Matematiksel ifadeler +,-,*,**,pow(),/,//,%,==,!=,>,>=,<,<=,isnumeric(),int(),str(),float()
+## Matematiksel ifadeler +, -, *, **, pow(), /, //, %, ==, !=, >, >=, <, <=, isnumeric(), int(), str(), float()
 
 ```python
 
