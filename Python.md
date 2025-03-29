@@ -199,7 +199,7 @@ a=random.choices("çağrı",k=3,weights=[1,1,20,1,1])
 
 isimler=["ali","veli","ayşe"]
 
-random.shuffle(isimler)
+random.shuffle(isimler) #shuffle listenin elemanlarının sırasını karıştırır, rastgele değiştirir yeni bir liste vermez.
 
 ```
 
