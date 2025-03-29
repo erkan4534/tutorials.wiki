@@ -67,6 +67,27 @@ cumle.count("ali") #1
 
 cumle[2:5] #i a
 
+```
+
+Örnek:
+
+```python
+
+!pip install wikipedia
+
+import wikipedia
+
+wikipedia.set_lang('tr')
+
+sorgu= wikipedia.page('Sivas')
+
+sorgu.content #Sivas ile ilgili yazıları döner
+
+sorgu.content.count('Sivas') #content de kaç tane Sivas kelimesi geçer onun döner ,sonuç 92 dir.
+
+sorgu.content.count(' ') #content içerisinde kaçtane boşlu var onu döner.
+
+sorgu.content.count('Sivas')*100/sorgu.content.count(' ') #3.9349871685201028
 
 
 
