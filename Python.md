@@ -166,3 +166,19 @@ float(5) #5.0
 
 ```
 
+## ascii_lowercase, ascii_uppercase, punctuation, digits 
+
+```python
+
+import string
+
+string.ascii_lowercase #'abcdefghijklmnopqrstuvwxyz'
+
+string.ascii_uppercase #'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+
+string.punctuation #'!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~'
+
+string.digits #'0123456789'
+
+```
+
