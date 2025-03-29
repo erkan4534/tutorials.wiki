@@ -96,6 +96,8 @@ sorgu.content.count('Sivas')*100/sorgu.content.count(' ') #3.9349871685201028
 
 ```
 
+## isupper(),islower(),istitle(),dir()
+
 ```python
 
 isim="çağrı"
