@@ -57,6 +57,7 @@ metin.title() #Rerererarara
 metin.replace("E","O") #RORORORARARA
 
 cumle="ali ata bak"
+
 cumle.title() #Ali Ata Bak
 
 cumle.capitalize() #Ali ata bak
