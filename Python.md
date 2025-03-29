@@ -195,11 +195,7 @@ a=random.choices("çağrı",k=3,weights=[1,1,20,1,1])
 #"çağrı" içinden 3 karakter seçilir ama ağırlıklı olarak seçim yapılır.
 # Burada 'ğ' karakterinin seçilme olasılığı çok daha yüksek (20 kat).
 
-",".join(a) #'ğ,ç,ğ' birleştirmeye yarar 
-
-```
-
-```python
+",".join(a) #'ğ,ç,ğ' birleştirmeye yarar
 
 isimler=["ali","veli","ayşe"]
 
