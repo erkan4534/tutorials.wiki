@@ -110,9 +110,23 @@ pow(5,2) #25
 
 10/5 #2.0
 
-11//5 #2 mod alır
+11//5 #2 bölümün sadece tam kısmını alma
 
-13%4 #1 mod alır
+13%4 #1 mod alır, yani kalanı verir.
+
+sayi1==sayi2 #False
+
+sayi1!=sayi2 #True
+
+sayi1>sayi2 #True
+
+sayi1<sayi2 #False
+
+sayi1<=sayi2 #False
+
+sayi1>=sayi2 #True
+
+16**0.5 #4.0 karekök alır
 
 ```
 
