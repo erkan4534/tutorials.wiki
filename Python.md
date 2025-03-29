@@ -186,11 +186,14 @@ string.digits #'0123456789' String'lerde kullanılan sayısal karakter kümeleri
 
 import random
 
-random.choice("çağrı") #'ç'
+random.choice("çağrı") #'ç'  rastgele bir karakter seçer
 
-random.choices("çağrı",k=3) #['ç', 'ı', 'ı']
+random.choices("çağrı",k=3) #['ç', 'ı', 'ı']   "çağrı" stringinden 3 tane rastgele karakter seçer
 
 a=random.choices("çağrı",k=3,weights=[1,1,20,1,1])
+
+#"çağrı" içinden 3 karakter seçilir ama ağırlıklı olarak seçim yapılır.
+# Burada 'ğ' karakterinin seçilme olasılığı çok daha yüksek (20 kat).
 
 ",".join(a) #'ğ,ç,ğ' birleştirmeye yarar  
 
