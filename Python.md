@@ -231,3 +231,28 @@ print(email)
 
 ```
 
+<p><b>Örnek: Basit bir şifre oluşturma algoritması aşağıdaki gibidir.</b></p>
+
+```python
+
+import string
+import random
+
+bh = string.ascii_uppercase
+kh = string.ascii_lowercase
+sy = string.punctuation
+dg = string.digits
+
+bhsec = random.choices(bh, k=2)
+khsec = random.choices(kh, k=2)
+sysec = random.choices(sy, k=2)
+dgsec = random.choices(dg, k=2)
+
+sifre = dgsec + bhsec + sysec + khsec
+
+random.shuffle(sifre)
+
+print("".join(sifre))
+
+```
+
