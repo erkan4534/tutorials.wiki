@@ -256,3 +256,17 @@ print("".join(sifre))
 
 ```
 
+```python
+
+if 5>13:
+  print("Çalışıyor")
+else:
+  print("Çalışmıyor")
+
+print("Bura hep çalışıyor")
+
+#Çalışmıyor
+#Bura hep çalışıyor
+
+```
+
