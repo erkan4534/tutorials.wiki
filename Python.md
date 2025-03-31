@@ -255,6 +255,7 @@ random.shuffle(sifre)
 print("".join(sifre))
 
 ```
+## if, elif, else
 
 ```python
 
@@ -267,6 +268,24 @@ print("Bura hep çalışıyor")
 
 #Çalışmıyor
 #Bura hep çalışıyor
+
+```
+
+```python
+
+yas=22
+
+if yas<16:
+  print("Ehliyet alamazsınız")
+
+elif yas<18:
+  print("Motor Ehliyeti Alabilir")
+
+elif yas<25:
+  print("Motor ve Otomobil Ehliyeti Alabilirisiniz")
+
+else:
+  print("Motor , Otomobil ve Otobüs Ehliyeti Alabilir")
 
 ```
 
