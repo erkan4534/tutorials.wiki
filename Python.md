@@ -225,5 +225,9 @@ email= tamisim+"@"+domain
 
 print(email)
 
+#isim girinizerkan
+#Soyisim girinizyildirim
+#erkanyildirim@thy.com
+
 ```
 
