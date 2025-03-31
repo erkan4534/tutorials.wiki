@@ -204,8 +204,9 @@ isimler=["ali","veli","ayşe"]
 random.shuffle(isimler) #shuffle listenin elemanlarının sırasını karıştırır, rastgele değiştirir yeni bir liste vermez.
 
 ```
-<p><b>Örnek:</b> Ad ve soyad girilerek thy.com uzantılı bir domain yazdırma uygulaması aşağıdaki gibidir.</p>
+<p><b>Örnek: Ad ve soyad girilerek thy.com uzantılı bir domain yazdırma uygulaması aşağıdaki gibidir.</b></p>
 ```python
+
 isim=input("isim giriniz")
 soyisim=input("Soyisim giriniz")
 domain="thy.com"
@@ -222,5 +223,6 @@ tamisim=tamisim.replace("ı","i")
 email= tamisim+"@"+domain
 
 print(email)
+
 ```
 
