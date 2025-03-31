@@ -266,8 +266,8 @@ else:
 
 print("Bura hep çalışıyor")
 
-#Çalışmıyor
-#Bura hep çalışıyor
+# Çalışmıyor
+# Bura hep çalışıyor
 
 ```
 
@@ -286,6 +286,8 @@ elif yas<25:
 
 else:
   print("Motor , Otomobil ve Otobüs Ehliyeti Alabilir")
+
+# Motor ve Otomobil Ehliyeti Alabilirisiniz
 
 ```
 
