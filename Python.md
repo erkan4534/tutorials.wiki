@@ -205,6 +205,7 @@ random.shuffle(isimler) #shuffle listenin elemanlarının sırasını karıştı
 
 ```
 <p><b>Örnek: Ad ve soyad girilerek thy.com uzantılı bir domain yazdırma uygulaması aşağıdaki gibidir.</b></p>
+
 ```python
 
 isim=input("isim giriniz")
