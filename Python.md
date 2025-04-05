@@ -341,3 +341,17 @@ else:
 ```
 <p>Sayi giriniz5</p>
 <p>sayi tektir.</p>
+
+
+<b>Örnek:</b>
+
+```python
+email = input("Email Adres Giriniz")
+
+if "@edu.tr" in email:
+  print("Bu öğrenci email'idir")
+else:
+  print("Bu öğrenci email'i değildir")
+```
+<p>Email Adres Girinizerkan@edu.tr</p>
+<p>Bu öğrenci email'idir</p>
