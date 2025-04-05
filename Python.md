@@ -328,4 +328,16 @@ else:
 print("Toplam Vergi:",vergi,"Net Gelir",brut-vergi,"Aylık Net",(brut-vergi)/12
 
 ```
+<b>Örnek:</b>
 
+```python
+sayi=input("Sayi giriniz")
+
+sayi = int(sayi)
+if(sayi%2==0):
+  print("sayi çifttir")
+else:
+  print("sayi tektir.")
+```
+Sayi giriniz5
+sayi tektir.
