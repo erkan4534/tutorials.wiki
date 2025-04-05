@@ -383,5 +383,5 @@ else:
   print("Bir şeyler yanlış gidiyor")
 ```
 
-<b>Email Adres Giriniz erkan@edu.tr</b>
-<b>Hoşgeldiniz</b>
+<p>Email Adres Giriniz erkan@edu.tr</p>
+<p>Hoşgeldiniz</p>
