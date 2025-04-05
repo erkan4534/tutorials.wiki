@@ -95,6 +95,42 @@ sorgu.content.count(' ') #content içerisinde kaçtane boşlu var onu döner.
 sorgu.content.count('Sivas')*100/sorgu.content.count(' ') #3.9349871685201028
 
 ```
+### dizi detay
+
+```python
+
+liste=[1903,1919,1920,1923,"ali",[1,2,3]]
+
+liste[0] #1903
+
+liste[-1] #[1, 2, 3]
+
+liste[0:3] #[1903, 1919, 1920]
+
+len(liste) #6
+
+liste[5][1] #2
+
+liste.append(19)  #[1903, 1919, 1920, 1923, 'ali', [1, 2, 3], 19] liste sonuna 19 ekler.
+
+liste.remove("ali") #listeden 'ali' yi siler.
+
+liste.insert(0,20) #[20, 1903, 1919, 1920, 1923, 'ali', [1, 2, 3], 19] listenin ilk index'ine 20 sayısını ekler.
+
+liste[0:1]+liste[5:] #[20, 'ali', [1, 2, 3], 19]
+
+```
+
+```python
+x=[4,5]
+y=[8,8]
+
+x+y #[4, 5, 8, 8]
+
+
+
+```
+
 
 ## isupper(), islower(), istitle(), dir()
 
