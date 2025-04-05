@@ -339,5 +339,5 @@ if(sayi%2==0):
 else:
   print("sayi tektir.")
 ```
-Sayi giriniz5
-sayi tektir.
+<p>Sayi giriniz5</p>
+<p>sayi tektir.</p>
