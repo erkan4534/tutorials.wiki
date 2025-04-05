@@ -370,3 +370,18 @@ else:
 ```
 <p>Email Adres Giriniz</p>
 <p>Bu bir üniversite emaili değil</p>
+
+<b>Örnek:</b>
+
+```python
+email = input("Email Adres Giriniz ")
+#edu.tr
+
+if "@" in email and email.endswith("edu.tr"):
+  print("Hoşgeldiniz")
+else:
+  print("Bir şeyler yanlış gidiyor")
+```
+
+<b>Email Adres Giriniz erkan@edu.tr</b>
+<b>Hoşgeldiniz</b>
