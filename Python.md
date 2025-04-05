@@ -355,3 +355,18 @@ else:
 ```
 <p>Email Adres Giriniz erkan@edu.tr</p>
 <p>Bu öğrenci email'idir</p>
+
+<b>Örnek:</b>
+
+```python
+email = input("Email Adres Giriniz")
+#edu.tr
+
+if email[-6:]=="edu.tr":
+  print("Hoşgeldiniz")
+else:
+  print("Bu bir üniversite emaili değil")
+
+```
+<p>Email Adres Giriniz</p>
+<p>Bu bir üniversite emaili değil</p>
