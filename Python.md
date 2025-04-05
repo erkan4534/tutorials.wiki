@@ -119,6 +119,12 @@ liste.insert(0,20) #[20, 1903, 1919, 1920, 1923, 'ali', [1, 2, 3], 19] listenin 
 
 liste[0:1]+liste[5:] #[20, 'ali', [1, 2, 3], 19]
 
+liste.count(19) #1
+
+liste.index(1903) #1
+
+
+
 ```
 
 ```python
@@ -126,6 +132,10 @@ x=[4,5]
 y=[8,8]
 
 x+y #[4, 5, 8, 8]
+
+x*5 #[4, 5, 4, 5, 4, 5, 4, 5, 4, 5]
+
+x.extend(y) #x'i concole'a yazdırırsak alacağımız sonuç bu olacaktır [4, 5, 8, 8]
 
 
 
