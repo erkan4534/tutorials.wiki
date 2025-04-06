@@ -546,3 +546,5 @@ print(toplam) #9842
 ```
 
 ### range
+
+<p><b>range(start, stop, step)</b> yapısı sadece int (tam sayı) değerleri üretir.Float, string ya da başka bir veri türü desteklemez.</p>
