@@ -713,7 +713,131 @@ for player in x:
 #{'isim': 'Mario Gomez', 'uyruk': 'Alman', 'dogum': 1978, 'mevki': 'Santrafor', 'takım': 'Beşiktaş'}
 #{'isim': 'felipe melo', 'uyruk': 'brezilya', 'dogum': 1983, 'mevki': 'ortasaha', 'takım': 'galatasaray'}
 
+```
 
+## Request
+
+```python
+import requests
+
+r=requests.get('https://api.coinlore.net/api/tickers/')
+data=r.json()
+
+data.keys()  #dict_keys(['data', 'info'])
+
+veri=data.get('data')
+
+type(veri) #list
+
+
+for coin in veri:
+  yedigun=coin.get("percent_change_7d")
+  yedigun=float(yedigun)
+  if yedigun>=5:
+    print(coin.get('name'), coin.get('price_usd'),yedigun)
+
+
+'''
+Bitcoin 88415.72 6.25
+Ethereum 2088.67 10.25
+XRP 2.47 5.97
+Solana 142.39 11.49
+Dogecoin 0.183299 6.67
+TRON 0.229258 8.16
+Staked Ether 2088.01 10.17
+Wrapped Bitcoin 88282.49 6.26
+ChainLink 15.13 11.01
+TON Coin 3.73 7.3
+Stellar 0.290884 7.75
+Avalanche 21.42 16.13
+Cryptonex 45.15 6.52
+Sui 2.43 7.24
+WETH 2082.49 9.24
+Bitget Token 4.85 9.83
+Polkadot 4.69 7.23
+Uniswap 7.06 14.54
+Wrapped Beacon ETH 2225.76 10.45
+Monero 221.55 5.28
+Cult DAO 0.000835 8.63
+NEAR Protocol 2.94 16.02
+Aptos 5.87 10.2
+Pepe 0.000008 15.29
+Aave 192.51 15.16
+Ondo 0.904608 8.54
+Bittensor 272.24 10.46
+VeChain 0.026345 7.38
+Kaspa 0.080294 7.67
+Render 3.84 22.04
+Filecoin 3.15 8.67
+Sonic (prev. FTM) 0.607750 20.97
+Cosmos 4.92 7.87
+Celestia 3.65 7.12
+Fantom 0.633029 22.94
+Algorand 0.203076 7.69
+Arbitrum 0.392049 8.7
+Fetch.ai 0.555697 8.04
+Ethena 0.401468 9.3
+Maker 1269.21 6.19
+Binance Staked SOL 148.60 11.9
+Immutable 0.625334 12.92
+Stacks 0.685875 9.39
+Injective Protocol 10.54 7.98
+The Graph 0.102699 10.0
+Theta Token 0.975917 9.3
+Bonk 0.000014 30.83
+Lido DAO 1.08 14.16
+XinFin Network 0.074803 11.13
+EOS 0.573189 18.9
+PancakeSwap 2.62 22.7
+Nexo 1.18 11.84
+The Sandbox 0.300511 6.96
+Ultima 21263.88 9.18
+Gala 0.018172 9.03
+Floki Inu 0.000068 11.35
+Curve DAO Token 0.503125 19.66
+Jito 2.27 5.89
+Ethereum Name Service 17.74 8.3
+Pyth Network 0.166022 11.66
+Telcoin 0.006540 20.34
+Helium 3.37 5.57
+Fartcoin 0.589253 89.58
+IOTA 0.191110 7.73
+SPX6900 0.621774 59.1
+'''
 
 ```
 
+<b>Örnek:</b>
+
+```python
+
+import requests
+url = "https://api.coinlore.net/api/tickers/"
+
+response = requests.get(url)
+veri = response.json()
+
+veri = veri['data']
+coinler = {}
+
+for i in veri:
+  isim = i.get('name')
+  fiyat = float(i.get('price_usd'))
+  coinler.update({isim:fiyat})
+
+coin1 = input("Elinizdeki Coin")
+miktar = 10
+coin2 = input("Hedef Coin")
+
+fiyat1 = coinler.get(coin1)
+fiyat2 = coinler.get(coin2)
+
+fiyat1/fiyat2*miktar
+
+'''
+Elinizdeki CoinBitcoin
+Hedef CoinEthereum
+430.9146105346771
+'''
+
+```
