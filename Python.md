@@ -478,7 +478,6 @@ print("bitti")
 30
 40
 bitti
-
 '''
 
 ```
@@ -527,7 +526,12 @@ veli spora başladı
 ömer spora başladı
 27
 '''
-
-
-
 ```
+###sum
+
+```python
+yillar=[1903,1919,1920,1923,1938,1974,2002,2008,2025]
+
+sum(yillar)
+```
+
