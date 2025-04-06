@@ -545,3 +545,4 @@ for i in yillar:
 print(toplam) #9842
 ```
 
+### range
