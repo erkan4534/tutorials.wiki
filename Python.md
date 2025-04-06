@@ -141,6 +141,31 @@ x.extend(y) #x'i concole'a yazdırırsak alacağımız sonuç bu olacaktır [4, 
 dir(x)  #List ile ilgili tüm metotları verir.
 ```
 
+### pop(), sort(), reverse(), append(), copy(), clear()
+
+```python
+x = [4, 5, 8, 8]
+
+x.pop() #dizi sonunda bir eleman siler.
+
+x.sort() #dizi sıraya koyar. Sonuç olarak bu şekilde var [4, 5, 8] 
+
+x.reverse() #dizi'yi terse döndürür. [8, 5, 4]
+
+
+a=x
+
+x.append(20) # diziye bir eleman ekler.Hem a değikeninde hem de x değişkeninde 20 değeri görünür. [8, 5, 4, 20]
+
+z=a.copy()
+
+a.append(120)
+
+<img width="142" alt="image" src="https://github.com/user-attachments/assets/4434e64d-8c87-4f73-9eeb-549e4941db2d" />
+
+```
+
+
 
 ## isupper(), islower(), istitle(), dir()
 
