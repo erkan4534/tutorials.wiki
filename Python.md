@@ -123,8 +123,6 @@ liste.count(19) #1
 
 liste.index(1903) #1
 
-
-
 ```
 
 ```python
@@ -137,8 +135,10 @@ x*5 #[4, 5, 4, 5, 4, 5, 4, 5, 4, 5]
 
 x.extend(y) #x'i concole'a yazdırırsak alacağımız sonuç bu olacaktır [4, 5, 8, 8]
 
+```
 
-
+```python
+dir(x)  #List ile ilgili tüm metotları verir.
 ```
 
 
