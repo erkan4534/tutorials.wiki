@@ -461,3 +461,23 @@ else:
 
 <p>Email Adres Giriniz erkan@edu.tr</p>
 <p>Hoşgeldiniz</p>
+
+## For
+
+```python
+a=[1,3,5,20,30,40]
+
+for sayi in a:
+  if sayi%2==0:
+    print(sayi)
+
+print("bitti") 
+
+'''
+20
+30
+40
+bitti
+'''
+
+```
