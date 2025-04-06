@@ -839,5 +839,55 @@ Elinizdeki CoinBitcoin
 Hedef CoinEthereum
 430.9146105346771
 '''
+```
+
+## AI
+
+```python
+
+!pip install -q -U google-generativeai
+
+# Import the Python SDK
+import google.generativeai as genai
+# Used to securely store your API key
+from google.colab import userdata
+
+genai.configure(api_key="AIzaSyC8BDdPDYuQfYUp9uejOIYUuV1uGpP1NIw")
+
+model = genai.GenerativeModel('gemini-2.0-flash')
+
+response = model.generate_content("java dilini öğrenmem için detaylandır")
+print(response.text)
+
+```
+
+```python
+
+!pip install -q -U google-generativeai
+
+import requests
+import google.generativeai as genai
+from google.colab import userdata
+
+genai.configure(api_key="AIzaSyC8BDdPDYuQfYUp9uejOIYUuV1uGpP1NIw")
+model = genai.GenerativeModel('gemini-2.0-flash')
+
+response = requests.get("https://techcrunch.com/wp-json/wp/v2/posts?per_page=100&context=embed")
+
+veri=response.json()
+
+haberler=""
+
+mewsList = {}
+
+for haber in veri:
+  haberler=haberler+haber['title']['rendered']
+  haberler=haberler+haber['excerpt']['rendered']
+
+prompt=haberler+" ---> bu haberlerde nasqad veya diğer borsalarda işlem gören firmaları çıkart haber içeriğine göre yükselme otansiyel en yüksek 5 hisse senedinin ismini yazdır"
+
+response = model.generate_content(prompt)
+print(response.text)
+
 
 ```
