@@ -161,9 +161,12 @@ z=a.copy() # a.copy() metodu yeni bir disi yaratır.Dolayısıyla a'ya eklenen d
 
 a.append(120)
 
-
 ```
 <img width="142" alt="image" src="https://github.com/user-attachments/assets/4434e64d-8c87-4f73-9eeb-549e4941db2d" />
+
+```python
+z.clear()  #[] z deki tüm listeyi temizler
+```
 
 
 ## isupper(), islower(), istitle(), dir()
