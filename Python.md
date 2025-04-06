@@ -594,3 +594,34 @@ print(carpim)
 ```
 
 ## Dictionary(dict)
+
+```python
+yillar={
+    1903:"BJK Kuruluşu",
+    1919:"Atatürk'ün Samsuna Çıkışı",
+    1920:"TBMM",
+    1923:"Cumhuriyet",
+    1938:"Atatürk'ün Ölümü",
+    1974:"Kıbrıs Barış Harekatı",
+    2002:"Dünya Kupası",
+    2008:"Avrupa Kupası",
+    2025:"Harikalar Yılı"
+}
+
+yillar.keys()  #dict_keys([1903, 1919, 1920, 1923, 1938, 1974, 2002, 2008, 2025])
+
+yillar.values() #dict_values(['BJK Kuruluşu', "Atatürk'ün Samsuna Çıkışı", 'TBMM', 'Cumhuriyet', "Atatürk'ün Ölümü", 'Kıbrıs Barış Harekatı', 'Dünya Kupası', 'Avrupa Kupası', 'Harikalar Yılı'])
+
+yillar.get(1974) #Kıbrıs Barış Harekatı
+
+yillar[1974] #Kıbrıs Barış Harekatı
+
+yillar.get(1914) #listede olmayan bir değeri çekmek istediğimizde hata almaz.
+
+yillar[1914] #listede olmayan bir değeri çekmek istediğimizde hata alır.
+
+yillar.update({1453:"İstanbul'un Fethi",1992:"Çağrı Gümgör"})  #listeye yeni bir item ekler
+
+yillar.items() #dict_items([(1903, 'BJK Kuruluşu'), (1919, "Atatürk'ün Samsuna Çıkışı"), (1920, 'TBMM'), (1923, 'Cumhuriyet'), (1938, "Atatürk'ün Ölümü"), (1974, 'Kıbrıs Barış Harekatı'), (2002, 'Dünya Kupası'), (2008, 'Avrupa Kupası'), (2025, 'Harikalar Yılı'), (1683, 'Viyana Kuşatması'), (1453, "İstanbul'un Fethi"), (1992, 'Çağrı Gümgör')])
+```
+
