@@ -567,7 +567,7 @@ for i in range(4):
 '''
 ```
 
-<p><b>Örnek:</b>birden 100'e kadar olan sayıların toplamını bulunuz</p>
+<p><b>Örnek:</b> Birden 100'e kadar olan sayıların toplamını bulunuz</p>
 
 ```python
 total=0
@@ -576,6 +576,17 @@ for sayi in range(100):
  
 print(total) #4950
 ```
+<p><b>Örnek:</b> Faktöriyel hesaplayan bir uygulama yazınız</p>
 
+```python
+sayi = input("tam sayı giriniz ")
+sayi= int(sayi)
+
+carpim=1
+for sayi in range(1,sayi+1):
+  carpim=carpim*sayi
+
+print(carpim)
+```
 
 
