@@ -861,6 +861,14 @@ print(response.text)
 
 ```
 
+<p>Aşağıdaki örnek için yararlanılan siteler:</p>
+
+https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/
+
+https://aistudio.google.com/apikey
+
+
+
 ```python
 
 !pip install -q -U google-generativeai
@@ -889,5 +897,6 @@ prompt=haberler+" ---> bu haberlerde nasqad veya diğer borsalarda işlem gören
 response = model.generate_content(prompt)
 print(response.text)
 
-
 ```
+
+
