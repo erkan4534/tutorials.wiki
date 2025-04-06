@@ -535,3 +535,13 @@ yillar=[1903,1919,1920,1923,1938,1974,2002,2008,2025]
 sum(yillar)
 ```
 
+```python
+toplam=0
+
+for i in yillar:
+  if i%2==0:
+    toplam=toplam+i
+
+print(toplam) #9842
+```
+
