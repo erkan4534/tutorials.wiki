@@ -565,7 +565,17 @@ for i in range(4):
 2
 3
 '''
-
-
 ```
+
+<p><b>Örnek:</b>birden 100'e kadar olan sayıların toplamını bulunuz</p>
+
+```python
+total=0
+for sayi in range(100):
+  total= total+sayi
+ 
+print(total) #4950
+```
+
+
 
