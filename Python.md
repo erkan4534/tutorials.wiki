@@ -704,14 +704,14 @@ for player in x:
     print(player)
 
 #isim giriniz Uche
-{'isim': 'Uche', 'uyruk': 'Nijerya', 'dogum': 1967, 'mevki': 'stoper', 'takım': 'fenerbahçe'}
+#{'isim': 'Uche', 'uyruk': 'Nijerya', 'dogum': 1967, 'mevki': 'stoper', 'takım': 'fenerbahçe'}
 
 for player in x:
   if player.get("dogum")>1970:
     print(player)
 
 #{'isim': 'Mario Gomez', 'uyruk': 'Alman', 'dogum': 1978, 'mevki': 'Santrafor', 'takım': 'Beşiktaş'}
-{'isim': 'felipe melo', 'uyruk': 'brezilya', 'dogum': 1983, 'mevki': 'ortasaha', 'takım': 'galatasaray'}
+#{'isim': 'felipe melo', 'uyruk': 'brezilya', 'dogum': 1983, 'mevki': 'ortasaha', 'takım': 'galatasaray'}
 
 
 
