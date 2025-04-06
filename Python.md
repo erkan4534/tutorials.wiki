@@ -157,7 +157,7 @@ a=x
 
 x.append(20) # diziye bir eleman ekler.Hem a değikeninde hem de x değişkeninde 20 değeri görünür. [8, 5, 4, 20]
 
-z=a.copy()
+z=a.copy() # a.copy() metodu yeni bir disi yaratır.Dolayısıyla a'ya eklenen değeri z göremez
 
 a.append(120)
 
