@@ -482,3 +482,52 @@ bitti
 '''
 
 ```
+
+```python
+isimler=["ali","veli","ömer"]
+nesneler=["okula","işe","spora"]
+eylemler=["geldi","gitti","başladı"]
+
+say=0
+for isim in isimler:
+  for nesne in nesneler:
+    for eylem in eylemler:
+      print(isim,nesne,eylem)
+      say=say+1
+
+print(say)
+
+'''
+ali okula geldi
+ali okula gitti
+ali okula başladı
+ali işe geldi
+ali işe gitti
+ali işe başladı
+ali spora geldi
+ali spora gitti
+ali spora başladı
+veli okula geldi
+veli okula gitti
+veli okula başladı
+veli işe geldi
+veli işe gitti
+veli işe başladı
+veli spora geldi
+veli spora gitti
+veli spora başladı
+ömer okula geldi
+ömer okula gitti
+ömer okula başladı
+ömer işe geldi
+ömer işe gitti
+ömer işe başladı
+ömer spora geldi
+ömer spora gitti
+ömer spora başladı
+27
+'''
+
+
+
+```
