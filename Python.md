@@ -141,7 +141,7 @@ x.extend(y) #x'i concole'a yazdırırsak alacağımız sonuç bu olacaktır [4, 
 dir(x)  #List ile ilgili tüm metotları verir.
 ```
 
-### pop(), sort(), reverse(), append(), copy(), clear()
+### pop(), sort(), reverse(), append(), copy(), clear(), del
 
 ```python
 x = [4, 5, 8, 8]
@@ -168,6 +168,9 @@ a.append(120)
 z.clear()  #[] z deki tüm listeyi temizler
 ```
 
+```python
+del z   #z değişkenini bellekten siler, tekrar z yine çağırmaya çalışırsanız 'NameError: name 'z' is not defined' hatası alırsınız
+```
 
 ## isupper(), islower(), istitle(), dir()
 
