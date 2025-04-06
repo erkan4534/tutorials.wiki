@@ -161,10 +161,9 @@ z=a.copy()
 
 a.append(120)
 
-<img width="142" alt="image" src="https://github.com/user-attachments/assets/4434e64d-8c87-4f73-9eeb-549e4941db2d" />
 
 ```
-
+<img width="142" alt="image" src="https://github.com/user-attachments/assets/4434e64d-8c87-4f73-9eeb-549e4941db2d" />
 
 
 ## isupper(), islower(), istitle(), dir()
