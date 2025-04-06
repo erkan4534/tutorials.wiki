@@ -587,6 +587,10 @@ for sayi in range(1,sayi+1):
   carpim=carpim*sayi
 
 print(carpim)
+
+#tam sayı giriniz 10
+#3628800
+
 ```
 
 
