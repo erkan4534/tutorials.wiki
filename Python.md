@@ -623,5 +623,8 @@ yillar[1914] #listede olmayan bir değeri çekmek istediğimizde hata alır.
 yillar.update({1453:"İstanbul'un Fethi",1992:"Çağrı Gümgör"})  #listeye yeni bir item ekler
 
 yillar.items() #dict_items([(1903, 'BJK Kuruluşu'), (1919, "Atatürk'ün Samsuna Çıkışı"), (1920, 'TBMM'), (1923, 'Cumhuriyet'), (1938, "Atatürk'ün Ölümü"), (1974, 'Kıbrıs Barış Harekatı'), (2002, 'Dünya Kupası'), (2008, 'Avrupa Kupası'), (2025, 'Harikalar Yılı'), (1683, 'Viyana Kuşatması'), (1453, "İstanbul'un Fethi"), (1992, 'Çağrı Gümgör')])
+
+yillar[1923]=["Cumhuriyet","İstanbul Düşmanda Kurtuluşu"] #1923'lü kaydı günceller
+
 ```
 
