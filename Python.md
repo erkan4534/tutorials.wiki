@@ -74,7 +74,7 @@ cumle[2:5] #i a
 
 ```
 
-Örnek:
+<b>Örnek:</b>
 
 ```python
 
