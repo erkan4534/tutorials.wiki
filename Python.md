@@ -867,6 +867,7 @@ https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/
 
 https://aistudio.google.com/apikey
 
+https://ai.google.dev/gemini-api/docs/quickstart?lang=python
 
 
 ```python
