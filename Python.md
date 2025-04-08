@@ -899,5 +899,48 @@ response = model.generate_content(prompt)
 print(response.text)
 
 ```
+<b>Örnek:</b>
 
+```python
+#pip install streamlit
+
+import streamlit as st
+import requests
+import google.generativeai as genai
+genai.configure(api_key="AIzaSyC8BDdPDYuQfYUp9uejOIYUuV1uGpP1NIw")
+model = genai.GenerativeModel('gemini-2.0-flash')
+
+url = "https://api.coinlore.net/api/tickers/"
+response = requests.get(url)
+veri = response.json()
+veri = veri['data']
+coinler = {}
+
+for i in veri:
+  isim = i.get('name')
+  fiyat = float(i.get('price_usd'))
+  coinler.update({isim:fiyat})
+
+coinlist = list(coinler.keys())
+coin1 = st.sidebar.selectbox("Eldeki Coin",coinlist)
+miktar = st.sidebar.number_input("Miktar",value=1)
+coin2 = st.sidebar.selectbox("Hedef Coin",coinlist)
+
+fiyat1 = coinler.get(coin1)
+fiyat2 = coinler.get(coin2)
+
+sonuc = fiyat1/fiyat2*miktar
+
+st.sidebar.write(miktar,"adet",coin1,sonuc,"adet",coin2,"değerindedir")
+#streamlit run main.py
+#https://www.notpaylas.com.tr/yusufcoin
+
+prompt= st.chat_input("Exchange değerlerini yaz")
+
+if prompt:
+  st.write("Ben:",prompt)
+  mesaj=str(coinler)+" bu bilgilere göre kısa şunu cevapla "+prompt
+  response = model.generate_content(mesaj)
+  st.write("Yapay Zeka",response.text)
+```
 
