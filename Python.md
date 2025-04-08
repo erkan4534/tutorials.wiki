@@ -331,6 +331,50 @@ random.shuffle(sifre)
 print("".join(sifre))
 
 ```
+<b>Örnek:</b>
+
+```python
+import streamlit as st
+import string
+import random
+
+st.title("Onlar arkadan havlarlar larlarlar")
+
+bh = string.ascii_uppercase
+kh = string.ascii_lowercase
+sy = string.punctuation
+dg = string.digits
+
+bhsec = random.choices(bh, k=2)
+khsec = random.choices(kh, k=2)
+sysec = random.choices(sy, k=2)
+dgsec = random.choices(dg, k=2)
+
+sifre = dgsec + bhsec + sysec + khsec
+
+random.shuffle(sifre)
+
+password="".join(sifre)
+
+isim= st.text_input("isim giriniz")
+soyisim= st.text_input("Soyisim giriniz")
+domain="thy.com"
+
+tamisim= isim+soyisim
+tamisim=tamisim.lower()
+tamisim=tamisim.replace(" ","")
+tamisim=tamisim.replace("ç","c")
+tamisim=tamisim.replace("ö","o")
+tamisim=tamisim.replace("ş","s")
+tamisim=tamisim.replace("ğ","g")
+tamisim=tamisim.replace("ı","i")
+
+email= tamisim+"@"+domain
+
+st.write(password)
+st.write(email)
+```
+
 ## if, elif, else
 
 ```python
