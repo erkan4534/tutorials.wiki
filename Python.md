@@ -1278,6 +1278,61 @@ kopek(3)
 '''
 ```
 
+<b>Örnek:</b>
+
+```python
+import xml.etree.ElementTree as et
+import requests
+
+def trendler(ulke):
+  ulke=ulke.upper()
+  veri=requests.get(f'https://trends.google.com/trending/rss?geo={ulke}')
+  veri=veri.text
+  haberler=et.fromstring(veri)
+  basliklar=[]
+  for haber in haberler[0]:
+    if haber.tag=="item":
+      for i in haber:
+        if i.tag=="{https://trends.google.com/trending/rss}news_item":
+          basliklar.append(i[0].text)
+  return basliklar
+
+'''
+['Fenerbahçe Opet, Avrupa üçüncüsü',
+ "Valencia Basket - Fenerbahçe Opet maç sonucu: 49-59 | Kadınlar EuroLeague'de üçüncülük Fenerbahçe'nin!",
+ "ÇİMSA ÇBK Mersin, Avrupa'nın en büyüğü olmak için sahaya çıkıyor",
+ 'Talisca’dan mutlusu yok',
+ 'Rota yeniden oluşturuluyor: Talisca',
+ 'Fenerbahçe 4-1 Trabzonspor',
+ 'F1: McLaren’s Piastri wins Bahrain Grand Prix to spring into title frame – live reaction',
+ 'F1 Bahrain Grand Prix: Oscar Piastri starting on pole, with championship rivals sixth and seventh',
+ 'LIVE: 2025 F1 Bahrain Grand Prix',
+ 'F1 Bahrain GP 2025 LIVE: times, grid, results, radio & race updates',
+ 'LIVE COVERAGE - Formula 1 Gulf Air Bahrain Grand Prix 2025 | Formula 1®',
+ 'F1: McLaren’s Piastri wins Bahrain Grand Prix to spring into title frame – live reaction',
+ "Göztepe galibiyeti unuttu: 1961'den bu yana bir ilk",
+ "Göztepe Teknik Direktörü Stoilov: 'Hayal kırıklığı yaşıyorum!'",
+ 'Göztepe toparlanamıyor',
+ "Trabzonspor'da Oleksandr Zubkov fırtınası! İnanılmaz performans - Trabzonspor - Spor Haberleri",
+ 'Danilo Sikan’ın formayı bırakmaya niyeti yok!',
+ "Trabzonspor'un yıldızı formayı almak için hırs yaptı!",
+ 'Bandırmaspor’dan TFF’ye Stat Tepkisi: “Maçtan 3 Gün Önce Haber Verildi”',
+ "STADYUM İÇİN BAKAN'LA GÖRÜŞTÜLER",
+ 'Boluspor’a stadyum dayatması!',
+ "Trendyol Süper Lig'de 32 - 34. hafta programları açıklandı",
+ "Fenerbahçe-Beşiktaş derbisinin tarihi açıklandı: Süper Lig'de 3 haftalık program belli oldu",
+ 'BeIN Sports tek maç satın alma var mı, ne kadar? TOD’dan FB-BJK derbisi nasıl izlenir?',
+ 'تشكيل مباراة ريال بيتيس ضد فياريال في الدوري الإسباني',
+ 'مباشر مباراة فياريال وريال بيتيس (0-0) في الدوري الإسباني 2025',
+ 'صراع أوروبي مشتعل... تشكيل مباراة ريال بيتيس ضد فياريال في الدوري الإسباني والقنوات الناقلة للمباراة',
+ 'Net Global Sivasspor Fenerbahçe | CANLI ( Trendyol Süper Lig',
+ "MUHTEMEL 11'LER | Fenerbahçe Sivas deplasmanında - Fenerbahçe Haberleri",
+ "Mourinho'dan sürpriz tercih: Sivasspor - Fenerbahçe maçı muhtemel 11'leri"]
+'''
+
+
+```
+
 ### args
 
 <b>Örnek:</b>
