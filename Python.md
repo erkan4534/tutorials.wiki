@@ -1238,6 +1238,46 @@ fiyat('btc') #84662.22
 fiyat('eth') #1620.08
 
 ```
+<b>Örnek:</b>
+
+```python
+import requests
+def coinler(*coins):
+  r=requests.get('https://api.coinlore.net/api/tickers/')
+  coinler=r.json()
+  coinler=coinler['data']
+  sonuc={}
+  for c in coinler:
+    if c['symbol'] in coins:
+      sonuc.update({c['symbol']:c['price_usd']})
+
+  return sonuc
+
+
+coinler("BTC","SOL","ETH") #{'BTC': '84414.76', 'ETH': '1611.71', 'SOL': '128.41'}
+```
+<b>Örnek:</b>
+
+```python
+import requests
+def kopek(adet=1):
+   resimler=[]
+   for i in range(adet):
+      r=requests.get('https://dog.ceo/api/breeds/image/random')
+      veri=r.json()
+      resim=veri.get('message')
+      resimler.append(resim)
+   return resimler
+
+kopek(3)
+
+'''
+['https://images.dog.ceo/breeds/havanese/00100trPORTRAIT_00100_BURST20191103202017556_COVER.jpg',
+ 'https://images.dog.ceo/breeds/newfoundland/n02111277_6096.jpg',
+ 'https://images.dog.ceo/breeds/spaniel-japanese/n02085782_3021.jpg']
+'''
+```
+
 ### args
 
 <b>Örnek:</b>
@@ -1248,7 +1288,6 @@ def toplam(*args):
   for sayi in args:
     t=t+sayi
   return t
-
 
 toplam(4,5) #9 
 
