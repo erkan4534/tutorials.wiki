@@ -1178,6 +1178,8 @@ print(*args, sep=' ', end='\n', file=None, flush=False)
 ```
 ## def
 
+<b>Örnek:</b>
+
 ```python
 
 def sonharf(kelime,adet):
@@ -1190,6 +1192,7 @@ a
 'li'
 
 ```
+<b>Örnek:</b>
 
 ```python
 def gizliisim(isim):
@@ -1204,6 +1207,7 @@ def gizliisim(isim):
 gizliisim("Hasan Çağrı Güngör") #'H**** Ç**** G*****'
 
 ```
+<b>Örnek:</b>
 
 ```python
 def dairealan(r,aci=360):
@@ -1212,5 +1216,25 @@ def dairealan(r,aci=360):
 dairealan(5,60) #13.089969389958334
 
 dairealan(5) #78.53981633975
+
+```
+<b>Örnek:</b>
+
+```python
+import requests
+def fiyat(coin,adet=1):
+  r=requests.get('https://api.coinlore.net/api/tickers/')
+  coinler=r.json()
+  coinler=coinler['data']
+  for c in coinler:
+    if c['symbol']==coin.upper():
+      sonuc=float(c['price_usd'])
+      break
+
+  return sonuc*adet
+
+fiyat('btc') #84662.22
+
+fiyat('eth') #1620.08
 
 ```
