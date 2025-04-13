@@ -1296,6 +1296,8 @@ toplam(4,5,9) #18
 
 ### time sleep
 
+<b>Örnek:</b>
+
 ```python
 import time
 
