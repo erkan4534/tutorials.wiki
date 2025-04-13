@@ -688,8 +688,34 @@ while sayi<20:
 
 print(carpim) #60822550204416000
 
-````
+```
 
+<b>Örnek:</b> Basit bir sözlük yapınız
+
+```python
+import random
+
+sozluk={
+    "air condition":"klima",
+    "table":"masa",
+    "yacht":"yat",
+    "anchor":"çapa",
+    "wave":"dalga",
+    "wall":"duvar"
+}
+
+while len(sozluk)!=0:
+  kelime=random.choice(list(sozluk.keys()))
+  tahmin= input(f"{kelime} ingilizce karşılığı:")
+  dogrusu=sozluk.get(kelime)
+  if tahmin==dogrusu:
+    print("Tebrikler Doğru bldiniz")
+    sozluk.pop(kelime)
+  else:
+    print(f"Yanlış Bildiniz Doğrusu:{dogrusu}")
+
+print("Tebrikler bu aşamayı geçtiniz")
+````
 
 ### sum
 
