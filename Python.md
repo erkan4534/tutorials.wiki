@@ -1180,5 +1180,37 @@ print(*args, sep=' ', end='\n', file=None, flush=False)
 
 ```python
 
+def sonharf(kelime,adet):
+  return kelime[adet*-1:]
+
+a=sonharf("ali",2)
+
+a 
+
+'li'
+
 ```
 
+```python
+def gizliisim(isim):
+ isimler=isim.split(" ")
+ sonuc=[]
+ for i in isimler:
+  yeni=i[0]+(len(i)-1)*("*")
+  sonuc.append(yeni)
+
+ return " ".join(sonuc)
+
+gizliisim("Hasan Çağrı Güngör") #'H**** Ç**** G*****'
+
+```
+
+```python
+def dairealan(r,aci=360):
+  return r*r*3.14159265359*(aci/360)
+
+dairealan(5,60) #13.089969389958334
+
+dairealan(5) #78.53981633975
+
+```
