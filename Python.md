@@ -715,6 +715,24 @@ while len(sozluk)!=0:
     print(f"Yanlış Bildiniz Doğrusu:{dogrusu}")
 
 print("Tebrikler bu aşamayı geçtiniz")
+
+'''
+anchor ingilizce karşılığı:air
+Yanlış Bildiniz Doğrusu:çapa
+wall ingilizce karşılığı:duvar
+Tebrikler Doğru bldiniz
+table ingilizce karşılığı:masa
+Tebrikler Doğru bldiniz
+yacht ingilizce karşılığı:yat
+Tebrikler Doğru bldiniz
+anchor ingilizce karşılığı:çapa
+Tebrikler Doğru bldiniz
+air condition ingilizce karşılığı:klima
+Tebrikler Doğru bldiniz
+wave ingilizce karşılığı:dalga
+Tebrikler Doğru bldiniz
+Tebrikler bu aşamayı geçtiniz
+'''
 ````
 
 ### sum
