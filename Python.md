@@ -1152,7 +1152,7 @@ if prompt:
   st.write("Yapay Zeka",response.text)
 ```
 
-# help 
+## help 
 
 <p><b>help()</b> fonksiyonu, Python'da bir nesne, fonksiyon veya modül hakkında yardım (dokümantasyon) gösterir.</p>
 
@@ -1176,3 +1176,9 @@ print(*args, sep=' ', end='\n', file=None, flush=False)
 '''
 
 ```
+## def
+
+```python
+
+```
+
