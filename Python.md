@@ -537,7 +537,7 @@ else:
 <p>Email Adres Giriniz erkan@edu.tr</p>
 <p>Hoşgeldiniz</p>
 
-## For
+## For, while
 
 ```python
 a=[1,3,5,20,30,40]
@@ -602,6 +602,95 @@ veli spora başladı
 27
 '''
 ```
+
+```python
+
+hayvanlar=["kedi","köpek","at","kelebek"]
+
+
+for hayvan in hayvanlar:
+  print(hayvan[-3:])  
+
+'''
+edi
+pek
+at
+bek
+'''
+```
+
+```python
+
+sayi=10
+while sayi>3:
+  print('şampiyon beşiktaş')
+  sayi=sayi-1
+  print(sayi)
+
+print("Bitti")
+
+'''
+şampiyon beşiktaş
+9
+şampiyon beşiktaş
+8
+şampiyon beşiktaş
+7
+şampiyon beşiktaş
+6
+şampiyon beşiktaş
+5
+şampiyon beşiktaş
+4
+şampiyon beşiktaş
+3
+Bitti
+'''
+
+```
+
+```python
+
+toplam=0
+for a in range(1,10):
+  toplam=toplam+a
+
+print(toplam) #45
+
+```
+
+```python
+toplam=0
+sayi=1
+
+while sayi<10:
+  toplam=toplam+sayi
+  sayi=sayi+1
+
+print(toplam) #45
+````
+
+<b>Örnek:</b>3'den 20 ye kadar olan sayıların çarpımı nedir?
+
+```python
+carpim=1
+for a in range(3,20):
+  carpim=carpim*a
+
+print(carpim) #60822550204416000
+
+
+sayi=3
+carpim=1
+while sayi<20:
+  carpim=carpim*sayi
+  sayi=sayi+1
+
+print(carpim) #60822550204416000
+
+````
+
+
 ### sum
 
 ```python
