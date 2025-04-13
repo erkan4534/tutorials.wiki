@@ -1364,3 +1364,94 @@ while True:
 ```
 
 ## Database
+
+```python
+import sqlite3
+
+conn=sqlite3.connect('trend.sqlite3')
+c=conn.cursor()
+
+c.execute("""CREATE TABLE IF NOT EXISTS haberler(
+  baslik TEXT,
+  kaynak TEXT,
+  resim TEXT,
+  url TEXT,
+  keyword TEXT,
+  trafik INTEGER,
+  tarih TEXT)""")
+
+conn.commit()
+
+
+c.execute("INSERT INTO haberler VALUES(?,?,?,?,?,?,?)",("Quaresma Portoya Gitti","VOA",None,"yeniakit.com.tr","trump",1000,None))
+conn.commit()
+
+c.execute("SELECT * FROM haberler")
+c.fetchall()
+
+'''
+[('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Trump Çıldırdı', 'VOA', None, 'voa.com', 'trump', 1000, None),
+ ('Quaresma Portoya Gitti',
+  'yeniakittt',
+  None,
+  'yeniakit.com.tr',
+  'trump',
+  1000,
+  None)]
+'''
+
+c.execute("SELECT * FROM haberler WHERE url=?",('yeniakit.com.tr',))
+c.fetchall()
+
+'''
+[('Quaresma Portoya Gitti',
+  'VOA',
+  None,
+  'yeniakit.com.tr',
+  'trump',
+  1000,
+  None)]
+'''
+c.execute("UPDATE haberler SET kaynak=? where url=?",('yeniakittt','yeniakit.com.tr'))
+conn.commit()
+
+c.execute("DELETE FROM haberler WHERE url=?",('yeniakit.com.tr',))
+conn.commit()
+
+```
+
+```python
+!pip install sqlitecloud
+
+import sqlitecloud
+
+conn=sqlitecloud.connect("sqlitecloud://cnu8afaanz.g2.sqlite.cloud:8860/chinook.sqlite?apikey=nbLJz0RAgHRxxOlUbWJFWxPGuemRQYA5dvpjnXxbBUo")
+
+c=conn.cursor()
+
+c.execute("CREATE TABLE IF NOT EXISTS otopark(plaka TEXT,giris TEXT)")
+conn.commit()
+
+c.execute("INSERT INTO otopark VALUES(?,?)",('06aaz816','08:45'))
+conn.commit()
+
+c.execute("SELECT * FROM otopark WHERE plaka=?",('06att816',))
+
+sonuclar = c.fetchall()
+print(f"sonuclar={sonuclar}")
+if len(sonuclar)>0:
+  print('zaten var')
+else:
+  c.execute("INSERT INTO otopark VALUES(?,?)",('06att816','08:45'))
+  conn.commit()
+  print('eklendi'
+
+```
