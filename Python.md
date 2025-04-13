@@ -1238,3 +1238,19 @@ fiyat('btc') #84662.22
 fiyat('eth') #1620.08
 
 ```
+### args
+
+<b>Örnek:</b>
+
+```python
+def toplam(*args):
+  t=0
+  for sayi in args:
+    t=t+sayi
+  return t
+
+
+toplam(4,5) #9 
+
+toplam(4,5,9) #18
+```
