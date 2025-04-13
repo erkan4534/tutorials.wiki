@@ -1293,3 +1293,14 @@ toplam(4,5) #9
 
 toplam(4,5,9) #18
 ```
+
+### time sleep
+
+```python
+import time
+
+while True:
+  print("Şampiyon Beşiktaş")
+  time.sleep(60)
+```
+
