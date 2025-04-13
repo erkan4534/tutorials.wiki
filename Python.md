@@ -1297,6 +1297,8 @@ def trendler(ulke):
           basliklar.append(i[0].text)
   return basliklar
 
+trendler("tr")
+
 '''
 ['Fenerbahçe Opet, Avrupa üçüncüsü',
  "Valencia Basket - Fenerbahçe Opet maç sonucu: 49-59 | Kadınlar EuroLeague'de üçüncülük Fenerbahçe'nin!",
