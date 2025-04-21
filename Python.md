@@ -1549,6 +1549,8 @@ for t in trendler:
   for h in haberler:
     haberekle(id,h['title'],h['url'],h['resim'],h['kaynak']
 
+trendekle('test',900) #1
+haberekle(1,'merhaba dünya','https://google.com','x.jpg','çağrı') #True
 
 
 ```
