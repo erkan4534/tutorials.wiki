@@ -1457,6 +1457,14 @@ else:
 ```
 ### Ödev
 
+Proje aşağıdaki githublink'inde dir.
+
+[https://github.com/erkan4534/trendbot/blob/main/main.py](https://github.com/erkan4534/trendbot/blob/main/main.py) 
+
+Ayrıca aşağıdaki link'de de yayınlanmıştır.
+
+[https://share.streamlit.io/](https://share.streamlit.io/)
+
 ```python
 #Verileri çekebilme
 #Verileri SqliteCloud'a aktarma
