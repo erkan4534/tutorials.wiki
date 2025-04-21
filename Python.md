@@ -1465,7 +1465,6 @@ else:
 
 !pip install sqlitecloud
 
-
 import requests
 import xml.etree.ElementTree as et
 import sqlitecloud
@@ -1552,9 +1551,38 @@ for t in trendler:
 trendekle('test',900) #1
 haberekle(1,'merhaba dünya','https://google.com','x.jpg','çağrı') #True
 
-
 ```
 
+## Schedule
+
+```python
+!pip install schedule
+
+import time
+from datetime import datetime
+import schedule
+import requests
 
 
+def selamver():
+  print("Selamunaleykum")
+
+def cuma():
+  print("Hayırlı Cumalar")
+
+
+def giris():
+  url = "https://trendbot1.streamlit.app"
+  r= requests.get(url)
+  print(r.status_code)
+
+#schedule.every(8).seconds.do(selamver)
+#schedule.every().wednesday.at("16:43").do(cuma)
+schedule.every(5).seconds.do(giris)
+
+while True:
+  schedule.run_pending()
+  time.sleep(1)
+
+```
 
