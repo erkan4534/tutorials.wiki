@@ -1605,7 +1605,7 @@ pd.read_csv('/content/2021-2022 NBA Player Stats - Playoffs.csv',encoding="latin
 
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/9f9149f4-7f4b-4630-a882-efbb2c4c400d" />
 
-[2021-2022 NBA Player Stats - Playoffs.csv](https://github.com/user-attachments/files/19980482/2021-2022.NBA.Player.Stats.-.Playoffs.csv)
+[2021-2022 NBA Player Stats - Playoffs.csv](https://github.com/user-attachments/files/19980482/2021-2022 NBA Player Stats - Playoffs.csv)
 
 ```python
 pd.read_excel('/content/ibb-meclis-uye-dalm.03.2025.xlsx')
