@@ -1603,20 +1603,29 @@ pd.read_csv('/content/2021-2022 NBA Player Stats - Playoffs.csv',encoding="latin
 
 ```
 
-<img width="349" alt="image" src="https://github.com/user-attachments/assets/f24f0bf8-6a41-4321-b70b-3838e0fa8396" />
-
 ```python
 pd.read_excel('/content/ibb-meclis-uye-dalm.03.2025.xlsx')
 ```
 
-<img width="239" alt="image" src="https://github.com/user-attachments/assets/7c57d533-9d98-4dc5-be5a-f28e580c4282" />
+<img width="349" alt="image" src="https://github.com/user-attachments/assets/f24f0bf8-6a41-4321-b70b-3838e0fa8396" />
 
 
 ```python
 pd.read_json('https://raw.githubusercontent.com/mmcloughlin/starbucks/refs/heads/master/locations.json')
 ```
 
+<img width="239" alt="image" src="https://github.com/user-attachments/assets/7c57d533-9d98-4dc5-be5a-f28e580c4282" />
+
+```python
+pd.read_xml("https://www.tcmb.gov.tr/kurlar/today.xml")
+```
+
+<img width="509" alt="image" src="https://github.com/user-attachments/assets/41b830a8-53ed-4259-9e2a-276d01ae8791" />
 
 
+```python
+df=pd.read_html('https://tr.wikipedia.org/wiki/%C3%9Clkelerin_do%C4%9Furganl%C4%B1k_oran%C4%B1na_g%C3%B6re_s%C4%B1ralan%C4%B1%C5%9F%C4%B1')[0]
+df.to_excel('dogum.xlsx')
+```
 
 
