@@ -1606,6 +1606,7 @@ for i in range(1,1000000):
 bitis=time.time()
 sure=bitis-baslangic
 print(sure)
+
 import numpy as np
 import time
 baslangic=time.time()
@@ -1617,6 +1618,11 @@ npsure=bitis-baslangic
 print(npsure)
 
 print("oran",sure/npsure)
+
+#0.25986385345458984
+#0.00994110107421875
+#oran 26.140349194167307
+
 ```
 
 
