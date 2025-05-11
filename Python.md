@@ -1705,6 +1705,22 @@ k=np.array([[
     [120,10,20]
           ]])
 ```
+### Örnek:
+
+```python
+m=np.array([
+    [1,2,3,4],
+    [5,6,7,8],
+    [9,10,11,12],
+    [13,14,15,16]
+])
+```
+```python
+m
+```
+<img width="72" alt="image" src="https://github.com/user-attachments/assets/74d6af8d-09fb-4f83-904d-d28776a8f60b" />
+
+
 
 ```python
 k
