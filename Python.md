@@ -1689,6 +1689,28 @@ for i in y:
 ```
 <img width="181" alt="image" src="https://github.com/user-attachments/assets/576d7d7b-fe33-4c76-be8e-b2623e07ce0c" />
 
+### Örnek:
+
+<p>filtre,amerikaona,latte</p>
+
+```python
+k=np.array([[
+    [30,50,100],
+    [40,50,60],
+    [50,60,70]],
+
+          [
+    [20,230,40],
+    [5,5,5],
+    [120,10,20]
+          ]])
+```
+
+```python
+k
+```
+<img width="92" alt="image" src="https://github.com/user-attachments/assets/6226c737-c982-4a76-a26a-0b3f62ce161a" />
+
 
 ## Pandas
 
