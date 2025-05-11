@@ -1598,7 +1598,7 @@ while True:
 * for döngüsü → Python seviyesinde, yavaş ve tek tek işleme yapar.
 * NumPy → C seviyesinde, toplu işleme yapar ve donanımsal hızlandırmaları kullanır.
 
-<p>Aşağıdaki örnekte numpy ve normal pythondaki for döngüsü ile işlemlerin hız farkını gösteren örneği inceleyebilirsiniz.</p>
+<p>Aşağıdaki örnekte numpy ve normal python'daki for döngüsü ile işlemlerin hız farkını gösteren örneği inceleyebilirsiniz.</p>
 
 ```python
 import time
