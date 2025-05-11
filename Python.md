@@ -1593,6 +1593,33 @@ while True:
   time.sleep(1)
 
 ```
+## Numpy
+
+```python
+import time
+baslangic=time.time()
+sayilar=[]
+# 1'den 1 milyona kadar olan sayıların 5.kuvvetlerini ekleyin
+for i in range(1,1000000):
+    sayilar.append(i**10)
+
+bitis=time.time()
+sure=bitis-baslangic
+print(sure)
+import numpy as np
+import time
+baslangic=time.time()
+
+sayilar=np.arange(1,1000000)**10
+bitis=time.time()
+
+npsure=bitis-baslangic
+print(npsure)
+
+print("oran",sure/npsure)
+```
+
+
 ## Pandas
 
 ```python
