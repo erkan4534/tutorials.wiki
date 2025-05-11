@@ -1653,7 +1653,17 @@ array([[1, 2],
        [3, 4]])
 '''
 ```
+<p>**ndim** ifadesi boyutu vermektedir.</p>
 
+```python
+skaler.ndim #0
+
+vektor.ndim #1
+
+matris.ndim #2
+
+tensor.ndim #3
+```
 
 ## Pandas
 
