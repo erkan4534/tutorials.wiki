@@ -1664,6 +1664,9 @@ matris.ndim #2
 
 tensor.ndim #3
 ```
+![a](https://github.com/user-attachments/assets/49a44991-d28e-4ddb-8576-ae7eba6da846)
+
+bmp'ye çevir
 
 ```python
 from PIL import Image
