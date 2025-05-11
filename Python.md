@@ -1680,6 +1680,10 @@ y.shape #(16, 16)
 ```
 
 ```python
+x  #  resmin kendsini basar
+```
+
+```python
 for i in y:
     print(i)
 ```
