@@ -1727,7 +1727,11 @@ m
 ```
 <img width="119" alt="image" src="https://github.com/user-attachments/assets/0c270051-3fef-4106-9a45-b80bf9338921" />
 
+```python
+m[1,3]
 
+# np.int64(8)
+```
 
 
 ## Pandas
