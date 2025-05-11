@@ -1705,6 +1705,13 @@ k=np.array([[
     [120,10,20]
           ]])
 ```
+
+```python
+k
+```
+<img width="140" alt="image" src="https://github.com/user-attachments/assets/f2839e7a-262e-44de-96db-d89abe185f97" />
+
+
 ### Örnek:
 
 ```python
@@ -1718,14 +1725,9 @@ m=np.array([
 ```python
 m
 ```
-<img width="72" alt="image" src="https://github.com/user-attachments/assets/74d6af8d-09fb-4f83-904d-d28776a8f60b" />
+<img width="119" alt="image" src="https://github.com/user-attachments/assets/0c270051-3fef-4106-9a45-b80bf9338921" />
 
 
-
-```python
-k
-```
-<img width="92" alt="image" src="https://github.com/user-attachments/assets/6226c737-c982-4a76-a26a-0b3f62ce161a" />
 
 
 ## Pandas
