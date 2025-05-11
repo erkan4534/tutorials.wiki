@@ -1665,6 +1665,24 @@ matris.ndim #2
 tensor.ndim #3
 ```
 
+```python
+from PIL import Image
+
+x=Image.open('/content/a.bmp')
+
+y=np.array(x)
+
+y.shape #(16, 16)
+
+```
+
+```python
+for i in y:
+    print(i)
+```
+<img width="181" alt="image" src="https://github.com/user-attachments/assets/576d7d7b-fe33-4c76-be8e-b2623e07ce0c" />
+
+
 ## Pandas
 
 ```python
