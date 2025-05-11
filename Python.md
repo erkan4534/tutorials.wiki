@@ -1653,7 +1653,7 @@ array([[1, 2],
        [3, 4]])
 '''
 ```
-<p>**ndim** ifadesi boyutu vermektedir.</p>
+<p> **ndim** ifadesi boyutu vermektedir.</p>
 
 ```python
 skaler.ndim #0
