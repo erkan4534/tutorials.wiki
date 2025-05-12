@@ -1988,6 +1988,21 @@ s #array([150., 200.])
 ```python
 (s[0]*10) + (s[1]*2) #np.float64(1899.9999999999998)
 ```
+
+### <b>Örnek:</b>
+
+<b>3 Kahve + 2 Tatlı + 2 Çay =1050</b></br>
+<b>2 Kahve + 1 Tatlı= 400</b></br>
+<b>1kahve  + 1 tatlı + 1 çay =450</b>
+
+```python
+import numpy as np
+
+np.linspace(2,20,12)
+```
+![image](https://github.com/user-attachments/assets/0c53ce78-2b6d-46c3-8766-9fc336a28256)
+
+
 ## Pandas
 
 ```python
