@@ -2021,11 +2021,6 @@ np.savez_compressed('test.npz',m)
 ```
 
 ### load (sıkıştırılan dosyayı açma işlemi)
-
-```python
-import numpy as np
-m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
-```
 ```python
 np.load('test.npy')
 ```
