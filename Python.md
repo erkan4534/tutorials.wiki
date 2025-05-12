@@ -1978,7 +1978,7 @@ import numpy as np
 x=[[2,2],[3,2]]
 y=[700,850]
 
-s=np.linalg.solve(x,y)
+s=np.linalg.solve(x,y) #lineer denklem sistemi çözümü
 ```
 
 ```python
