@@ -2002,19 +2002,34 @@ np.linspace(2,20,12) #Belirtilen aralıkta (2 ile 20 arasında), eşit aralıkl�
 ```
 ![image](https://github.com/user-attachments/assets/0c53ce78-2b6d-46c3-8766-9fc336a28256)
 
-### save,savez_compressed,load
+### save (binary olarak kaydetme)
 
 ```python
 import numpy as np
 m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
 
 np.save('test.npy',m)
+```
+### savez_compressed (sıkıştırma işlemi)
+
+```python
+import numpy as np
+m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
+```
+```python
 np.savez_compressed('test.npz',m)
+```
+
+### load (sıkıştırılan dosyayı açma işlemi)
+
+```python
+import numpy as np
+m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
 ```
 ```python
 np.load('test.npy')
 ```
-![image](https://github.com/user-attachments/assets/51152657-f76a-4287-8878-d9d75a380129)
+![image](https://github.com/user-attachments/assets/c430502a-3b40-4ebf-a15c-7dbc5ca6fe6a)
 
 
 ## Pandas
