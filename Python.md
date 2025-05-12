@@ -1969,7 +1969,7 @@ np.sum(m) np.int64(396)
 
 ### <b>Örnek:</b>
 
-<b>2 Filtre Kahve +2 Tatlı == 700</b>
+<b>2 Filtre Kahve +2 Tatlı == 700</b><br/>
 <b>3 kahve + 2 Tatlı =850</b>
 
 ```python
@@ -1985,6 +1985,9 @@ s=np.linalg.solve(x,y)
 s #array([150., 200.])
 ```
 
+```python
+(s[0]*10) + (s[1]*2) #np.float64(1899.9999999999998)
+```
 ## Pandas
 
 ```python
