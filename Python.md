@@ -1923,6 +1923,24 @@ np.datetime64("1992-04-23T09:20:00").astype("float32") #np.float32(704020800.0)
 ```python
 np.array((-512)**0.5,np.complex128) #array(1.38552969e-15+22.627417j)
 ```
+### min
+
+```python
+import numpy as np
+m=np.array([[1,2,3,4],[4,5,6,7],[8,9,10,11],[78,79,80,81]])
+```
+```python
+np.min(m) #np.int64(0)
+```
+### max
+
+```python
+import numpy as np
+m=np.array([[1,2,3,4],[4,5,6,7],[8,9,10,11],[78,79,80,81]])
+```
+```python
+np.max(m) #np.int64(81)
+```
 
 ## Pandas
 
