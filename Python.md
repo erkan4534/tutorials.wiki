@@ -1756,7 +1756,25 @@ m[2:3,1:4]  #array([[10, 11, 12]])
 ```python
 m[2,1:4]  #array([10, 11, 12])
 ```
+<b>Örnek:<b/>
 
+```python
+import numpy as np
+m=np.array([[1,2,3,4],[4,5,6,7],[8,9,10,11],[78,79,80,81]])
+```
+
+```python
+m
+```
+![image](https://github.com/user-attachments/assets/920a3289-1c49-4cd1-9a14-bc6c888d725f)
+
+```python
+m[2:,1:3]
+
+#array([[ 9, 10],
+#       [79, 80]])
+
+```
 
 
 ## Pandas
