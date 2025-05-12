@@ -1835,6 +1835,24 @@ Image.fromarray(y)
 ```
 ![image](https://github.com/user-attachments/assets/fcbc250b-2a07-48cc-b720-95fe40aaafea)
 
+<b>Örnek:</b>
+
+```python
+import numpy as np
+m=np.array([[1,2,3,4],[4,5,6,7],[8,9,10,11],[78,79,80,81]])
+```
+```python
+m
+```
+![image](https://github.com/user-attachments/assets/42ac54e0-0c0f-4be2-aec4-5d68a5b4fc3a)
+
+```python
+np.where(m%2==0,0,100)
+```
+![image](https://github.com/user-attachments/assets/e2b11085-c15f-402d-81c4-5d7d0e80d215)
+
+
+
 
 ## Pandas
 
