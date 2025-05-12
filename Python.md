@@ -1807,6 +1807,20 @@ m%5
 ```
 ![image](https://github.com/user-attachments/assets/18c6fb51-ff56-4080-9c42-c1c61454f5cc)
 
+```python
+m[0]=m[0]*5
+```
+```python
+m
+```
+![image](https://github.com/user-attachments/assets/87564e80-8122-4e61-8926-ca9a3b6debf9)
+
+```python
+m==5
+```
+![image](https://github.com/user-attachments/assets/246d00d6-f472-40b9-8974-7f69504f640c)
+
+
 
 ## Pandas
 
