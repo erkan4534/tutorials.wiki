@@ -1784,6 +1784,30 @@ m[1:3,2:]
 
 ```
 
+```python
+m[1:3,2:]=np.array([[0,0],[1,1]])
+```
+```python
+m
+```
+![image](https://github.com/user-attachments/assets/aec32691-4ed0-460b-961b-af46c2426c48)
+
+```python
+m*3
+```
+![image](https://github.com/user-attachments/assets/b0d19e3c-6ded-4119-9c61-444e67de1f4d)
+
+```python
+m+13
+```
+![image](https://github.com/user-attachments/assets/a64dcecc-17ad-40f0-bc48-190e442c9f29)
+
+```python
+m%5
+```
+![image](https://github.com/user-attachments/assets/18c6fb51-ff56-4080-9c42-c1c61454f5cc)
+
+
 ## Pandas
 
 ```python
