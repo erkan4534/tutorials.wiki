@@ -2031,6 +2031,10 @@ np.load('test.npy')
 ```
 ![image](https://github.com/user-attachments/assets/c430502a-3b40-4ebf-a15c-7dbc5ca6fe6a)
 
+```python
+np.load('test.npz')['arr_0']
+```
+![image](https://github.com/user-attachments/assets/46231d83-4964-4fe5-aa40-18bf0fea18d2)
 
 ## Pandas
 
