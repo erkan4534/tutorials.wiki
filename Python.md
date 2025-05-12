@@ -1967,6 +1967,24 @@ m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
 np.sum(m) np.int64(396)
 ```
 
+### <b>Örnek:</b>
+
+<b>2 Filtre Kahve +2 Tatlı == 700</b>
+<b>3 kahve + 2 Tatlı =850</b>
+
+```python
+import numpy as np
+
+x=[[2,2],[3,2]]
+y=[700,850]
+
+s=np.linalg.solve(x,y)
+```
+
+```python
+s #array([150., 200.])
+```
+
 ## Pandas
 
 ```python
