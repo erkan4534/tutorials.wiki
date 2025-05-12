@@ -1833,6 +1833,7 @@ ra=np.array(r)
 y=np.where(ra>140,255,ra)
 Image.fromarray(y)
 ```
+![image](https://github.com/user-attachments/assets/fcbc250b-2a07-48cc-b720-95fe40aaafea)
 
 
 ## Pandas
