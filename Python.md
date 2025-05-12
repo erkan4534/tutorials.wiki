@@ -1950,6 +1950,22 @@ m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
 ```python
 np.std(m) #np.float64(32.038063299768915)
 ```
+### mean (ortalama)
+```python
+import numpy as np
+m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
+```
+```python
+np.mean(m) #np.float64(24.75)
+```
+### Sum
+```python
+import numpy as np
+m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
+```
+```python
+np.sum(m) np.int64(396)
+```
 
 ## Pandas
 
