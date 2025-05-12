@@ -1909,6 +1909,20 @@ z=np.array(["1992-04-23","2003-03-18"],dtype=np.datetime64)
 ```python
 z[0]-z[1] #np.timedelta64(-3981,'D')
 ```
+```python
+np.arange("1992-04-23","2003-03-18",dtype=np.datetime64)
+```
+![image](https://github.com/user-attachments/assets/e988f258-d187-4723-bdab-10b38168228b)
+
+```python
+np.arange(0,10) #array([0, 1, 2, 3, 4, 5, 6, 7, 8, 9])
+```
+```python
+np.datetime64("1992-04-23T09:20:00").astype("float32") #np.float32(704020800.0)
+```
+```python
+np.array((-512)**0.5,np.complex128) #array(1.38552969e-15+22.627417j)
+```
 
 ## Pandas
 
