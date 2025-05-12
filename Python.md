@@ -1822,6 +1822,8 @@ m==5
 
 <b>Örnek:</b>
 
+![sandik](https://github.com/user-attachments/assets/597a7517-7d2e-4e7e-83e1-03c66ee8da13)
+
 ```python
 import numpy as np
 from PIL import Image
