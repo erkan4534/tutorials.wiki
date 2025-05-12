@@ -1866,6 +1866,30 @@ np.e #2.718281828459045
 import numpy as np
 np.sin(np.deg2rad(30)) #np.float64(0.49999999999999994)
 ```
+### dtype
+```python
+import numpy as np
+m=np.array([[1,2,3,4],[4,5,6,7],[8,9,10,11],[78,79,80,81]])
+
+m.dtype #dtype('int64')
+```
+### astype
+```python
+import numpy as np
+m=np.array([[1,2,3,4],[4,5,6,7],[8,9,10,11],[78,79,80,81]])
+```
+```python
+m.astype("float128")
+```
+![image](https://github.com/user-attachments/assets/a7d2411b-c98a-4206-8a6a-f6d14b6cb560)
+
+```python
+m.astype("float16")
+```
+![image](https://github.com/user-attachments/assets/7ac5056c-ce15-4142-ae86-ad6edd6c66e8)
+
+
+
 ## Pandas
 
 ```python
