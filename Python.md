@@ -1851,9 +1851,21 @@ np.where(m%2==0,0,100)
 ```
 ![image](https://github.com/user-attachments/assets/e2b11085-c15f-402d-81c4-5d7d0e80d215)
 
-
-
-
+### pi
+```python
+import numpy as np
+np.pi #3.141592653589793
+```
+### e
+```python
+import numpy as np
+np.e #2.718281828459045
+```
+### sin
+```python
+import numpy as np
+np.sin(np.deg2rad(30)) #np.float64(0.49999999999999994)
+```
 ## Pandas
 
 ```python
