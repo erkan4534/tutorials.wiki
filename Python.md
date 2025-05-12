@@ -1941,6 +1941,15 @@ m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
 ```python
 np.max(m) #np.int64(81)
 ```
+### std (standart sapma)
+
+```python
+import numpy as np
+m=np.array([[5, 10, 15, 20],[ 4,  5,  0,  0],[ 8,  9,  1,  1],[78, 79, 80, 81]])
+```
+```python
+np.std(m) #np.float64(32.038063299768915)
+```
 
 ## Pandas
 
