@@ -1991,9 +1991,9 @@ s #array([150., 200.])
 
 ### linspace (Belirtilen aralıklarda eşit sayıda sayı üretme)
 
-<b>3 Kahve + 2 Tatlı + 2 Çay =1050</b></br>
-<b>2 Kahve + 1 Tatlı= 400</b></br>
-<b>1kahve  + 1 tatlı + 1 çay =450</b>
+<p>3 Kahve + 2 Tatlı + 2 Çay =1050</p></br>
+<p>2 Kahve + 1 Tatlı= 400</p></br>
+<p>1kahve  + 1 tatlı + 1 çay =450</p>
 
 ```python
 import numpy as np
