@@ -1888,7 +1888,27 @@ m.astype("float16")
 ```
 ![image](https://github.com/user-attachments/assets/7ac5056c-ce15-4142-ae86-ad6edd6c66e8)
 
+### array-dtype
 
+```python
+import numpy as np
+x=np.array(10**99,dtype="float16")
+```
+```python
+x #array(inf, dtype=float16)
+```
+```python
+x.dtype  #dtype('float16')
+```
+<b>Örnek:</b>
+
+```python
+import numpy as np
+z=np.array(["1992-04-23","2003-03-18"],dtype=np.datetime64)
+```
+```python
+z[0]-z[1] #np.timedelta64(-3981,'D')
+```
 
 ## Pandas
 
