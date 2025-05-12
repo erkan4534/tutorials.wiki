@@ -1989,7 +1989,7 @@ s #array([150., 200.])
 (s[0]*10) + (s[1]*2) #np.float64(1899.9999999999998)
 ```
 
-### <b>Örnek:</b>
+### linspace (Belirtilen aralıklarda eşit sayıda sayı üretme)
 
 <b>3 Kahve + 2 Tatlı + 2 Çay =1050</b></br>
 <b>2 Kahve + 1 Tatlı= 400</b></br>
@@ -1998,7 +1998,7 @@ s #array([150., 200.])
 ```python
 import numpy as np
 
-np.linspace(2,20,12)
+np.linspace(2,20,12) #Belirtilen aralıkta (2 ile 20 arasında), eşit aralıklı olarak 12 sayı üretir,2 ve 20 dahil.
 ```
 ![image](https://github.com/user-attachments/assets/0c53ce78-2b6d-46c3-8766-9fc336a28256)
 
