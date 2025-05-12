@@ -1820,6 +1820,17 @@ m==5
 ```
 ![image](https://github.com/user-attachments/assets/246d00d6-f472-40b9-8974-7f69504f640c)
 
+<b>Örnek:</b>
+
+```python
+import numpy as np
+from PIL import Image
+
+r=Image.open('/content/sandik.jpg')
+ra=np.array(r)
+y=np.where(ra>140,255,ra)
+Image.fromarray(y)
+```
 
 
 ## Pandas
