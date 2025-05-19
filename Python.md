@@ -2068,4 +2068,12 @@ df=pd.read_html('https://tr.wikipedia.org/wiki/%C3%9Clkelerin_do%C4%9Furganl%C4%
 df.to_excel('dogum.xlsx')
 ```
 
+```python
+import pandas as pd
+import numpy as np
 
+df=pd.read_csv('/content/1000_ml_jobs_us.csv')
+
+df.head()
+
+```
