@@ -2157,3 +2157,26 @@ df.head()
 ```
 <img width="924" alt="image" src="https://github.com/user-attachments/assets/b44cfd35-c394-45e9-9d63-c4627f316e18" />
 
+### lower
+```python
+def gettech(cell):
+  teknolojiler= ["python","c++","pandas","numpy","sql"]
+  sonuc=[]
+  for t in teknolojiler:
+    if t in str(cell).lower():
+      sonuc.append(t)
+
+  return ",".join(sonuc)
+
+df["tech"]=df['job_description_text'].apply(gettech)
+
+df.head()
+```
+<img width="899" alt="image" src="https://github.com/user-attachments/assets/cf300ab7-4f3a-4e2b-8aa2-a253da4fc9e2" />
+
+```python
+df['tech'].value_counts().head(10)
+```
+
+<img width="176" alt="image" src="https://github.com/user-attachments/assets/6b329e80-10a7-437d-b35d-71598b6d16fa" />
+
