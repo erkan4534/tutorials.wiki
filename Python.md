@@ -2121,6 +2121,37 @@ df['job_description_text'].str.contains("$") #dolar işareti içeren text'leri y
 
 <img width="137" alt="image" src="https://github.com/user-attachments/assets/327ee041-b9b0-4920-986e-110e1258de32" />
 
+### isnumeric
 
+```python
+x=df['job_description_text'].values[2]
 
+y=x.split(" ")
+sonuc=[]
+for i in y:
+  if i[0]=="$" and i[1].isnumeric():
+    sonuc.append(i)
 
+s="-".join(sonuc)
+
+s
+```
+
+### apply
+
+```python
+def getprice(cell):
+  x=str(cell)
+  y=x.split(" ")
+  sonuc=[]
+  for i in y:
+    if len(i)>1:
+      if i[0]=="$" and i[1].isnumeric():
+        sonuc.append(i)
+  s="-".join(sonuc)
+  return s
+
+df["salary"]=df["job_description_text"].apply(getprice) #job_description_text den gelen listeyi alır tek tek apply metodu ile getPrie medodunu çağrır sonrasında bu liste için yeni bir salary kolonu açar.
+
+df.head()
+```
