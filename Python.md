@@ -2210,3 +2210,16 @@ pd.read_xml("https://www.tcmb.gov.tr/kurlar/202102/15022021.xml")
 ```
 <img width="875" alt="image" src="https://github.com/user-attachments/assets/518f72fc-4453-4801-b82a-ba1b3645c1b9" />
 
+```python
+a=pd.date_range(start='1/1/2018', end = '7/05/2025',freq='D')
+
+yillar =a.year.astype('str')
+
+aylar=a.month.astype('str')
+
+aylar=np.where(aylar.str.len()==1,'0'+aylar,aylar)
+
+yillar + aylar
+```
+
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/2276a362-89bd-484b-b59a-65f5bacc5659" />
