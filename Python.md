@@ -2180,3 +2180,8 @@ df['tech'].value_counts().head(10)
 
 <img width="176" alt="image" src="https://github.com/user-attachments/assets/6b329e80-10a7-437d-b35d-71598b6d16fa" />
 
+### flatten
+```python
+list(df['tech'].str.split(",",expand=True).values.flatten()).count("python") #752
+
+```
