@@ -2247,9 +2247,22 @@ df['city'].value_counts()[:20]
 
 <img width="79" alt="image" src="https://github.com/user-attachments/assets/14b10a1a-332c-4ef3-9faa-9947a44fa0ae" />
 
+```python
+df[df['city']=='Ankara'].to_excel('ankara_sb.xlsx')
+```
 
+```python
+df06 = df[df['city']=='Ankara']
 
+len(df06) #41
+```
 
+```python
+f1 = df['city']=='Istanbul'
+f2 = df['name']!='Starbucks'
 
+df[f1 & f2].to_xml('istfran.xml')
+
+```
 
 
