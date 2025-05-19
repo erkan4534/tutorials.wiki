@@ -2299,3 +2299,33 @@ df.sort_values(by='mesafe', ascending=False)
 ```
 <img width="619" alt="image" src="https://github.com/user-attachments/assets/1df1a1d4-7902-4cd9-ab3c-33b1c8d0a383" />
 
+### Folium
+
+```python
+import folium
+
+me_lon=29.023859 #boylamım
+me_lat=40.989165 #enlemim
+
+m=folium.Map((me_lat,me_lon)) #bulunduğum yeri açsın
+folium.Circle(location=[me_lat,me_lon],radius=10000).add_to(m) # bulunduğum yerden daire çizer
+
+e5=df.sort_values(by="mesafe").head(5) #en yakın 5 sb
+
+for i in range(5): #her birini haritaya ekliyorum
+  folium.Marker(location=e5[['latitude','longitude']].iloc[i]).add_to(m)
+
+m
+```
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/c6413231-3f09-4d69-abbb-9afe8fb0b5cc" />
+
+```python
+from folium import plugins
+
+h=folium.Map((me_lat,me_lon))
+
+plugins.MarkerCluster(df[['latitude','longitude']]).add_to(h)
+```
+
+<img width="634" alt="image" src="https://github.com/user-attachments/assets/61693af9-c5ee-445b-9791-c8432b6c9997" />
+
