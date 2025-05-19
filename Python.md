@@ -2095,8 +2095,10 @@ len(df) #997
 ```python
 df.size #9970
 ```
-
-
+### unique
+```python
+df['seniority_level'].unique()  #array(['Internship', 'Mid-Senior level', 'Entry level', 'Not Applicable','Associate', nan, 'Executive', 'Director'], dtype=object)
+```
 
 
 
