@@ -2077,3 +2077,4 @@ df=pd.read_csv('/content/1000_ml_jobs_us.csv')
 df.head()
 
 ```
+[1000_ml_jobs_us.csv](https://github.com/user-attachments/files/20279167/1000_ml_jobs_us.csv)
