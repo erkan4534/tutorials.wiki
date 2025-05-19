@@ -2268,4 +2268,32 @@ df[f1 & f2].to_xml('istfran.xml')
 
 ```
 
+```python
+#40.989165, 29.023859
+
+df['me_lon']=29.023859
+df['me_lat']=40.989165
+
+```
+
+```python
+df.info()
+```
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/9519af10-9d3e-4a9f-8118-eb55862b8571" />
+
+```python
+df['mesafe']=(((df['longitude']-df['me_lon'])**2)+((df['latitude']-df['me_lat'])**2))**0.5
+
+df['mesafe']=df['mesafe']*101
+```
+### sort_values
+
+```python
+df.sort_values(by='mesafe')
+```
+<img width="649" alt="image" src="https://github.com/user-attachments/assets/0244e261-7498-43b3-8582-c51f20ac994a" />
+
+
+
 
