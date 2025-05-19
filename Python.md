@@ -2112,3 +2112,15 @@ df['job_description_text'].values[0] #listenin birinci elemanını alır.
 ```
 
 <img width="887" alt="image" src="https://github.com/user-attachments/assets/24337716-fd12-4dc6-a3ad-4046ad756be1" />
+
+### contains
+
+```python
+df['job_description_text'].str.contains("$") #dolar işareti içeren text'leri yakalar
+```
+
+<img width="137" alt="image" src="https://github.com/user-attachments/assets/327ee041-b9b0-4920-986e-110e1258de32" />
+
+
+
+
