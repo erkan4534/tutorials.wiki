@@ -2223,3 +2223,33 @@ yillar + aylar
 ```
 
 <img width="417" alt="image" src="https://github.com/user-attachments/assets/2276a362-89bd-484b-b59a-65f5bacc5659" />
+
+<b>Örnek:</b>
+
+```python
+import pandas as pd
+import numpy as np
+
+df= pd.read_json('https://raw.githubusercontent.com/mmcloughlin/starbucks/refs/heads/master/locations.json')
+
+df.head()
+```
+
+<img width="383" alt="image" src="https://github.com/user-attachments/assets/a86e5d01-b9d8-4fd0-b3d6-6725f173574c" />
+
+```python
+df.shape #(25134, 6)
+```
+
+```python
+df['city'].value_counts()[:20]
+```
+
+<img width="79" alt="image" src="https://github.com/user-attachments/assets/14b10a1a-332c-4ef3-9faa-9947a44fa0ae" />
+
+
+
+
+
+
+
