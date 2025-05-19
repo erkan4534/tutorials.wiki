@@ -2078,26 +2078,20 @@ import numpy as np
 df=pd.read_csv('/content/1000_ml_jobs_us.csv')
 ```
 ### head
-
 ```python
 df.head()
 ```
 ![image](https://github.com/user-attachments/assets/43f3650e-51af-40a2-bd53-fde7ad850592)
 
 ### shape
-
 ```python
 df.shape #(997, 10)
 ```
-
 ### len
-
 ```python
 len(df) #997
 ```
-
 ### size
-
 ```python
 df.size #9970
 ```
