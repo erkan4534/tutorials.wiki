@@ -2199,3 +2199,14 @@ df['tech'].iloc[992]  #python,c++
 
 #992. index deki değeri verir
 ```
+
+### date_range
+
+```python
+import pandas as pd
+import numpy as np
+
+pd.read_xml("https://www.tcmb.gov.tr/kurlar/202102/15022021.xml")
+```
+<img width="875" alt="image" src="https://github.com/user-attachments/assets/518f72fc-4453-4801-b82a-ba1b3645c1b9" />
+
