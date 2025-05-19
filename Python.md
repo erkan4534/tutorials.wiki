@@ -2292,8 +2292,10 @@ df['mesafe']=df['mesafe']*101
 ```python
 df.sort_values(by='mesafe')
 ```
-<img width="649" alt="image" src="https://github.com/user-attachments/assets/0244e261-7498-43b3-8582-c51f20ac994a" />
+<img width="619" alt="image" src="https://github.com/user-attachments/assets/c8f87d04-bccb-45a0-8025-47889dbeb64a" />
 
-
-
+```python
+df.sort_values(by='mesafe', ascending=False)
+```
+<img width="619" alt="image" src="https://github.com/user-attachments/assets/1df1a1d4-7902-4cd9-ab3c-33b1c8d0a383" />
 
