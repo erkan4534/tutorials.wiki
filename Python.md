@@ -2155,3 +2155,5 @@ df["salary"]=df["job_description_text"].apply(getprice) #job_description_text de
 
 df.head()
 ```
+<img width="924" alt="image" src="https://github.com/user-attachments/assets/b44cfd35-c394-45e9-9d63-c4627f316e18" />
+
