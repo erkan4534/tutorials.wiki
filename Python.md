@@ -2099,6 +2099,10 @@ df.size #9970
 ```python
 df['seniority_level'].unique()  #array(['Internship', 'Mid-Senior level', 'Entry level', 'Not Applicable','Associate', nan, 'Executive', 'Director'], dtype=object)
 ```
-
+### value_counts
+```python
+df['seniority_level'].value_counts()
+```
+![image](https://github.com/user-attachments/assets/26c6651f-8d75-4919-af3e-5b58164ad157)
 
 
