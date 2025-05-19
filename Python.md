@@ -2068,13 +2068,21 @@ df=pd.read_html('https://tr.wikipedia.org/wiki/%C3%9Clkelerin_do%C4%9Furganl%C4%
 df.to_excel('dogum.xlsx')
 ```
 
+### head, shape, len, size, unique, value_counts, values, contains, isnumeric, flatten, date_range
+
+[1000_ml_jobs_us.csv](https://github.com/user-attachments/files/20279167/1000_ml_jobs_us.csv)
+
 ```python
 import pandas as pd
 import numpy as np
 
 df=pd.read_csv('/content/1000_ml_jobs_us.csv')
 
-df.head()
-
 ```
-[1000_ml_jobs_us.csv](https://github.com/user-attachments/files/20279167/1000_ml_jobs_us.csv)
+### head
+
+```python
+df.head()
+```
+![image](https://github.com/user-attachments/assets/43f3650e-51af-40a2-bd53-fde7ad850592)
+
