@@ -2184,7 +2184,7 @@ df['tech'].value_counts().head(10)
 ```python
 list(df['tech'].str.split(",",expand=True).values.flatten()).count("python") #752
 
-#tect kolonu string'e çevriliyor sonra split ile ayrılıyor ve value ile numpy listeye döndürülüyor ardından flatten ile düzleştirilerek tek listeye dönüşütürülüyor sonra da liste ile python listesine döndürülüyor son olarak da count ile sayım yapılıyor
+#tech kolonu string'e çevriliyor, sonra split ile ayrılıyor. values ile NumPy dizisine dönüştürülüyor, ardından flatten ile düzleştirilerek tek boyutlu hale geliyor. Sonra list ile Python listesine dönüştürülüyor ve count ile "python" kelimesinin kaç kez geçtiği sayılıyor.
 
 ```
 ```python
