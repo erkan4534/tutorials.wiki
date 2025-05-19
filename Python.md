@@ -2185,3 +2185,8 @@ df['tech'].value_counts().head(10)
 list(df['tech'].str.split(",",expand=True).values.flatten()).count("python") #752
 
 ```
+```python
+x = np.array([[1,2,3],[4,5,6],[7,8,9]])
+
+x.flatten()  #array([1, 2, 3, 4, 5, 6, 7, 8, 9])
+```
