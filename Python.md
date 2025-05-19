@@ -2192,3 +2192,10 @@ x = np.array([[1,2,3],[4,5,6],[7,8,9]])
 
 x.flatten()  #array([1, 2, 3, 4, 5, 6, 7, 8, 9])
 ```
+
+### iloc
+```python
+df['tech'].iloc[992]  #python,c++
+
+#992. index deki değeri verir
+```
