@@ -2105,4 +2105,10 @@ df['seniority_level'].value_counts()
 ```
 ![image](https://github.com/user-attachments/assets/26c6651f-8d75-4919-af3e-5b58164ad157)
 
+### values
 
+```python
+df['job_description_text'].values[0] #listenin birinci elemanını alır.
+```
+
+<img width="887" alt="image" src="https://github.com/user-attachments/assets/24337716-fd12-4dc6-a3ad-4046ad756be1" />
