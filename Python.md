@@ -2201,7 +2201,16 @@ df['tech'].iloc[992]  #python,c++
 ```
 
 <p><b>iloc[0]</b>  İlk satırı Pandas Series olarak döner.</p>
-<p><b>iloc[:1]</b> İlk satırı Pandas DataFrame olarak döner.</p>
+
+<p><b>iloc[:1]</b> İlk satırı Pandas DataFrame olarak döner.iloc[0:1] ifadesi eşdeğerdir.</p>
+
+```python
+import yfinance as yf #pip install yfinance
+
+btc=yf.download('BTC-USD','2002-01-01','2025-05-12',multi_level_index=False)
+print(type(btc.loc['2020-03-27']))      # pandas.Series
+print(type(btc.loc[['2020-03-27']]))    # pandas.DataFrame
+```
 
 
 ### date_range
