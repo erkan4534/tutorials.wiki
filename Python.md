@@ -2199,6 +2199,19 @@ df['tech'].iloc[992]  #python,c++
 
 #992. index deki değeri verir
 ```
+```html
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+İfade | Açıklama | Dönen Tip
+-- | -- | --
+iloc[0] | İlk satırı Series olarak döner | pd.Series
+iloc[:1] | İlk satırı DataFrame olarak döner | pd.DataFrame
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+```
 
 ### date_range
 
