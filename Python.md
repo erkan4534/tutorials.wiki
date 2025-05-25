@@ -2200,8 +2200,8 @@ df['tech'].iloc[992]  #python,c++
 #992. index deki değeri verir
 ```
 
-<p>iloc[0]  İlk satırı Pandas Series olarak döner.</p>
-<p>iloc[:1] | İlk satırı Pandas DataFrame olarak döner.</p>
+<p><b>iloc[0]</b>  İlk satırı Pandas Series olarak döner.</p>
+<p><b>iloc[:1]</b> İlk satırı Pandas DataFrame olarak döner.</p>
 
 
 ### date_range
