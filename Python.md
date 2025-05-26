@@ -2342,6 +2342,45 @@ plugins.MarkerCluster(df[['latitude','longitude']]).add_to(h)
 
 <img width="634" alt="image" src="https://github.com/user-attachments/assets/61693af9-c5ee-445b-9791-c8432b6c9997" />
 
+### yfinance
+
+pip install yfinance
+
+```python
+import yfinance as yf
+
+bim=yf.download('BIMAS.IS','2002-01-01','2025-05-12',multi_level_index=False)
+tur=yf.download('TRY=X','2002-01-01','2025-05-12',multi_level_index=False)
+tes=yf.download('TSLA','2002-01-01','2025-05-12',multi_level_index=False)
+btc=yf.download('BTC-USD','2002-01-01','2025-05-12',multi_level_index=False)
+gld=yf.download('GC=F','2002-01-01','2025-05-12',multi_level_index=False)
+
+gld
+```
+<img width="406" alt="image" src="https://github.com/user-attachments/assets/ec93852f-893b-4fc5-8c65-ea133057af89" />
+
+```python
+gld.index
+```
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/5ce85d60-a0f9-4723-bf96-926ebe8c8b22" />
+
+```python
+mind=gld.index.min()
+maxd=gld.index.max()
+```
+
+```python
+mind
+```
+<img width="196" alt="image" src="https://github.com/user-attachments/assets/b8ac2e53-b985-4d81-936d-02a07a29a636" />
+
+```python
+maxd
+```
+<img width="191" alt="image" src="https://github.com/user-attachments/assets/26b3a990-c049-4f3d-8e44-9a62e7a21e01" />
+
+
+
 ### Yatırım araçlarının yıllara göre dağılım uygulaması
 
 ```python
