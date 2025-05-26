@@ -2482,7 +2482,6 @@ st.write(s)
 
 <img width="1265" alt="image" src="https://github.com/user-attachments/assets/24459da4-e10b-4aae-9805-9c8996f59589" />
 
-
 ### Tcmb ye göre kurların dağılımı
 
 Not:Uygulamada bazı hatalar var 
@@ -2521,3 +2520,40 @@ for d in dates:
       except:
         pass
 ```
+
+### pyplot
+
+```python
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df=pd.read_json('https://raw.githubusercontent.com/mmcloughlin/starbucks/refs/heads/master/locations.json')
+
+```
+
+```python
+df.head()
+```
+
+<img width="422" alt="image" src="https://github.com/user-attachments/assets/8c7ac23a-9d6b-4bc1-bcce-ec6817af60e4" />
+
+```python
+with plt.xkcd():
+    vc=df['country'].value_counts()
+    vc=vc.iloc[:10]
+    plt.style.use("ggplot")
+    plt.figure(figsize=(16,6))
+
+    renkler=(["grey"]*8)+["red"]+["grey"]
+
+    plt.bar(vc.index,vc.values,color=renkler)
+    plt.title("Ülkelerdeki Starbucks Sayısı")
+    plt.xlabel("Ülke")
+    plt.ylabel("Starbucks Sayısı")
+    plt.savefig("starbucks.png")
+    plt.show()
+```
+
+<img width="1126" alt="image" src="https://github.com/user-attachments/assets/db652f8e-7cef-4286-b1d1-8d0aaa22b52b" />
+
