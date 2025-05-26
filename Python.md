@@ -2031,6 +2031,20 @@ np.load('test.npz')['arr_0']
 ```
 ![image](https://github.com/user-attachments/assets/46231d83-4964-4fe5-aa40-18bf0fea18d2)
 
+### datetime and today
+
+```python
+from datetime import date
+
+bugun=date.today()
+
+```
+```python
+bugun
+```
+<img width="160" alt="image" src="https://github.com/user-attachments/assets/d122baa2-13e7-44df-9512-f031cfc95fa2" />
+
+
 ## Pandas
 
 ```python
