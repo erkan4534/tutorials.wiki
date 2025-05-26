@@ -2426,7 +2426,7 @@ st.write(s)
 #for a,b in s:
 #    st.write(a,b)
 ```
-### tcmb ye göre kurların dağılımı
+### Tcmb ye göre kurların dağılımı
 
 Not:Uygulamada bazı hatalar var 
 
