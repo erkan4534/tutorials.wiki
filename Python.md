@@ -2342,3 +2342,87 @@ plugins.MarkerCluster(df[['latitude','longitude']]).add_to(h)
 
 <img width="634" alt="image" src="https://github.com/user-attachments/assets/61693af9-c5ee-445b-9791-c8432b6c9997" />
 
+### Yatırım araçlarının yıllara göre dağılım uygulaması
+
+```python
+import pandas as pd
+import streamlit as st
+import sqlite3
+import yfinance as yf
+
+st.markdown(
+    """
+     <style>
+       .appview-container{
+        background-color:deeppink!important
+       }
+     </style>
+    """,unsafe_allow_html=True
+)
+
+conn = sqlite3.connect('yusuf.db')
+c=conn.cursor()
+
+c.execute("CREATE TABLE IF NOT EXISTS arac(isim TEXT,kod TEXT UNIQUE)")
+conn.commit()
+
+def aracEkle(isim,kod):
+    conn=sqlite3.connect('yusuf.db')
+    c=conn.cursor()
+    c.execute("INSERT OR IGNORE INTO arac VALUES(?,?)",(isim,kod))
+    conn.commit()
+
+def araclar(isim=False,kod=False):
+    conn = sqlite3.connect('yusuf.db')
+    c = conn.cursor()
+    c.execute("SELECT * FROM arac")
+    veri=c.fetchall()
+    df=pd.DataFrame(veri,columns=['isim','kod'])
+    if isim:
+        return df['isim'].values
+    elif kod:
+        return df['kod'].values
+    return df
+
+def aracfiyatlar(isimler,tarih,para):
+    conn = sqlite3.connect('yusuf.db')
+    c = conn.cursor()
+    kodlar=[]
+    for i in isimler:
+        c.execute("SELECT kod FROM arac WHERE isim=?",(i,))
+        kodlar.append(c.fetchone()[0])
+
+    fiyatlar=[]
+    for k in kodlar:
+        sonuc=yf.download(k,tarih,multi_level_index=False)
+        f1=list(sonuc['Close'])[0]
+        f2=list(sonuc['Close'])[-1]
+        fiyatlar.append(f2/f1*para)
+
+    return isimler,fiyatlar
+
+
+
+with st.sidebar.form('aracekle',clear_on_submit=True):
+    isim=st.text_input("Yatırım Aracı İsmi")
+    kod = st.text_input("Yatırım Aracı Kodu")
+    btn = st.form_submit_button("Ekle")
+
+    if btn:
+        aracEkle(isim, kod)
+        st.success("Başarılı Bir Şekilde Eklendi")
+
+st.sidebar.table(araclar())
+
+
+isimler=st.multiselect("Yatırım Aracı Seç",list(araclar(isim=True)))
+starih=st.date_input("Yatırım Başlangıç Tarihi")
+para=st.number_input("Ne kadar Yatırdın",value=100)
+
+s=aracfiyatlar(isimler,starih,para)
+
+st.write(s)
+
+#for a,b in s:
+#    st.write(a,b)
+```
