@@ -2426,3 +2426,41 @@ st.write(s)
 #for a,b in s:
 #    st.write(a,b)
 ```
+### tcmb ye göre kurların dağılımı
+
+Not:Uygulamada bazı hatalar var 
+
+```python
+import pandas as pd
+import numpy as np
+import requests
+import time
+
+dates=pd.date_range('2002-01-01','2025-05-12')
+
+df=pd.read_xml("https://www.tcmb.gov.tr/kurlar/202403/21032024.xml")
+df= df[['Kod','ForexBuying']]
+df=pd.DataFrame(columns=df['Kod'],index=dates)
+
+for d in dates:
+    gun=str(d.day)
+    ay=str(d.month)
+    yil=str(d.year)
+
+    if len(gun)==1:
+      gun="0"+gun
+
+    if len(ay)==1:
+      ay="0"+ay
+
+    url=f"https://www.tcmb.gov.tr/kurlar/{yil}{ay}/{gun}{ay}{yil}.xml"
+    r = requests.get(url)
+
+    if r.status_code==200:
+      try:
+        gundf=pd.read_xml(url)
+        df.loc[d]=gundf['ForexBuying'].values
+        time.sleep(0.1)
+      except:
+        pass
+```
