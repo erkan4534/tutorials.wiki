@@ -2479,6 +2479,10 @@ st.write(s)
 #for a,b in s:
 #    st.write(a,b)
 ```
+
+<img width="1265" alt="image" src="https://github.com/user-attachments/assets/24459da4-e10b-4aae-9805-9c8996f59589" />
+
+
 ### Tcmb ye göre kurların dağılımı
 
 Not:Uygulamada bazı hatalar var 
