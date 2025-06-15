@@ -2605,6 +2605,57 @@ qt = df[filtre]
 <p>Örnek: [False, True, False, True, ...] şeklinde olur.</p>
 <p>qt = df[filtre] Bu satır, True olan satırları seçer ve yeni bir DataFrame (qt) oluşturur.</p>
 
+```python
+df2007 = df[df['Date']==2003]
+df2007['Title'].unique()
+```
+
+```python
+df[(df['Date'] >= 2003) & (df['Date'] <= 2010)]
+```
+
+#### unique
+
+<p>Aynı ismi taşıyan filmleri sadece bir kez döndürür.Çıktı NumPy array olur.</p>
+
+```python
+qt['Title'].unique()
+```
+
+#### value_counts
+
+<p>Quentin Tarantino'nun yönettiği filmler arasında hangi filmin kaç kez geçtiğini (kaç satırda yer aldığını) gösterir.</p>
+
+```python
+qt['Title'].value_counts()
+```
+
+#### lower
+
+DataFrame'indeki "Title" sütunundaki tüm metinleri küçük harfe çevirir.
+
+```python
+df['Title'].str.lower()
+```
+
+#### contains
+
+<p>DataFrame'indeki "Title" sütununda "Love" kelimesi geçen tüm satırları filtreleyip döndürür.</p>
+
+```python
+df[df['Title'].str.contains('Love')].shape
+```
+#### sort_values
+
+<p>DataFrame'i sıralamak için kullanılır.</p>
+
+```python
+f1 = df['Date']>2005
+f2 = df['Date']<2010
+
+df[f1&f2].sort_values(by=['Rating','Gross'],ascending=False)
+```
+
 ### pyplot
 
 ```python
