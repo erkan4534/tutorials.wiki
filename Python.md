@@ -2575,6 +2575,7 @@ df2.head()
 
 #### iloc
 <p>DataFrame'deki 5. satırdan başlayıp 12. satıra kadar olan (12 dahil değil) satırları konuma (index sırasına) göre döndürür.</p>
+
 ```python
 df.iloc[5:12]
 ```
@@ -2589,9 +2590,9 @@ df.loc[4000:5000]
 
 #### filtre
 <p>DataFrame içinde "Director" sütununda "Quentin Tarantino" olan satırları filtreleyip qt adlı yeni bir DataFrame'e atar.</p>
+
 ```python
 filtre=df['Director']=="Quentin Tarantino"
-
 qt = df[filtre]
 ```
 <p>Bu satır, bir boolean seri oluşturur.</p>
