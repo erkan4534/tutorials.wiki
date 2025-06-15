@@ -2534,18 +2534,21 @@ df.head()
 
 #### tail
 <p>Son dört kaydı getirir.</p>
+
 ```python
 df.tail(4) 
 ```
 
 #### sample
 <p>DataFrame'den rastgele 7 satır seçer ve döndürür.</p>
+
 ```python
 df.sample(7) 
 ```
 
 #### columns 
 <p>DataFrame'deki tüm sütun adlarını verir.</p>
+
 ```python
 df.columns 
 ```
@@ -2553,6 +2556,7 @@ df.columns
 
 #### values
 <p>Pandas DataFrame'deki verileri NumPy dizisi (array) olarak verir.</p>
+
 ```python
 df.values 
 ```
@@ -2560,6 +2564,7 @@ df.values
 
 #### index
 <p>Pandas DataFrame'deki satırların indeks (index) bilgisini verir.</p>
+
 ```python
 df.index
 ```
