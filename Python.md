@@ -2810,4 +2810,15 @@ plt.plot(dfgr.index,dfgr['AveragePrice'])
 
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/b4492952-0ed7-4256-937c-379eafd02efa" />
 
+<p>Date sütununu kullanarak her ayın son gününe göre gruplar.(ME: Month End)</p>
+
+```python
+df.groupby(pd.Grouper(key="Date", freq="ME")).mean(numeric_only=True) 
+```
+
+<p>Date sütununu kullanarak,3 aylık periyotlarla (her 3 ayın son günü) gruplar,Her periyot için sayısal sütunların ortalamasını alır.</p>
+
+```python
+df.groupby(pd.Grouper(key="Date",freq="3ME")).mean(numeric_only=True)
+```
 
