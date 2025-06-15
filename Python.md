@@ -2520,7 +2520,9 @@ for d in dates:
       except:
         pass
 ```
+### Pandas Function 2
 
+<b>Örnek:</b> Aşağıdaki foksiyonlar aşağıdaki kaggle link'indeki dataya göre yapılmıştır.
 
 https://www.kaggle.com/code/erkanyildirim/notebook548b24d3bb/edit/run/237084485
 
@@ -2529,7 +2531,6 @@ df=pd.read_csv('/kaggle/input/imdb-top-250-lists-1996-2020/imdbTop250.csv')
 df.head()
 ```
 <img width="773" alt="image" src="https://github.com/user-attachments/assets/11c8057d-43aa-4b48-bccd-c1e6790b31f5" />
-
 
 
 #### tail
@@ -2603,8 +2604,6 @@ qt = df[filtre]
 <p>Bu satır, bir boolean seri oluşturur.</p>
 <p>Örnek: [False, True, False, True, ...] şeklinde olur.</p>
 <p>qt = df[filtre] Bu satır, True olan satırları seçer ve yeni bir DataFrame (qt) oluşturur.</p>
-
-
 
 ### pyplot
 
