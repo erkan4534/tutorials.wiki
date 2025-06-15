@@ -2520,7 +2520,17 @@ for d in dates:
       except:
         pass
 ```
+
+
 https://www.kaggle.com/code/erkanyildirim/notebook548b24d3bb/edit/run/237084485
+
+```python
+df=pd.read_csv('/kaggle/input/imdb-top-250-lists-1996-2020/imdbTop250.csv')
+df.head()
+```
+<img width="773" alt="image" src="https://github.com/user-attachments/assets/11c8057d-43aa-4b48-bccd-c1e6790b31f5" />
+
+
 
 #### tail
 <p>Son dört kaydı getirir.</p>
@@ -2555,6 +2565,38 @@ df.index
 ```
 <img width="254" alt="image" src="https://github.com/user-attachments/assets/7d5bcbee-4363-4e3e-b5c7-bbe6c567b12f" />
 
+#### DataFrame deki belirli sütünları alma
+
+```python
+df2= df[["Title","Date","Rating","Votes","Gross","Director"]]
+df2.head()
+```
+<img width="428" alt="image" src="https://github.com/user-attachments/assets/edcec7d7-7f5a-475b-b208-1c3cede0b352" />
+
+#### iloc
+<p>DataFrame'deki 5. satırdan başlayıp 12. satıra kadar olan (12 dahil değil) satırları konuma (index sırasına) göre döndürür.</p>
+```python
+df.iloc[5:12]
+```
+<img width="796" alt="image" src="https://github.com/user-attachments/assets/6f617256-e74f-4662-9939-ea4ac0280f56" />
+
+#### loc
+<p>pandas DataFrame'den etiketlere (index değerlerine) göre 4000 ile 5000 arasındaki satırları getirir. Bu aralıkta hem başlangıç hem bitiş dahil edilir.</p>
+
+```python
+df.loc[4000:5000]
+```
+
+#### filtre
+<p>DataFrame içinde "Director" sütununda "Quentin Tarantino" olan satırları filtreleyip qt adlı yeni bir DataFrame'e atar.</p>
+```python
+filtre=df['Director']=="Quentin Tarantino"
+
+qt = df[filtre]
+```
+<p>Bu satır, bir boolean seri oluşturur.</p>
+<p>Örnek: [False, True, False, True, ...] şeklinde olur.</p>
+<p>qt = df[filtre] Bu satır, True olan satırları seçer ve yeni bir DataFrame (qt) oluşturur.</p>
 
 
 
