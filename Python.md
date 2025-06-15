@@ -2520,6 +2520,43 @@ for d in dates:
       except:
         pass
 ```
+https://www.kaggle.com/code/erkanyildirim/notebook548b24d3bb/edit/run/237084485
+
+#### tail
+<p>Son dört kaydı getirir.</p>
+```python
+df.tail(4) 
+```
+
+#### sample
+<p>DataFrame'den rastgele 7 satır seçer ve döndürür.</p>
+```python
+df.sample(7) 
+```
+
+#### columns 
+<p>DataFrame'deki tüm sütun adlarını verir.</p>
+```python
+df.columns 
+```
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/dd75e0ea-cc69-4625-a6e5-19360f56ab10" />
+
+#### values
+<p>Pandas DataFrame'deki verileri NumPy dizisi (array) olarak verir.</p>
+```python
+df.values 
+```
+<img width="394" alt="image" src="https://github.com/user-attachments/assets/2461f4e7-9972-462b-bdb5-136923831cf0" />
+
+#### index
+<p>Pandas DataFrame'deki satırların indeks (index) bilgisini verir.</p>
+```python
+df.index
+```
+<img width="254" alt="image" src="https://github.com/user-attachments/assets/7d5bcbee-4363-4e3e-b5c7-bbe6c567b12f" />
+
+
+
 
 ### pyplot
 
