@@ -2767,4 +2767,32 @@ plt.show()
 
 <b>Örnek:</b>
 
+https://www.kaggle.com/code/erkanyildirim/notebook937b44d23b/edit
+
+```python
+df= pd.read_csv("/kaggle/input/avocado-prices/avocado.csv")
+df.head()
+```
+<img width="788" alt="image" src="https://github.com/user-attachments/assets/d7b2f913-32b2-4909-8ba6-f8247380e607" />
+
+```python
+dfc=df[(df['type']=="conventional") & (df['region']=="Albany")]
+dfc=df[(df['type']=="conventional") & (df['region']=="Atlanta")]
+```
+
+```python
+plt.plot(dfc['Date'],dfc['AveragePrice'])
+plt.show()
+```
+<img width="407" alt="image" src="https://github.com/user-attachments/assets/0ce147a5-f066-46f2-934a-b5a1b7bf500b" />
+
+```python
+df['Date']=pd.to_datetime(df['Date'])
+dfc['Date']=pd.to_datetime(dfc['Date'])
+```
+
+plt.plot(dfc['Date'],dfc['AveragePrice'])
+plt.show()
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/53879375-7837-4c40-a3b2-4e842c87eb1d" />
 
