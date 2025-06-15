@@ -2557,3 +2557,77 @@ with plt.xkcd():
 
 <img width="1126" alt="image" src="https://github.com/user-attachments/assets/db652f8e-7cef-4286-b1d1-8d0aaa22b52b" />
 
+
+```python
+df=pd.read_html('https://tr.wikipedia.org/wiki/%C3%9Clkelerin_do%C4%9Furganl%C4%B1k_oran%C4%B1na_g%C3%B6re_s%C4%B1ralan%C4%B1%C5%9F%C4%B1')[0]
+
+#read_html web sitesindeki table'ları DataFrame olarak listeler.
+
+```
+```python
+df.info()
+```
+<img width="314" alt="image" src="https://github.com/user-attachments/assets/a8b76f42-fa51-4fb5-83f2-117d638f8dfa" />
+
+```python
+df
+```
+<img width="607" alt="image" src="https://github.com/user-attachments/assets/9e991dfa-3307-4729-988f-4e3a907e4120" />
+
+```python
+df.columns=["sira","ulke","2000","2008"] #columns ile kolon adları değiştirilir
+```
+
+```python
+vc = df['2008'].value_counts()
+print(vc.to_string())
+```
+
+<img width="218" alt="image" src="https://github.com/user-attachments/assets/59a05764-87a0-4db1-9dec-41b57b684212" />
+
+```python
+df['2000']=df['2000'].str.replace("-","0")
+df['2008']=df['2008'].str.replace("-","0")
+
+df['2000']=df['2000'].str.replace("[kaynak belirtilmeli]","")
+df['2008']=df['2008'].str.replace("[kaynak belirtilmeli]","")
+
+df['2000']=df['2000'].str.replace(" (2004)","")
+df['2008']=df['2008'].str.replace(" (2004)","")
+
+df['2000']=df['2000'].str.replace(" (2005)","")
+df['2008']=df['2008'].str.replace(" (2005)","")
+
+df['2000']=df['2000'].str.replace(" (in 2004)","")
+df['2008']=df['2008'].str.replace(" (in 2004)","")
+
+df[['2000','2008']]=df[['2000','2008']].astype("float32") #2000 ve 2008 sütünlarını float32 ye çevirir.
+
+df['fark']=(df['2008']-df['2000'])/df['2008']*100
+
+df['mutlak']=df['fark'].abs() #mutlak değer.
+
+df=df[(df['2000']!=0) & (df['2008']!=0)]
+```
+
+```python
+df
+```
+
+<img width="359" alt="image" src="https://github.com/user-attachments/assets/bd380b7f-0bad-4b7e-9dbc-694fdaca7213" />
+
+```python
+df=df.sort_values(by="mutlak",ascending=False)
+
+s=df.sample(15)
+
+plt.style.use("ggplot")
+plt.figure(figsize=(16,6))
+plt.bar(s['ulke'],s['fark'])
+plt.xticks(rotation=60)
+plt.show()
+```
+
+<img width="783" alt="image" src="https://github.com/user-attachments/assets/7c1d335d-0f8b-4c96-b43d-86fa096d2af1" />
+
+
