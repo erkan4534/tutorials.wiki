@@ -2798,3 +2798,16 @@ plt.show()
 
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/53879375-7837-4c40-a3b2-4e842c87eb1d" />
 
+```python
+df.groupby(by="year").mean(numeric_only=True) #Yıllara göre gruplayıp ortalamasını verir.
+```
+<img width="682" alt="image" src="https://github.com/user-attachments/assets/a503f44d-e622-47a4-a3ef-7762634a18d7" />
+
+```python
+dfgr=df.groupby(by="year").mean(numeric_only=True)
+plt.plot(dfgr.index,dfgr['AveragePrice'])
+```
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/b4492952-0ed7-4256-937c-379eafd02efa" />
+
+
