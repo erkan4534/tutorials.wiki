@@ -2821,4 +2821,5 @@ df.groupby(pd.Grouper(key="Date", freq="ME")).mean(numeric_only=True)
 ```python
 df.groupby(pd.Grouper(key="Date",freq="3ME")).mean(numeric_only=True)
 ```
+<img width="653" alt="image" src="https://github.com/user-attachments/assets/1a9f7541-f6bd-485d-b27f-7afcea8c77a4" />
 
