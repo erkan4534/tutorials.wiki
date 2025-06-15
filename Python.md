@@ -2791,8 +2791,10 @@ df['Date']=pd.to_datetime(df['Date'])
 dfc['Date']=pd.to_datetime(dfc['Date'])
 ```
 
+```python
 plt.plot(dfc['Date'],dfc['AveragePrice'])
 plt.show()
+```
 
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/53879375-7837-4c40-a3b2-4e842c87eb1d" />
 
