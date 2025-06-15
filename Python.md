@@ -2765,4 +2765,6 @@ plt.show()
 
 <img width="783" alt="image" src="https://github.com/user-attachments/assets/7c1d335d-0f8b-4c96-b43d-86fa096d2af1" />
 
+<b>Örnek:</b>
+
 
