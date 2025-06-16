@@ -2823,3 +2823,47 @@ df.groupby(pd.Grouper(key="Date",freq="3ME")).mean(numeric_only=True)
 ```
 <img width="653" alt="image" src="https://github.com/user-attachments/assets/1a9f7541-f6bd-485d-b27f-7afcea8c77a4" />
 
+### missingno
+
+<b>Örnek:</b>
+
+https://www.kaggle.com/code/erkanyildirim/turkey-company
+
+<b>!pip install missingno</b>
+
+```python
+import numpy as np 
+import pandas as pd 
+import missingno as msn
+
+df=pd.read_csv('/kaggle/input/bigpicture-company-dataset/companies-2023-q4-sm.csv')
+df.head(30)
+```
+<img width="389" alt="image" src="https://github.com/user-attachments/assets/7d7e40a0-455e-4a8f-9a53-2a076671e0a2" />
+
+```python
+df.shape #(17154017, 10)
+```
+```python
+msn.bar(df)
+```
+<img width="398" alt="image" src="https://github.com/user-attachments/assets/3a4bc0e6-e893-45c3-831d-2a6dccfd3008" />
+
+```python
+msn.matrix(df)
+```
+<img width="380" alt="image" src="https://github.com/user-attachments/assets/3c152a80-3202-4a41-9038-b597c05e38bf" />
+
+```python
+msn.heatmap(df)
+```
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/02118bd3-b771-47a8-a9b1-82cd2c271bb7" />
+
+```python
+df[df['country_code']=='TR'].value_counts()
+tr = df[df['country_code'].str.strip().str.upper() == 'TR']
+tr['city'].value_counts()
+```
+
+
+
