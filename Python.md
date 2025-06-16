@@ -2933,5 +2933,5 @@ plt.show()
 
 <img width="332" alt="image" src="https://github.com/user-attachments/assets/f70d4bdb-c4fa-449e-a097-9955c3f971fd" />
 
-
-
+<p>Pie için bir başka örnek aşağıdaki link den görebilirsiniz.</p>
+https://www.kaggle.com/code/erkanyildirim/himalayan-pie-charts
