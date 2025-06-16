@@ -2885,3 +2885,53 @@ tr.to_csv('tr.company.csv')
 ```python
 tr.to_excel('tr.company.csv')
 ```
+### pie
+
+https://www.kaggle.com/code/erkanyildirim/pie-chart-for-restorant
+
+```python
+import numpy as np 
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df=pd.read_csv('/kaggle/input/global-street-food-dataset/global_street_food.csv')
+```
+
+```python
+df
+```
+<img width="401" alt="image" src="https://github.com/user-attachments/assets/fb745be0-6863-4560-a0c1-ea93cb8750f1" />
+
+```python
+ulkeler=df['Country'].value_counts()
+```
+
+```python
+ulkeler.values
+```
+
+<img width="293" alt="image" src="https://github.com/user-attachments/assets/97ff929f-adaf-40e5-97be-f806f818b0a0" />
+
+```python
+ulkeler.index
+```
+<img width="286" alt="image" src="https://github.com/user-attachments/assets/91e12b72-bc06-49f4-b57c-cd62e54f193d" />
+
+```python
+plt.figure(figsize=(16,16))
+plt.pie(ulkeler.values,labels=ulkeler.index,autopct='%1.1f%%')
+plt.show()
+```
+
+<img width="323" alt="image" src="https://github.com/user-attachments/assets/23c7b9df-9117-4cc0-ad13-9fad64ff6b41" />
+
+```python
+plt.figure(figsize=(16,16))
+plt.pie(ulkeler.values,labels=ulkeler.index,autopct='%1.1f%%',explode=[0,0,0,0,0.2,0,0,0,0,0,0])
+plt.show()
+```
+
+<img width="332" alt="image" src="https://github.com/user-attachments/assets/f70d4bdb-c4fa-449e-a097-9955c3f971fd" />
+
+
+
