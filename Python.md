@@ -2935,3 +2935,49 @@ plt.show()
 
 <p>Pie için bir başka örnek aşağıdaki link den görebilirsiniz.</p>
 https://www.kaggle.com/code/erkanyildirim/himalayan-pie-charts
+
+### LinearRegression
+
+https://www.kaggle.com/code/erkanyildirim/student-predict-linearregressi
+
+```python
+import numpy as np 
+import pandas as pd
+import matplotlib.pyplot as plt
+
+from sklearn.linear_model import LinearRegression
+```
+
+```python
+df=pd.read_csv('/kaggle/input/student-score-suitable-for-linear-regression/rounded_hours_student_scores.csv')
+```
+
+```python
+df
+```
+
+<img width="139" alt="image" src="https://github.com/user-attachments/assets/cc6ff6f9-6c45-4c87-9eba-2bbd88568a11" />
+
+```python
+plt.scatter(df['Hours'],df['Scores'])
+```
+
+<img width="281" alt="image" src="https://github.com/user-attachments/assets/485c2f95-034a-423f-8408-26331e7cac41" />
+
+```python
+#y=ax+b  ---------->y
+#y= a.x + a1.x+a2.x+b
+
+lr=LinearRegression()
+y = df['Scores']
+x = df[['Hours']]
+
+model=lr.fit(x,y)
+#fit ogrenmek demektir.
+
+model.predict([[5]])
+```
+
+```python
+model.score(x,y) #0.6374231952355651
+```
