@@ -2859,11 +2859,17 @@ msn.heatmap(df)
 ```
 <img width="386" alt="image" src="https://github.com/user-attachments/assets/02118bd3-b771-47a8-a9b1-82cd2c271bb7" />
 
+#### strip
+
+<p>String'in önündeki ve sonunda boşlukları temizler</p>
+
 ```python
 df[df['country_code']=='TR'].value_counts()
 tr = df[df['country_code'].str.strip().str.upper() == 'TR']
 tr['city'].value_counts()
 ```
+<img width="159" alt="image" src="https://github.com/user-attachments/assets/c85a804b-7715-4c7e-beac-df5b2511a1a6" />
+
 
 #### to_csv
 
