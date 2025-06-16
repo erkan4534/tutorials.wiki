@@ -2864,7 +2864,6 @@ msn.heatmap(df)
 <p>String'in önündeki ve sonunda boşlukları temizler</p>
 
 ```python
-df[df['country_code']=='TR'].value_counts()
 tr = df[df['country_code'].str.strip().str.upper() == 'TR']
 tr['city'].value_counts()
 ```
