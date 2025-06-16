@@ -2865,5 +2865,18 @@ tr = df[df['country_code'].str.strip().str.upper() == 'TR']
 tr['city'].value_counts()
 ```
 
+#### to_csv
 
+<p>to_csv fonksiyonu datayı cvs olarka kaydetmeye yarar.</p>
 
+```python
+tr.to_csv('tr.company.csv')
+```
+
+#### to_excel
+
+<p>to_excel fonksiyonu datayı excel olarka kaydetmeye yarar.</p>
+
+```python
+tr.to_excel('tr.company.csv')
+```
