@@ -2981,3 +2981,21 @@ model.predict([[5]])
 ```python
 model.score(x,y) #0.6374231952355651
 ```
+
+```python
+df['tahmin']=model.predict(df[['Hours']])
+df
+```
+<img width="106" alt="image" src="https://github.com/user-attachments/assets/041f4ac3-0561-4b7c-8c9d-a81d67c94d91" />
+
+```python
+plt.figure(figsize=(16,6))
+plt.style.use("fivethirtyeight")
+plt.scatter(df['Hours'],df['Scores'])
+plt.plot(df['Hours'],df['tahmin'])
+plt.xlabel("Çalışma Saati")
+plt.ylabel("Puan")
+plt.show()
+```
+
+<img width="620" alt="image" src="https://github.com/user-attachments/assets/fece3d53-9ec9-4819-acdd-0b3126459c1b" />
