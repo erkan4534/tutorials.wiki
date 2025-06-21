@@ -2936,6 +2936,7 @@ plt.show()
 <p>Pie için bir başka örnek aşağıdaki link den görebilirsiniz.</p>
 https://www.kaggle.com/code/erkanyildirim/himalayan-pie-charts
 
+
 ### LinearRegression
 
 https://www.kaggle.com/code/erkanyildirim/student-predict-linearregressi
