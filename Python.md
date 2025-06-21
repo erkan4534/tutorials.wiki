@@ -3000,3 +3000,61 @@ plt.show()
 ```
 
 <img width="620" alt="image" src="https://github.com/user-attachments/assets/fece3d53-9ec9-4819-acdd-0b3126459c1b" />
+
+<b>Örnek:</b>
+
+[https://www.kaggle.com/code/erkanyildirim/audi-a1-price](https://www.kaggle.com/code/erkanyildirim/audi-a1-price)
+
+```python
+import numpy as np # linear algebra
+import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+from sklearn.linear_model import LinearRegression
+
+df= pd.read_csv('/kaggle/input/audi-a1-listings/Audi_A1_listings.csv')
+df=df[['Year','Mileage(miles)','Engine','PS','Number_of_Owners','Price(£)']]
+df['Engine']=df['Engine'].str.replace("L","")
+df['Engine']=pd.to_numeric(df['Engine'])
+df.columns=["yil","mil","motor","beygir","sahip","fiyat"]
+
+```
+
+```python
+df.sample()
+```
+<img width="313" alt="image" src="https://github.com/user-attachments/assets/08a193d7-b2bd-4ffb-8690-45f3547b18f3" />
+
+```python
+y=df['fiyat']
+x=df.drop(columns=['fiyat'])
+```
+
+```python
+x
+```
+
+<img width="268" alt="image" src="https://github.com/user-attachments/assets/0094c2e1-7363-45dc-8f73-b5c73348ecac" />
+
+```python
+lr = LinearRegression()
+model= lr.fit(x,y)
+model.score(x,y) #0.8853263831936202
+```
+
+```python
+model.predict([[2021,20000,1.0,95,1]]) #array([20500.52013234])
+```
+
+```python
+model.coef_
+```
+
+<img width="455" alt="image" src="https://github.com/user-attachments/assets/028d87f2-26f2-4799-a312-3a3b59c37bb6" />
+
+```python
+(model.coef_*np.array([2021,20000,1.0,95,1])).sum()+model.intercept_  #20500.520132342353
+```
+
+```python
+model.intercept_  #-3006215.705272692
+```
+
