@@ -3047,10 +3047,9 @@ model.predict([[2021,20000,1.0,95,1]]) #array([20500.52013234])
 <p><b>model.coef_</b> dizisi 𝑎𝑖 katsayılarınızı (slope’ları) tutar.
 <p><b>model.intercept_</b> ise sabit terimi b verir.
 
-Dolayısıyla çok değişkenli regresyonda tahmin formülünüz:
+<p>Regresyonda tahmin formülünüz:</b>
 
 <img width="219" alt="image" src="https://github.com/user-attachments/assets/25bbab69-3534-4d60-84c6-3a9e930e4c75" />
-
 
 ```python
 model.coef_
