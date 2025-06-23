@@ -3083,7 +3083,7 @@ df.head()
 
 ```python
 df=df.dropna()
-df=pd.get_dummies(df,columns=["Sex","BP","Cholesterol"],dtype=int,drop_first=True)
+df=pd.get_dummies(df,columns=["Sex","BP","Cholesterol"],dtype=int,drop_first=True) #drop_first aynı işlemi gören gereksiz sütünlar siler, gereksiz datalarda kurtulmuş oluruz
 ```
 
 ```python
