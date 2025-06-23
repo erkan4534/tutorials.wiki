@@ -3065,3 +3065,80 @@ model.coef_
 model.intercept_  #-3006215.705272692
 ```
 
+### DecisionTreeClassifier
+
+[https://www.kaggle.com/code/erkanyildirim/drug-estimation](https://www.kaggle.com/code/erkanyildirim/drug-estimation)
+
+```python
+import numpy as np 
+import pandas as pd
+
+df= pd.read_csv('/kaggle/input/drug-classification/drug200.csv')
+```
+
+```python
+df.head()
+```
+
+```python
+df.head()
+```
+<img width="304" alt="image" src="https://github.com/user-attachments/assets/fca28f71-b273-4395-adde-3e67b1745017" />
+
+```python
+df=df.dropna()
+df=pd.get_dummies(df,columns=["Sex","BP","Cholesterol"],dtype=int,drop_first=True)
+```
+
+<img width="431" alt="image" src="https://github.com/user-attachments/assets/b97cfb44-ab46-4b07-a888-8e0302de3e30" />
+
+```python
+from sklearn.model_selection import train_test_split
+from sklearn.tree import DecisionTreeClassifier
+```
+
+```python
+y=df['Drug']
+x=df.drop(columns=["Drug"])
+
+x_train,x_test,y_train,y_test=train_test_split(x,y,random_state=22,train_size=0.7)
+
+tree=DecisionTreeClassifier()
+model=tree.fit(x_train,y_train)
+model.score(x_test,y_test)
+```
+
+```python
+from sklearn.tree import export_graphviz
+import graphviz
+```
+
+```python
+dot_data=export_graphviz(tree,feature_names=x.columns,filled=True,class_names=tree.classes_)
+graph=graphviz.Source(dot_data)
+```
+
+```python
+graph
+```
+
+<img width="569" alt="image" src="https://github.com/user-attachments/assets/b06492fb-fc45-420f-aba7-ce5bdc76fd58" />
+
+```python
+df['Drug'].unique()
+```
+<img width="314" alt="image" src="https://github.com/user-attachments/assets/8b70351d-d451-4546-a753-a0d036d8c7dc" />
+
+```python
+x.head()
+```
+
+<img width="292" alt="image" src="https://github.com/user-attachments/assets/40663490-6c4e-40aa-a4a7-3b84d24f859f" />
+
+```python
+model.predict([[33,13,1,0,1,1]]) #array(['drugX'], dtype=object)
+```
+
+```python
+model.predict([[51,13,0,0,0,0]]) #array(['drugB'], dtype=object)
+```
