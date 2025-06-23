@@ -3086,6 +3086,10 @@ df=df.dropna()
 df=pd.get_dummies(df,columns=["Sex","BP","Cholesterol"],dtype=int,drop_first=True)
 ```
 
+```python
+x.head()
+```
+
 <img width="431" alt="image" src="https://github.com/user-attachments/assets/b97cfb44-ab46-4b07-a888-8e0302de3e30" />
 
 ```python
