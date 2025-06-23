@@ -3079,10 +3079,6 @@ df= pd.read_csv('/kaggle/input/drug-classification/drug200.csv')
 ```python
 df.head()
 ```
-
-```python
-df.head()
-```
 <img width="304" alt="image" src="https://github.com/user-attachments/assets/fca28f71-b273-4395-adde-3e67b1745017" />
 
 ```python
