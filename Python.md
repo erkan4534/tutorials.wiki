@@ -3067,6 +3067,51 @@ model.intercept_  #-3006215.705272692
 
 ### DecisionTreeClassifier
 
+[https://www.kaggle.com/code/erkanyildirim/cancer-classifier](https://www.kaggle.com/code/erkanyildirim/cancer-classifier)
+
+```python
+import numpy as np 
+import pandas as pd 
+
+df=pd.read_csv('/kaggle/input/breast-cancer-dataset/breast-cancer.csv')
+```
+
+```python
+df.head()
+```
+
+<img width="1138" alt="image" src="https://github.com/user-attachments/assets/5b142ec4-a346-432f-8f77-2b63243e6fea" />
+
+```python
+df.columns
+```
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/f53357ae-ee30-4b4d-9503-0628ac1113bf" />
+
+```python
+df.info()
+```
+<img width="302" alt="image" src="https://github.com/user-attachments/assets/b6075585-e14b-45eb-b646-d3edde47a02c" />
+
+```python
+vc=df['diagnosis'].value_counts()
+```
+
+```python
+import matplotlib.pyplot as plt
+
+plt.pie(vc.values,labels=['B','M'],autopct='%1.1f%%')
+plt.show()
+```
+<img width="296" alt="image" src="https://github.com/user-attachments/assets/ccc8c392-9e0b-4a36-8492-36921053fc7a" />
+
+
+
+
+
+
+
+<b>Örnek:</b>
+
 [https://www.kaggle.com/code/erkanyildirim/drug-estimation](https://www.kaggle.com/code/erkanyildirim/drug-estimation)
 
 ```python
