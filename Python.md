@@ -3104,11 +3104,50 @@ plt.show()
 ```
 <img width="296" alt="image" src="https://github.com/user-attachments/assets/ccc8c392-9e0b-4a36-8492-36921053fc7a" />
 
+```python
+df.drop('id',axis=1)
+```
 
+<img width="1158" alt="image" src="https://github.com/user-attachments/assets/6ab6f67d-f207-47e9-bf7a-31c402ffe19c" />
 
+```python
+y=df['diagnosis']
+x=df.drop('diagnosis',axis=1)
+```
 
+```python
+from sklearn.tree import DecisionTreeClassifier #ezberlemeye eğimli bir model iyi bir model değildir.Hem öğrenme hem ezberleme yapar,overfitting durumu olabilir.
+from sklearn.model_selection import train_test_split #öğrenme kısmı burasıdır
 
+x_train,x_test,y_train,y_test=train_test_split(x,y,train_size=0.70,random_state=42) #eğitim için datanın yüzde yetmiş kullanımıştır
 
+tree=DecisionTreeClassifier()
+model=tree.fit(x_train,y_train)
+model.score(x_test,y_test) #0.9532163742690059
+```
+
+```python
+tree=DecisionTreeClassifier()
+model=tree.fit(x,y)
+model.score(x,y) #1.0
+```
+
+```python
+from sklearn.ensemble import RandomForestClassifier #birden çok DecisionTreeClassifier birleşiminde oluşur,overfitting'e karşı dirençli.
+#overfiting daha az ama yavaş,hesaplama ağaçlarının iyi yerlerini seçer.
+```
+
+```python
+rf=RandomForestClassifier()
+model=rf.fit(x_train,y_train)
+model.score(x_test,y_test) #0.9707602339181286
+```
+
+```python
+rf=RandomForestClassifier(n_estimators=50) #n_estimators ağaç sayısını hesaplar.değer vermezsek default değer 100.
+model=rf.fit(x_train,y_train)
+model.score(x_test,y_test) #0.9649122807017544
+```
 
 <b>Örnek:</b>
 
