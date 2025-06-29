@@ -3122,6 +3122,11 @@ tahmin_array=tahmin_array+aa
 model.predict([tahmin_array]) #array([691948.49009036])
 ```
 
+```python
+aa
+```
+
+<img width="29" alt="image" src="https://github.com/user-attachments/assets/19db4211-6d73-43d6-8326-ddcf1603093f" />
 
 
 ### DecisionTreeClassifier
