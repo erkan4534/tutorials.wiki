@@ -2970,8 +2970,8 @@ plt.scatter(df['Hours'],df['Scores'])
 #y= a.x + a1.x+a2.x+b
 
 lr=LinearRegression()
-y = df['Scores']
-x = df[['Hours']]
+y = df['Scores']  //bağımlı değişken, tahmin etmek istediğimiz değişken
+x = df[['Hours']]  //bağımsız değişken 
 
 model=lr.fit(x,y)
 #fit ogrenmek demektir.
