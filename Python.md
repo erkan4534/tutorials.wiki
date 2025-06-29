@@ -3083,6 +3083,9 @@ df.head(3)
 <img width="370" alt="image" src="https://github.com/user-attachments/assets/42416aed-1551-42d9-ba77-c8d80b510e93" />
 
 ```python
+
+#df=pd.get_dummies(df,columns=["motortipi","paket","renk"],dtype=int)
+
 kat = ["motortipi","paket","renk"]
 
 ohe = OneHotEncoder()
