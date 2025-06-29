@@ -3071,7 +3071,7 @@ model.intercept_  #-3006215.705272692
 Ama OneHotEncoder hatırlıyor neyi nasıl çevirdiğini, bir daha bir değer gelirse onu yerinize çevirir.
 Yani bir daha fiat agea gelirse yerine kendisi çevirir.</p>
 
-<b>Not: Sayısal olmayan verilen yapay zeka modeline giremez bu yüzden get_dummies ve OneHotEncoder ile kategorik veriler sayısal verilere dönüştürülür.</b>
+<b>Not:</b> Sayısal olmayan veriler yapay zeka modeline giremez, bu yüzden get_dummies ve OneHotEncoder ile kategorik veriler sayısal verilere dönüştürülür.
 
 ```python
 import numpy as np 
