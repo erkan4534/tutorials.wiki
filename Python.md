@@ -3065,6 +3065,65 @@ model.coef_
 model.intercept_  #-3006215.705272692
 ```
 
+#### OneHotEncoder
+
+```python
+import numpy as np 
+import pandas as pd 
+from sklearn.linear_model import LinearRegression
+from sklearn.preprocessing import OneHotEncoder
+```
+
+```python
+df=pd.read_csv('/kaggle/input/car-price-turkiye-fiat-egea-2-el-fiyatlar/fiategea.csv')
+df=df.drop(columns=['sehir','marka','model'])
+df.head(3)
+```
+
+<img width="370" alt="image" src="https://github.com/user-attachments/assets/42416aed-1551-42d9-ba77-c8d80b510e93" />
+
+```python
+kat = ["motortipi","paket","renk"]
+
+ohe = OneHotEncoder()
+feature=ohe.fit_transform(df[kat]).toarray()
+sut= ohe.get_feature_names_out()
+
+df[sut]=feature
+
+df=df.drop(columns=kat)
+
+df
+```
+
+<img width="911" alt="image" src="https://github.com/user-attachments/assets/0ac45bd4-e621-44f8-b366-e8e9e04ff302" />
+
+```python
+y=df['fiyat']
+x=df.drop('fiyat',axis=1)
+```
+
+```python
+lr=LinearRegression()
+model=lr.fit(x,y)
+```
+
+```python
+model.score(x,y) #0.7768422191295751
+```
+
+```python
+tahmin_array=[1.4,2021,107200]
+
+aa=list(ohe.transform([["Fire","Easy","Beyaz"]]).toarray()[0])
+
+tahmin_array=tahmin_array+aa
+
+model.predict([tahmin_array]) #array([691948.49009036])
+```
+
+
+
 ### DecisionTreeClassifier
 
 [https://www.kaggle.com/code/erkanyildirim/cancer-classifier](https://www.kaggle.com/code/erkanyildirim/cancer-classifier)
