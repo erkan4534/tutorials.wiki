@@ -3095,7 +3095,7 @@ df.head(3)
 kat = ["motortipi","paket","renk"]
 
 ohe = OneHotEncoder()
-feature=ohe.fit_transform(df[kat]).toarray()
+feature=ohe.fit_transform(df[kat]).toarray() #fit_transform ile öğretilir ve değerler çivirilir.
 sut= ohe.get_feature_names_out()
 
 df[sut]=feature
