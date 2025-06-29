@@ -3067,6 +3067,10 @@ model.intercept_  #-3006215.705272692
 
 #### OneHotEncoder
 
+<p>get_dummies kategoril sütünları 1,0 (true,false)'a çevirir.OneHotEncoder da 1,0'a çevirir.
+Ama OneHotEncoder hatırlıyor neyi nasıl çevirdiğini, bir daha bir değer gelirse onu yerinize çevirir.
+Yani bir daha fiat agea gelirse yerine kendisi çevirir.</p>
+
 ```python
 import numpy as np 
 import pandas as pd 
