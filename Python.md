@@ -3357,7 +3357,7 @@ df.sample(5)
 <img width="171" alt="image" src="https://github.com/user-attachments/assets/8c984672-33c7-4962-8ba2-538f16d60971" />
 
 ```python
-cv=CountVectorizer(max_features=2000) #cümleleri vektöre çevirir.cv ye yaz.500 kelimeiy işleme al demektir en çok kullanan 500 kelime alır
+cv=CountVectorizer(max_features=2000) #cümleleri vektöre çevirir.cv ye yaz.2000 kelimeyi işleme al demektir en çok kullanan 2000 kelimeyi alır.
 x=cv.fit_transform(df['text']).toarray() #hem öğretiyor hem vektörü çeviriyor.Vektör bir şeyi sayısal olark ifade eder.
 
 # x[0]
