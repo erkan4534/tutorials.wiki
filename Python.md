@@ -3299,3 +3299,14 @@ model.predict([[33,13,1,0,1,1]]) #array(['drugX'], dtype=object)
 ```python
 model.predict([[51,13,0,0,0,0]]) #array(['drugB'], dtype=object)
 ```
+
+#### CountVectorizer
+
+```python
+import numpy as np # linear algebra
+import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+from sklearn.model_selection import train_test_split
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.naive_bayes import MultinomialNB
+```
