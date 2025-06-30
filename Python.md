@@ -3401,5 +3401,76 @@ df.sample(20)
 
 <img width="181" alt="image" src="https://github.com/user-attachments/assets/8e2a7a9d-d95d-4a13-ad74-61813713a82c" />
 
+<b>Örnek:</b>
 
+[https://www.kaggle.com/code/erkanyildirim/bank-operation](https://www.kaggle.com/code/erkanyildirim/bank-operation)
+
+```python
+import numpy as np 
+import pandas as pd 
+```
+
+```python
+df=pd.read_csv('/kaggle/input/mobil-bankaclk-sesli-komut-veri-seti-trke/banka.csv')
+df['metin']=df['metin'].str.lower()
+```
+
+```python
+stopwords=['ye','mı','mi','rica','istiyorum','fakat','lakin','ancak','acaba', 'ama', 'aslında', 'az', 'bazı', 'belki', 'biri', 'birkaç', 'birşey', 'biz', 'bu', 'çok', 'çünkü', 'da', 'daha', 'de', 'defa', 'diye', 'eğer', 'en', 'gibi', 'hem', 'hep', 'hepsi', 'her', 'hiç', 'için', 'ile', 'ise', 'kez', 'ki', 'kim', 'mı', 'mu', 'mü', 'nasıl', 'ne', 'neden', 'nerde', 'nerede', 'nereye', 'niçin', 'niye', 'o', 'sanki', 'şey', 'siz', 'şu', 'tüm', 've', 'veya', 'ya', 'yani']
+```
+
+```python
+def sw(metin):
+    kelimeler=metin.split(" ")
+    for s in stopwords:
+        if s in kelimeler:
+            kelimeler.remove(s)
+    return " ".join(kelimeler)
+
+df['metin']=df['metin'].apply(sw)
+```
+
+```python
+df.head()
+```
+<img width="224" alt="image" src="https://github.com/user-attachments/assets/14f86de9-13a6-4417-80aa-a137975d7930" />
+
+```python
+df.sample()
+```
+<img width="263" alt="image" src="https://github.com/user-attachments/assets/2440ceae-8e01-4948-8cf8-05113dde508d" />
+
+```python
+from sklearn.feature_extraction.text import CountVectorizer
+
+cv=CountVectorizer(max_features=250)
+x=cv.fit_transform(df['metin']).toarray()
+y=df['kategori']
+```
+
+```python
+cv.get_feature_names_out()
+```
+<img width="244" alt="image" src="https://github.com/user-attachments/assets/07d63459-401b-43a0-8aa9-160e6c9684fe" />
+
+```python
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+```
+
+```python
+x_train,x_test,y_train,y_test=train_test_split(x,y,train_size=0.75,random_state=42)
+```
+
+```python
+rf=RandomForestClassifier()
+model=rf.fit(x_train,y_train)
+model.score(x_test,y_test) #0.9448275862068966
+```
+
+```python
+cumle='kredi kartım kayıp'
+tvektor=cv.transform([cumle]).toarray()
+model.predict(tvektor) #array(['Kredi Başvurusu'], dtype=object)
+```
 
