@@ -3304,6 +3304,8 @@ model.predict([[51,13,0,0,0,0]]) #array(['drugB'], dtype=object)
 
 #### CountVectorizer
 
+[https://www.kaggle.com/code/erkanyildirim/duygular](https://www.kaggle.com/code/erkanyildirim/duygular)
+
 ```python
 import numpy as np # linear algebra
 import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
@@ -3312,3 +3314,90 @@ from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.naive_bayes import MultinomialNB
 ```
+
+```python
+df=pd.read_csv('/kaggle/input/trke-cmleler-ve-duygular-duygu-analizi/duygular.csv')
+df=df.drop('Unnamed: 0',axis=1)
+a=["seni seviyorum","seni çok seviyorum","sana aşığım","seni her şeyden çok seviyorum","sana bayılıyorum"]
+b=["Aşk"]*5
+c=pd.DataFrame(columns=["text","emotion"])
+c['text']=a
+c['emotion']=b
+
+df=pd.concat([df,c])
+
+df.sample(5)
+```
+<img width="191" alt="image" src="https://github.com/user-attachments/assets/7cb39791-6f6f-4709-bb33-579118101a82" />
+
+```python
+df.shape #(29732, 2)
+```
+
+```python
+import string
+def clean(text):
+    text=text.lower()
+    semboller=string.punctuation
+    for sembol in semboller:
+        text=text.replace(sembol,"")
+    stopwords=['fakat','lakin','ancak','acaba', 'ama','seni', 'aslında', 'az', 'bazı', 'belki', 'biri', 'birkaç', 'birşey', 'biz', 'bu', 'çok', 'çünkü', 'da', 'daha', 'de', 'defa', 'diye', 'eğer', 'en', 'gibi', 'hem', 'hep', 'hepsi', 'her', 'hiç', 'için', 'ile', 'ise', 'kez', 'ki', 'kim', 'mı', 'mu', 'mü', 'nasıl', 'ne', 'neden', 'nerde', 'nerede', 'nereye', 'niçin', 'niye', 'o', 'sanki', 'şey', 'siz', 'şu', 'tüm', 've', 'veya', 'ya', 'yani']
+    for sw in stopwords:
+        text=text.replace(f" {sw} "," ")
+    
+    return text
+
+df['text']=df['text'].apply(clean)
+```
+
+```python
+df.sample(5)
+```
+
+<img width="171" alt="image" src="https://github.com/user-attachments/assets/8c984672-33c7-4962-8ba2-538f16d60971" />
+
+```python
+cv=CountVectorizer(max_features=2000) #cümleleri vektöre çevirir.cv ye yaz.500 kelimeiy işleme al demektir en çok kullanan 500 kelime alır
+x=cv.fit_transform(df['text']).toarray() #hem öğretiyor hem vektörü çeviriyor.Vektör bir şeyi sayısal olark ifade eder.
+
+# x[0]
+
+y=df['emotion']
+
+x_train,x_test,y_train,y_test=train_test_split(x,y,train_size=0.8,random_state=66)
+```
+
+```python
+df['emotion'].unique()
+```
+
+```python
+rf=RandomForestClassifier()
+model=rf.fit(x_train,y_train)
+model.score(x_test,y_test)  #0.9046578106608374
+```
+
+```python
+tahmin=cv.transform(["seni senden çok sevdim"]).toarray()
+model.predict(tahmin) #array(['Öfke'], dtype=object)
+```
+
+```python
+nb=MultinomialNB()
+model=nb.fit(x_train,y_train)
+model.score(x_test,y_test) #0.8666554565327056
+```
+
+```python
+tahmin=cv.transform(["seni senden çok sevdim"]).toarray()
+model.predict(tahmin) #array(['Öfke'], dtype='<U16')
+```
+
+```python
+df.sample(20)
+```
+
+<img width="181" alt="image" src="https://github.com/user-attachments/assets/8e2a7a9d-d95d-4a13-ad74-61813713a82c" />
+
+
+
