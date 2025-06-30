@@ -3307,8 +3307,8 @@ model.predict([[51,13,0,0,0,0]]) #array(['drugB'], dtype=object)
 [https://www.kaggle.com/code/erkanyildirim/duygular](https://www.kaggle.com/code/erkanyildirim/duygular)
 
 ```python
-import numpy as np # linear algebra
-import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+import numpy as np 
+import pandas as pd 
 from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.ensemble import RandomForestClassifier
