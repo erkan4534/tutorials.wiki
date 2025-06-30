@@ -3304,6 +3304,8 @@ model.predict([[51,13,0,0,0,0]]) #array(['drugB'], dtype=object)
 
 #### CountVectorizer
 
+<p>Cümle şeklindeki dataları vektör haline yani sayısal verilere çeviren bir kütüphanedir.</p>
+
 [https://www.kaggle.com/code/erkanyildirim/duygular](https://www.kaggle.com/code/erkanyildirim/duygular)
 
 ```python
