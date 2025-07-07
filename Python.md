@@ -3550,3 +3550,79 @@ sonuc=cv.transform([mesaj]).toarray()
 model.predict(sonuc) #array([0])
 ```
 
+<b>Örnek:</b>
+
+[https://www.kaggle.com/code/erkanyildirim/pokeman-xgb](https://www.kaggle.com/code/erkanyildirim/pokeman-xgb)
+
+```python
+import numpy as np a
+import pandas as pd 
+import xgboost as xgb
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+```
+
+```python
+pokemon = pd.read_csv('/kaggle/input/pokemon-challenge/pokemon.csv')
+
+def poke2id(name):
+    return pokemon[pokemon['Name']==name].iloc[0]['#']
+
+pokemon.sample(3)
+```
+<img width="565" alt="image" src="https://github.com/user-attachments/assets/52f3d995-2536-4105-90c0-39cc84b28854" />
+
+```python
+combats = pd.read_csv('/kaggle/input/pokemon-challenge/combats.csv')
+combats['Winner']=np.where(combats['First_pokemon']==combats['Winner'],0,1)
+
+combats.sample(3)
+```
+<img width="253" alt="image" src="https://github.com/user-attachments/assets/8808503f-6cd2-4b4f-8af4-349d4c70dc97" />
+
+```python
+x= combats[['First_pokemon','Second_pokemon']]
+y = combats['Winner']
+```
+
+```python
+x_train,x_test,y_train,y_test=train_test_split(x,y,random_state=42,train_size=0.7)
+```
+
+```python
+rf=RandomForestClassifier()
+model=rf.fit(x,y)
+model.score(x,y) #1.0
+```
+
+```python
+rf=RandomForestClassifier()
+model=rf.fit(x_train,y_train)
+model.score(x_test,y_test) #0.7174
+```
+
+```python
+xg=xgb.XGBClassifier() 
+model=xg.fit(x_train,y_train)
+model.score(x_test,y_test) #0.7006
+```
+
+```python
+combats.sample(3)
+```
+<img width="245" alt="image" src="https://github.com/user-attachments/assets/eafca619-6f10-48cf-886b-59ee669f0389" />
+
+```python
+isim1='Staraptor'
+isim2='Bronzong'
+p1=poke2id(isim1)
+p2=poke2id(isim2)
+
+sonuc = model.predict([[p1,p2]])[0]
+
+if sonuc==0:
+    print(isim1)
+else:
+    print(isim2)
+```
+<b>sonuc=</b> Staraptor
