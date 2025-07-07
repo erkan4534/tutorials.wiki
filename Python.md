@@ -3474,3 +3474,80 @@ tvektor=cv.transform([cumle]).toarray()
 model.predict(tvektor) #array(['Kredi Başvurusu'], dtype=object)
 ```
 
+### XGBClassifier
+
+[https://www.kaggle.com/code/erkanyildirim/duygu-durum-test](https://www.kaggle.com/code/erkanyildirim/duygu-durum-test)
+
+
+```python
+import numpy as np # linear algebra
+import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+import xgboost as xgb
+```
+
+```python
+df=pd.read_csv('/kaggle/input/duygu-analizi-icin-urun-yorumlari/magaza_yorumlari_duygu_analizi.csv',encoding="utf-16",on_bad_lines="skip")
+```
+
+```python
+df['Görüş']=df['Görüş'].str.lower()
+df['Görüş']=df['Görüş'].str.replace("."," ")
+df['Görüş']=df['Görüş'].str.replace(","," ")
+df['Görüş']=df['Görüş'].str.replace("?"," ")
+df['Görüş']=df['Görüş'].str.replace("!"," ")
+df['Görüş']=df['Görüş'].str.replace("   "," ")
+df['Görüş']=df['Görüş'].str.replace("  "," ")
+```
+
+```python
+print(df.shape) #(11429, 2)
+df=df.dropna()
+print(df.shape) #(11426, 2)
+```
+
+```python
+df['Durum'].unique()
+
+ceviri={
+    "Olumsuz":0,
+    "Tarafsız":1,
+    "Olumlu":2
+}
+
+df['Durum']=df['Durum'].map(ceviri)
+```
+
+```python
+cv=CountVectorizer(max_features=800)
+x=cv.fit_transform(df['Görüş']).toarray()
+y=df['Durum']
+```
+
+```python
+x_train,x_test,y_train,y_test=train_test_split(x,y,random_state=61,train_size=0.85)
+```
+
+```python
+rf=RandomForestClassifier(n_estimators=200) #en iyi ağaç dallarına alarak karar ağaçları oluşturur.
+model=rf.fit(x_train,y_train)
+```
+
+```python
+model.score(x_test,y_test) #0.662777129521587
+```
+
+```python
+xg=xgb.XGBClassifier() #var olarak karar ağacının yenileyerek en iyi ağaca çevirir.
+model=xg.fit(x_train,y_train)
+model.score(x_test,y_test) #0.6837806301050176
+```
+
+```python
+mesaj = "çok geç geldi çok kötü beğendim"
+sonuc=cv.transform([mesaj]).toarray()
+model.predict(sonuc) #array([0])
+```
+
