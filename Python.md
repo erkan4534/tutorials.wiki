@@ -3478,10 +3478,9 @@ model.predict(tvektor) #array(['Kredi Başvurusu'], dtype=object)
 
 [https://www.kaggle.com/code/erkanyildirim/duygu-durum-test](https://www.kaggle.com/code/erkanyildirim/duygu-durum-test)
 
-
 ```python
-import numpy as np # linear algebra
-import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
+import numpy as np 
+import pandas as pd 
 from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split
