@@ -3656,3 +3656,4 @@ print(sonuc['text']) # Merhaba ben Erkan Yıldırım, nasılsın, neyimisin? Ben
 Ve çoğu yapay zeka uygulaması için 16 bit’in doğruluğu zaten yeterlidir.</p>
 
 
+[https://www.kaggle.com/datasets/aiwithcagri/mobil-bankaclk-sesli-komut-veri-seti-trke](https://www.kaggle.com/datasets/aiwithcagri/mobil-bankaclk-sesli-komut-veri-seti-trke)
