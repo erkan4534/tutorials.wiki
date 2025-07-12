@@ -3655,5 +3655,56 @@ print(sonuc['text']) # Merhaba ben Erkan Yıldırım, nasılsın, neyimisin? Ben
 <p>Eğer RAM miktarı aynı ise (örneğin hepsinde 16 GB RAM varsa),16 bit ile daha çok veri aynı anda işlenebilir.Bu da eğitimi hızlandırır.
 Ve çoğu yapay zeka uygulaması için 16 bit’in doğruluğu zaten yeterlidir.</p>
 
+<b>Örnek:<b/>
+
+Örnekteki data dosyası aşağıdaki linkden alınabilir.
 
 [https://www.kaggle.com/datasets/aiwithcagri/mobil-bankaclk-sesli-komut-veri-seti-trke](https://www.kaggle.com/datasets/aiwithcagri/mobil-bankaclk-sesli-komut-veri-seti-trke)
+
+```python
+#pip install streamlit
+#pip install -U scikit-learn
+
+#streamlit run main.py
+
+import streamlit as st
+import pandas as pd
+import numpy as np
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+
+df= pd.read_csv('banka.csv')
+df['metin']=df['metin'].str.lower()
+stopwords=['ye','mı','mi','rica','istiyorum','fakat','lakin','ancak','acaba', 'ama', 'aslında', 'az', 'bazı', 'belki', 'biri', 'birkaç', 'birşey', 'biz', 'bu', 'çok', 'çünkü', 'da', 'daha', 'de', 'defa', 'diye', 'eğer', 'en', 'gibi', 'hem', 'hep', 'hepsi', 'her', 'hiç', 'için', 'ile', 'ise', 'kez', 'ki', 'kim', 'mı', 'mu', 'mü', 'nasıl', 'ne', 'neden', 'nerde', 'nerede', 'nereye', 'niçin', 'niye', 'o', 'sanki', 'şey', 'siz', 'şu', 'tüm', 've', 'veya', 'ya', 'yani']
+
+def sw(metin):
+    kelimeler=metin.split(" ")
+    for s in stopwords:
+        if s in kelimeler:
+            kelimeler.remove(s)
+    return " ".join(kelimeler)
+
+df['metin']=df['metin'].apply(sw)
+
+cv=CountVectorizer(max_features=250)
+x=cv.fit_transform(df['metin']).toarray()
+y=df['kategori']
+
+x_train,x_test,y_train,y_test=train_test_split(x,y,train_size=0.75,random_state=42)
+
+rf=RandomForestClassifier()
+model=rf.fit(x_train,y_train)
+model.score(x_test,y_test)
+
+cumle=st.text_area("Yapmak işlemi yazınız")
+ses=st.audio_input("Yapmak istediğiniz işlem")
+if len(cumle)>1:
+    tvektor = cv.transform([cumle]).toarray()
+    sonuc = model.predict(tvektor)
+
+    st.write(sonuc[0])
+```
+
+
+
