@@ -3626,3 +3626,16 @@ else:
     print(isim2)
 ```
 <b>sonuc=</b> Staraptor
+
+### Whisper
+
+!pip install git+https://github.com/openai/whisper.git
+
+```python
+import whisper
+model=whisper.load_model('large-v3-turbo')
+
+sonuc=model.transcribe('/content/record.wav',language='tr',fp16=True) #GPU en küçük  16 bit işlem yapabilir demektir ne kadar bu hassaiyet küçükce sonuç o kdar iyi olur.
+print(sonuc['text'])
+
+```
