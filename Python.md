@@ -3648,3 +3648,11 @@ print(sonuc['text']) # Merhaba ben Erkan Yıldırım, nasılsın, neyimisin? Ben
 
 ```
 
+<p>Ekran kartlarında "16 bit", "32 bit", "64 bit" dediğimiz şey,her sayının bellekte kaç bit ile temsil edildiğini gösterir.Bit sayısı arttıkça,hassasiyet (doğruluk) artar.Ama bellek kullanımı ve işlem süresi de artar.</p>
+
+<img width="506" height="140" alt="image" src="https://github.com/user-attachments/assets/36807193-a6fa-45b8-9551-22cc98bc6ace" />
+
+<p>Eğer RAM miktarı aynı ise (örneğin hepsinde 16 GB RAM varsa),16 bit ile daha çok veri aynı anda işlenebilir.Bu da eğitimi hızlandırır.
+Ve çoğu yapay zeka uygulaması için 16 bit’in doğruluğu zaten yeterlidir.</p>
+
+
