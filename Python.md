@@ -3629,6 +3629,8 @@ else:
 
 ### Whisper
 
+<p>Whisper, bir derin öğrenme (deep learning) modelidir.</p>
+
 ```python
 
 # !pip install git+https://github.com/openai/whisper.git
