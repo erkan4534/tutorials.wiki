@@ -3638,6 +3638,10 @@ import whisper
 model=whisper.load_model('large-v3-turbo')
 
 sonuc=model.transcribe('/content/record.wav',language='tr',fp16=True) #GPU en küçük  16 bit işlem yapabilir demektir ne kadar bu hassaiyet küçükce sonuç o kdar iyi olur.
-print(sonuc['text'])
+print(sonuc['text']) # Merhaba ben Erkan Yıldırım, nasılsın, neyimisin? Ben developerum.
+
+#open id yapılan tüm işlemlerde GPU kullanılıyor buda çok masraflı, gpu ile işlemler parale yapılması sağlar CPU da bu işlem yaktur.
+#örnek ekran kartları h200, bu gpu lar server tipindedir.
 
 ```
+
