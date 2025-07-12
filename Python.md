@@ -3632,7 +3632,7 @@ else:
 ```python
 
 # !pip install git+https://github.com/openai/whisper.git
-#  https://voice-recorder-online.com/
+# https://voice-recorder-online.com/
 
 import whisper
 model=whisper.load_model('large-v3-turbo')
