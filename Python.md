@@ -3732,7 +3732,7 @@ Herhangi bir sayı tahmin eder.
 <b>Logistic Regression:</b>
 Sonuç 0 ile 1 arasında bir olasılık verir.
 (Sonra bu değeri 0 mı 1 mi diye sınıfa ayırır.)
-Örn: %80 ihtimalle “evet”.
+Örn: %80 ihtimalle "evet".
 </pre>
 
 <b>Kullandıkları Matematiksel Fonksiyonlar</b>
