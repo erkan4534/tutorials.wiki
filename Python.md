@@ -3763,3 +3763,7 @@ y = 1 / (1 + e^-(b0 + b1 * x))
 | Çıktı değeri      | Herhangi bir sayı    | 0 ile 1 arası olasılık       |
 | Kullanım alanı    | Tahmin               | Sınıflandırma                |
 | Fonksiyon tipi    | Doğrusal (linear)    | Sigmoid (S eğrisi)           |
+
+
+<img width="523" height="237" alt="image" src="https://github.com/user-attachments/assets/0be0b76e-374a-41a3-9426-9b308f240c1b" />
+
