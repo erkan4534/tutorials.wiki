@@ -3755,6 +3755,8 @@ y = 1 / (1 + e^-(b0 + b1 * x))
 
 <p>Örn: Hastalık var mı/yok mu, kredi onaylanır mı?</p>
 
+<b>Özetle:</b>
+
 | Özellik           | Linear Regression    | Logistic Regression          |
 |-------------------|----------------------|------------------------------|
 | Tahmin ettiği şey | Sayı (sürekli)       | Sınıf (kategori, 0 veya 1)   |
