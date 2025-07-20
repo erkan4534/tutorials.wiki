@@ -3767,3 +3767,25 @@ y = 1 / (1 + e^-(b0 + b1 * x))
 
 <img width="523" height="237" alt="image" src="https://github.com/user-attachments/assets/0be0b76e-374a-41a3-9426-9b308f240c1b" />
 
+<b>Sol Tarafta: Linear Regression</b>
+
+* Siyah çizgi düz bir doğrudur.
+
+* Bu yöntem sürekli (sayısal) bir değer tahmin eder.
+
+* Ancak sınıflandırma problemlerinde (örneğin 0 mı 1 mi?) bu doğru, 0 ile 1 arası dışına taşabilir (örneğin -0.2 veya 1.3 gibi), bu da mantıksız sonuçlara yol açar.
+
+* Yani sınıflandırma için uygun değildir.
+
+<b>Sağ Tarafta: Logistic Regression</b>
+* Eğri, sigmoid (S şeklinde) bir fonksiyondur.
+
+* Yani sonuçlar her zaman 0 ile 1 arasında kalır.
+
+* Bu sayede veriler daha mantıklı bir şekilde sınıflandırılır.
+
+<b>Örneğin:</b>
+
+* Değer 0.8 çıkarsa → 1 (Evet)
+
+* Değer 0.2 çıkarsa → 0 (Hayır)
