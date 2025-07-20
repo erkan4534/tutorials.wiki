@@ -3720,7 +3720,9 @@ Sürekli (sayısal) bir değeri tahmin eder.
 <b>Logistic Regression:</b>
 Sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi).
 👉 Örnek: Bu e-posta spam mi, değil mi?
+</pre>
 
+<pre>
 <b>Çıktıları Farklıdır:</b>
 <b>Linear Regression:</b>
 Herhangi bir sayı tahmin eder.
@@ -3730,4 +3732,15 @@ Herhangi bir sayı tahmin eder.
 Sonuç 0 ile 1 arasında bir olasılık verir.
 (Sonra bu değeri 0 mı 1 mi diye sınıfa ayırır.)
 Örn: %80 ihtimalle “evet”.
+</pre>
+
+<pre>
+<b>Kullandıkları Matematiksel Fonksiyonlar</b>
+<b>Linear Regression:</b>
+Doğrusal bir denklem:
+y = b0 + b1 * x
+
+<b>Logistic Regression:</b>
+Sigmoid (S-şekilli) fonksiyon kullanır:
+y = 1 / (1 + e^-(b0 + b1 * x))
 </pre>
