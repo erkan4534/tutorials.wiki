@@ -3708,10 +3708,10 @@ if len(cumle)>1:
 
 ### Logistic Regression
 
-<p>Logistic Regression sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi).
-👉 Örnek: Bu e-posta spam mi, değil mi?
+<p>Logistic Regression sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi)</p>
+<p>👉 Örnek: Bu e-posta spam mi, değil mi?</p>
 
-Sonuç 0 ile 1 arasında bir olasılık verir.
-(Sonra bu değeri 0 mı 1 mi diye sınıfa ayırır.)
-Örn: %80 ihtimalle "evet".
-</p>
+<p>Sonuç 0 ile 1 arasında bir olasılık verir.</p>
+<p>(Sonra bu değeri 0 mı 1 mi diye sınıfa ayırır.)</p>
+<p>Örn: %80 ihtimalle "evet".</p>
+
