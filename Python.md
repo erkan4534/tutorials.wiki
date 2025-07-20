@@ -3789,3 +3789,9 @@ y = 1 / (1 + e^-(b0 + b1 * x))
 * Değer 0.8 çıkarsa → 1 (Evet)
 
 * Değer 0.2 çıkarsa → 0 (Hayır)
+
+<b>Özet:</b>
+* Linear Regression sürekli sayılar için,
+
+* Logistic Regression ise sınıflandırma (0/1) problemleri için uygundur.
+
