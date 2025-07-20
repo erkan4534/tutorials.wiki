@@ -3706,5 +3706,6 @@ if len(cumle)>1:
     st.write(sonuc[0])
 ```
 
+### Logistic Regression
 
 
