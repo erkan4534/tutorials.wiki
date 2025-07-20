@@ -3708,10 +3708,16 @@ if len(cumle)>1:
 
 ### Logistic Regression
 
-<p>Logistic Regression sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi)</p>
-<p>👉 Örnek: Bu e-posta spam mi, değil mi?</p>
+<p>Logistic regression, bir olayın olma olasılığını tahmin etmek için kullanılan bir sınıflandırma algoritmasıdır. Çıktısı <b>0</b> ile <b>1</b> arasında bir değer verir ve genellikle <b>evet/hayır</b>, <b>doğru/yanlış</b>, <b>hasta/sağlıklı</b> gibi iki sınıfa ayırmak için kullanılır.<p>
 
-<p>Sonuç 0 ile 1 arasında bir olasılık verir.</p>
-<p>(Sonra bu değeri 0 mı 1 mi diye sınıfa ayırır.)</p>
-<p>Örn: %80 ihtimalle "evet".</p>
+<p>Lineer regression ile logistic regression arasında fark vardır.</p>
 
+<pre>
+Linear Regression:
+Sürekli (sayısal) bir değeri tahmin eder.
+👉 Örnek: Bir evin fiyatı ne olur?
+
+Logistic Regression:
+Sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi).
+👉 Örnek: Bu e-posta spam mi, değil mi?
+</pre>
