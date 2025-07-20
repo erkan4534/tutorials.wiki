@@ -3713,11 +3713,11 @@ if len(cumle)>1:
 <p>Lineer regression ile logistic regression arasında fark vardır.</p>
 
 <pre>
-Linear Regression:
+<b>Linear Regression:</b>
 Sürekli (sayısal) bir değeri tahmin eder.
 👉 Örnek: Bir evin fiyatı ne olur?
 
-Logistic Regression:
+<b>Logistic Regression:</b>
 Sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi).
 👉 Örnek: Bu e-posta spam mi, değil mi?
 </pre>
