@@ -3748,8 +3748,10 @@ y = 1 / (1 + e^-(b0 + b1 * x))
 </pre>
 
 <b>Uygulama Alanları</b>
-<p>Linear: Tahmin (forecasting), analiz.Örn: Satış tahmini, sıcaklık tahmini.</p>
 
-<b>Logistic: Sınıflandırma.</b>
+<p><u>Linear:</u> Tahmin (forecasting), analiz.Örn: Satış tahmini, sıcaklık tahmini.</p>
+
+<b><u>Logistic:</u> Sınıflandırma.</b>
+
 <p>Örn: Hastalık var mı/yok mu, kredi onaylanır mı?</p>
 
