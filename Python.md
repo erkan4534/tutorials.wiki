@@ -3722,8 +3722,9 @@ Sonucu sınıflandırır (genellikle evet/hayır, 0/1 gibi).
 👉 Örnek: Bu e-posta spam mi, değil mi?
 </pre>
 
-<pre>
 <b>Çıktıları Farklıdır:</b>
+
+<pre>
 <b>Linear Regression:</b>
 Herhangi bir sayı tahmin eder.
 Örn: 55.3, 103.7 gibi.
@@ -3734,8 +3735,9 @@ Sonuç 0 ile 1 arasında bir olasılık verir.
 Örn: %80 ihtimalle “evet”.
 </pre>
 
-<pre>
 <b>Kullandıkları Matematiksel Fonksiyonlar</b>
+
+<pre>
 <b>Linear Regression:</b>
 Doğrusal bir denklem:
 y = b0 + b1 * x
