@@ -115,7 +115,7 @@ Bir sınıf iki temel öğe içerir:
 
 **Methods (Metotlar):** Bu veriler üzerinde işlem yapan fonksiyonlardır.
 
-Örnek:
+**Örnek:**
 
 public class Animal {
     String name; // field
