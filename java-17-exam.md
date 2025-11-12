@@ -222,3 +222,38 @@ Sayfada bazı örnekler verilmiş:
 → “elephant” kısmı normal bir çok satırlı yorumdur,
 ama “ferret” kısmında iç içe yorum olduğu için sözdizim hatası (syntax error) oluşur.
 Java’da yorumlar iç içe olamaz.
+
+### Sınıflar ve Kaynak Dosyaları (Classes and Source Files)
+
+Java’da her sınıf (class) genellikle kendi .java dosyasında tanımlanır.
+Bu tür sınıflara top-level class (üst seviye sınıf) denir.
+
+**Örnek:**
+
+```java
+class Animal {
+    String name;
+}
+```
+
+Bu şekilde tanımlanan bir sınıfın public olmasına gerek yoktur.
+Ama eğer sınıf public olarak tanımlanmışsa, dosya adıyla birebir aynı olmalıdır.
+
+Örnek:
+
+```java
+public class Animal {
+    private String name;
+}
+
+class Animal2 { }
+```
+
+Burada:
+
+Animal sınıfı public olduğu için dosya adı Animal.java olmalıdır.
+
+Animal2 public olmadığı için aynı dosyada bulunabilir.
+
+📘** Kural:**
+Bir .java dosyasında en fazla bir tane public sınıf bulunabilir.
