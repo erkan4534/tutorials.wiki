@@ -239,7 +239,7 @@ class Animal {
 Bu şekilde tanımlanan bir sınıfın public olmasına gerek yoktur.
 Ama eğer sınıf public olarak tanımlanmışsa, dosya adıyla birebir aynı olmalıdır.
 
-Örnek:
+**Örnek:**
 
 ```java
 public class Animal {
@@ -255,5 +255,5 @@ Animal sınıfı public olduğu için dosya adı Animal.java olmalıdır.
 
 Animal2 public olmadığı için aynı dosyada bulunabilir.
 
-📘** Kural:**
+** Kural:**
 Bir .java dosyasında en fazla bir tane public sınıf bulunabilir.
