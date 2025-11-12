@@ -149,7 +149,7 @@ Burada metot adı numberVisitors, parametresi month (int türünde) ve dönüş 
 
 ### 💬 Yorum Satırları (Comments)
 
-1. Tek satırlık yorum (Single-line comment)
+🔹 1. Tek satırlık yorum (Single-line comment)
 
 İki eğik çizgi (//) ile başlar.
 Aynı satırda bundan sonra yazılan her şey derleyici tarafından yok sayılır.
