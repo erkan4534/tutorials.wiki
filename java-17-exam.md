@@ -156,20 +156,22 @@ Kodun okunabilirliğini artırmak için kullanılır.
 
 1. Tek satırlık yorum:
 
-
+```java
 // bu satır çalışmaz, sadece açıklamadır
-
+```
 
 2. Çok satırlı yorum:
 
+```java
 /* 
    Bu birden fazla satırı kapsar.
 */
-
+```
 
 3. Javadoc yorumu (otomatik dokümantasyon için):
 
+```java
 /**
  * Bu sınıf hayvanları temsil eder.
  */
-
+```
