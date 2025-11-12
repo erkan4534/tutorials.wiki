@@ -94,3 +94,56 @@ Aşağıdaki komutlarla sürümü kontrol edebilirsin:
 
 Her iki komut da 17 sürüm numarasını göstermelidir (örneğin 17.0.x).
 
+# 🧩 Sınıf Yapısını Anlamak (Understanding the Class Structure)
+
+Java programlarında sınıflar (class), kodun temel yapı taşlarıdır.
+Bir sınıf tanımladığında, o sınıfın sahip olacağı özellikleri (fields) ve davranışları (methods) tanımlarsın.
+
+**Örneğin:**
+
+public class Animal {
+}
+
+
+Bu, henüz boş ama “Animal” (Hayvan) adında bir sınıf tanımıdır.
+
+### 🔹 Fields (Alanlar) ve Methods (Metotlar)
+
+Bir sınıf iki temel öğe içerir:
+
+**Fields (Alanlar):** Verileri tutan değişkenlerdir.
+
+**Methods (Metotlar):** Bu veriler üzerinde işlem yapan fonksiyonlardır.
+
+Örnek:
+
+public class Animal {
+    String name; // field
+
+    public String getName() { // method
+        return name;
+    }
+
+    public void setName(String newName) { // method
+        name = newName;
+    }
+}
+
+**Açıklama:**
+
+String name → Bir field (özellik).
+
+getName() → Bir method; name değerini döndürür.
+
+setName() → Parametre alır (newName) ve bu değeri name değişkenine atar.
+
+Metotların içinde parametreler olabilir. Örneğin:
+
+public int numberVisitors(int month) {
+    return 10;
+}
+
+
+Burada metot adı numberVisitors, parametresi month (int türünde) ve dönüş tipi int’tir.
+➡️ Bu metot imzası (method signature): numberVisitors(int)
+
