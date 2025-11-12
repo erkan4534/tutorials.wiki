@@ -156,6 +156,7 @@ Kodun okunabilirliğini artırmak için kullanılır.
 
 1. Tek satırlık yorum:
 
+
 // bu satır çalışmaz, sadece açıklamadır
 
 
