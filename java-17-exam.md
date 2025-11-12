@@ -39,3 +39,48 @@ Bu sayede Java’nın meşhur sloganı ortaya çıkar:
 
 İstersen bu süreci görselleştiren küçük bir şema veya diagram da hazırlayabilirim:
 **.java → javac → .class → java → JVM → **işletim sistemi şeklinde.
+
+
+### ☕ Java’da JRE Ne Oldu?
+🔹 JRE (Java Runtime Environment) nedir?
+
+Java 8 ve öncesinde, iki farklı indirme seçeneği vardı:
+
+JDK (Java Development Kit) → Java programlarını geliştirmek ve çalıştırmak için.
+
+JRE (Java Runtime Environment) → Sadece çalıştırmak için.
+
+Yani JRE, JDK’nın bir alt kümesiydi:
+
+Java programlarını derleyemezdi, sadece çalıştırabilirdi.
+
+JDK içindeki derleyici (javac) ve bazı geliştirme araçlarını içermezdi.
+
+### 🔹 Günümüzde JRE neden yok?
+
+Java 9’dan itibaren JRE ayrı bir paket olarak kaldırıldı.
+Artık sadece JDK dağıtımı var, çünkü JDK:
+
+Hem geliştirme araçlarını,
+
+Hem de çalışma zamanı (runtime) bileşenlerini içeriyor.
+
+Yani günümüzde bir Java programını çalıştırmak için ayrıca JRE indirmenize gerek yok.
+JDK zaten her şeyi içinde barındırıyor.
+
+Ayrıca geliştiriciler isterlerse, kendi programlarına çalışması için gereken minimal Java bileşenlerini ekleyerek kendi küçük çalışma ortamlarını (custom runtime) oluşturabiliyorlar.
+Bu, modüler sistem (Java 9’un module system) özelliğiyle mümkün hale geldi.
+
+### 🧩 Java API’leri (Application Programming Interface)
+
+Java, sıfırdan her şeyi yazmanı gerektirmesin diye hazır sınıflar ve metotlar içeren dev bir kütüphane (API seti) ile birlikte gelir.
+
+**Örnekler:**
+
+StringBuilder sınıfı → Büyük metinleri birleştirmek veya dinamik olarak oluşturmak için kullanılır.
+
+Collections.sort() metodu → Bir listeyi kolayca sıralamak için kullanılır.
+
+Bu sayede geliştiriciler, temel algoritmaları veya yapıları yeniden yazmak zorunda kalmadan hızlıca kod yazabilirler.
+
+
