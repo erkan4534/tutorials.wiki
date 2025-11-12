@@ -147,3 +147,28 @@ public int numberVisitors(int month) {
 Burada metot adı numberVisitors, parametresi month (int türünde) ve dönüş tipi int’tir.
 ➡️ Bu metot imzası (method signature): numberVisitors(int)
 
+### 💬 Yorum Satırları (Comments)
+
+Yorumlar, program tarafından çalıştırılmayan açıklama satırlarıdır.
+Kodun okunabilirliğini artırmak için kullanılır.
+
+Üç temel yorum türü vardır:
+
+1. Tek satırlık yorum:
+
+// bu satır çalışmaz, sadece açıklamadır
+
+
+2. Çok satırlı yorum:
+
+/* 
+   Bu birden fazla satırı kapsar.
+*/
+
+
+3. Javadoc yorumu (otomatik dokümantasyon için):
+
+/**
+ * Bu sınıf hayvanları temsil eder.
+ */
+
