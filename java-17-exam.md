@@ -149,29 +149,76 @@ Burada metot adı numberVisitors, parametresi month (int türünde) ve dönüş 
 
 ### 💬 Yorum Satırları (Comments)
 
-Yorumlar, program tarafından çalıştırılmayan açıklama satırlarıdır.
-Kodun okunabilirliğini artırmak için kullanılır.
+1. Tek satırlık yorum (Single-line comment)
 
-Üç temel yorum türü vardır:
-
-1. Tek satırlık yorum:
+İki eğik çizgi (//) ile başlar.
+Aynı satırda bundan sonra yazılan her şey derleyici tarafından yok sayılır.
 
 ```java
-// bu satır çalışmaz, sadece açıklamadır
+// Bu bir tek satırlık yorumdur
 ```
 
-2. Çok satırlı yorum:
+🔹 2. Çok satırlı yorum (Multiline comment)
+
+/* ile başlar ve */ ile biter.
+Bu iki sembol arasındaki her şey yorum olarak kabul edilir.
 
 ```java
 /* 
-   Bu birden fazla satırı kapsar.
+   Bu birden fazla satırı kapsayan yorumdur.
+   Derleyici bunları görmezden gelir.
 */
 ```
 
-3. Javadoc yorumu (otomatik dokümantasyon için):
+Genellikle her satır başına bir * konulur (okunabilirliği artırmak için), ama zorunlu değildir.
+
+🔹 3. Javadoc yorumları
+
+/** ile başlar ve */ ile biter.
+Java’nın dokümantasyon aracı olan javadoc tarafından okunabilir özel bir biçimdir.
 
 ```java
 /**
- * Bu sınıf hayvanları temsil eder.
+ * Bu bir Javadoc yorumudur.
+ * @author Jeanne and Scott
  */
 ```
+
+Bu tür yorumlar genelde sınıf, metot veya değişkenleri açıklamak için kullanılır.
+Sınavlarda genelde görünmez, ama profesyonel Java kodlarında sıklıkla yer alır.
+
+🧠 Pratik – Yorum Türlerini Ayırt Etme
+
+Sayfada bazı örnekler verilmiş:
+
+```java
+/*
+ * // anteater
+ */
+```
+
+→ Bu bir çok satırlı yorum (multiline) örneğidir.
+
+```java
+// bear
+// cat
+```
+
+→ Bunlar tek satırlık yorumlardır (single-line).
+
+```java
+/* dog */
+```
+
+→ Bu da tek satırda yazılmış çok satırlı yorum.
+
+```java
+/* elephant */
+/*
+ * /* ferret */
+ */
+```
+
+→ “elephant” kısmı normal bir çok satırlı yorumdur,
+ama “ferret” kısmında iç içe yorum olduğu için sözdizim hatası (syntax error) oluşur.
+Java’da yorumlar iç içe olamaz.
