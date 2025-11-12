@@ -256,4 +256,5 @@ Animal sınıfı public olduğu için dosya adı Animal.java olmalıdır.
 Animal2 public olmadığı için aynı dosyada bulunabilir.
 
 ** Kural: **
+
 Bir .java dosyasında en fazla bir tane public sınıf bulunabilir.
