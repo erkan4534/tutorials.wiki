@@ -46,9 +46,9 @@ Bu sayede Java’nın meşhur sloganı ortaya çıkar:
 
 Java 8 ve öncesinde, iki farklı indirme seçeneği vardı:
 
-JDK (Java Development Kit) → Java programlarını geliştirmek ve çalıştırmak için.
+* JDK (Java Development Kit) → Java programlarını geliştirmek ve çalıştırmak için.
 
-JRE (Java Runtime Environment) → Sadece çalıştırmak için.
+* JRE (Java Runtime Environment) → Sadece çalıştırmak için.
 
 Yani JRE, JDK’nın bir alt kümesiydi:
 
