@@ -84,3 +84,13 @@ Collections.sort() metodu → Bir listeyi kolayca sıralamak için kullanılır.
 Bu sayede geliştiriciler, temel algoritmaları veya yapıları yeniden yazmak zorunda kalmadan hızlıca kod yazabilirler.
 
 
+### Java Sürümünü Kontrol Etme
+
+Kod yazmaya başlamadan önce, bilgisayarında doğru Java sürümünün kurulu olduğundan emin olmalısın.
+Aşağıdaki komutlarla sürümü kontrol edebilirsin:
+
+* javac -version
+* java -version
+
+Her iki komut da 17 sürüm numarasını göstermelidir (örneğin 17.0.x).
+
