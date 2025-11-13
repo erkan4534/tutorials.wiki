@@ -497,7 +497,10 @@ Her ikisi de **java.nio.file** paketine ait.
 
 **✅ Doğru Import Seçenekleri**
 1. Wildcard (joker karakter) ile:
+
+```java
 import java.nio.file.*;
+```
 
 Bu ifade, java.nio.file paketindeki tüm sınıfları içe aktarır.
 Yani hem Files hem Paths otomatik olarak erişilebilir hale gelir.
@@ -505,17 +508,21 @@ Yani hem Files hem Paths otomatik olarak erişilebilir hale gelir.
 **✅ Bu, kısa ve temiz bir yöntemdir.**
 
 2. Ayrı ayrı import etmek:
+
+```java
 import java.nio.file.Files;
 import java.nio.file.Paths;
-
+```
 
 Bu da tamamen geçerlidir ve aynı sonucu verir.
 Genelde bu yöntem, hangi sınıfların kullanıldığının açıkça belirtilmesi isteniyorsa tercih edilir.
 
 **❌ Geçersiz Import Örnekleri**
 🔹 1. import java.nio.*;
-import java.nio.*;
 
+```java
+import java.nio.*;
+```
 
 Hatalı, çünkü wildcard (*) sadece sınıf isimlerini kapsar,
 alt paketleri (örneğin java.nio.file) kapsamaz.
@@ -523,16 +530,21 @@ alt paketleri (örneğin java.nio.file) kapsamaz.
 Yani java.nio.* ifadesi, java.nio.file.Files sınıfını içe aktarmaz.
 
 🔹 2. import java.nio.*.*;
-import java.nio.*.*;
 
+```java
+import java.nio.*.*;
+```
 
 Hatalı, çünkü Java’da yalnızca bir tane wildcard kullanılabilir
 ve o da ifadenin sonunda olmalıdır.
 Yani bu sözdizimi (syntax) tamamen yanlıştır.
 
 🔹 3. import java.nio.file.Paths.*;
-import java.nio.file.Paths.*;
 
+
+```java
+import java.nio.file.Paths.*;
+```
 
 Hatalı, çünkü Paths bir sınıf, paket değil.
 Wildcard (*) sadece paketlerin sonunda kullanılabilir.
