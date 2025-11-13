@@ -290,13 +290,14 @@ yazdırır.
 
 Dosyayı Zoo.java olarak kaydet.
 
-Komut satırında şu komutları sırayla çalıştır:
+**Komut satırında şu komutları sırayla çalıştır:**
 
-javac Zoo.java   # Derleme (bytecode üretir)
-java Zoo         # Çalıştırma
+* javac Zoo.java   # Derleme (bytecode üretir)
+* java Zoo         # Çalıştırma
 
 
 Her şey doğruysa “Hello World” çıktısını görürsün.
+
 Eğer hata alırsan:
 
 Java 17’nin kurulu olduğundan emin ol,
