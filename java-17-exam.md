@@ -462,3 +462,18 @@ Burada .java uzantısını yazarsın ve ayrı derleme adımı yoktur (JVM arkada
 Küçük örnekler ve hızlı denemeler için idealdir.
 
 **Not:** Klasik yöntemde java çağrısında uzantı yazılmaz (java Zoo), tek dosyalı çalıştırmada yazılır (java Zoo.java).
+
+
+# Understanding Package Declarations and Imports
+
+Java da java.lang paketler otomatik import edilir.Ekstradan import etmeye gerek yok. System.out.println java.lang.System paketinden gelir.
+
+```java
+import java.lang.System;
+import java.lang.*;
+```
+Aşadağıdaki * wildcard ifadesi file klasörü altındaki class'ların tamamını import eder ama sub pakage'ları altındaki class'ları import etmez.
+
+```java
+import java.nio.file.*;
+```
