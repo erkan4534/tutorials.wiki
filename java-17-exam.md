@@ -258,3 +258,132 @@ Animal2 public olmadığı için aynı dosyada bulunabilir.
 <b>Kural:</b>
 
 Bir .java dosyasında en fazla bir tane public sınıf bulunabilir.
+
+# Writing a main() Method
+
+Her Java programı main() metodu ile başlar.
+Bu metot, programın giriş noktasıdır (entry point).
+Yani JVM (Java Virtual Machine) yeni bir programı çalıştırırken önce main() metodunu arar.
+
+### 🧩 main() Metodu Nasıl Oluşturulur?
+
+En basit haliyle bir main() metodu şöyle görünür:
+
+```java
+public class Zoo {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+```
+
+Bu kod ne yapar?
+
+Ekrana:
+
+Hello World
+
+
+yazdırır.
+
+Çalıştırma adımları:
+
+Dosyayı Zoo.java olarak kaydet.
+
+Komut satırında şu komutları sırayla çalıştır:
+
+javac Zoo.java   # Derleme (bytecode üretir)
+java Zoo         # Çalıştırma
+
+
+Her şey doğruysa “Hello World” çıktısını görürsün.
+Eğer hata alırsan:
+
+Java 17’nin kurulu olduğundan emin ol,
+
+PATH ayarının doğru olduğunu kontrol et,
+
+Dosya adını ve büyük/küçük harfleri doğru yazdığından emin ol.
+
+### 📜 Derleme Kuralları
+
+Bir Java dosyası derlenirken bazı kurallara dikkat etmek gerekir:
+
+Her dosya en fazla bir public sınıf içerebilir.
+
+Public sınıfın adı, dosya adıyla aynı olmalıdır.
+(Yani public class Zoo varsa dosya adı Zoo.java olmalı.)
+
+Dosya uzantısı her zaman .java olmalıdır.
+
+JVM, derleme sonucunda bytecode içeren bir .class dosyası oluşturur.
+Örneğin Zoo.java derlenince Zoo.class çıkar.
+
+⚙️ main() Metodunun Yapısı
+public static void main(String[] args)
+
+
+Bunu adım adım açıklayalım:
+
+public → JVM’in bu metoda erişebilmesi için görünür olmalı.
+
+static → JVM’in bir nesne oluşturmadan metodu çağırabilmesi için gerekir.
+(Yani Zoo.main() şeklinde çağrılabilir.)
+
+void → Metodun bir değer döndürmediğini belirtir.
+
+String[] args → Program çalıştırılırken dışarıdan girilen parametreleri alır (örnek: komut satırı argümanları).
+
+🔠 Parametre Biçimleri
+
+main() metodundaki parametre kısmı üç şekilde yazılabilir:
+
+String[] args
+String args[]
+String... args
+
+
+Hepsi geçerlidir.
+Sonuncusu (String... args) varargs (değişken sayıda argüman) anlamına gelir.
+
+🧩 Opsiyonel Modifiers (isteğe bağlı ekleyiciler)
+
+Bazı anahtar kelimeler zorunludur (public, static gibi),
+ama bazıları isteğe bağlıdır (optional).
+
+Örneğin:
+
+```java
+public final static void main(final String[] args) {}
+```
+
+Burada final anahtar kelimesi hem metot hem de parametre için eklenmiş,
+ama olmadan da kod sorunsuz çalışır.
+
+🎯 Parametre Gönderme (Passing Parameters)
+
+Komut satırından Java programına veri gönderebilirsin.
+Örneğin:
+
+```java
+public class Zoo {
+    public static void main(String[] args) {
+        System.out.println(args[0]);
+        System.out.println(args[1]);
+    }
+}
+```
+
+Ve şu komutla çalıştır:
+
+java Zoo lion tiger
+
+
+Ekrana:
+
+lion
+tiger
+
+
+yazdırır.
+Yani args[0] = "lion" ve args[1] = "tiger" olur.
