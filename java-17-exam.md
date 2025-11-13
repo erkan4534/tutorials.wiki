@@ -319,34 +319,34 @@ Dosya uzantısı her zaman .java olmalıdır.
 JVM, derleme sonucunda bytecode içeren bir .class dosyası oluşturur.
 Örneğin Zoo.java derlenince Zoo.class çıkar.
 
-⚙️ main() Metodunun Yapısı
-public static void main(String[] args)
+### ⚙️ main() Metodunun Yapısı
 
+public static void main(String[] args)
 
 Bunu adım adım açıklayalım:
 
-public → JVM’in bu metoda erişebilmesi için görünür olmalı.
+**public** → JVM’in bu metoda erişebilmesi için görünür olmalı.
 
-static → JVM’in bir nesne oluşturmadan metodu çağırabilmesi için gerekir.
+**static** → JVM’in bir nesne oluşturmadan metodu çağırabilmesi için gerekir.
 (Yani Zoo.main() şeklinde çağrılabilir.)
 
-void → Metodun bir değer döndürmediğini belirtir.
+**void** → Metodun bir değer döndürmediğini belirtir.
 
 String[] args → Program çalıştırılırken dışarıdan girilen parametreleri alır (örnek: komut satırı argümanları).
 
-🔠 Parametre Biçimleri
+### 🔠 Parametre Biçimleri
 
 main() metodundaki parametre kısmı üç şekilde yazılabilir:
 
-String[] args
-String args[]
-String... args
+* String[] args
+* String args[]
+* String... args
 
 
 Hepsi geçerlidir.
 Sonuncusu (String... args) varargs (değişken sayıda argüman) anlamına gelir.
 
-🧩 Opsiyonel Modifiers (isteğe bağlı ekleyiciler)
+### 🧩 Opsiyonel Modifiers (isteğe bağlı ekleyiciler)
 
 Bazı anahtar kelimeler zorunludur (public, static gibi),
 ama bazıları isteğe bağlıdır (optional).
@@ -360,7 +360,7 @@ public final static void main(final String[] args) {}
 Burada final anahtar kelimesi hem metot hem de parametre için eklenmiş,
 ama olmadan da kod sorunsuz çalışır.
 
-🎯 Parametre Gönderme (Passing Parameters)
+### 🎯 Parametre Gönderme (Passing Parameters)
 
 Komut satırından Java programına veri gönderebilirsin.
 Örneğin:
@@ -379,7 +379,7 @@ Ve şu komutla çalıştır:
 java Zoo lion tiger
 
 
-Ekrana:
+**Ekrana:**
 
 lion
 tiger
