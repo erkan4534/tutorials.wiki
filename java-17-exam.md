@@ -101,9 +101,10 @@ Bir sınıf tanımladığında, o sınıfın sahip olacağı özellikleri (field
 
 **Örneğin:**
 
+```java
 public class Animal {
 }
-
+```
 
 Bu, henüz boş ama “Animal” (Hayvan) adında bir sınıf tanımıdır.
 
@@ -117,6 +118,7 @@ Bir sınıf iki temel öğe içerir:
 
 **Örnek:**
 
+```java
 public class Animal {
     String name; // field
 
@@ -128,6 +130,7 @@ public class Animal {
         name = newName;
     }
 }
+```
 
 **Açıklama:**
 
