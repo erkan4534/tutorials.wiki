@@ -388,3 +388,74 @@ tiger
 
 yazdırır.
 Yani args[0] = "lion" ve args[1] = "tiger" olur.
+
+
+### 🧠 args Dizisi (Komut satırı argümanları)
+
+```java
+public class Zoo {
+    public static void main(String[] args) {
+        System.out.println(args[0]);
+        System.out.println(args[1]);
+    }
+}
+```
+
+args[0] ilk, args[1] ikinci argümandır (Java’da diziler 0’dan başlar).
+
+**Çalıştırma:**
+
+* javac Zoo.java
+* java Zoo Bronx Zoo
+
+
+Çıktı:
+
+Bronx
+
+Zoo
+
+
+Argümanlar boşlukla ayrılır. Bir argümanın içinde boşluk istiyorsan tırnak kullan:
+
+java Zoo "San Diego" Zoo
+
+
+**Çıktı:**
+
+San Diego
+Zoo
+
+
+Yetersiz argüman verirsen:
+
+Exception in thread "main" **java.lang.ArrayIndexOutOfBoundsException:** Index 1 out of bounds for length 1
+
+
+Yani önce args.length kontrol etmelisin:
+
+```java
+if (args.length < 2) {
+    System.out.println("En az iki argüman gerekli");
+    return;
+}
+```
+
+**☕ Kısa hatırlatma**
+
+JDK derleyiciyi içerir (javac).
+
+JVM, derlenmiş .class dosyasını her işletim sisteminde çalıştırır.
+
+🗂️###  “Single-File Source-Code” (Tek dosyayla çalıştırma)
+
+Her seferinde javac + java yazmak yerine şunu yapabilirsin:
+
+java Zoo.java Bronx Zoo
+
+
+Burada .java uzantısını yazarsın ve ayrı derleme adımı yoktur (JVM arkada derleyip çalıştırır).
+
+Küçük örnekler ve hızlı denemeler için idealdir.
+
+**Not:** Klasik yöntemde java çağrısında uzantı yazılmaz (java Zoo), tek dosyalı çalıştırmada yazılır (java Zoo.java).
