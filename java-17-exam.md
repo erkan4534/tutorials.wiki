@@ -653,3 +653,107 @@ public class Conflicts {
 ```
 
 Bu kullanım Java’da tamamen geçerlidir ve çakışmaları ortadan kaldırır.
+
+### Creating a New Package (Yeni Bir Package Oluşturma)
+
+
+Kitabın şu ana kadar gösterdiği örneklerde default package (varsayılan paket) kullanılıyordu.
+Default package, paket adı yazılmayan özel bir pakettir:
+
+```java
+public class Test {}
+```
+
+Ama gerçek hayatta default package kullanmak kötü bir uygulamadır, çünkü:
+
+Kodun yeniden kullanılmasını zorlaştırır
+
+Paket isim çakışmalarını önleyemez
+
+Düzen sağlanamaz
+
+Bu yüzden her zaman paket oluşturmak gerekir.
+
+**📁 Paket Dizini Nasıl Oluşturulur?**
+
+Java’da paket adı dosya dizin yapısıyla birebir eşleşir.
+
+**Örnek:**
+
+Aşağıdaki kodun en üstünde:
+
+package packagea;
+
+
+yazıyorsa, dosyanın konumu şöyle olmalıdır:
+
+C:\temp\packagea\ClassA.java
+
+**🧩 Örnek:** İki Paket Oluşturmak
+
+Sayfadaki örnek iki sınıf içeriyor:
+
+👉 ClassA.java
+package packagea;
+
+public class ClassA {}
+
+👉 ClassB.java
+package packageb;
+import packagea.ClassA;
+
+public class ClassB {
+    public static void main(String[] args) {
+        ClassA a;
+        System.out.println("Got it");
+    }
+}
+
+
+Burada:
+
+ClassA, packagea içinde
+
+ClassB, packageb içinde
+
+ClassB içinde ClassA kullanılacağı için şu import gerekir:
+
+import packagea.ClassA;
+
+**🏃 Program Çalıştırıldığında Java Dosyaları Nasıl Bulur?**
+
+Java, çalıştırırken paket isimlerine göre dizinleri arar.
+
+Eğer şöyle bir klasör yapısı varsa:
+
+C:\temp
+│
+├── packagea
+│     └── ClassA.java
+└── packageb
+      └── ClassB.java
+
+
+Komut satırında C:\temp klasöründeyken:
+
+**1️⃣ Derleme:**
+
+javac packagea/ClassA.java packageb/ClassB.java
+
+
+**2️⃣ Çalıştırma:**
+
+java packageb.ClassB
+
+
+Java, packageb.ClassB içinde ClassA kullanıldığını görünce
+packagea klasörüne bakar → ClassA.class dosyasını bulur → çalıştırır.
+
+**📌 Özet**
+
+* Paket adı → dizin yapısını belirler.
+* package satırı kodun en üstünde olmalıdır.
+* Farklı paketlerdeki sınıfları kullanmak için import gerekir.
+* Default package kullanma, sadece testlik kodlarda uygundur.
+
+
