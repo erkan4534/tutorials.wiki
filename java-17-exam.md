@@ -518,7 +518,8 @@ Bu da tamamen geçerlidir ve aynı sonucu verir.
 Genelde bu yöntem, hangi sınıfların kullanıldığının açıkça belirtilmesi isteniyorsa tercih edilir.
 
 **❌ Geçersiz Import Örnekleri**
-🔹 1. import java.nio.*;
+
+**🔹 1. import java.nio.*;**
 
 ```java
 import java.nio.*;
@@ -529,7 +530,7 @@ alt paketleri (örneğin java.nio.file) kapsamaz.
 
 Yani java.nio.* ifadesi, java.nio.file.Files sınıfını içe aktarmaz.
 
-🔹 2. import java.nio.*.*;
+**🔹 2. import java.nio.*.*;**
 
 ```java
 import java.nio.*.*;
@@ -539,8 +540,7 @@ Hatalı, çünkü Java’da yalnızca bir tane wildcard kullanılabilir
 ve o da ifadenin sonunda olmalıdır.
 Yani bu sözdizimi (syntax) tamamen yanlıştır.
 
-🔹 3. import java.nio.file.Paths.*;
-
+**🔹 3. import java.nio.file.Paths.*;**
 
 ```java
 import java.nio.file.Paths.*;
