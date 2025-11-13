@@ -450,8 +450,9 @@ JVM, derlenmiş .class dosyasını her işletim sisteminde çalıştırır.
 
 Her seferinde javac + java yazmak yerine şunu yapabilirsin:
 
+```java
 java Zoo.java Bronx Zoo
-
+```
 
 Burada .java uzantısını yazarsın ve ayrı derleme adımı yoktur (JVM arkada derleyip çalıştırır).
 
