@@ -549,3 +549,107 @@ import java.nio.file.Paths.*;
 Hatalı, çünkü Paths bir sınıf, paket değil.
 Wildcard (*) sadece paketlerin sonunda kullanılabilir.
 Sınıfın içindeki metotlar veya alanlar import edilemez.
+
+
+### 🧩 Naming Conflicts (İsim Çakışmaları)
+
+Java’da farklı paketlerde aynı isimde sınıflar olabilir.
+
+**Örneğin:**
+
+```java
+java.util.Date
+java.sql.Date
+```
+
+Her ikisinin de ismi Date, ama paketleri farklıdır.
+
+📌 Senaryodaki Kod:
+
+```java
+public class Conflicts {
+    Date date;
+}
+```
+
+Bu satır hangi Date sınıfını kullanacak?
+Java’nın bunu bilmesi gerekir → işte bu yüzden import önemlidir.
+
+**✅ Doğru Çözüm**
+
+Aşağıdaki iki seçenekten biri kullanılabilir:
+
+1️⃣ Bir wildcard ile tüm java.util paketini almak:
+
+```java
+import java.util.*;
+```
+
+Bu şekilde Date, java.util.Date olarak alınır.
+
+2️⃣ Sınıfı açıkça import etmek:
+
+```java
+import java.util.Date;
+```
+
+Bu da aynı sonucu verir.
+
+**❌ YANLIŞ OLAN SENARYOLAR**
+
+❌ 1. İki paketi birlikte wildcard ile import etmek
+
+```java
+import java.util.*;
+import java.sql.*;
+```
+
+Bu durumda Date sınıfı hem java.util hem java.sql içinde bulunduğu için Java kararsız kalır:
+
+“Hangi Date sınıfını kullanmamı istiyorsun?”
+
+Bu yüzden compile hatası oluşur.
+
+⚙️ Wildcard + Explicit import çatışması
+
+Aşağıdaki örneğe bakalım:
+
+```java
+import java.util.Date;
+import java.sql.*;
+```
+
+Bu durumda Java şunu düşünür:
+
+“Programcı özellikle java.util.Date sınıfını import etmiş.
+O halde Date = java.util.Date”
+
+Yani explicit (tam sınıf adı) → wildcard'tan önce gelir.
+Bu örnek geçerlidir ve çalışır.
+
+❌ Peki iki explicit import olursa?
+
+```java
+import java.util.Date;
+import java.sql.Date;
+```
+
+Bu durumda iki farklı Date sınıfı aynı anda import edildiğinden Java yine hata verir:
+
+Çakışma var. Hangi Date'i kullanmak istediğini söylemelisin.
+
+**🛠️ Çözüm:** Fully Qualified Class Name Kullanmak
+
+Aynı sınıf adını iki kere kullanman gerekiyorsa (örneğin her iki Date'i de):
+
+Import'ları iptal et
+ve sınıfı tam paket adıyla kullan:
+
+```java
+public class Conflicts {
+    java.util.Date utilDate;
+    java.sql.Date sqlDate;
+}
+```
+
+Bu kullanım Java’da tamamen geçerlidir ve çakışmaları ortadan kaldırır.
