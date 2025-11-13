@@ -408,8 +408,7 @@ args[0] ilk, args[1] ikinci argümandır (Java’da diziler 0’dan başlar).
 * javac Zoo.java
 * java Zoo Bronx Zoo
 
-
-Çıktı:
+**Çıktı:**
 
 Bronx
 
