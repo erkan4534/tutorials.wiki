@@ -447,7 +447,7 @@ JDK derleyiciyi içerir (javac).
 
 JVM, derlenmiş .class dosyasını her işletim sisteminde çalıştırır.
 
-🗂️###  “Single-File Source-Code” (Tek dosyayla çalıştırma)
+### 🗂️ Single-File Source-Code (Tek dosyayla çalıştırma)
 
 Her seferinde javac + java yazmak yerine şunu yapabilirsin:
 
