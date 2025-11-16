@@ -757,3 +757,8 @@ packagea klasörüne bakar → ClassA.class dosyasını bulur → çalıştırı
 * Default package kullanma, sadece testlik kodlarda uygundur.
 
 
+# Compiling
+
+Varsayılan olarak, javac komutu derlenmiş sınıf dosyalarını kaynak kodla aynı dizine koyar. Ayrıca, sınıf dosyalarını farklı bir dizine yerleştirmek için bir seçenek de sağlar. -d seçeneği, bu hedef dizini belirtir.
+
+Java seçenekleri büyük-küçük harfe duyarlıdır. Bu, -d yerine -D kullanamayacağınız anlamına gelir.
