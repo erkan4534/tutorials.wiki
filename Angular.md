@@ -34,3 +34,10 @@ ng new my-app
 ```angular
 ng serve --port 1557 --open -> ng serve -p 1557 -o
 ```
+
+### Component oluşturma
+
+```angular
+ng generate component home.component
+```
+
