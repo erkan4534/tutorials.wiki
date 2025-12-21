@@ -1,4 +1,4 @@
-### visual studio code extention
+## visual studio code extention
 
 <img width="449" height="119" alt="image" src="https://github.com/user-attachments/assets/3df983dc-ddc8-4ade-a31f-fdfad3ec1d1e" />
 
@@ -14,4 +14,10 @@ Powershell de bazı angular code larının hata almaması için aşağıdaki cod
 
 ```script
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
+
+### install cli
+
+```angular
+npm install -g @angular/cli
 ```
