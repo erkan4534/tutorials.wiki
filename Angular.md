@@ -9,3 +9,9 @@
 <img width="536" height="109" alt="image" src="https://github.com/user-attachments/assets/f5c1fd43-47c8-4be1-afc1-39b00e6920cf" />
 
 <img width="439" height="115" alt="image" src="https://github.com/user-attachments/assets/3fd54b09-e9a2-4a8b-a0bf-40d35aefab3d" />
+
+Powershell de bazı angular code larının hata almaması için aşağıdaki code çalıştırılır
+
+```script
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
