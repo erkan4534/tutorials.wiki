@@ -26,3 +26,11 @@ npm install -g @angular/cli
 ```angular
 ng new my-app
 ```
+
+### uygulamayı ayağa kaldırma ve port verme
+
+<p> --open veya -o parametresi verirsek default olarak browser açılır.</p>
+
+```angular
+ng serve --port 1557 --open -> ng serve -p 1557 -o
+```
