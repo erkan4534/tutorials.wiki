@@ -1,4 +1,4 @@
-## visual studio code extention
+### visual studio code extention
 
 <img width="449" height="119" alt="image" src="https://github.com/user-attachments/assets/3df983dc-ddc8-4ade-a31f-fdfad3ec1d1e" />
 
@@ -10,7 +10,7 @@
 
 <img width="439" height="115" alt="image" src="https://github.com/user-attachments/assets/3fd54b09-e9a2-4a8b-a0bf-40d35aefab3d" />
 
-Powershell de bazı angular code larının hata almaması için aşağıdaki code çalıştırılır
+### Powershell de bazı angular code larının hata almaması için aşağıdaki code çalıştırılır
 
 ```script
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
