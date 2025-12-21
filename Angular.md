@@ -21,3 +21,8 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 ```angular
 npm install -g @angular/cli
 ```
+### Yeni proje oluşturma
+
+```angular
+ng new my-app
+```
