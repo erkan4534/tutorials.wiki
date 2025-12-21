@@ -1,1 +1,11 @@
 ### visual studio code extention
+
+<img width="449" height="119" alt="image" src="https://github.com/user-attachments/assets/3df983dc-ddc8-4ade-a31f-fdfad3ec1d1e" />
+
+<img width="604" height="105" alt="image" src="https://github.com/user-attachments/assets/aac1b908-db78-4537-92e6-af71c787ad54" />
+
+<img width="479" height="109" alt="image" src="https://github.com/user-attachments/assets/92f499a1-49ee-4874-a5bd-161b696370a3" />
+
+<img width="536" height="109" alt="image" src="https://github.com/user-attachments/assets/f5c1fd43-47c8-4be1-afc1-39b00e6920cf" />
+
+<img width="439" height="115" alt="image" src="https://github.com/user-attachments/assets/3fd54b09-e9a2-4a8b-a0bf-40d35aefab3d" />
