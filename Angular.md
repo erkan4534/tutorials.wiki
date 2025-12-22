@@ -10,7 +10,9 @@
 
 <img width="439" height="115" alt="image" src="https://github.com/user-attachments/assets/3fd54b09-e9a2-4a8b-a0bf-40d35aefab3d" />
 
+<br/>
 <img width="290" height="293" alt="image" src="https://github.com/user-attachments/assets/126ae911-cc65-4360-85f0-5976cc0ff1c8" />
+
 
 ### Powershell de bazı angular code larının hata almaması için aşağıdaki code çalıştırılır
 
