@@ -47,3 +47,12 @@ Request → Authenticate → Authorize → Access Resource
 ### Spring Security Architecture
 <img width="239" height="135" alt="image" src="https://github.com/user-attachments/assets/d82ae8e9-8614-41da-ada4-148a761a7497" />
 
+HTTP Request
+ → Security Filter Chain
+   → Authentication
+   → Authorization
+   → Exception Handling
+ → Controller
+
+
+
