@@ -3,7 +3,14 @@
 
 <img width="374" height="206" alt="image" src="https://github.com/user-attachments/assets/e302ae25-6177-4b17-b649-f3023b9d7bde" />
 
-* Confidentiality → Kim görebilir?
-* Integrity → Veri değiştirildi mi?
-* Availability → Sistem ayakta mı?
-* Non-repudiation → Kim yaptı, kanıtı var mı?
+Confidentiality (Gizlilik)
+Yetkisiz kişilerin veriye erişememesi
+
+Integrity (Bütünlük)
+Verinin izinsiz veya beklenmedik şekilde değiştirilmemesi
+
+Availability (Erişilebilirlik)
+Sistemin ihtiyaç duyulduğunda çalışır olması
+
+Non-repudiation (İnkâr Edememe)
+Yapılan bir işlemin sonradan inkâr edilememesi
