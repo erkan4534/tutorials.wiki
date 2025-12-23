@@ -16,3 +16,21 @@ Sistemin ihtiyaç duyulduğunda çalışır olması
 Yapılan bir işlemin sonradan inkâr edilememesi
 
 <img width="641" height="247" alt="image" src="https://github.com/user-attachments/assets/1e7fce45-ece9-48a5-9fb9-154c68ab4194" />
+
+**Authentication (Kimlik Doğrulama)**
+Soru: "Sen kimsin?"
+
+Kullanıcının gerçekten söylediği kişi olup olmadığını doğrular
+Login sürecidir
+
+**Hata Kodu:**
+401 Unauthorized → Kimlik doğrulama yok veya geçersiz
+
+**Authorization (Yetkilendirme)**
+Soru: "Ne yapabilirsin?"
+
+Kimliği doğrulanmış kullanıcının izinlerini kontrol eder
+Rol / yetki bazlı erişimdir
+
+**Hata Kodu:**
+403 Forbidden → Kimlik var ama yetki yok
