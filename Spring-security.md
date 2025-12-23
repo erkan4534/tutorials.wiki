@@ -38,3 +38,7 @@ Rol / yetki bazlı erişimdir
 ```javascript
 Request → Authenticate → Authorize → Access Resource
 ```
+1. İstek gelir
+2. Kimlik doğrulanır
+3. Yetki kontrol edilir
+4. Kaynağa erişilir
