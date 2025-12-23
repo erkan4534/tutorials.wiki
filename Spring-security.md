@@ -16,7 +16,7 @@ Sistemin ihtiyaç duyulduğunda çalışır olması
 Yapılan bir işlemin sonradan inkâr edilememesi
 
 ### Authentication vs Authorization
-<img width="641" height="247" alt="image" src="https://github.com/user-attachments/assets/1e7fce45-ece9-48a5-9fb9-154c68ab4194" />
+<img width="453" height="151" alt="image" src="https://github.com/user-attachments/assets/2f4b1640-0caa-4a3f-8df8-fb38e5faa844" />
 
 **Authentication (Kimlik Doğrulama)**<br/>
 Soru: "Sen kimsin?"
