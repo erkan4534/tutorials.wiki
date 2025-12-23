@@ -14,3 +14,5 @@ Sistemin ihtiyaç duyulduğunda çalışır olması
 
 **Non-repudiation (İnkâr Edememe)** <br/>
 Yapılan bir işlemin sonradan inkâr edilememesi
+
+<img width="641" height="247" alt="image" src="https://github.com/user-attachments/assets/1e7fce45-ece9-48a5-9fb9-154c68ab4194" />
