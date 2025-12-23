@@ -1,7 +1,7 @@
 [ders-1.pdf](https://github.com/user-attachments/files/24314975/ders-1.pdf)
 
 ### Core Security Concepts
-<img width="374" height="206" alt="image" src="https://github.com/user-attachments/assets/e302ae25-6177-4b17-b649-f3023b9d7bde" />
+<img width="260" height="113" alt="image" src="https://github.com/user-attachments/assets/6111d9d9-2e38-4f59-9776-324ea41f308e" />
 
 **Confidentiality (Gizlilik)** <br/>
 Yetkisiz kişilerin veriye erişememesi
