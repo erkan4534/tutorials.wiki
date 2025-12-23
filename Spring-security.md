@@ -26,7 +26,7 @@ Login sürecidir
 **Hata Kodu:**<br/>
 401 Unauthorized → Kimlik doğrulama yok veya geçersiz
 
-**Authorization (Yetkilendirme)**
+**Authorization (Yetkilendirme)**<br/>
 Soru: "Ne yapabilirsin?"
 
 Kimliği doğrulanmış kullanıcının izinlerini kontrol eder
