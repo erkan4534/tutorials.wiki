@@ -43,3 +43,6 @@ Request → Authenticate → Authorize → Access Resource
 2. Kimlik doğrulanır
 3. Yetki kontrol edilir
 4. Kaynağa erişilir
+
+### Spring Security Architecture
+<img width="359" height="205" alt="image" src="https://github.com/user-attachments/assets/c7e904ba-b236-43f4-bdb4-f9596b7b4cd5" />
