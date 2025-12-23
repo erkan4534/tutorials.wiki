@@ -45,4 +45,5 @@ Request → Authenticate → Authorize → Access Resource
 4. Kaynağa erişilir
 
 ### Spring Security Architecture
-<img width="359" height="205" alt="image" src="https://github.com/user-attachments/assets/c7e904ba-b236-43f4-bdb4-f9596b7b4cd5" />
+<img width="239" height="135" alt="image" src="https://github.com/user-attachments/assets/d82ae8e9-8614-41da-ada4-148a761a7497" />
+
