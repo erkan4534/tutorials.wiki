@@ -34,3 +34,7 @@ Rol / yetki bazlı erişimdir
 
 **Hata Kodu:**<br/>
 403 Forbidden → Kimlik var ama yetki yok
+
+```javascript
+Request → Authenticate → Authorize → Access Resource
+```
