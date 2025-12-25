@@ -208,3 +208,21 @@ Client
 <img width="355" height="140" alt="image" src="https://github.com/user-attachments/assets/e9159468-c4c4-436d-a1a7-71d2fa9abbac" />
 
 
+Kullanıcıya ait bilgileri veri kaynağından (DB) yükler
+
+Tek bir metodu vardır:
+
+```java
+loadUserByUsername(String username)
+```
+
+UserDetails nesnesi döner
+
+UserDetails içinde:
+
+* username
+* password
+* authorities (roller / yetkiler)
+* account status (enabled, locked, expired vs.)
+
+📌 Özet: UserDetailsService, Spring Security ile kullanıcı verisinin buluştuğu yerdir
