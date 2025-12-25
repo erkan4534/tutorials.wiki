@@ -194,3 +194,11 @@ Client
 
 <img width="346" height="138" alt="image" src="https://github.com/user-attachments/assets/82c5b4ee-5dac-4cd6-a157-1fed043c228b" />
 
+* Kimlik doğrulama isteğini (Authentication request) alır.
+* Doğrulama işini AuthenticationProvider’lara devreder.
+* En yaygın olarak DaoAuthenticationProvider kullanılır.
+* DaoAuthenticationProvider, kullanıcı bilgilerini almak için UserDetailsService’i kullanır.
+* **Kimlik doğrulama başarılıysa:**
+* Authenticated Authentication Token döner.
+* **Kimlik doğrulama başarısızsa:**
+* Exception fırlatır (ör. BadCredentialsException)
