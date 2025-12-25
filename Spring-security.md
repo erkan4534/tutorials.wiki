@@ -124,8 +124,8 @@ Doğruysa kullanıcı authenticate edilir
 
 **Görev:** HTTP Basic Authentication
 
-**Authorization: Basic xxx header’ını kontrol eder**
-**Genelde REST / test ortamlarında kullanılır**
+*Authorization: Basic xxx header’ını kontrol eder
+*Genelde REST / test ortamlarında kullanılır
 
 📌 Kısaca: "HTTP Basic auth kontrolü"
 
