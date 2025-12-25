@@ -240,7 +240,10 @@ passwordEncoder.matches(gelenSifre, dbdekiHash)
 
 <img width="461" height="299" alt="image" src="https://github.com/user-attachments/assets/ef339c5b-c78b-4802-9250-a956cdd5d510" />
 
-<p>MD5 ve SHA-1 her seferinde farklı hash üretmez. Bu yüzden önceden hesaplanmış hash listeleri (rainbow table) çalışır.</p>
+<p>MD5 ve SHA-1 her seferinde farklı hash üretmez.</p>
+
+Saldırgan şunu yapar,milyonlarca yaygın şifre alır,bunların hash’lerini önceden hesaplar,büyük bir tabloya koyar → Rainbow Table sonra
+senin veritabanından bir hash çalar,tabloya bakar,hash eşleşirse şifreyi direkt bulur.
 
 **örnek:**
 ```java
