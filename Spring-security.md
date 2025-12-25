@@ -94,4 +94,6 @@ Request → Authenticate → Authorize → Access Resource
 * Kullanıcı bilgileri
 * Rol ve yetkiler
 
+### Security Filter Chain
 
+<img width="392" height="167" alt="image" src="https://github.com/user-attachments/assets/2ee7c413-c158-48f6-96e3-77065208079d" />
