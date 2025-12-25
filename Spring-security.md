@@ -250,3 +250,8 @@ senin veritabanından bir hash çalar,tabloya bakar,hash eşleşirse şifreyi di
 MD5("password") = 5f4dcc3b5aa765d61d8327deb882cf99
 ```
 Bu değer her zaman aynıdır.
+
+## Role-Based Access Control(RBAC)
+
+<img width="194" height="128" alt="image" src="https://github.com/user-attachments/assets/77dcc7bb-c577-4b89-9dee-a2a8f6434f88" />
+
