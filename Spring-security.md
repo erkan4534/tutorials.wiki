@@ -47,12 +47,51 @@ Request → Authenticate → Authorize → Access Resource
 ### Spring Security Architecture
 <img width="239" height="135" alt="image" src="https://github.com/user-attachments/assets/d82ae8e9-8614-41da-ada4-148a761a7497" />
 
-HTTP Request
- → Security Filter Chain
-   → Authentication
-   → Authorization
-   → Exception Handling
- → Controller
+**1️⃣ HTTP Request**
+* Client’tan gelen istek
+* Controller’a gitmeden önce security’den geçer
 
+**2️⃣ Security Filter Chain**
+
+* Spring Security’nin en önemli kısmı.
+* Tüm güvenlik kontrolleri burada yapılır.
+
+İçinde temel olarak:
+
+**🔹 Authentication Filter**
+* Kimlik doğrulama yapar (Who are you?)
+* Username/password veya JWT alır
+* AuthenticationManager’ı çağırır
+
+**🔹 Authorization Filter**
+* Yetki kontrolü yapar (What can you do?)
+* SecurityContextHolder içinden kullanıcıyı alır
+* Role / authority kontrol eder
+
+**🔹 Exception Translation Filter**
+* Security hatalarını HTTP cevabına çevirir
+* Authentication hatası → 401
+* Authorization hatası → 403
+
+**3️⃣ Authentication Manager**
+
+* Kimlik doğrulamanın yöneticisi
+* Kendisi doğrulamaz, AuthenticationProvider’a delegasyon yapar
+
+**4️⃣ DaoAuthenticationProvider**
+
+* En yaygın provider
+* Username & password doğrular
+* UserDetailsService kullanır
+
+**5️⃣ UserDetailsService**
+
+* Kullanıcıyı yükler
+* Genelde database’ten alır
+
+**6️⃣ Database**
+
+* Kullanıcı bilgileri
+* Rol ve yetkiler
 
 
