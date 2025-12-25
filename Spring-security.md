@@ -225,4 +225,14 @@ UserDetails içinde:
 * authorities (roller / yetkiler)
 * account status (enabled, locked, expired vs.)
 
-📌 Özet: UserDetailsService, Spring Security ile kullanıcı verisinin buluştuğu yerdir
+📌 Özet: UserDetailsService, Spring Security ile kullanıcı verisinin buluştuğu yerdir.
+
+**loadUserByUsername** şifreyi doğrulamaz, sadece kullanıcıyı ve hash’lenmiş şifreyi getirir; şifre kontrolünü **AuthenticationProvider** yapar.
+
+1. UserDetailsService → DB’den user + hash’li şifre
+2. AuthenticationProvider
+3. PasswordEncoder.matches(rawPassword, encodedPassword)
+
+```java
+passwordEncoder.matches(gelenSifre, dbdekiHash)
+```
