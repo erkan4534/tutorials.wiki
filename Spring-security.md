@@ -97,3 +97,58 @@ Request → Authenticate → Authorize → Access Resource
 ### Security Filter Chain
 
 <img width="392" height="167" alt="image" src="https://github.com/user-attachments/assets/2ee7c413-c158-48f6-96e3-77065208079d" />
+
+<p>Spring Security, gelen her HTTP request’i bir Filter Chain üzerinden işler.Her filter’ın tek ve net bir görevi vardır.</p>
+
+**1️⃣ SecurityContextPersistenceFilter**
+
+**Görev:** SecurityContext’i yönetir
+
+* Kullanıcının Authentication bilgisini tutar
+* Request başında SecurityContextHolder’ı doldurur
+* Request sonunda temizler
+
+📌 Kısaca:"Kullanıcı bilgisi request boyunca taşınır".
+
+**2️⃣ UsernamePasswordAuthenticationFilter**
+
+**Görev:** Login işlemi
+
+Username & password alır
+AuthenticationManager’a gönderir
+Doğruysa kullanıcı authenticate edilir
+
+📌 Kısaca: "Login filter’ı"
+
+**3️⃣ BasicAuthenticationFilter**
+
+**Görev:** HTTP Basic Authentication
+
+**Authorization: Basic xxx header’ını kontrol eder**
+**Genelde REST / test ortamlarında kullanılır**
+
+📌 Kısaca: "HTTP Basic auth kontrolü"
+
+**4️⃣ AuthorizationFilter**
+
+**Görev:** Yetki kontrolü
+
+* Kullanıcının role / authority bilgisine bakar
+* Endpoint’e erişim izni var mı kontrol eder
+* SecurityContextHolder içindeki Authentication kullanılır
+
+📌 Hata durumu:
+
+* Yetki yok → 403 Forbidden
+
+📌 Kısaca: "Bu kullanıcı bunu yapabilir mi?"
+
+**5️⃣ ExceptionTranslationFilter**
+
+**Görev:** Security hatalarını HTTP cevabına çevirir
+
+* AuthenticationException → 401
+* AccessDeniedException → 403
+
+📌 Kısaca: "Security exception → HTTP status"
+
