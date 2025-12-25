@@ -1,6 +1,6 @@
 [ders-1.pdf](https://github.com/user-attachments/files/24314975/ders-1.pdf)
 
-### Core Security Concepts
+## Core Security Concepts
 <img width="260" height="113" alt="image" src="https://github.com/user-attachments/assets/6111d9d9-2e38-4f59-9776-324ea41f308e" />
 
 **Confidentiality (Gizlilik)** <br/>
@@ -15,7 +15,7 @@ Sistemin ihtiyaç duyulduğunda çalışır olması
 **Non-repudiation (İnkâr Edememe)** <br/>
 Yapılan bir işlemin sonradan inkâr edilememesi
 
-### Authentication vs Authorization
+## Authentication vs Authorization
 <img width="453" height="151" alt="image" src="https://github.com/user-attachments/assets/2f4b1640-0caa-4a3f-8df8-fb38e5faa844" />
 
 **Authentication (Kimlik Doğrulama)**<br/>
@@ -44,7 +44,7 @@ Request → Authenticate → Authorize → Access Resource
 3. Yetki kontrol edilir
 4. Kaynağa erişilir
 
-### Spring Security Architecture
+## Spring Security Architecture
 <img width="239" height="135" alt="image" src="https://github.com/user-attachments/assets/d82ae8e9-8614-41da-ada4-148a761a7497" />
 
 **1️⃣ HTTP Request**
@@ -94,7 +94,7 @@ Request → Authenticate → Authorize → Access Resource
 * Kullanıcı bilgileri
 * Rol ve yetkiler
 
-### Security Filter Chain
+## Security Filter Chain
 
 <img width="392" height="167" alt="image" src="https://github.com/user-attachments/assets/2ee7c413-c158-48f6-96e3-77065208079d" />
 
@@ -159,4 +159,19 @@ UsernamePasswordAuthenticationFilter
 * AccessDeniedException → 403
 
 📌 Kısaca: "Security exception → HTTP status"
+
+
+### DelegatingFilterProxy
+
+Spring, HttpServlet Filter mekanizmasını kullanır.
+DelegatingFilterProxy, Servlet Container ile Spring Security Filter Chain arasında köprü (proxy) görevi görür.
+
+Biraz daha teknik ifade:
+
+Tomcat → DelegatingFilterProxy’yi çağırır
+DelegatingFilterProxy
+Spring context içindeki springSecurityFilterChain bean’ini bulur
+
+İşi ona delegate eder
+📌 Kendisi security logic içermez, sadece yönlendirir
 
