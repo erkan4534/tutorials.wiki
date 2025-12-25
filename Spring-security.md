@@ -173,5 +173,21 @@ DelegatingFilterProxy
 Spring context içindeki springSecurityFilterChain bean’ini bulur
 
 İşi ona delegate eder
+
 📌 Kendisi security logic içermez, sadece yönlendirir
 
+```javascript
+
+Client
+ → HttpServletRequest
+ → Servlet Container (Tomcat)
+   → DelegatingFilterProxy   ✅ (pre-request filter diyebiliriz)
+     → Spring Security Filter Chain
+       → SecurityContextPersistenceFilter
+       → UsernamePasswordAuthenticationFilter
+       → Authorization Filter
+       → ExceptionTranslationFilter
+ → DispatcherServlet
+ → Controller
+
+```
