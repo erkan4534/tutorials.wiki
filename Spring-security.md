@@ -120,6 +120,14 @@ Doğruysa kullanıcı authenticate edilir
 
 📌 Kısaca: "Login filter’ı"
 
+```javascript
+UsernamePasswordAuthenticationFilter
+ → AuthenticationManager.authenticate()
+   → AuthenticationProvider
+     → UserDetailsService
+     → PasswordEncoder
+```
+
 **3️⃣ BasicAuthenticationFilter**
 
 **Görev:** HTTP Basic Authentication
