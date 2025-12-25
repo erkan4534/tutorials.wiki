@@ -239,3 +239,11 @@ passwordEncoder.matches(gelenSifre, dbdekiHash)
 ## Password Encoding
 
 <img width="461" height="299" alt="image" src="https://github.com/user-attachments/assets/ef339c5b-c78b-4802-9250-a956cdd5d510" />
+
+<p>MD5 ve SHA-1 her seferinde farklı hash üretmez. Bu yüzden önceden hesaplanmış hash listeleri (rainbow table) çalışır.</p>
+
+**örnek:**
+```java
+MD5("password") = 5f4dcc3b5aa765d61d8327deb882cf99
+```
+Bu değer her zaman aynıdır.
