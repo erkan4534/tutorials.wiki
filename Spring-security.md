@@ -215,7 +215,6 @@ Tek bir metodu vardır:
 ```java
 loadUserByUsername(String username)
 ```
-
 UserDetails nesnesi döner
 
 UserDetails içinde:
@@ -236,3 +235,7 @@ UserDetails içinde:
 ```java
 passwordEncoder.matches(gelenSifre, dbdekiHash)
 ```
+
+## Password Encoding
+
+<img width="461" height="299" alt="image" src="https://github.com/user-attachments/assets/ef339c5b-c78b-4802-9250-a956cdd5d510" />
