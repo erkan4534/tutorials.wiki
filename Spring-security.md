@@ -202,3 +202,9 @@ Client
 * Authenticated Authentication Token döner.
 * **Kimlik doğrulama başarısızsa:**
 * Exception fırlatır (ör. BadCredentialsException)
+
+## UserDetailsService
+
+<img width="355" height="140" alt="image" src="https://github.com/user-attachments/assets/e9159468-c4c4-436d-a1a7-71d2fa9abbac" />
+
+
