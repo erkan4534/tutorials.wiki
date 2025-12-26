@@ -255,3 +255,9 @@ Bu değer her zaman aynıdır.
 
 <img width="194" height="128" alt="image" src="https://github.com/user-attachments/assets/77dcc7bb-c577-4b89-9dee-a2a8f6434f88" />
 
+<p>RBAC, endpoint’lere erişimi kullanıcıların rollerine göre kontrol eden yetkilendirme yaklaşımıdır.</p>
+
+<p>**/api/public/****  permitAll yaparsak authenticate olmadan herkes erişebilir.</p>
+
+<p>Kullanıcı authenticate olduktan sonra SecurityContext içindeki roller kontrol edilir.Rol yoksa → 403 Forbidden hatası spring tarafından fırlatılır.</p>
+
