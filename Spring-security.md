@@ -265,6 +265,7 @@ Bu değer her zaman aynıdır.
 
 <img width="278" height="124" alt="image" src="https://github.com/user-attachments/assets/b804e13c-3160-4037-9a95-8decfe7458a4" />
 
+<p>Method-level security, URL’den bağımsız olarak servis/metot bazında yetkilendirme yapmamızı sağlar.</p>
 
 
 
