@@ -261,3 +261,10 @@ Bu değer her zaman aynıdır.
 
 <p>Kullanıcı authenticate olduktan sonra SecurityContext içindeki roller kontrol edilir.Rol yoksa → 403 Forbidden hatası spring tarafından fırlatılır.</p>
 
+## Method-Level Security
+
+<img width="278" height="124" alt="image" src="https://github.com/user-attachments/assets/b804e13c-3160-4037-9a95-8decfe7458a4" />
+
+
+
+
