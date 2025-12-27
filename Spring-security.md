@@ -268,5 +268,7 @@ Bu değer her zaman aynıdır.
 <p>Method-level security, URL’den bağımsız olarak servis/metot bazında yetkilendirme yapmamızı sağlar.</p>
 
 ## Sample security projesi
-<img width="1725" height="315" alt="image" src="https://github.com/user-attachments/assets/a042d547-a524-4c78-b861-42ea375dc316" />
+
+<img width="1725" height="315" alt="image" src="https://github.com/user-attachments/assets/8985f624-a97f-446b-9149-9e052e5334f6" />
+
 
