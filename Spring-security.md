@@ -271,4 +271,25 @@ Bu değer her zaman aynıdır.
 
 <img width="910" height="167" alt="image" src="https://github.com/user-attachments/assets/0a9c9905-476e-4667-9606-7d0a6d4cbbef" />
 
+## X-Frame-Options
 
+X-Frame-Options HTTP header’ını ayarlar.Bu header şunu kontrol eder: "Bu sayfa başka bir sayfanın içinde iframe olarak açılabilir mi?"
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Değer | Anlamı
+-- | --
+DENY | Hiçbir yerde iframe içinde açılamaz
+SAMEORIGIN | Aynı origin (host + port) ise açılabilir
+ALLOW-FROM | (Deprecated) belirli domain
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+Spring Security default olarak:
+
+```java
+X-Frame-Options: DENY
+```
