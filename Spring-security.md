@@ -275,20 +275,14 @@ Bu değer her zaman aynıdır.
 
 X-Frame-Options HTTP header’ını ayarlar.Bu header şunu kontrol eder: "Bu sayfa başka bir sayfanın içinde iframe olarak açılabilir mi?"
 
-```html
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Değer | Anlamı
--- | --
-DENY | Hiçbir yerde iframe içinde açılamaz
-SAMEORIGIN | Aynı origin (host + port) ise açılabilir
-ALLOW-FROM | (Deprecated) belirli domain
+#### X-Frame-Options Seçenekleri
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-```
+| Değer        | Anlamı                                      |
+|--------------|---------------------------------------------|
+| `DENY`       | Hiçbir yerde iframe içinde açılamaz        |
+| `SAMEORIGIN` | Aynı origin (host + port) ise açılabilir   |
+| `ALLOW-FROM` | (Deprecated) belirli domain                |
+
 
 Spring Security default olarak:
 
