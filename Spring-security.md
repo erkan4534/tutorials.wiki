@@ -273,7 +273,7 @@ Bu değer her zaman aynıdır.
 
 ## X-Frame-Options
 
-X-Frame-Options HTTP header’ını ayarlar.Bu header şunu kontrol eder: "Bu sayfa başka bir sayfanın içinde iframe olarak açılabilir mi?"
+X-Frame-Options HTTP header’ını ayarlar.Bu header şunu kontrol eder: "Bu sayfa başka bir sayfanın içinde iframe olarak açılabilir mi?".**X-Frame-Options**, bir web sayfasının **iframe (frame)** içinde açılıp açılamayacağını tarayıcıya söyleyen **HTTP header**’dır.
 
 #### X-Frame-Options Seçenekleri
 
