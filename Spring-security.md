@@ -275,6 +275,7 @@ Bu değer her zaman aynıdır.
 
 X-Frame-Options HTTP header’ını ayarlar.Bu header şunu kontrol eder: "Bu sayfa başka bir sayfanın içinde iframe olarak açılabilir mi?"
 
+```html
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
@@ -287,6 +288,7 @@ ALLOW-FROM | (Deprecated) belirli domain
 </body></html><!--EndFragment-->
 </body>
 </html>
+```
 
 Spring Security default olarak:
 
