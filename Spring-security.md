@@ -289,3 +289,20 @@ Spring Security default olarak:
 ```java
 X-Frame-Options: DENY
 ```
+
+**sameOrigin ne demek?**
+
+```java
+frameOptions().sameOrigin()
+```
+Sadece aynı origin’den gelen iframe’lere izin ver.
+
+**örnek:**
+http://localhost:8080/h2-console
+
+iframe → aynı origin → ✅ izinli
+
+
+
+
+
