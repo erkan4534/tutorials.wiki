@@ -269,6 +269,6 @@ Bu değer her zaman aynıdır.
 
 ## Sample security projesi
 
-<img width="1725" height="315" alt="image" src="https://github.com/user-attachments/assets/8985f624-a97f-446b-9149-9e052e5334f6" />
+<img width="910" height="167" alt="image" src="https://github.com/user-attachments/assets/0a9c9905-476e-4667-9606-7d0a6d4cbbef" />
 
 
