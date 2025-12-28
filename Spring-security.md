@@ -191,6 +191,8 @@ Client
  → Controller
 ```
 
+**Filter akışı aşağıdaki gibidir:**
+
 ```javascript
 SecurityContextPersistenceFilter
    ↓
@@ -211,6 +213,28 @@ UsernamePasswordAuthenticationFilter
 BasicAuthenticationFilter
 → HTTP Basic Auth ile kimlik doğrulama
 ```
+
+❌ Authentication Filter olmayanlar
+
+SecurityContextPersistenceFilter
+
+Kimlik doğrulamaz ❌
+
+Sadece SecurityContext’i yükler / kaydeder
+
+AuthorizationFilter
+
+Kimlik doğrulamaz ❌
+
+Yetki kontrolü yapar (ROLE, authority)
+
+ExceptionTranslationFilter
+
+Kimlik doğrulamaz ❌
+
+401 / 403 üretir
+
+
 
 ## Authentication Manager
 
