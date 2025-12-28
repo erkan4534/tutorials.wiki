@@ -191,6 +191,7 @@ Client
  → Controller
 ```
 
+```javascript
 SecurityContextPersistenceFilter
    ↓
 Authentication Filter
@@ -209,7 +210,7 @@ UsernamePasswordAuthenticationFilter
 
 BasicAuthenticationFilter
 → HTTP Basic Auth ile kimlik doğrulama
-
+```
 
 ## Authentication Manager
 
