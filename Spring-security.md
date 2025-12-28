@@ -350,7 +350,7 @@ iframe → aynı origin → ✅ izinli
 
 ## RESET API Security Challenges
 
-<img width="228" height="106" alt="image" src="https://github.com/user-attachments/assets/ffc3286d-aaa8-4ac3-899a-cb484f2996f5" />
+<img width="404" height="200" alt="image" src="https://github.com/user-attachments/assets/bdc674e7-f45f-457f-9d11-c9aa59414da9" />
 
 ## Stateless Authentication
 
