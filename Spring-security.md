@@ -216,19 +216,19 @@ BasicAuthenticationFilter
 
 ❌ Authentication Filter olmayanlar
 
-SecurityContextPersistenceFilter
+**SecurityContextPersistenceFilter**
 
 Kimlik doğrulamaz ❌
 
 Sadece SecurityContext’i yükler / kaydeder
 
-AuthorizationFilter
+**AuthorizationFilter**
 
 Kimlik doğrulamaz ❌
 
 Yetki kontrolü yapar (ROLE, authority)
 
-ExceptionTranslationFilter
+**ExceptionTranslationFilter**
 
 Kimlik doğrulamaz ❌
 
