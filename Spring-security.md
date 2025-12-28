@@ -349,6 +349,8 @@ http://localhost:8080/h2-console
 iframe → aynı origin → ✅ izinli
 
 
+<img width="361" height="181" alt="image" src="https://github.com/user-attachments/assets/3bc241b1-b9ad-4001-94d8-541ec8f73599" />
+
 
 
 
