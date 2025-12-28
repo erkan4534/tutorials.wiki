@@ -360,7 +360,7 @@ Her istek bağımsızdır
 
 Kimlik bilgisi her istekte tekrar gönderilmelidir
 
-Çözüm:
+_Çözüm:_
 
 JWT / Token tabanlı kimlik doğrulama
 
@@ -376,7 +376,7 @@ Mobile
 
 Third-party client’lar erişebilir
 
-Çözüm:
+_Çözüm:_
 
 Client bağımsız, tutarlı (consistent) API response’ları
 
@@ -388,7 +388,7 @@ Username / password gibi hassas veriler API üzerinden taşınır
 
 Yanlış tasarım güvenlik açığına yol açar
 
-Çözüm:
+_Çözüm:_
 
 Güvenli authentication endpoint’leri
 
@@ -402,7 +402,7 @@ Hatalar client tarafından programatik olarak işlenmelidir
 
 Farklı formatlar client’ı zorlaştırır.Client'ın anlayacağı mesajlar basılmalı.
 
-Çözüm:
+_Çözüm:_
 
 Standart hata formatı
 
@@ -414,3 +414,32 @@ Net HTTP status code’ları (401, 403, 400, 500)
 <img width="321" height="233" alt="image" src="https://github.com/user-attachments/assets/fb6aa511-afc2-4c36-aa54-450db05a914b" />
 
 
+**1️⃣ Session-based Authentication (Geleneksel Web)**
+
+Sunucu session bilgisini saklar
+
+Kimlik bilgisi cookie ile taşınır
+
+Stateful (sunucu kullanıcı durumunu bilir)
+
+Ölçeklenmesi zordur (çok sunucu → session paylaşımı gerekir)
+
+_Özet:_
+
+Sunucu kullanıcıyı hatırlar
+
+**2️⃣ Token-based Authentication (REST API)**
+
+Token client tarafında saklanır
+
+Token her istekte HTTP Header ile gönderilir
+
+Sunucu session tutmaz
+
+Stateless ✅
+
+Microservice ve cloud için uygundur
+
+_Özet:_
+
+Sunucu kullanıcıyı hatırlamaz, token’a bakar
