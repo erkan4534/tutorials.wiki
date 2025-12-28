@@ -424,7 +424,7 @@ Stateful (sunucu kullanıcı durumunu bilir)
 
 Ölçeklenmesi zordur (çok sunucu → session paylaşımı gerekir)
 
-_Özet:_
+**_Özet:_**
 
 Sunucu kullanıcıyı hatırlar
 
@@ -440,6 +440,6 @@ Stateless ✅
 
 Microservice ve cloud için uygundur
 
-_Özet:_
+**_Özet:_**
 
 Sunucu kullanıcıyı hatırlamaz, token’a bakar
