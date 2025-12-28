@@ -352,6 +352,64 @@ iframe → aynı origin → ✅ izinli
 
 <img width="404" height="200" alt="image" src="https://github.com/user-attachments/assets/bdc674e7-f45f-457f-9d11-c9aa59414da9" />
 
+1️⃣ Stateless (Durumsuzluk)
+
+REST API’ler server-side session tutmaz
+
+Her istek bağımsızdır
+
+Kimlik bilgisi her istekte tekrar gönderilmelidir
+
+Çözüm:
+
+JWT / Token tabanlı kimlik doğrulama
+
+Session yerine token kullanımı
+
+2️⃣ Multiple Clients (Birden Fazla İstemci)
+
+Aynı API’ye:
+
+Web
+
+Mobile
+
+Third-party client’lar erişebilir
+
+Çözüm:
+
+Client bağımsız, tutarlı (consistent) API response’ları
+
+Standart HTTP status code’ları
+
+3️⃣ Credential Handling (Kimlik Bilgilerinin Yönetimi)
+
+Username / password gibi hassas veriler API üzerinden taşınır
+
+Yanlış tasarım güvenlik açığına yol açar
+
+Çözüm:
+
+Güvenli authentication endpoint’leri
+
+HTTPS zorunluluğu
+
+Password hashing (BCrypt, Argon2)
+
+4️⃣ Error Communication (Hata İletişimi)
+
+Hatalar client tarafından programatik olarak işlenmelidir
+
+Farklı formatlar client’ı zorlaştırır
+
+Çözüm:
+
+Standart hata formatı
+
+Net HTTP status code’ları (401, 403, 400, 500)
+
+
+
 ## Stateless Authentication
 
 <img width="321" height="233" alt="image" src="https://github.com/user-attachments/assets/fb6aa511-afc2-4c36-aa54-450db05a914b" />
