@@ -190,6 +190,27 @@ Client
  → DispatcherServlet
  → Controller
 ```
+
+SecurityContextPersistenceFilter
+   ↓
+Authentication Filter
+   (UsernamePasswordAuthenticationFilter / BasicAuthenticationFilter)
+   ↓
+AuthenticationManager
+   ↓
+AuthorizationFilter
+   ↓
+ExceptionTranslationFilter
+
+Authentication Filter’lar
+
+UsernamePasswordAuthenticationFilter
+→ Form login / username–password ile kimlik doğrulama
+
+BasicAuthenticationFilter
+→ HTTP Basic Auth ile kimlik doğrulama
+
+
 ## Authentication Manager
 
 <img width="346" height="138" alt="image" src="https://github.com/user-attachments/assets/82c5b4ee-5dac-4cd6-a157-1fed043c228b" />
