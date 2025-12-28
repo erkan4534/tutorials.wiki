@@ -354,5 +354,6 @@ iframe → aynı origin → ✅ izinli
 
 ## Stateless Authentication
 
-<img width="176" height="134" alt="image" src="https://github.com/user-attachments/assets/eef46761-1abe-4436-9837-3b9ea04e934e" />
+<img width="321" height="233" alt="image" src="https://github.com/user-attachments/assets/fb6aa511-afc2-4c36-aa54-450db05a914b" />
+
 
