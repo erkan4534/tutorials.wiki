@@ -528,3 +528,6 @@ Content-Security-Policy: script-src 'self'
 
 <img width="887" height="355" alt="image" src="https://github.com/user-attachments/assets/4506835d-d07f-4b57-8dcf-d189ffc2b590" />
 
+## DTOs - Data Transfer Objects
+
+<img width="491" height="362" alt="image" src="https://github.com/user-attachments/assets/afb6d923-7e84-4993-8e0a-2c958634880e" />
