@@ -444,7 +444,7 @@ Microservice ve cloud için uygundur
 
 Sunucu kullanıcıyı hatırlamaz, token’a bakar
 
-### CSRF
+#### CSRF
 
 CSRF, kullanıcının login olduğu bir sistemde, başka bir sitenin kullanıcı adına istek yaptırmasıdır. Cookie’ler otomatik gönderildiği için backend isteğin gerçekten kullanıcıdan gelip gelmediğini ayırt edemez. CSRF token ile bu saldırı engellenir.
 
@@ -459,3 +459,23 @@ Frontend her önemli istekte bu token’ı ekler
 Kötü site bu token’ı bilemez
 
 ➡️ Token yoksa → istek reddedilir
+
+#### XSS NE İŞE YARAR
+
+<p>CSRF token çalınabiliyorsa bu bir CSRF problemi değil, XSS problemidir.XSS, saldırganın senin sitende kendi JavaScript kodunu çalıştırabilmesidir.</p>
+
+<p>XSS varsa saldırgan şunları yapabilir:</p>
+
+🍪 Cookie çalabilir
+
+🔑 CSRF token çalabilir
+
+👤 Kullanıcı gibi işlem yapabilir
+
+📤 Form verilerini başka yere gönderebilir
+
+👉 O yüzden şu cümle çok doğrudur:
+
+CSRF token çalındıysa problem CSRF değil, XSS’tir
+
+
