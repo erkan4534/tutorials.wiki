@@ -543,3 +543,7 @@ Content-Security-Policy: script-src 'self'
 ## Error Response Format
 
 <img width="892" height="322" alt="image" src="https://github.com/user-attachments/assets/9a17696b-cdc7-40f7-8cc4-c2783b6f3002" />
+
+## Demo:Project Changes
+
+<img width="885" height="320" alt="image" src="https://github.com/user-attachments/assets/33a98978-7497-4f1c-add1-c26562db4015" />
