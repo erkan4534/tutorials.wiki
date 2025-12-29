@@ -449,7 +449,8 @@ Sunucu kullanıcıyı hatırlamaz, token’a bakar
 CSRF, kullanıcının login olduğu bir sistemde, başka bir sitenin kullanıcı adına istek yaptırmasıdır. Cookie’ler otomatik gönderildiği için backend isteğin gerçekten kullanıcıdan gelip gelmediğini ayırt edemez. CSRF token ile bu saldırı engellenir.
 
 **CSRF nasıl önlenir?**
-✅ CSRF Token (en yaygın çözüm)
+
+✅ CSRF Token (en yaygın çözüm) <br>
 
 Backend login sonrası gizli bir token üretir
 
