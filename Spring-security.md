@@ -536,3 +536,6 @@ Content-Security-Policy: script-src 'self'
 
 <img width="541" height="315" alt="image" src="https://github.com/user-attachments/assets/c17bded2-e28d-4aa2-8726-39fa6a6445d7" />
 
+## Global Exception Handler
+
+<img width="615" height="325" alt="image" src="https://github.com/user-attachments/assets/a7fbc950-2feb-4308-bfe7-cd3760b0dca6" />
