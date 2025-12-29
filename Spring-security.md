@@ -524,5 +524,7 @@ Content-Security-Policy: script-src 'self'
 
 <img width="550" height="278" alt="image" src="https://github.com/user-attachments/assets/bafd6e7a-052b-4c98-b54e-a45c6bfb2110" />
 
+## Authentication Flow
 
+<img width="887" height="355" alt="image" src="https://github.com/user-attachments/assets/4506835d-d07f-4b57-8dcf-d189ffc2b590" />
 
