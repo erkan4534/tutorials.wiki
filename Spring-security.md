@@ -426,7 +426,7 @@ Stateful (sunucu kullanıcı durumunu bilir)
 
 **_Özet:_**
 
-Sunucu kullanıcıyı hatırlar
+<p>Session-based authentication’da kullanıcı login olduğunda backend kullanıcıyı doğrular ve sunucu tarafında bir session oluşturur. Bu session içinde userId, roller, yetkiler, geçici mesajlar gibi bilgiler tutulabilir. Backend, frontend’e yalnızca sessionId içeren bir cookie gönderir. Tarayıcı bu cookie’yi otomatik olarak saklar ve her request’te backend’e geri gönderir. Backend gelen request’te cookie içindeki sessionId ile kendi session storage’ına bakar, kullanıcıyı tanır ve yetkisini kontrol eder. Kullanıcı bilgileri (kimlik, roller, yetkiler) her request’te tekrar gönderilmez, backend zaten session’dan okur. Eğer frontend bu bilgilere (örneğin roller veya hoş geldin mesajı) ihtiyaç duyuyorsa, backend bunları login response’unda bir kere gönderir; frontend bunları kendi memory’sinde (state/store) tutar. Güvenlik backend’dedir; biri sahte bir cookie üretse bile backend’te karşılığı yoksa session geçersiz sayılır.</p>
 
 **2️⃣ Token-based Authentication (REST API)**
 
