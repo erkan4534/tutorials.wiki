@@ -478,4 +478,43 @@ Kötü site bu token’ı bilemez
 
 CSRF token çalındıysa problem CSRF değil, XSS’tir
 
+#### Peki XSS nasıl "kapatılır / önlenir"?
 
+**1️⃣ Output Encoding (EN ÖNEMLİSİ)**
+
+Kullanıcıdan gelen veriyi HTML olarak çalıştırma.
+
+❌ Kötü:
+
+```html
+<div>${username}</div>
+```
+
+✅ Doğru:
+
+```html
+<div th:text="${username}"></div>  // Spring / Thymeleaf
+```
+
+**2️⃣ HttpOnly Cookie**
+
+```html
+Set-Cookie: JSESSIONID=abc; HttpOnly
+```
+
+✔ JavaScript cookie’ye erişemez
+✔ XSS olsa bile session çalınamaz
+
+**3️⃣ Content Security Policy (CSP)**
+
+Tarayıcıya dersin ki:
+
+"Sadece izin verdiğim JS çalışsın"
+
+```html
+Content-Security-Policy: script-src 'self'
+```
+
+**4️⃣ Input Validation (yardımcı)**
+
+<script> gibi şeyleri kabul etme
