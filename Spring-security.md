@@ -518,7 +518,7 @@ Content-Security-Policy: script-src 'self'
 
 **4️⃣ Input Validation (yardımcı)**
 
-<script> gibi şeyleri kabul etme
+<p><script> gibi şeyleri kabul etme</p><br/> 
 
 ## Custom Auth Endpoints
 
