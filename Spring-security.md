@@ -531,3 +531,7 @@ Content-Security-Policy: script-src 'self'
 ## DTOs - Data Transfer Objects
 
 <img width="491" height="362" alt="image" src="https://github.com/user-attachments/assets/afb6d923-7e84-4993-8e0a-2c958634880e" />
+
+## Bean Validation
+
+<img width="528" height="315" alt="image" src="https://github.com/user-attachments/assets/103324da-b1fd-4dfb-987a-223cc586cbb8" />
