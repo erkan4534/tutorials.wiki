@@ -534,4 +534,5 @@ Content-Security-Policy: script-src 'self'
 
 ## Bean Validation
 
-<img width="528" height="315" alt="image" src="https://github.com/user-attachments/assets/103324da-b1fd-4dfb-987a-223cc586cbb8" />
+<img width="541" height="315" alt="image" src="https://github.com/user-attachments/assets/c17bded2-e28d-4aa2-8726-39fa6a6445d7" />
+
