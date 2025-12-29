@@ -413,6 +413,7 @@ Net HTTP status code’ları (401, 403, 400, 500)
 
 <img width="321" height="233" alt="image" src="https://github.com/user-attachments/assets/fb6aa511-afc2-4c36-aa54-450db05a914b" />
 
+<p>Token-based(REST API) de token bilgisi header tutulur, böylece token bilgisi access loglarında görünmez, çünkü header bilgisi access loglara genelde basılmaz, böylece uluslar arası güvenlik sertifikası alınabilir.</p>
 
 **1️⃣ Session-based Authentication (Geleneksel Web)**
 
