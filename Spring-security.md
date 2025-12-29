@@ -522,5 +522,5 @@ Content-Security-Policy: script-src 'self'
 
 ## Custom Auth Endpoints
 
-<img width="790" height="398" alt="image" src="https://github.com/user-attachments/assets/8be38b4b-aa42-440f-b178-106941efa0b0" />
+<img width="321" height="233" alt="image" src="https://github.com/user-attachments/assets/8be38b4b-aa42-440f-b178-106941efa0b0" />
 
