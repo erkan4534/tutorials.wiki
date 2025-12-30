@@ -596,7 +596,7 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
 → Token imzalıdır, değiştirildiği hemen anlaşılır.
 
 **📦 Self-contained (carries user info)**
-→ Kullanıcı bilgilerini kendi içinde taşır.
+→ Kullanıcı bilgilerini kendi içinde taşır.Token açıldığında kullanıcı bilgisi doğrudan okunur.
 
 **⚡ Stateless (no server storage)**
 → Sunucuda session tutulmaz, token yeterlidir.
