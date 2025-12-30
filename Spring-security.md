@@ -821,3 +821,7 @@ JWT Authentication Filter, her istekte token doğrulaması yaparak stateless aut
 ### Demo:Project Changes
 
 <img width="569" height="139" alt="image" src="https://github.com/user-attachments/assets/47c651f1-d2f3-4cc8-9134-0569eb6c0748" />
+
+### Configuration
+
+<img width="577" height="193" alt="image" src="https://github.com/user-attachments/assets/3b4373bb-84dd-44fe-a469-67500affdeb5" />
