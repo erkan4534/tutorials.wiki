@@ -613,34 +613,34 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
 
 **Session-Based**
 
-_**Server stores session**_
-→ Kullanıcı bilgisi sunucuda tutulur.
+* _**Server stores session**_
+* → Kullanıcı bilgisi sunucuda tutulur.
 
-_**Stateful**_
-→ Sunucu kullanıcı durumunu hatırlamak zorundadır.
+* _**Stateful**_
+* → Sunucu kullanıcı durumunu hatırlamak zorundadır.
 
-_**Cookie-based**_
-→ Tarayıcı cookie ile session id gönderir.
+* _**Cookie-based**_
+* → Tarayıcı cookie ile session id gönderir.
 
-_**Limited scalability**_
-→ Sunucu arttıkça session yönetimi zorlaşır.
+* _**Limited scalability**_
+* → Sunucu arttıkça session yönetimi zorlaşır.
 
-_**CSRF vulnerable**_
-→ Cookie otomatik gittiği için CSRF saldırılarına açıktır.
+* _**CSRF vulnerable**_
+* → Cookie otomatik gittiği için CSRF saldırılarına açıktır.
 
 **Token-Based (JWT)**
 
-_**Client stores token**_
-→ Token istemci tarafında tutulur (localStorage, memory vb.).
+* _**Client stores token**_
+* → Token istemci tarafında tutulur (localStorage, memory vb.).
 
-_**Stateless**_
-→ Sunucu kullanıcı durumunu tutmaz.
+* _**Stateless**_
+* → Sunucu kullanıcı durumunu tutmaz.
 
-_**Header-based**_
-→ Token her istekte Authorization header ile gönderilir.
+* _**Header-based**_
+* → Token her istekte Authorization header ile gönderilir.
 
-_**Highly scalable**_
-→ Sunucu bağımsız olduğu için kolay ölçeklenir.
+* _**Highly scalable**_
+* → Sunucu bağımsız olduğu için kolay ölçeklenir.
 
-_**CSRF safe**_
-→ Token manuel gönderildiği için CSRF riski düşüktür.
+* _**CSRF safe**_
+* → Token manuel gönderildiği için CSRF riski düşüktür.
