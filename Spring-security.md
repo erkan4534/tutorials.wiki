@@ -606,3 +606,9 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
 
 **Pronounced:** "jot"
 → Okunuşu "jot" şeklindedir.
+
+### Why Token-Based Auth?
+
+<img width="284" height="179" alt="image" src="https://github.com/user-attachments/assets/3ea5c63d-33af-4778-83a4-7653656fb051" />
+
+
