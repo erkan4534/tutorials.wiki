@@ -584,4 +584,4 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
   -d '{"username":"newuser","password":"password123","email":"newuser@example.com","firstName":"New","lastName":"User"}'
 ```
 
-### JWT Basics - Token-Based Authentication
+## JWT Basics - Token-Based Authentication
