@@ -555,3 +555,19 @@ Content-Security-Policy: script-src 'self'
 ```cmd
 Remove-Item Alias:curl -ErrorAction SilentlyContinue
 ```
+<p>curl de kullanılan -I parameteresi header bilgisini döndürür.<p/>
+
+```cmd
+curl  http://localhost:8090/actuator/health -I
+```
+
+```cmd
+HTTP/1.1 200 
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: application/vnd.spring-boot.actuator.v3+json
+```
+
