@@ -750,7 +750,7 @@ Filter bu header’dan JWT’yi ayıklar.
 
 Header yoksa veya format yanlışsa işlem yapılmaz.
 
-📝** Not:**
+**📝 Not:**
 
 Login isteğinde genelde token olmadığı için bu adım atlanır.
 
