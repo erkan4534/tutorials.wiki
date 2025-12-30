@@ -740,3 +740,72 @@ Header + Payload gizli anahtar ile imzalanır.
 <img width="385" height="215" alt="image" src="https://github.com/user-attachments/assets/5a59edbb-deb9-4761-80e8-d8ecb6f9687a" />
 
 
+JWT Authentication Filter, her korumalı HTTP isteğinde çalışır ve kullanıcının kimliğini doğrular.
+
+<u>**1. Token Authorization Header’dan alınır**</u>
+
+İstek Authorization: Bearer <token> header’ı ile gelir.
+
+Filter bu header’dan JWT’yi ayıklar.
+
+Header yoksa veya format yanlışsa işlem yapılmaz.
+
+📝** Not:**
+
+Login isteğinde genelde token olmadığı için bu adım atlanır.
+
+<u>**2. Token doğrulanır (signature + expiration)**</u>
+
+Token’ın signature’ı kontrol edilir.
+
+Token’ın süresi dolmuş mu (exp) bakılır.
+
+Geçersiz token varsa istek reddedilir.
+
+**📝 Not:**
+
+Payload decode edilir ama güvenlik signature doğrulamasıyla sağlanır.
+
+<u>**3. Kullanıcı bilgisi token’dan alınır**</u>
+
+Payload içindeki sub (username) claim okunur.
+
+Bu bilgi, sistemdeki kullanıcıyı bulmak için kullanılır.
+
+**📝 Not:**
+
+Username genelde token’ın kimliğidir.
+
+<u>**4. Kullanıcı detayları yüklenir**</u>
+
+Username ile veritabanından kullanıcı bilgileri çekilir.
+
+Roller ve yetkiler (authorities) alınır.
+
+**📝 Not:**
+
+Yetkiler her request’te tekrar kontrol edilir.
+
+<u>**5. Authentication oluşturulur**</u>
+
+Kullanıcı için Authentication nesnesi oluşturulur.
+
+Bu nesne SecurityContext içine yerleştirilir.
+
+**📝 Not:**
+
+Bu noktadan sonra kullanıcı authenticated kabul edilir.
+
+<u>6. Filter chain devam eder</u>
+
+Request controller’a doğru ilerler.
+
+**@PreAuthorize**, **@RolesAllowed** gibi kontroller çalışır.
+
+Genel akış özeti
+
+JWT Filter, token’ı doğrular, kullanıcıyı tanır ve SecurityContext’e yerleştirerek isteğin devam etmesini sağlar.
+
+**Mini sınav / mülakat cümlesi**
+
+JWT Authentication Filter, her istekte token doğrulaması yaparak stateless authentication sağlar.
