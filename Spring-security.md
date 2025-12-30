@@ -825,3 +825,55 @@ JWT Authentication Filter, her istekte token doğrulaması yaparak stateless aut
 ### Configuration
 
 <img width="577" height="193" alt="image" src="https://github.com/user-attachments/assets/3b4373bb-84dd-44fe-a469-67500affdeb5" />
+
+<u>**secret**</u>
+
+JWT imzası oluşturmak için kullanılan gizli anahtar.
+
+Signature doğrulaması bu anahtar ile yapılır.
+
+Base64 encoded olması önerilir.
+
+**📝 Not:**
+
+Secret ele geçirilirse sahte token üretilebilir.
+
+<u>**expiration**</u>
+
+Access token’ın geçerlilik süresidir.
+
+Süre dolunca token geçersiz olur.
+
+86400000 ms = 24 saat
+
+**📝 Not:**
+
+Kısa tutulması güvenliği artırır.
+
+<u>**refresh-expiration**</u>
+
+Refresh token’ın geçerlilik süresidir.
+
+Access token süresi dolunca yeni token almak için kullanılır.
+
+604800000 ms = 7 gün
+
+**📝 Not:**
+
+Refresh token daha uzun ömürlüdür.
+
+Security Tips – Not
+
+Secret’ı environment variable olarak tut
+→ application.yml içine açıkça yazma.
+
+HS256 için minimum 256-bit key kullan
+→ Kısa key güvenli değildir.
+
+Secret’ı asla git’e commit etme
+→ Repo sızarsa tüm güvenlik düşer.
+
+<u>**Tek cümlelik genel özet**</u>
+
+JWT secret imza için kullanılır, access token kısa ömürlüdür, refresh token yeni token üretmek için kullanılır.
+
