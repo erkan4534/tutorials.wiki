@@ -796,7 +796,7 @@ Bu nesne SecurityContext içine yerleştirilir.
 
 Bu noktadan sonra kullanıcı authenticated kabul edilir.
 
-<u>6. Filter chain devam eder</u>
+<u>**6. Filter chain devam eder**</u>
 
 Request controller’a doğru ilerler.
 
