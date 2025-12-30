@@ -590,3 +590,19 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
 
 <img width="340" height="164" alt="image" src="https://github.com/user-attachments/assets/7b2134d3-aaba-4f47-9df2-d6ac09bfbd97" />
 
+**JSON Web Token (JWT)** – Küçük boyutlu, URL’de taşınabilen token formatı
+
+**🔐 Digitally signed (integrity)**
+→ Token imzalıdır, değiştirildiği hemen anlaşılır.
+
+**📦 Self-contained (carries user info)**
+→ Kullanıcı bilgilerini kendi içinde taşır.
+
+**⚡ Stateless (no server storage)**
+→ Sunucuda session tutulmaz, token yeterlidir.
+
+**🌐 Cross-platform (JSON format)**
+→ JSON olduğu için her platformda kullanılabilir.
+
+**Pronounced:** "jot"
+→ Okunuşu "jot" şeklindedir.
