@@ -726,3 +726,8 @@ Header + Payload gizli anahtar ile imzalanır.
 * <b>authorities (custom) →</b> Kullanıcının rol ve yetkileri (ROLE_USER, ROLE_ADMIN).
 
 <p>JWT claims, kullanıcı bilgileri ve token süresini taşıyan payload verileridir.</p>
+
+### Token Lifecycle
+
+<img width="569" height="225" alt="image" src="https://github.com/user-attachments/assets/2ef87bb7-b948-4c6e-abda-b13a7116966c" />
+
