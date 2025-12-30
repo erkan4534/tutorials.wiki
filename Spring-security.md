@@ -663,4 +663,41 @@ Yeni sunucu eklemek yetmez.Ya sticky session kullanılır.Ya da session’lar Re
 
 <img width="580" height="220" alt="image" src="https://github.com/user-attachments/assets/03072374-310b-4edf-829c-fb3f07870938" />
 
+JWT 3 parçadan oluşur (. ile ayrılır)
 
+```css
+HEADER.PAYLOAD.SIGNATURE
+```
+**HEADER**
+
+**Algorithm & Token Type**
+→ Hangi imza algoritması kullanılıyor (HS256, RS256 vb.) ve token türü (JWT) bilgisi vardır.
+
+**📝 Not:**
+
+Token nasıl imzalanacağını söyler.
+
+**PAYLOAD**
+
+**Claims (user data, expiration)**
+→ Kullanıcı bilgileri ve token süresi burada bulunur.
+
+Örnek bilgiler:
+
+* userId
+* role
+* exp (bitiş zamanı)
+
+**⚠️ Not:**
+
+Payload okunabilir ama güvenli değildir.
+
+**SIGNATURE**
+
+**Verification (prevents tampering)**
+
+→ Token’ın değiştirilmediğini doğrular.
+
+**📝 Not:**
+
+Header + Payload gizli anahtar ile imzalanır.
