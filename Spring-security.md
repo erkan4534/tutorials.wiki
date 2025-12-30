@@ -700,5 +700,13 @@ Payload okunabilir ama güvenli değildir.
 → Token’ın değiştirilmediğini doğrular.
 
 **📝 Not:**
-
 Header + Payload gizli anahtar ile imzalanır.
+
+<u>**JWT Signature – Not**</u>
+
+* Signature, token’ın değiştirilmediğini doğrular.
+* Header ve Payload, secret key ile imzalanır.
+* Token sunucuya geldiğinde signature yeniden hesaplanır.
+* Hesaplanan signature ile token’daki signature karşılaştırılır.
+* Aynıysa token geçerli, farklıysa token geçersizdir.
+* Payload okunabilir ama signature olmadan değiştirilemez.
