@@ -734,3 +734,9 @@ Header + Payload gizli anahtar ile imzalanır.
 ### Access vs Refresh Token
 
 <img width="398" height="152" alt="image" src="https://github.com/user-attachments/assets/75ec4c0d-c90a-4d01-a439-e3a551553d06" />
+
+### JWT Authentication Filter
+
+<img width="385" height="215" alt="image" src="https://github.com/user-attachments/assets/5a59edbb-deb9-4761-80e8-d8ecb6f9687a" />
+
+
