@@ -712,3 +712,9 @@ Header + Payload gizli anahtar ile imzalanır.
 * Payload okunabilir ama signature olmadan değiştirilemez.
 
 **Not:** JWT signature, secret key ile tekrar hesaplanarak token’ın değiştirilip değiştirilmediğini kontrol eder.
+
+### JWT Claims
+
+<img width="259" height="185" alt="image" src="https://github.com/user-attachments/assets/1a9838ac-f7fd-4253-83c7-4e3a2bdc3136" />
+
+
