@@ -813,3 +813,9 @@ JWT Authentication Filter, her istekte token doğrulaması yaparak stateless aut
 ### Login Response with JWT
 
 <img width="569" height="167" alt="image" src="https://github.com/user-attachments/assets/0d2714d6-155e-46bb-86d7-df63ea05a1ff" />
+
+### Using JWT in Requests
+
+<img width="577" height="97" alt="image" src="https://github.com/user-attachments/assets/e0e32873-8fa9-4d13-a5a3-3a1a9df43617" />
+
+
