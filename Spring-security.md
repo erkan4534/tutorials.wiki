@@ -555,7 +555,7 @@ Content-Security-Policy: script-src 'self'
 ```cmd
 Remove-Item Alias:curl -ErrorAction SilentlyContinue
 ```
-<p>curl de kullanılan -I parameteresi header bilgisini döndürür.<p/>
+<p><b>curl</b> de kullanılan <b>-I</b> parameteresi header bilgisini döndürür.<p/>
 
 ```cmd
 curl  http://localhost:8090/actuator/health -I
@@ -571,3 +571,8 @@ Expires: 0
 Content-Type: application/vnd.spring-boot.actuator.v3+json
 ```
 
+<p><b>jq</b>, JSON verisini okumak, filtrelemek ve dönüştürmek için kullanılan bir komut satırı aracıdır. <b>-r</b> JSON çıktısını tırnaksız ham metin olarak verir. </p>
+
+```cmd
+curl  http://localhost:8090/api/user/profile | jq -r
+```
