@@ -877,3 +877,7 @@ Refresh token daha uzun ömürlüdür.
 
 JWT secret imza için kullanılır, access token kısa ömürlüdür, refresh token yeni token üretmek için kullanılır.
 
+### Key Takeaways
+
+<img width="332" height="173" alt="image" src="https://github.com/user-attachments/assets/f1c828ec-9169-4cf8-9290-9736b813aa8a" />
+
