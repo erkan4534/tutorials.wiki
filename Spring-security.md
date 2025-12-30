@@ -571,7 +571,7 @@ Expires: 0
 Content-Type: application/vnd.spring-boot.actuator.v3+json
 ```
 
-<p><b>jq</b>, JSON verisini okumak, filtrelemek ve dönüştürmek için kullanılan bir komut satırı aracıdır. <b>-r</b> JSON çıktısını tırnaksız ham metin olarak verir. </p>
+<p>curl</b> de kullanılan <b>jq</b>, JSON verisini okumak, filtrelemek ve dönüştürmek için kullanılan bir komut satırı aracıdır. <b>-r</b> JSON çıktısını tırnaksız ham metin olarak verir. </p>
 
 ```cmd
 curl  http://localhost:8090/api/user/profile | jq -r
