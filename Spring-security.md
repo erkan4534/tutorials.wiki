@@ -711,4 +711,4 @@ Header + Payload gizli anahtar ile imzalanır.
 * Aynıysa token geçerli, farklıysa token geçersizdir.
 * Payload okunabilir ama signature olmadan değiştirilemez.
 
-**Not:**JWT signature, secret key ile tekrar hesaplanarak token’ın değiştirilip değiştirilmediğini kontrol eder.
+**Not:** JWT signature, secret key ile tekrar hesaplanarak token’ın değiştirilip değiştirilmediğini kontrol eder.
