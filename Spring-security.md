@@ -717,4 +717,16 @@ Header + Payload gizli anahtar ile imzalanır.
 
 <img width="259" height="185" alt="image" src="https://github.com/user-attachments/assets/1a9838ac-f7fd-4253-83c7-4e3a2bdc3136" />
 
+* sub (Subject)
+→ Token’ın ait olduğu kullanıcı (genelde username veya userId).
 
+* iat (Issued At)
+→ Token’ın oluşturulduğu zaman.
+
+* exp (Expiration Time)
+→ Token’ın geçerlilik bitiş zamanı.
+
+* authorities (custom)
+ → Kullanıcının rol ve yetkileri (ROLE_USER, ROLE_ADMIN).
+
+<p>JWT claims, kullanıcı bilgileri ve token süresini taşıyan payload verileridir.</p>
