@@ -548,7 +548,7 @@ Content-Security-Policy: script-src 'self'
 
 <img width="885" height="320" alt="image" src="https://github.com/user-attachments/assets/33a98978-7497-4f1c-add1-c26562db4015" />
 
-# Curl
+## Curl
 
 <p><b>Cmd</b> veya <b>powershell</b> de <b>curl</b> sorgularında <b>curl</b>'ü alias olarak kullanmak için aşağıdaki sorgu kullanılır.</p>
 
@@ -584,3 +584,4 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
   -d '{"username":"newuser","password":"password123","email":"newuser@example.com","firstName":"New","lastName":"User"}'
 ```
 
+## JWT Basics - Token-Based Authentication
