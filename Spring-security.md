@@ -576,7 +576,7 @@ Content-Type: application/vnd.spring-boot.actuator.v3+json
 ```cmd
 curl  http://localhost:8090/api/user/profile | jq -r
 ```
-<b>örnek:<b>
+<b>Örnek:<b>
 
 ```cmd
 curl.exe -X POST http://localhost:8090/api/auth/register `
