@@ -809,3 +809,7 @@ JWT Filter, token’ı doğrular, kullanıcıyı tanır ve SecurityContext’e y
 **Mini sınav / mülakat cümlesi**
 
 JWT Authentication Filter, her istekte token doğrulaması yaparak stateless authentication sağlar.
+
+### Login Response with JWT
+
+<img width="569" height="167" alt="image" src="https://github.com/user-attachments/assets/0d2714d6-155e-46bb-86d7-df63ea05a1ff" />
