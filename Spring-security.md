@@ -547,3 +547,11 @@ Content-Security-Policy: script-src 'self'
 ## Demo:Project Changes
 
 <img width="885" height="320" alt="image" src="https://github.com/user-attachments/assets/33a98978-7497-4f1c-add1-c26562db4015" />
+
+# Curl
+
+<p><b>Cmd</b> veya <b>powershell</b> de <b>curl</b> sorgularında <b>curl</b>'ü alias olarak kullanmak için aşağıdaki sorgu kullanılır.</p>
+
+```cmd
+Remove-Item Alias:curl -ErrorAction SilentlyContinue
+```
