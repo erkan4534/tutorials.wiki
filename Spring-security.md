@@ -864,13 +864,13 @@ Refresh token daha uzun ömürlüdür.
 
 <u>**Security Tips – Not**</u>
 
-* Secret’ı environment variable olarak tut
+* **Secret’ı environment variable olarak tut**
 → application.yml içine açıkça yazma.
 
-* HS256 için minimum 256-bit key kullan
+* **HS256 için minimum 256-bit key kullan**
 → Kısa key güvenli değildir.
 
-* Secret’ı asla git’e commit etme
+* **Secret’ı asla git’e commit etme**
 → Repo sızarsa tüm güvenlik düşer.
 
 <u>**Tek cümlelik genel özet**</u>
