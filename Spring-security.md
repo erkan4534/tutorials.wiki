@@ -663,7 +663,8 @@ Yeni sunucu eklemek yetmez.Ya sticky session kullanılır.Ya da session’lar Re
 
 <img width="580" height="220" alt="image" src="https://github.com/user-attachments/assets/03072374-310b-4edf-829c-fb3f07870938" />
 
-JWT 3 parçadan oluşur (. ile ayrılır)
+
+<p>JWT, Header (algoritma), Payload (kullanıcı verisi) ve Signature (değiştirilmediğini kanıtlama) olmak üzere üç parçadan oluşur ve "." ile ayrılır.</p>
 
 ```css
 HEADER.PAYLOAD.SIGNATURE
