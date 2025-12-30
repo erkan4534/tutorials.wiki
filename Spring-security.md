@@ -644,3 +644,18 @@ curl.exe -X POST http://localhost:8090/api/auth/register `
 
 * _**CSRF safe**_
  → Token manuel gönderildiği için CSRF riski düşüktür.
+
+
+#### Limited scalability = Sticky Session problemi
+
+Session-based sistemlerde session sunucunun RAM’inde tutulur.Load balancer isteği aynı sunucuya göndermek zorunda kalır buna Sticky Session denir.
+Bu bir problemdir buna sticky Session (Session Affinity) problemi denir.
+
+**📌 Problem nerede?**
+
+Sunucu sayısı artınca yük dağılımı bozulur,bir sunucu çok yük alabilir,sunucu düşerse session’lar kaybolur
+
+**Neden ölçeklenmesi zor?**
+
+Yeni sunucu eklemek yetmez.Ya sticky session kullanılır.Ya da session’lar Redis / DB’ye taşınır (ek maliyet).
+
