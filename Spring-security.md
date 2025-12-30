@@ -659,3 +659,8 @@ Sunucu sayısı artınca yük dağılımı bozulur,bir sunucu çok yük alabilir
 
 Yeni sunucu eklemek yetmez.Ya sticky session kullanılır.Ya da session’lar Redis / DB’ye taşınır (ek maliyet).
 
+### JWT Structure
+
+<img width="580" height="220" alt="image" src="https://github.com/user-attachments/assets/03072374-310b-4edf-829c-fb3f07870938" />
+
+
