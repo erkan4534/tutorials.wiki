@@ -731,3 +731,6 @@ Header + Payload gizli anahtar ile imzalanır.
 
 <img width="569" height="225" alt="image" src="https://github.com/user-attachments/assets/2ef87bb7-b948-4c6e-abda-b13a7116966c" />
 
+### Access vs Refresh Token
+
+<img width="398" height="152" alt="image" src="https://github.com/user-attachments/assets/75ec4c0d-c90a-4d01-a439-e3a551553d06" />
