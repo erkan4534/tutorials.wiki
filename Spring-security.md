@@ -668,7 +668,7 @@ JWT 3 parçadan oluşur (. ile ayrılır)
 ```css
 HEADER.PAYLOAD.SIGNATURE
 ```
-**HEADER**
+<underline>**HEADER**</underline>
 
 **Algorithm & Token Type**
 → Hangi imza algoritması kullanılıyor (HS256, RS256 vb.) ve token türü (JWT) bilgisi vardır.
