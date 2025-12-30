@@ -576,3 +576,11 @@ Content-Type: application/vnd.spring-boot.actuator.v3+json
 ```cmd
 curl  http://localhost:8090/api/user/profile | jq -r
 ```
+<b>örnek:<b>
+
+```cmd
+curl.exe -X POST http://localhost:8090/api/auth/register `
+  -H "Content-Type: application/json" `
+  -d '{"username":"newuser","password":"password123","email":"newuser@example.com","firstName":"New","lastName":"User"}'
+```
+
