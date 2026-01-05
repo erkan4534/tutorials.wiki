@@ -881,3 +881,28 @@ JWT secret imza için kullanılır, access token kısa ömürlüdür, refresh to
 
 <img width="332" height="173" alt="image" src="https://github.com/user-attachments/assets/f1c828ec-9169-4cf8-9290-9736b813aa8a" />
 
+### JwtAuthenticationFilter
+
+📌Aşağıdaki code'un anlamı:
+
+Her HTTP request için,UsernamePasswordAuthenticationFilter çalışmadan önce jwtAuthFilter çalışsın demektir.
+
+```java
+.addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class)
+```
+
+```java
+Request
+  ↓
+SecurityContextPersistenceFilter
+  ↓
+CORS / CSRF / Headers
+  ↓
+JwtAuthenticationFilter  
+  ↓
+UsernamePasswordAuthenticationFilter
+  ↓
+AuthorizationFilter
+  ↓
+Controller
+```
