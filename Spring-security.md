@@ -909,6 +909,10 @@ Controller
 
 <p><b>addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class)</b> Her request’te JWT varsa önce doğrulanır, SecurityContext doldurulur; yoksa filter pas geçer.BasicAuthenticationFilter sadece <b>Authorization: Basic</b> header varsa devreye girer, aksi halde pasiftir.</p>
 
+<u><b>JWT Request Akışı (3 Senaryo)</b></u>
+
+
+<u><b>✅ 1️⃣ Geçerli JWT ile request</u></b>
 
 ```java
 Authorization: Bearer xxx.yyy.zzz
@@ -928,5 +932,30 @@ BasicAuthenticationFilter ❌ (pas)
 AuthorizationFilter ✅
 ```
 
+📌 AuthenticationManager yok
 
+<u><b>❌ 2️⃣ JWT var ama GEÇERSİZ</u></b>
+
+```powershell
+JwtAuthenticationFilter
+  → Token invalid
+  → SecurityContext set edilmez
+```
+
+```powershell
+UsernamePasswordAuthenticationFilter ❌
+BasicAuthenticationFilter ❌
+AuthorizationFilter ❌ → 401 / 403
+```
+
+📌 AuthenticationManager yine yok
+
+<u><b>❌ 3️⃣ JWT YOK</u></b>
+
+```powershell
+JwtAuthenticationFilter ❌
+UsernamePasswordAuthenticationFilter ❌
+BasicAuthenticationFilter ❌
+AuthorizationFilter ❌ → 401
+```
 
