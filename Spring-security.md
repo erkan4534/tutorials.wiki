@@ -906,3 +906,5 @@ AuthorizationFilter
   ↓
 Controller
 ```
+
+<p><b>addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class)</b> Her request’te JWT varsa önce doğrulanır, SecurityContext doldurulur; yoksa filter pas geçer.BasicAuthenticationFilter sadece Authorization: Basic header varsa devreye girer, aksi halde pasiftir.</p>
