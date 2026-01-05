@@ -908,3 +908,25 @@ Controller
 ```
 
 <p><b>addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class)</b> Her request’te JWT varsa önce doğrulanır, SecurityContext doldurulur; yoksa filter pas geçer.BasicAuthenticationFilter sadece <b>Authorization: Basic</b> header varsa devreye girer, aksi halde pasiftir.</p>
+
+
+```java
+Authorization: Bearer xxx.yyy.zzz
+```
+
+```powershell
+SecurityContextPersistenceFilter
+↓
+JwtAuthenticationFilter ✅
+  → Token doğrulanır
+  → SecurityContext set edilir
+↓
+UsernamePasswordAuthenticationFilter ❌ (pas)
+↓
+BasicAuthenticationFilter ❌ (pas)
+↓
+AuthorizationFilter ✅
+```
+
+
+
