@@ -1030,6 +1030,8 @@ Header otomatik oluşur, şunları içerir.
 }
 ```
 
+<p>JWT signature, Base64URL encode edilmiş header ve payload’ın, secret key ile HMAC-SHA256 kullanılarak imzalanmasıyla oluşturulur.</p>
+
 ```scss
 Header (JSON)
 ↓
@@ -1053,5 +1055,8 @@ Base64UrlEncode
 ↓
 signaturePart
 ```
+som hali
 
-
+```scss
+headerPart.payloadPart.signaturePart
+```
