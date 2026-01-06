@@ -1130,5 +1130,7 @@ private Claims extractAllClaims(String token) {
 
 <img width="265" height="158" alt="image" src="https://github.com/user-attachments/assets/46309d52-bd1d-4b17-84b4-90d10ae3020c" />
 
+<br/>
 
-<img width="265" height="158" alt="image" src="https://github.com/user-attachments/assets/a7de7d72-8e61-4398-942b-23f8a45e4a48" />
+<img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/ad2ee618-00c8-4e20-a6bc-47038f18c76c" />
+
