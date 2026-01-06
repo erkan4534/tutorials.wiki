@@ -1232,23 +1232,23 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 <img width="411" height="134" alt="image" src="https://github.com/user-attachments/assets/cca725fa-13c0-480d-89dd-ce7e6cd56c79" />
 
-1. Service sends client_id + client_secret
+**1.** Service sends client_id + client_secret
 
-→ Servis, kendi kimliğiyle token ister<br/>
-→ Kullanıcı yok
+* Servis, kendi kimliğiyle token ister<br/>
+* Kullanıcı yok
 
-2. Authorization Server validates
+**2.** Authorization Server validates
 
-→ Authorization Server servisin gerçekten o servis olduğunu doğrular
+* Authorization Server servisin gerçekten o servis olduğunu doğrular
 
-3. Returns access_token
+**3.** Returns access_token
 
-→ Servise bir access token verilir<br/>
-→ Sadece servis adına
+* Servise bir access token verilir<br/>
+* Sadece servis adına
 
-4. Service uses token for API calls
+**4.** Service uses token for API calls
 
-→ Servis, API çağrılarını bu token ile yapar
+* Servis, API çağrılarını bu token ile yapar
 
 ❗ ÖNEMLİ NOT
 
