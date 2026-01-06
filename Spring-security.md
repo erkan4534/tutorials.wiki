@@ -1181,3 +1181,21 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 ### OAuth2 Grant Types
 
 <img width="233" height="112" alt="image" src="https://github.com/user-attachments/assets/ab725e0d-45ec-4c61-bfd8-c0f496322a35" />
+
+<p>OAuth2 grant types, access token’ın hangi akışla alındığını tanımlar.</p>
+
+🔹 Authorization Code
+
+→ Backend’i olan web uygulamaları için en güvenli yöntemdir.
+
+🔹 Authorization Code + PKCE
+
+→ Mobil ve SPA uygulamalar için, client secret olmadan kullanılan güvenli yöntemdir.
+
+🔹 Client Credentials
+
+→ Kullanıcı olmadan, servislerin kendi adına token aldığı yöntemdir.
+
+🔹 Refresh Token
+
+→ Kullanıcıyı tekrar login etmeden yeni access token almak için kullanılır.
