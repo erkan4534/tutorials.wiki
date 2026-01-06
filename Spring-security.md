@@ -1074,3 +1074,50 @@ JWT’de:
 
 hepsi Base64URL encode edilir
 
+#### JWT doğrulama
+
+<p>Bu metot JWT’nin signature’ını ve süresini doğrular, geçerliyse payload içindeki claim’leri döner.</p>
+
+```java
+  private Claims extractAllClaims(String token) {
+        return Jwts
+                .parser()
+                .verifyWith(Keys.hmacShaKeyFor(Decoders.BASE64.decode(secret)))
+                .build()
+                .parseSignedClaims(token)
+                .getPayload();
+    }
+```
+
+<p>Code açıklaması aşağıdaki gibidir.</p>
+
+```java
+private Claims extractAllClaims(String token) {
+
+    return Jwts
+            .parser() 
+            // JWT'yi okumak ve doğrulamak için parser oluşturur
+
+            .verifyWith(
+                Keys.hmacShaKeyFor(
+                    Decoders.BASE64.decode(secret)
+                )
+            )
+            // Base64 encoded secret -> byte[]
+            // byte[] -> HmacSHA256 için SecretKey
+            // Bu key ile JWT signature doğrulanacak
+
+            .build()
+            // Parser konfigürasyonu tamamlanır
+
+            .parseSignedClaims(token)
+            // Token 3 parçaya ayrılır: header.payload.signature
+            // Header ve payload Base64URL decode edilir
+            // Signature yeniden hesaplanır ve doğrulanır
+            // exp (expiration) kontrolü yapılır
+            // Geçersizse exception fırlatılır
+
+            .getPayload();
+            // Token geçerliyse payload (Claims) döndürülür
+    }
+```
