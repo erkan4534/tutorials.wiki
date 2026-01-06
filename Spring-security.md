@@ -1134,3 +1134,26 @@ private Claims extractAllClaims(String token) {
 
 <img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/ad2ee618-00c8-4e20-a6bc-47038f18c76c" />
 
+
+OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
+
+Yani:
+
+<b>Authentication → OIDC</b>
+<b>Authorization → OAuth2</b>
+
+
+<u><b>OAuth2:</u></b>
+
+* Yetkilendirme yapar
+* Access Token üretir
+* "Bu uygulama neye erişebilir?" sorusunu cevaplar
+
+<u><b>OIDC:</u></b>
+
+* OAuth2 akışlarını kullanır
+* Kimlik doğrulamayı ekler
+* ID Token üretir
+* "Bu kullanıcı kim?" sorusunu cevapla
+
+
