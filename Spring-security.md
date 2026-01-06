@@ -1170,6 +1170,8 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 "Bu uygulamaya izin veriyor musun?"
 
+<p>OAuth2’de izin (consent), Authorization Server tarafından Resource Owner olan kullanıcıdan alınır.</p>
+
 <b>3️⃣ Kullanıcı (Resource Owner)</b> → Evet / Hayır der
 
 <b>4️⃣ Authorization Server</b> → Token üretir
