@@ -958,4 +958,79 @@ UsernamePasswordAuthenticationFilter ❌
 BasicAuthenticationFilter ❌
 AuthorizationFilter ❌ → 401
 ```
+### buildToken
+
+```java
+    private String buildToken(Map<String, Object> extraClaims, UserDetails userDetails, long expiration) {
+        var authorities = userDetails.getAuthorities().stream().map(GrantedAuthority::getAuthority).toList();
+        return Jwts.builder()
+                .claims(extraClaims)
+                .subject(userDetails.getUsername())
+                .claim("authorities", authorities)
+                .issuedAt(new Date(System.currentTimeMillis()))
+                .expiration(new Date(System.currentTimeMillis() + expiration))
+                .signWith(Keys.hmacShaKeyFor(Decoders.BASE64.decode(secret)))
+                .compact();
+    }
+```
+<u><b>PAYLOAD</u></b>
+
+Bunların tamamı PAYLOAD’dur
+
+```java
+.claims(extraClaims)
+.subject(userDetails.getUsername())
+.claim("authorities", authorities)
+.issuedAt(...)
+.expiration(...)
+```
+Örnek payload:
+
+```json
+{
+  "sub": "ahmet",
+  "authorities": ["ROLE_USER"],
+  "iat": 1700000000,
+  "exp": 1700003600
+}
+```
+
+<u><b>SIGNATURE</u></b>
+
+```java
+.signWith(
+    Keys.hmacShaKeyFor(
+        Decoders.BASE64.decode(secret)
+    )
+)
+```
+BURASI SIGNATURE’ı üretir.
+
+```java
+SecretKey key = Keys.hmacShaKeyFor(bytes);
+```
+
+Keys.hmacShaKeyFor, ham byte dizisini değiştirmeden HMAC algoritmasına uygun bir SecretKey nesnesine sarar (wrap eder).Secret key aşağıdaki üç yapıyı içerir.
+
+```java
+key.getAlgorithm(); // "HmacSHA256"
+key.getFormat();    // "RAW"
+key.getEncoded();   // byte[]
+```
+
+
+<u><b>Header</u></b>
+
+Header otomatik oluşur, şunları içerir.
+
+```json
+{
+  "alg": "HS256",
+  "typ": "JWT"
+}
+```
+
+
+
+
 
