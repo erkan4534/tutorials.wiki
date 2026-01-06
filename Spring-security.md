@@ -1177,3 +1177,7 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 <b>5️⃣ Uygulama (Client)</b> → Token ile API’ye gider
 
 <b>6️⃣ API (Resource Server)</b> → Token geçerliyse cevap verir
+
+### OAuth2 Grant Types
+
+<img width="233" height="112" alt="image" src="https://github.com/user-attachments/assets/ab725e0d-45ec-4c61-bfd8-c0f496322a35" />
