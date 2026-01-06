@@ -1208,22 +1208,22 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 <img width="406" height="132" alt="image" src="https://github.com/user-attachments/assets/eb4ab6d0-71f1-47eb-a928-1e5b2535330a" />
 
-1. Kullanıcı "Login"e tıklar
+1. Kullanıcı "Login"e tıklar.<br/>
 → Uygulama giriş başlatır
 
-2. Uygulama kullanıcıyı Authorization Server’a yönlendirir
+2. Uygulama kullanıcıyı Authorization Server’a yönlendirir.<br/>
 → Login ekranı açılır
 
-3. Kullanıcı login olur ve izin verir
+3. Kullanıcı login olur ve izin verir.<br/>
 → "Bu uygulamaya izin veriyor musun?"
 
-4. Authorization Server, uygulamaya geçici bir code gönderir
+4. Authorization Server, uygulamaya geçici bir code gönderir.<br/>
 → Token değil, code
 
-5. Uygulamanın backend’i bu code’u token’a çevirir
+5. Uygulamanın backend’i bu code’u token’a çevirir.<br/>
 → Güvenli sunucu tarafında
 
-6. Uygulama token’ları alır
+6. Uygulama token’ları alır.<br/>
 → Access Token
-→ Refresh Token
+→ Refresh Token <br/>
 → (OIDC varsa) ID Token
