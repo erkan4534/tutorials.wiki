@@ -1,11 +1,5 @@
 
-[session-01.pdf](https://github.com/user-attachments/files/24455000/session-01.pdf)
-
-[session-02.pdf](https://github.com/user-attachments/files/24455004/session-02.pdf)
-
-[session-03.pdf](https://github.com/user-attachments/files/24455005/session-03.pdf)
-
-[session-04.pdf](https://github.com/user-attachments/files/24455006/session-04.pdf)
+[session-01.pdf](https://github.com/user-attachments/files/24455000/session-01.pdf)  [session-02.pdf](https://github.com/user-attachments/files/24455004/session-02.pdf)  [session-03.pdf](https://github.com/user-attachments/files/24455005/session-03.pdf)  [session-04.pdf](https://github.com/user-attachments/files/24455006/session-04.pdf)
 
 
 ## Core Security Concepts
