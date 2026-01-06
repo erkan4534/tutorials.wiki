@@ -1128,12 +1128,15 @@ private Claims extractAllClaims(String token) {
 ```
 ## OAuth2
 
-<img width="265" height="158" alt="image" src="https://github.com/user-attachments/assets/46309d52-bd1d-4b17-84b4-90d10ae3020c" />
+### What is OAuth2?
+
+<img width="250" height="122" alt="image" src="https://github.com/user-attachments/assets/ff7b3d9e-275b-4261-b77f-6f46ce3c429e" />
 
 <br/>
 
-<img width="257" height="166" alt="image" src="https://github.com/user-attachments/assets/ad2ee618-00c8-4e20-a6bc-47038f18c76c" />
+### What is OIDC?
 
+<img width="243" height="128" alt="image" src="https://github.com/user-attachments/assets/4364da29-119f-4c08-b034-f7fd8144eb26" />
 
 OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
@@ -1155,4 +1158,8 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 <p>ID Token,OIDC ile yapılan authentication (login) sonucunda üretilen,kullanıcının kimliğini temsil eden tokendır.</p>
 
-<img width="418" height="165" alt="image" src="https://github.com/user-attachments/assets/5bbe82a9-49a0-4590-8db9-65f9734dca46" />
+### OAuth2 Actors
+
+<img width="418" height="137" alt="image" src="https://github.com/user-attachments/assets/ca969008-c460-4716-856b-f58fd1d77922" />
+
+
