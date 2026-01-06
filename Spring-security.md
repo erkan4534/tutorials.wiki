@@ -1029,6 +1029,7 @@ Header otomatik oluşur, şunları içerir.
   "typ": "JWT"
 }
 ```
+#### JWT de akış
 
 <p>JWT signature, Base64URL encode edilmiş header ve payload’ın, secret key ile HMAC-SHA256 kullanılarak imzalanmasıyla oluşturulur.</p>
 
