@@ -1030,7 +1030,28 @@ Header otomatik oluşur, şunları içerir.
 }
 ```
 
+```scss
+Header (JSON)
+↓
+Base64UrlEncode
+↓
+headerPart
 
+Payload (JSON)
+↓
+Base64UrlEncode
+↓
+payloadPart
 
+headerPart + "." + payloadPart
+↓
+HMAC-SHA256(secretKey)
+↓
+signatureBytes
+↓
+Base64UrlEncode
+↓
+signaturePart
+```
 
 
