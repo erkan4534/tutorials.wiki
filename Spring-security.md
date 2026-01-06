@@ -1203,3 +1203,9 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 <u><b>🔹 Refresh Token</u></b>
 
 → Kullanıcıyı tekrar login etmeden yeni access token almak için kullanılır.
+
+### Authorization Code Flow
+
+<img width="406" height="132" alt="image" src="https://github.com/user-attachments/assets/eb4ab6d0-71f1-47eb-a928-1e5b2535330a" />
+
+
