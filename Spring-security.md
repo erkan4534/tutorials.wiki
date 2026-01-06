@@ -1061,3 +1061,16 @@ son hali
 ```scss
 headerPart.payloadPart.signaturePart
 ```
+
+<p>Base64UrlEncode, binary veriyi (byte[]) URL ve HTTP header’larında güvenle taşınabilecek bir string’e çevirme yöntemidir.</p>
+
+JWT’de:
+
+* Header
+
+* Payload
+
+* Signature
+
+hepsi Base64URL encode edilir
+
