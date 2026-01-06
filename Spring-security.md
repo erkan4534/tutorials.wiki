@@ -1,4 +1,12 @@
-[ders-1.pdf](https://github.com/user-attachments/files/24314975/ders-1.pdf)
+
+[session-01.pdf](https://github.com/user-attachments/files/24455000/session-01.pdf)
+
+[session-02.pdf](https://github.com/user-attachments/files/24455004/session-02.pdf)
+
+[session-03.pdf](https://github.com/user-attachments/files/24455005/session-03.pdf)
+
+[session-04.pdf](https://github.com/user-attachments/files/24455006/session-04.pdf)
+
 
 ## Core Security Concepts
 <img width="260" height="113" alt="image" src="https://github.com/user-attachments/assets/6111d9d9-2e38-4f59-9776-324ea41f308e" />
