@@ -1254,3 +1254,5 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 * Bu akışta kullanıcı yoktur (No user involvement)
 * Client Credentials Flow, servislerin kullanıcı olmadan token aldığı akıştır.
+
+<p>client_id uygulamanın ID’si, client_secret uygulamanın şifresidir.client_id ve client_secret, OAuth2’de uygulamanın Authorization Server’a kendini tanıtmak için kullandığı kimlik bilgileridir.</p>
