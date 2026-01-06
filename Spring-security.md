@@ -1127,3 +1127,5 @@ private Claims extractAllClaims(String token) {
     }
 ```
 ## OAuth2
+
+<img width="265" height="158" alt="image" src="https://github.com/user-attachments/assets/46309d52-bd1d-4b17-84b4-90d10ae3020c" />
