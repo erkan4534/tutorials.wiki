@@ -1126,3 +1126,4 @@ private Claims extractAllClaims(String token) {
             // Token geçerliyse payload (Claims) döndürülür
     }
 ```
+## OAuth2
