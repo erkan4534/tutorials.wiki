@@ -1055,7 +1055,7 @@ Base64UrlEncode
 ↓
 signaturePart
 ```
-som hali
+son hali
 
 ```scss
 headerPart.payloadPart.signaturePart
