@@ -1154,3 +1154,5 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 * "Bu kullanıcı kim?" sorusunu cevapla
 
 <p>ID Token,OIDC ile yapılan authentication (login) sonucunda üretilen,kullanıcının kimliğini temsil eden tokendır.</p>
+
+<img width="418" height="165" alt="image" src="https://github.com/user-attachments/assets/5bbe82a9-49a0-4590-8db9-65f9734dca46" />
