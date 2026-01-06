@@ -1227,3 +1227,8 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 → Access Token <br/>
 → Refresh Token <br/>
 → (OIDC varsa) ID Token
+
+### Client Credentials Flow
+
+<img width="411" height="134" alt="image" src="https://github.com/user-attachments/assets/cca725fa-13c0-480d-89dd-ce7e6cd56c79" />
+
