@@ -1184,7 +1184,7 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 <p>OAuth2 grant types, access token’ın hangi akışla alındığını tanımlar.</p>
 
-<u><b>🔹 Authorization Code</u></b>
+<u><b>Authorization Code</u></b>
 
 → Access token doğrudan kullanıcıya verilmez, backend üzerinden alınır.
 
@@ -1192,15 +1192,15 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 → Web uygulamalarında standart ve önerilen yöntemdir.
 
-<u><b>🔹 Authorization Code + PKCE</u></b>
+<u><b>Authorization Code + PKCE</u></b>
 
 → Mobil ve SPA uygulamalar için, client secret olmadan kullanılan güvenli yöntemdir.
 
-<u><b>🔹 Client Credentials</u></b>
+<u><b>Client Credentials</u></b>
 
 → Kullanıcı olmadan, servislerin kendi adına token aldığı yöntemdir.
 
-<u><b>🔹 Refresh Token</u></b>
+<u><b>Refresh Token</u></b>
 
 → Kullanıcıyı tekrar login etmeden yeni access token almak için kullanılır.
 
