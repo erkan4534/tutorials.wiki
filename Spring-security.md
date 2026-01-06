@@ -1137,11 +1137,8 @@ private Claims extractAllClaims(String token) {
 
 OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
-Yani:
-
-<b>Authentication → OIDC</b>
+<b>Authentication → OIDC</b><br/>
 <b>Authorization → OAuth2</b>
-
 
 <u><b>OAuth2:</u></b>
 
