@@ -1262,3 +1262,15 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 <img width="224" height="123" alt="image" src="https://github.com/user-attachments/assets/5408898c-c9b0-48cc-9c0f-3794f03b2d6a" />
 
+
+**Spring Authorization Server**,Spring’in OAuth2 ve OIDC Authorization Server geliştirmek için sunduğu resmi projedir.
+
+**OAuth2 authorization endpoints:** Login, authorize, token gibi OAuth2 endpoint’lerini sağlar
+
+**Token issuance (JWT)**, Access Token (genelde JWT) üretir
+
+**OIDC support**,Authentication (login) için OIDC desteği sağlar.ID Token üretir.
+
+**JWK (JSON Web Key) endpoint**,Token imzalama anahtarlarını dışarı açar,Resource Server’lar token’ı buradan doğrular
+
+**Client registration**,client_id ve client_secret tanımlamayı sağlar,hangi uygulama token alabilir belirlenir
