@@ -1279,8 +1279,7 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 <img width="191" height="158" alt="image" src="https://github.com/user-attachments/assets/8b1b21b9-5eaf-4b17-9a35-04c4de8e9b83" />
 
-
-Registered Client,Authorization Server’da tanımlı olan uygulamadır.
+<p>Registered Client, client_id ve (varsa) client_secret ile tanımlanan; hangi uygulamanın, hangi yöntemle token alabileceğini belirleyen kayıttır.</p>
 
 <u><b>Public Client (SPA, Mobile)</u></b>
 
