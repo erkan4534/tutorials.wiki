@@ -1296,7 +1296,7 @@ Registered Client,Authorization Server’da tanımlı olan uygulamadır.
 * Secret güvenli şekilde saklanabilir
 * Örnek: confidential-client
 
-Secret yoksa → Public Client
+Secret yoksa → Public Client <br/>
 Secret varsa → Confidential Client
 
 OAuth2’de client’lar, secret saklayabilme durumuna göre public ve confidential olarak ayrılır.
