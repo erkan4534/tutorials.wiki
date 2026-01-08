@@ -1307,5 +1307,17 @@ OAuth2’de client’lar, secret saklayabilme durumuna göre public ve confident
 <img width="299" height="176" alt="image" src="https://github.com/user-attachments/assets/de35dd6e-7afb-4283-9ed3-dc1a0614522e" />
 
 
+**/oauth2/authorize** → Kullanıcı login olur ve uygulamaya izin verir.
 
+**/oauth2/token** → Authorization code veya credentials token’a çevrilir.
+
+**/oauth2/introspect** → Token geçerli mi, süresi dolmuş mu kontrol edilir.
+
+**/oauth2/revoke** → Access veya refresh token iptal edilir.
+
+**/oauth2/jwks** → Token imzasını doğrulamak için public key’ler yayınlanır.
+
+**/userinfo** → OIDC ile giriş yapan kullanıcının bilgileri alınır.
+
+**/.well-known/openid-configuration** → OIDC endpoint’lerinin otomatik keşfi için kullanılır.
 
