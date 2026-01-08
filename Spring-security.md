@@ -1280,4 +1280,23 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 <img width="191" height="158" alt="image" src="https://github.com/user-attachments/assets/8b1b21b9-5eaf-4b17-9a35-04c4de8e9b83" />
 
 
+Registered Client,Authorization Server’da tanımlı olan uygulamadır.
 
+<u><b>Public Client (SPA, Mobile)</u></b>
+
+* Client secret YOKTUR
+* PKCE zorunludur
+* Kod kullanıcı cihazında çalışır
+* Örnek: public-client
+
+<u><b>Confidential Client (Backend)</u></b>
+
+* Client secret VARDIR
+* Server-to-server çalışır
+* Secret güvenli şekilde saklanabilir
+* Örnek: confidential-client
+
+Secret yoksa → Public Client
+Secret varsa → Confidential Client
+
+OAuth2’de client’lar, secret saklayabilme durumuna göre public ve confidential olarak ayrılır.
