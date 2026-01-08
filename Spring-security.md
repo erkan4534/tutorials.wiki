@@ -1260,4 +1260,5 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 
 ### Spring Authorization Server
 
-<img width="224" height="118" alt="image" src="https://github.com/user-attachments/assets/c1cbdd5f-9265-4b94-bc24-70c3b63255b2" />
+<img width="224" height="123" alt="image" src="https://github.com/user-attachments/assets/5408898c-c9b0-48cc-9c0f-3794f03b2d6a" />
+
