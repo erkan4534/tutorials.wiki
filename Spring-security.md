@@ -1301,3 +1301,11 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 Secret varsa → Confidential Client</b>
 
 OAuth2’de client’lar, secret saklayabilme durumuna göre public ve confidential olarak ayrılır.
+
+### OAuth2/OIDC Endpoints
+
+<img width="299" height="176" alt="image" src="https://github.com/user-attachments/assets/de35dd6e-7afb-4283-9ed3-dc1a0614522e" />
+
+
+
+
