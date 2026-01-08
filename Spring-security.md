@@ -1274,3 +1274,10 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 **JWK (JSON Web Key) endpoint**,Token imzalama anahtarlarını dışarı açar,Resource Server’lar token’ı buradan doğrular.
 
 **Client registration**,client_id ve client_secret tanımlamayı sağlar,hangi uygulama token alabilir belirlenir.
+
+### Registered Clients
+
+<img width="191" height="158" alt="image" src="https://github.com/user-attachments/assets/8b1b21b9-5eaf-4b17-9a35-04c4de8e9b83" />
+
+
+
