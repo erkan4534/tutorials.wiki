@@ -1325,3 +1325,14 @@ OAuth2’de client’lar, secret saklayabilme durumuna göre public ve confident
 
 <img width="195" height="110" alt="image" src="https://github.com/user-attachments/assets/caf8b403-94a3-4580-970c-f34536bf7b04" />
 
+<u><b>Access Token</u></b>
+
+API’ye erişmek için kullanılır.Yetkilendirme (authorization) içindir.
+
+<u><b>Refresh Token</u></b>
+
+Yeni access token almak için kullanılır.Kullanıcıyı tekrar login etmez.
+
+<u><b>ID Token</u></b>
+
+Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
