@@ -1257,3 +1257,7 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 * Client Credentials Flow, servislerin kullanıcı olmadan token aldığı akıştır.
 
 <p>client_id uygulamanın ID’si, client_secret uygulamanın şifresidir.client_id ve client_secret, OAuth2’de uygulamanın Authorization Server’a kendini tanıtmak için kullandığı kimlik bilgileridir.</p>
+
+### Spring Authorization Server
+
+<img width="224" height="118" alt="image" src="https://github.com/user-attachments/assets/c1cbdd5f-9265-4b94-bc24-70c3b63255b2" />
