@@ -1321,3 +1321,7 @@ OAuth2’de client’lar, secret saklayabilme durumuna göre public ve confident
 
 **/.well-known/openid-configuration** → OIDC endpoint’lerinin otomatik keşfi için kullanılır.
 
+### Token Types
+
+<img width="195" height="110" alt="image" src="https://github.com/user-attachments/assets/caf8b403-94a3-4580-970c-f34536bf7b04" />
+
