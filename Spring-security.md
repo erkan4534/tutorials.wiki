@@ -1288,6 +1288,8 @@ OIDC, OAuth2’nin üzerine eklenen bir authentication katmanıdır.
 * Kod kullanıcı cihazında çalışır
 * Örnek: public-client
 
+<p>Public client’larda (SPA, Mobile) client secret yok dolayısıyla code çalınırsa saldırgan token alabilir.PKCE, çalınan authorization code’un işe yaramasını engeller.</p>
+
 <u><b>Confidential Client (Backend)</u></b>
 
 * Client secret VARDIR
