@@ -1459,6 +1459,9 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 * Anında iptal edilebilir
 * Merkezi kontrol gereken sistemler için uygundur
 
+### private key ve public key
+
+Aşağıdaki kod JWT’lerin imzalanması (private key) ve doğrulanması (public key) için anahtar üretir ve yayınlar.Bu kod olmadan JWT üretilemez ve doğrulanamaz.
 
 ```java
 @Bean
