@@ -1382,8 +1382,6 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 | **email** | Kullanıcının e-posta bilgileri | email<br>email_verified |
 | **offline_access** | Refresh Token almak için kullanılır | Kullanıcı offline olsa bile erişim<br>Token süresi bitince sessiz yenileme<br>Uzun süreli login |
 
----
-
 <b>offline_access Nasıl Çalışır?</b>
 
 | Adım | Açıklama |
@@ -1392,8 +1390,6 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 | 2 | Refresh Token kullanılır |
 | 3 | Yeni Access Token alınır |
 | 4 | Kullanıcı tekrar login olmaz |
-
----
 
 <b>Örnek:</b>
 
