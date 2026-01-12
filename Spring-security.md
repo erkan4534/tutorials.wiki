@@ -1338,35 +1338,80 @@ Yeni access token almak için kullanılır.Kullanıcıyı tekrar login etmez.
 Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 
 ```java
-  @Bean
-    public RegisteredClientRepository registeredClientRepository() {
-        RegisteredClient publicClient = RegisteredClient.withId(UUID.randomUUID().toString())
-                .clientId("public-client") //Client = Token isteyen uygulama
-                .clientSecret("{noop}")
-                .clientAuthenticationMethod(ClientAuthenticationMethod.NONE)
-                .authorizationGrantType(AuthorizationGrantType.AUTHORIZATION_CODE)
-                .authorizationGrantType(AuthorizationGrantType.REFRESH_TOKEN)
-                .redirectUri("http://localhost:8090/authorized")
-                .redirectUri("http://localhost:8090/login/oauth2/code/public-client")
-                .scope("read") //okuma izni
-                .scope("write") //yazma izni
-                .scope("offline_access")
-                .scope("openid") //login istiyorum
-                .scope("profile") //Kullanıcının temel profil bilgilerini istiyorum
-                .scope("email") //Kullanıcının email adresini istiyorum
-                .clientSettings(ClientSettings.builder()
-                        .requireAuthorizationConsent(true)
-                        .requireProofKey(true)
-                        .build())
-                .tokenSettings(TokenSettings.builder()
-                        .accessTokenFormat(OAuth2TokenFormat.SELF_CONTAINED)
-                        .accessTokenTimeToLive(Duration.ofHours(1))
-                        .refreshTokenTimeToLive(Duration.ofDays(7))
-                        .reuseRefreshTokens(false)
-                        .build())
-                .build();
-        return new InMemoryRegisteredClientRepository(publicClient);
-    }
+  public RegisteredClientRepository registeredClientRepository() {
+
+    RegisteredClient publicClient = RegisteredClient.withId(UUID.randomUUID().toString())
+            // RegisteredClient için benzersiz internal id (DB primary key gibi)
+            .withId(UUID.randomUUID().toString())
+
+            .clientId("public-client") 
+            // Client = token isteyen uygulamanın kimliği
+
+            .clientSecret("{noop}")
+            // ❌ Public client için KULLANILMAZ (secret yok)
+            // Sadece confidential client'larda olur
+
+            .clientAuthenticationMethod(ClientAuthenticationMethod.NONE)
+            // Client kendini secret ile doğrulamaz (public client)
+
+            .authorizationGrantType(AuthorizationGrantType.AUTHORIZATION_CODE)
+            // Kullanıcı login olur, authorization code alınır
+
+            .authorizationGrantType(AuthorizationGrantType.REFRESH_TOKEN)
+            // Refresh token ile yeni access token alınabilir
+
+            .redirectUri("http://localhost:8090/authorized")
+            // Login & consent sonrası kullanıcı buraya yönlendirilir
+
+            .redirectUri("http://localhost:8090/login/oauth2/code/public-client")
+            // Spring OAuth2 Client default redirect URI
+
+            .scope("read") 
+            // API okuma izni
+
+            .scope("write") 
+            // API yazma izni
+
+            .scope("offline_access")
+            // Refresh token alabilmek için
+
+            .scope("openid") 
+            // OpenID Connect → login + ID Token
+
+            .scope("profile") 
+            // Kullanıcının temel profil bilgileri
+
+            .scope("email") 
+            // Kullanıcının email adresi
+
+            .clientSettings(ClientSettings.builder()
+                    .requireAuthorizationConsent(true)
+                    // Kullanıcıya consent (izin) ekranı gösterilir
+
+                    .requireProofKey(true)
+                    // PKCE zorunlu (public client güvenliği)
+                    .build())
+
+            .tokenSettings(TokenSettings.builder()
+
+                    .accessTokenFormat(OAuth2TokenFormat.SELF_CONTAINED)
+                    // JWT access token (opaque değil)
+
+                    .accessTokenTimeToLive(Duration.ofHours(1))
+                    // Access token 1 saat geçerli
+
+                    .refreshTokenTimeToLive(Duration.ofDays(7))
+                    // Refresh token 7 gün geçerli
+
+                    .reuseRefreshTokens(false)
+                    // Refresh token tek kullanımlık (güvenli)
+                    .build())
+
+            .build();
+
+    return new InMemoryRegisteredClientRepository(publicClient);
+}
+
 ```
 
 ### OAuth2 / OIDC – Scope Notları
