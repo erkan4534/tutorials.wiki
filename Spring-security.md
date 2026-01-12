@@ -1489,6 +1489,22 @@ public JWKSource<SecurityContext> jwkSource() {
     return new ImmutableJWKSet<>(jwkSet);
 }
 ```
+<p>generateRsaKey anahtarı üretir, jwkSource bu anahtarları JWT imzalama ve doğrulama için yayınlar.</p>
+
+```java
+    private static KeyPair generateRsaKey() {
+        KeyPair keyPair;
+        try {
+            KeyPairGenerator keyPairGenerator = KeyPairGenerator.getInstance("RSA");
+            keyPairGenerator.initialize(2048);
+            keyPair = keyPairGenerator.generateKeyPair();
+        } catch (Exception ex) {
+            throw new IllegalStateException(ex);
+        }
+        return keyPair;
+    }
+```
+
 ### JWT imzasını doğrulama
 
 Bu bean, gelen JWT’lerin imzasını ve geçerliliğini doğrular
