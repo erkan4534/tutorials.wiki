@@ -1443,20 +1443,20 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 
 <u><b>JWT vs Opaque Token</u></b>
 
-JWT (SELF_CONTAINED)
+<u>JWT (SELF_CONTAINED)</u>
 
-Decode edilebilir
-İçinde kullanıcı ve scope bilgileri vardır
-Resource Server token’ı tek başına doğrular
-Anında iptal edilemez
-Microservice ve stateless sistemler için uygundur
+* Decode edilebilir
+* İçinde kullanıcı ve scope bilgileri vardır
+* Resource Server token’ı tek başına doğrular
+* Anında iptal edilemez
+* Microservice ve stateless sistemler için uygundur
 
-Opaque (REFERENCE)
+<u>Opaque (REFERENCE)</u>
 
-Decode edilemez (anlamsız string)
-Token bilgisi Authorization Server’dadır
-Resource Server introspection ile doğrular
-Anında iptal edilebilir
-Merkezi kontrol gereken sistemler için uygundur
+* Decode edilemez (anlamsız string)
+* Token bilgisi Authorization Server’dadır
+* Resource Server introspection ile doğrular
+* Anında iptal edilebilir
+* Merkezi kontrol gereken sistemler için uygundur
 
 
