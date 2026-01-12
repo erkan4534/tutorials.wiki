@@ -1502,3 +1502,17 @@ public JwtDecoder jwtDecoder(JWKSource<SecurityContext> jwkSource) {
     return OAuth2AuthorizationServerConfiguration.jwtDecoder(jwkSource);
 }
 ```
+
+### Authorization Server
+
+<p>Issuer, token’ı üreten Authorization Server’ın adresidir.Bu Yml dosyasında da belirtilebilir bu şekilde coda da belirtilebilir.</p>
+
+```java
+    @Bean
+    public AuthorizationServerSettings authorizationServerSettings() {
+        return AuthorizationServerSettings.builder()
+                .issuer("http://localhost:8090")
+                .build();
+    }
+```
+
