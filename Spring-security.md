@@ -1394,3 +1394,7 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 | 4 | Kullanıcı tekrar login olmaz |
 
 ---
+
+<b>Örnek:</b>
+
+<p>Web uygulaması (Google gibi),login olursun,günlerce çıkmaz,sekmeyi kapatsan bile tekrar açınca login istemez.</p>
