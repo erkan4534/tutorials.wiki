@@ -1369,3 +1369,61 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
     }
 ```
 
+<u><b>OAuth2 / OIDC – Scope Notları</u></b><br>
+
+<u><b>read</u></b><br>
+
+API okuma izni <br>
+Genelde GET istekleri<br>
+
+API kontrolü:<br>
+hasAuthority("SCOPE_read")<br>
+
+<u><b>write</u></b><br>
+
+API yazma izni<br>
+POST / PUT / DELETE<br>
+API kontrolü:<br>
+hasAuthority("SCOPE_write")<br>
+
+<u><b>openid</u></b>
+
+Login istiyorum demektir<br>
+OpenID Connect aktif olur<br>
+ID Token üretilir<br>
+Kullanıcının kim olduğu anlaşılır<br>
+
+<u><b>profile</u></b><br>
+
+Kullanıcının temel profil bilgileri<br>
+
+Örnek:<br>
+name<br>
+username<br>
+surname<br>
+
+<u><b>email</u></b><br>
+
+Kullanıcının email adresi<br>
+Email doğrulama bilgisi (email_verified)<br>
+
+<u><b>offline_access</u></b><br>
+
+Refresh Token almak için<br>
+Kullanıcı offline olsa bile erişim<br>
+Token süresi bitince sessiz yenileme<br>
+Uzun süreli login<br>
+
+<b>offline_access Nasıl Çalışır?</b><br>
+
+Access Token süresi biter<br>
+Refresh Token kullanılır<br>
+Yeni Access Token alınır<br>
+Kullanıcı tekrar login olmaz<br>
+
+<b>offline_access Şartları</b><br>
+
+Authorization Code Flow<br>
+openid scope zorunlu<br>
+Client istekte açıkça istemeli<br>
+Çoğu durumda consent ekranı gerekir<br>
