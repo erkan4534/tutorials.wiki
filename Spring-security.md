@@ -1369,61 +1369,28 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
     }
 ```
 
-<u><b>OAuth2 / OIDC – Scope Notları</u></b><br>
+### OAuth2 / OIDC – Scope Notları
 
-<u><b>read</u></b><br>
+ Scope Tanımları
 
-API okuma izni <br>
-Genelde GET istekleri<br>
+| Scope | Açıklama | Detaylar |
+|------|----------|----------|
+| **read** | API okuma izni | Genelde **GET** istekleri<br>API kontrolü:<br>`hasAuthority("SCOPE_read")` |
+| **write** | API yazma izni | **POST / PUT / DELETE**<br>API kontrolü:<br>`hasAuthority("SCOPE_write")` |
+| **openid** | Login isteği anlamına gelir | OpenID Connect aktif olur<br>ID Token üretilir<br>Kullanıcının kim olduğu anlaşılır |
+| **profile** | Kullanıcının temel profil bilgileri | name<br>username<br>surname |
+| **email** | Kullanıcının e-posta bilgileri | email<br>email_verified |
+| **offline_access** | Refresh Token almak için kullanılır | Kullanıcı offline olsa bile erişim<br>Token süresi bitince sessiz yenileme<br>Uzun süreli login |
 
-API kontrolü:<br>
-hasAuthority("SCOPE_read")<br>
+---
 
-<u><b>write</u></b><br>
+offline_access Nasıl Çalışır?
 
-API yazma izni<br>
-POST / PUT / DELETE<br>
-API kontrolü:<br>
-hasAuthority("SCOPE_write")<br>
+| Adım | Açıklama |
+|-----:|----------|
+| 1 | Access Token süresi biter |
+| 2 | Refresh Token kullanılır |
+| 3 | Yeni Access Token alınır |
+| 4 | Kullanıcı tekrar login olmaz |
 
-<u><b>openid</u></b>
-
-Login istiyorum demektir<br>
-OpenID Connect aktif olur<br>
-ID Token üretilir<br>
-Kullanıcının kim olduğu anlaşılır<br>
-
-<u><b>profile</u></b><br>
-
-Kullanıcının temel profil bilgileri<br>
-
-Örnek:<br>
-name<br>
-username<br>
-surname<br>
-
-<u><b>email</u></b><br>
-
-Kullanıcının email adresi<br>
-Email doğrulama bilgisi (email_verified)<br>
-
-<u><b>offline_access</u></b><br>
-
-Refresh Token almak için<br>
-Kullanıcı offline olsa bile erişim<br>
-Token süresi bitince sessiz yenileme<br>
-Uzun süreli login<br>
-
-<b>offline_access Nasıl Çalışır?</b><br>
-
-Access Token süresi biter<br>
-Refresh Token kullanılır<br>
-Yeni Access Token alınır<br>
-Kullanıcı tekrar login olmaz<br>
-
-<b>offline_access Şartları</b><br>
-
-Authorization Code Flow<br>
-openid scope zorunlu<br>
-Client istekte açıkça istemeli<br>
-Çoğu durumda consent ekranı gerekir<br>
+---
