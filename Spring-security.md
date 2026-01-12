@@ -1337,6 +1337,49 @@ Yeni access token almak için kullanılır.Kullanıcıyı tekrar login etmez.
 
 Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 
+### Authorization Server Security Chain
+
+```java
+@Bean
+@Order(1)
+public SecurityFilterChain authorizationServerSecurityFilterChain(HttpSecurity http) throws Exception {
+
+    // Spring Authorization Server için konfigürasyon objesi
+    OAuth2AuthorizationServerConfigurer authorizationServerConfigurer =
+            new OAuth2AuthorizationServerConfigurer();
+
+    http
+        // SADECE OAuth2 Authorization Server endpoint'leri bu chain'e girer
+        // (/oauth2/authorize, /oauth2/token, /.well-known/* vb.)
+        .securityMatcher(authorizationServerConfigurer.getEndpointsMatcher())
+
+        // Authorization Server özelliklerini aktif eder (OIDC dahil)
+        .with(authorizationServerConfigurer, authorizationServer ->
+                authorizationServer.oidc(Customizer.withDefaults()))
+                // oidc() -> openid, profile, email, id_token, userinfo
+
+        // HTML isteklerinde authentication yoksa /login'e yönlendir
+        .exceptionHandling((exceptions) -> exceptions
+                .defaultAuthenticationEntryPointFor(
+                        new LoginUrlAuthenticationEntryPoint("/login"),
+                        // Sadece browser (text/html) istekleri için
+                        new MediaTypeRequestMatcher(MediaType.TEXT_HTML)
+                )
+        )
+
+        // Authorization Server endpoint'leri JWT kullanır
+        // (ör. userinfo, introspection, jwks erişimleri)
+        .oauth2ResourceServer((resourceServer) ->
+                resourceServer.jwt(Customizer.withDefaults()));
+
+    // Filter chain'i oluşturur
+    return http.build();
+}
+```
+
+
+### RegisterdClient
+
 ```java
   public RegisteredClientRepository registeredClientRepository() {
 
