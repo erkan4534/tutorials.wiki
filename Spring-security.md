@@ -1371,7 +1371,7 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 
 ### OAuth2 / OIDC – Scope Notları
 
- Scope Tanımları
+ <b>Scope Tanımları</b>
 
 | Scope | Açıklama | Detaylar |
 |------|----------|----------|
@@ -1384,7 +1384,7 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 
 ---
 
-offline_access Nasıl Çalışır?
+<b>offline_access Nasıl Çalışır?</b>
 
 | Adım | Açıklama |
 |-----:|----------|
