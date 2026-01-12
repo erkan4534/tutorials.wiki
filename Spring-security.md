@@ -1517,7 +1517,7 @@ public JwtDecoder jwtDecoder(JWKSource<SecurityContext> jwkSource) {
 ```
 ### Token Customizer
 
-<p>Kullanıcının rollerini JWT içine ekler.</p>
+<p>Customizer, JWT’ye ekstra bilgi ekleme yeri</p>
 
 ```java
 @Bean
