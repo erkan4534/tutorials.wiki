@@ -1526,7 +1526,7 @@ public OAuth2TokenCustomizer<JwtEncodingContext> jwtTokenCustomizer() {
     // JWT üretilirken (encode edilirken) içeriğini özelleştirmek için kullanılır
     return (context) -> {
 
-        // Token bir kullanıcıya aitse (client_credentials değilse)
+        // Token bir kullanıcıya aitse 
         if (context.getPrincipal() != null) {
 
             // JWT claim'lerine "roles" adında özel bir alan ekler
