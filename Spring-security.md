@@ -1516,3 +1516,30 @@ public JwtDecoder jwtDecoder(JWKSource<SecurityContext> jwkSource) {
     }
 ```
 
+```java
+@Bean
+public OAuth2TokenCustomizer<JwtEncodingContext> jwtTokenCustomizer() {
+
+    // JWT üretilirken (encode edilirken) içeriğini özelleştirmek için kullanılır
+    return (context) -> {
+
+        // Token bir kullanıcıya aitse (client_credentials değilse)
+        if (context.getPrincipal() != null) {
+
+            // JWT claim'lerine "roles" adında özel bir alan ekler
+            context.getClaims().claims(claims -> claims.put(
+                    "roles",
+
+                    // Kullanıcının Spring Security yetkilerini alır
+                    context.getPrincipal().getAuthorities().stream()
+
+                            // GrantedAuthority -> String (ROLE_USER, ROLE_ADMIN)
+                            .map(GrantedAuthority::getAuthority)
+
+                            // Tekrarları önlemek için Set'e çevirir
+                            .collect(Collectors.toSet())
+            ));
+        }
+    };
+}
+```
