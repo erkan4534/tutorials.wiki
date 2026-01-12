@@ -1489,3 +1489,16 @@ public JWKSource<SecurityContext> jwkSource() {
     return new ImmutableJWKSet<>(jwkSet);
 }
 ```
+### JWT imzasını doğrulama
+
+Bu bean, gelen JWT’lerin imzasını ve geçerliliğini doğrular
+
+```java
+@Bean
+public JwtDecoder jwtDecoder(JWKSource<SecurityContext> jwkSource) {
+
+    // JWT'yi doğrulamak (verify etmek) için kullanılan decoder bean'i
+    // Public key'i jwkSource üzerinden alır
+    return OAuth2AuthorizationServerConfiguration.jwtDecoder(jwkSource);
+}
+```
