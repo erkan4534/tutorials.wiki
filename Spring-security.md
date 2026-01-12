@@ -1439,3 +1439,24 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 <b>Örnek:</b>
 
 <p>Web uygulaması (Google gibi),login olursun,günlerce çıkmaz,sekmeyi kapatsan bile tekrar açınca login istemez.</p>
+
+
+<u><b>JWT vs Opaque Token</u></b>
+
+JWT (SELF_CONTAINED)
+
+Decode edilebilir
+İçinde kullanıcı ve scope bilgileri vardır
+Resource Server token’ı tek başına doğrular
+Anında iptal edilemez
+Microservice ve stateless sistemler için uygundur
+
+Opaque (REFERENCE)
+
+Decode edilemez (anlamsız string)
+Token bilgisi Authorization Server’dadır
+Resource Server introspection ile doğrular
+Anında iptal edilebilir
+Merkezi kontrol gereken sistemler için uygundur
+
+
