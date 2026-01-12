@@ -1460,3 +1460,29 @@ Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
 * Merkezi kontrol gereken sistemler için uygundur
 
 
+```java
+@Bean
+public JWKSource<SecurityContext> jwkSource() {
+
+    // JWT imzalama ve doğrulama için RSA public + private key üretir
+    KeyPair keyPair = generateRsaKey();
+
+    // JWT doğrulamada kullanılan public key
+    RSAPublicKey publicKey = (RSAPublicKey) keyPair.getPublic();
+
+    // JWT imzalamada kullanılan private key
+    RSAPrivateKey privateKey = (RSAPrivateKey) keyPair.getPrivate();
+
+    // RSA key'i JWK (JSON Web Key) formatına çevirir
+    RSAKey rsaKey = new RSAKey.Builder(publicKey)
+            .privateKey(privateKey) // imzalama için private key
+            .keyID(UUID.randomUUID().toString()) // JWT header'daki "kid"
+            .build();
+
+    // Bir veya daha fazla JWK tutabilen key set
+    JWKSet jwkSet = new JWKSet(rsaKey);
+
+    // Spring Security'nin kullanacağı değiştirilemez JWK kaynağı
+    return new ImmutableJWKSet<>(jwkSet);
+}
+```
