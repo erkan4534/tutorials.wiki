@@ -1336,3 +1336,36 @@ Yeni access token almak için kullanılır.Kullanıcıyı tekrar login etmez.
 <u><b>ID Token</u></b>
 
 Kullanıcının kimliğini temsil eder.Sadece OIDC ile gelir.
+
+```java
+  @Bean
+    public RegisteredClientRepository registeredClientRepository() {
+        RegisteredClient publicClient = RegisteredClient.withId(UUID.randomUUID().toString())
+                .clientId("public-client") //Client = Token isteyen uygulama
+                .clientSecret("{noop}")
+                .clientAuthenticationMethod(ClientAuthenticationMethod.NONE)
+                .authorizationGrantType(AuthorizationGrantType.AUTHORIZATION_CODE)
+                .authorizationGrantType(AuthorizationGrantType.REFRESH_TOKEN)
+                .redirectUri("http://localhost:8090/authorized")
+                .redirectUri("http://localhost:8090/login/oauth2/code/public-client")
+                .scope("read") //okuma izni
+                .scope("write") //yazma izni
+                .scope("offline_access")
+                .scope("openid") //login istiyorum
+                .scope("profile") //Kullanıcının temel profil bilgilerini istiyorum
+                .scope("email") //Kullanıcının email adresini istiyorum
+                .clientSettings(ClientSettings.builder()
+                        .requireAuthorizationConsent(true)
+                        .requireProofKey(true)
+                        .build())
+                .tokenSettings(TokenSettings.builder()
+                        .accessTokenFormat(OAuth2TokenFormat.SELF_CONTAINED)
+                        .accessTokenTimeToLive(Duration.ofHours(1))
+                        .refreshTokenTimeToLive(Duration.ofDays(7))
+                        .reuseRefreshTokens(false)
+                        .build())
+                .build();
+        return new InMemoryRegisteredClientRepository(publicClient);
+    }
+```
+
