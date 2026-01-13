@@ -1605,3 +1605,18 @@ public OAuth2TokenCustomizer<JwtEncodingContext> jwtTokenCustomizer() {
     };
 }
 ```
+
+```powershell
+$bytes = New-Object byte[] 32
+[System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+$code_verifier = [Convert]::ToBase64String($bytes) -replace '=', '' -replace '\+', '-' -replace '/', '_'
+$code_verifier
+```
+
+```powershell
+$sha256 = [System.Security.Cryptography.SHA256]::Create()
+$hash = $sha256.ComputeHash([System.Text.Encoding]::ASCII.GetBytes($code_verifier))
+$code_challenge = [Convert]::ToBase64String($hash) -replace '=', '' -replace '\+', '-' -replace '/', '_'
+$code_challenge
+```
+
