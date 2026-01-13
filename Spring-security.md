@@ -1635,11 +1635,6 @@ $code_challenge
 ```
 
 ```powershell
-http://localhost:8090/oauth2/authorize?
-response_type=code
-&client_id=public-client
-&scope=openid profile email offline_access
-&redirect_uri=http://localhost:8090/authorized
-&code_challenge=BURAYA_CODE_CHALLENGE
-&code_challenge_method=S256
+http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-client&scope=openid%20profile%20email%20offline_access&redirect_uri=http://localhost:8090/authorized&code_challenge=4c0HPe2hW6Xybf0WmTm0Job_JaV32oYfiKZFGOzVpbk&code_challenge_method=S256
+
 ```
