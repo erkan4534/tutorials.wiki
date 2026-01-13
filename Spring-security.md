@@ -1609,8 +1609,14 @@ public OAuth2TokenCustomizer<JwtEncodingContext> jwtTokenCustomizer() {
 ```powershell
 $bytes = New-Object byte[] 32
 [System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
-$code_verifier = [Convert]::ToBase64String($bytes) -replace '=', '' -replace '\+', '-' -replace '/', '_'
+
+$code_verifier = [Convert]::ToBase64String($bytes) `
+  -replace '=', '' `
+  -replace '\+', '-' `
+  -replace '/', '_'
+
 $code_verifier
+
 ```
 
 ```powershell
