@@ -1620,3 +1620,12 @@ $code_challenge = [Convert]::ToBase64String($hash) -replace '=', '' -replace '\+
 $code_challenge
 ```
 
+```powershell
+http://localhost:8090/oauth2/authorize?
+response_type=code
+&client_id=public-client
+&scope=openid profile email offline_access
+&redirect_uri=http://localhost:8090/authorized
+&code_challenge=BURAYA_CODE_CHALLENGE
+&code_challenge_method=S256
+```
