@@ -1621,9 +1621,17 @@ $code_verifier
 
 ```powershell
 $sha256 = [System.Security.Cryptography.SHA256]::Create()
-$hash = $sha256.ComputeHash([System.Text.Encoding]::ASCII.GetBytes($code_verifier))
-$code_challenge = [Convert]::ToBase64String($hash) -replace '=', '' -replace '\+', '-' -replace '/', '_'
+$hash = $sha256.ComputeHash(
+    [System.Text.Encoding]::ASCII.GetBytes($code_verifier)
+)
+
+$code_challenge = [Convert]::ToBase64String($hash) `
+  -replace '=', '' `
+  -replace '\+', '-' `
+  -replace '/', '_'
+
 $code_challenge
+
 ```
 
 ```powershell
