@@ -1638,3 +1638,7 @@ $code_challenge
 http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-client&scope=openid%20profile%20email%20offline_access&redirect_uri=http://localhost:8090/authorized&code_challenge=Wf05f6FPN4tJKjBLJn3XL-Ott3neKfBdDW65h50Zp9Q&code_challenge_method=S256
 
 ```
+
+<img width="994" height="518" alt="image" src="https://github.com/user-attachments/assets/648d84fe-fedd-4ca3-b8aa-56a3d16adf8a" />
+
+<img width="1022" height="539" alt="image" src="https://github.com/user-attachments/assets/8ddfd548-5cdc-48f6-b6c0-4f434b79d8bf" />
