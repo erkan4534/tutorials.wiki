@@ -1648,7 +1648,7 @@ http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-clien
 
 ### What is a Resource Server ? 
 
-<img width="535" height="428" alt="image" src="https://github.com/user-attachments/assets/2b5b3215-4067-4492-9dea-c437b29227e2" />
+<img width="509" height="316" alt="image" src="https://github.com/user-attachments/assets/b49164a2-1ccf-4a8e-9b65-f2702ae82c94" />
 
 <p>Resource Server, senin yazdığın token ile korunan API uygulamasıdır.Yani spring boot backend’in @RestController’ların verisi dönen endpoint’lerin hepsi birlikte Resource Server’dır.</p>
 
