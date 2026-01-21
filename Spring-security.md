@@ -1670,4 +1670,4 @@ http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-clien
 
 <img width="659" height="412" alt="image" src="https://github.com/user-attachments/assets/9b4900c3-97b4-43ed-b214-9a6b371e2769" />
 
-
+<p>Bu mimaride Keycloak, OAuth2/OIDC Authorization Server olarak çalışır; kullanıcıyı doğrular ve JWT token üretir. Client Application, Keycloak’ta tanımlı client_id’ye sahip uygulamadır ve kullanıcı adına token alır. Client, aldığı Bearer token ile Spring Boot Resource Server olan API’ye istek gönderir. Resource Server token’ı doğrular, claim’leri okur ve yetkilendirme yapar; login yapmaz ve token üretmez.</p>
