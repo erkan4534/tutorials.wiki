@@ -1645,3 +1645,24 @@ http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-clien
 <img width="1022" height="539" alt="image" src="https://github.com/user-attachments/assets/8ddfd548-5cdc-48f6-b6c0-4f434b79d8bf" />
 
 ## Keycloak
+
+### What is a Resource Server ? 
+
+<img width="535" height="428" alt="image" src="https://github.com/user-attachments/assets/2b5b3215-4067-4492-9dea-c437b29227e2" />
+
+<p>Resource Server, senin yazdığın token ile korunan API uygulamasıdır.Yani spring boot backend’in @RestController’ların verisi dönen endpoint’lerin hepsi birlikte Resource Server’dır.</p>
+
+<b>Resource Server şunları yapar:</b>
+
+* Token doğrular
+* Token içinden claim okur
+* Yetki kontrolü yapar (ROLE, SCOPE)
+
+<b>Resource Server şunları yapmaz:</b>
+
+* Token üretmez
+* Login ekranı göstermez
+* Kullanıcı yönetmez
+
+
+
