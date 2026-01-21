@@ -1664,5 +1664,8 @@ http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-clien
 * Login ekranı göstermez
 * Kullanıcı yönetmez
 
+### Architecture with Keycloak
+
+<img width="659" height="412" alt="image" src="https://github.com/user-attachments/assets/9b4900c3-97b4-43ed-b214-9a6b371e2769" />
 
 
