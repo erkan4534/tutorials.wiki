@@ -1652,6 +1652,8 @@ http://localhost:8090/oauth2/authorize?response_type=code&client_id=public-clien
 
 <p>Resource Server, senin yazdığın token ile korunan API uygulamasıdır.Yani spring boot backend’in @RestController’ların verisi dönen endpoint’lerin hepsi birlikte Resource Server’dır.</p>
 
+<p>Resource Server, access token ile korunan ve yetkili isteklere API erişimi veren backend uygulamadır.</p>
+
 <b>Resource Server şunları yapar:</b>
 
 * Token doğrular
