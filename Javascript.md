@@ -1497,6 +1497,24 @@ console.log(student);// {name: 'Kemal', age: 5}
 <p>Javascriptde class özelliği ES6 ile birlikte gelmiştir.Javascript'de prototype özellik vardır yani bir obje veya sınıfda tanımı olmaya yeni propertiler ile genişletilebilir. Örneğin bir sınıfda isim propertisi yoktur fakat eklenebilir. Aslında bir sınıfdaki propertiler this keywordü ile prototype  olarak eklenir yani aslında default olarak bir class da hiçbir properti yoktur.</p>
 
 ```javascript
+class Araba {
+  constructor(renk) {
+    this.renk = renk;
+    this.hiz = 0;
+  }
+
+  hizlandir() {
+    this.hiz += 10;
+  }
+}
+
+let araba = new Araba("siyah");
+araba.hizlandir();
+console.log(araba.hiz);
+```
+
+
+```javascript
 
 class Personal {
 
