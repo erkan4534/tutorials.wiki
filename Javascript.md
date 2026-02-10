@@ -709,6 +709,10 @@ console.log(person2); //Person {name: 'Ricardo', surname: 'Quaresma', age: 38, 
 ```
 **3-)**
 
+<p>JavaScript'de Constructor, bir sınıfın yeni bir örneği oluşturulduğunda çağrılan bir metoddur.Constructor metodu, nesnenin özelliklerinin veya diğer özelliklerinin başlangıç değerlerini ayalar.</p>
+
+<p>JavaScript'te ES5 versiyonunda sınıflar function ve prototype kullanarak tanımlanır.Constructor fonksiyonu, sınıfın tanımlandığı function içerisinde tanımlanır.</p>
+
 ```javascript
 function Araba(renk) {
     this.renk = renk;
