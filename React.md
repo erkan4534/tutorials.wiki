@@ -629,3 +629,10 @@ index.js ana javascript konfigürasyon dosyamızdır.
 * React uygulamasını HTML’deki root elementine bağlar.
 * DOM güncellemelerini React adına yönetir.
 
+### Babel ve webpack
+
+<p>Webpack, projedeki JavaScript, CSS ve diğer dosyaları birleştirip düzenleyen, optimize eden ve tarayıcıya uygun hale getiren bir module bundler’dır.</p>
+
+<p>Babel, modern JavaScript ve JSX kodlarını eski tarayıcıların anlayabileceği JavaScript koduna dönüştüren bir compiler’dır.</p>
+
+<p>Babel kodu derler, Webpack ise derlenen kodu ve diğer dosyaları birleştirip tarayıcıya hazır hale getirir.</p>
