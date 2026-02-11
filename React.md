@@ -617,4 +617,15 @@ index.js ana javascript konfigürasyon dosyamızdır.
 ```
 
 
+### ReactDOM Nedir?
+
+<p>ReactDOM, React bileşenlerini gerçek HTML DOM’una bağlayan kütüphanedir.React ile oluşturulan component’lerin tarayıcıda görünmesini sağlar.</p>
+
+**ReactDOM’un Görevi**
+
+**ReactDOM şu işlemleri yapar:**
+
+* React component’lerini DOM’a render eder.
+* React uygulamasını HTML’deki root elementine bağlar.
+* DOM güncellemelerini React adına yönetir.
 
