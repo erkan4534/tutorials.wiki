@@ -639,7 +639,7 @@ index.js ana javascript konfigürasyon dosyamızdır.
 
 ### Tek State de çalışmak ve prevState kullanımı tekniği
 
-```react
+```javascript
 
 import { useState } from "react";
 import "./ProductForm.css";
