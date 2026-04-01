@@ -1080,7 +1080,7 @@ Bu komut çalışrılınca cluster'ınız rancher-ui'a eklenmiş olur
 ### 1. Control Plane (Yönetim Katmanı) - "Beyin"
 Buradaki bileşenler birer yazılım sürecidir (process). Temel görevleri veriyi işlemek ve karar vermektir.
 
-* API Server (kube-apiserver): Sistemin tek giriş kapısıdır. Teknik olarak bir REST API sunar. Siz bir komut verdiğinizde (kubectl ile), API Server bu isteği alır, kimlik doğrulaması yapar ve veritabanına yazar.
+* API Server (kube-apiserver): Sistemin tek giriş kapısıdır. Teknik olarak bir REST API sunar. Siz bir komut verdiğinizde (kubectl ile), API Server bu isteği alır, kimlik doğrulaması yapar ve veritabanına(etcd) yazar.
 
 * etcd: Kubernetes'in dağıtık veri tabanıdır. Tüm küme bilgisini (hangi pod nerede, hangi ayar geçerli) "Key-Value" (anahtar-değer) çifti olarak saklar. Çok kritiktir; etcd giderse küme "hafızasını" kaybeder.
 
