@@ -1072,5 +1072,10 @@ docker logs container-id 2>&1 | grep "Bootstrap Password:"
 
 Bu komut çalışrılınca cluster'ınız rancher-ui'a eklenmiş olur
 
+## Kubernetes Mimarisi ve Bileşenleri
+
+<img width="538" height="366" alt="image" src="https://github.com/user-attachments/assets/48d1ee28-4a48-4de4-b2ea-bfbf5fd33b40" />
+
+
 
 
