@@ -1077,5 +1077,36 @@ Bu komut çalışrılınca cluster'ınız rancher-ui'a eklenmiş olur
 <img width="538" height="366" alt="image" src="https://github.com/user-attachments/assets/48d1ee28-4a48-4de4-b2ea-bfbf5fd33b40" />
 
 
+### 1. Control Plane (Yönetim Katmanı) - "Beyin"
+Buradaki bileşenler birer yazılım sürecidir (process). Temel görevleri veriyi işlemek ve karar vermektir.
 
+* API Server (kube-apiserver): Sistemin tek giriş kapısıdır. Teknik olarak bir REST API sunar. Siz bir komut verdiğinizde (kubectl ile), API Server bu isteği alır, kimlik doğrulaması yapar ve veritabanına yazar.
 
+* etcd: Kubernetes'in dağıtık veri tabanıdır. Tüm küme bilgisini (hangi pod nerede, hangi ayar geçerli) "Key-Value" (anahtar-değer) çifti olarak saklar. Çok kritiktir; etcd giderse küme "hafızasını" kaybeder.
+
+* Scheduler (kube-scheduler): Bir algoritmadır. Yeni bir iş geldiğinde, makinelerin (Node) CPU ve RAM doluluk oranlarına bakar. En uygun makineyi matematiksel bir skorlama ile seçer.
+
+* Controller Manager: Sistemin "bekçisidir". Sürekli bir döngüde çalışır: "Benim şu an kaç tane uygulamam çalışıyor?" ve "Aslında kaç tane çalışması gerekiyordu?" sorularını sorar. Eğer fark varsa, sistemi düzeltmek için emir yayınlar.
+
+### 2. Worker Node (İşçi Katmanı) - "Kas"
+
+Burası uygulamanızın (kodunuzun) fiilen elektrik tükettiği, RAM harcadığı yerdir.
+
+* Kubelet: Her Node içinde çalışan bir servis (agent). API Server'dan gelen "Senin üzerinde şu uygulama çalışmalı" talimatını alır. Sonra gider Docker veya Containerd gibi araçlara "Hadi bu uygulamayı ayağa kaldır" der. Uygulama çökerse, Kubelet onu tekrar başlatmaya çalışır.
+
+* Kube-proxy: Sistemin ağ (network) sorumlusudur. Her Node'un üzerinde sanal bir trafik polisi gibi durur. Gelen internet paketlerini doğru konteynıra yönlendirmek için bilgisayarın ağ kurallarını (iptables veya IPVS) anlık olarak günceller.
+
+### Teknik İş Akışı (Örnek: Bir Web Sitesi Yayına Almak)
+Süreci bir "istek" üzerinden teknik adımlarla takip edelim:
+
+1. İstek: Siz terminalden "Bana bir Nginx web sunucusu kur" dersiniz.
+
+2. Kayıt: API Server bu isteği alır ve etcd veri tabanına "Henüz çalışmayan bir Nginx isteği var" diye kaydeder.
+
+3. Planlama: Scheduler veri tabanındaki bu değişikliği görür. "Node-2'nin kaynakları müsait, oraya kuralım" der ve bu kararı API Server'a bildirir.
+
+4. Emir: API Server, Node-2'deki Kubelet'e "Senin sıran, Nginx'i çalıştır" der.
+
+5. Uygulama: Kubelet, konteynır motoruna (Container Runtime) komut verir ve uygulama ayağa kalkar.
+
+6. Erişim: Kube-proxy, dışarıdan gelen birinin bu Nginx'e ulaşabilmesi için ağ yollarını açar.
