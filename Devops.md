@@ -1098,9 +1098,9 @@ Buradaki bileşenler birer yazılım sürecidir (process). Temel görevleri veri
 > 2. Controller Manager'ın "Denetleme" İşi
 > Controller Manager sürekli bir döngüdedir. API Server'a gidip iki listeyi karşılaştırır:
 
-> İstenen Durum (Desired State): "Kullanıcı 3 tane uygulama çalışsın demişti."
+> *  İstenen Durum (Desired State): "Kullanıcı 3 tane uygulama çalışsın demişti."
 
-> Mevcut Durum (Current State): "Kubelet'in raporuna göre şu an sadece 2 tane çalışıyor."
+> *  Mevcut Durum (Current State): "Kubelet'in raporuna göre şu an sadece 2 tane çalışıyor."
 
 > 3. Aradaki Farkı Bildirme
 > Eğer Controller Manager bir eksiklik (fark) görürse, durumu düzeltmek için API Server'a yeni bir talimat yazar: "Bir tane daha uygulama eksik, hemen bir tane daha oluşturulmalı!
