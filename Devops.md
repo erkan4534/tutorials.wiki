@@ -1088,6 +1088,23 @@ Buradaki bileşenler birer yazılım sürecidir (process). Temel görevleri veri
 
 * Controller Manager: Sistemin "bekçisidir". Sürekli bir döngüde çalışır: "Benim şu an kaç tane uygulamam çalışıyor?" ve "Aslında kaç tane çalışması gerekiyordu?" sorularını sorar. Eğer fark varsa, sistemi düzeltmek için emir yayınlar.
 
+> Controller Manager, Kubelet'in tepesine dikilip "İşini yaptın mı?" diye sormaz. Bunun yerine API Server (ve dolayısıyla etcd) üzerinden bir karşılaştırma yapar.
+
+> İşte o teknik akış:
+
+> 1. Kubelet'in "Rapor" Verme İşi
+> Kubelet, kendi üzerindeki konteynırların durumunu (çalışıyor mu, çöktü mü, RAM ne durumda?) sürekli izler. Bu bilgiyi düzenli aralıklarla API Server'a gönderir. API Server da bunu "Mevcut Durum" (Current State) olarak etcd'ye yazar.
+
+> 2. Controller Manager'ın "Denetleme" İşi
+> Controller Manager sürekli bir döngüdedir. API Server'a gidip iki listeyi karşılaştırır:
+
+> İstenen Durum (Desired State): "Kullanıcı 3 tane uygulama çalışsın demişti."
+
+> Mevcut Durum (Current State): "Kubelet'in raporuna göre şu an sadece 2 tane çalışıyor."
+
+> 3. Aradaki Farkı Bildirme
+> Eğer Controller Manager bir eksiklik (fark) görürse, durumu düzeltmek için API Server'a yeni bir talimat yazar: "Bir tane daha uygulama eksik, hemen bir tane daha oluşturulmalı!
+
 ### 2. Worker Node (İşçi Katmanı) - "Kas"
 
 Burası uygulamanızın (kodunuzun) fiilen elektrik tükettiği, RAM harcadığı yerdir.
