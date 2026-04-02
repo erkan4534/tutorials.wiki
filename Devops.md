@@ -1097,8 +1097,6 @@ Burası uygulamanızın (kodunuzun) fiilen elektrik tükettiği, RAM harcadığ�
 > 1. Scheduler'ın Rolü (Karar Verici)
 > Scheduler, API Server'ı izler. "Henüz bir yere atanmamış bir uygulama (Pod) var mı?" diye bakar. Bulduğunda, uygun Node'u seçer ve API Server'a der ki: "Ben kararımı verdim, bu uygulama Node-A'da çalışmalı." Scheduler'ın işi burada biter. Kubelet'i arayıp "Hadi çalıştır" demez.
 
-> 2. API Server'ın Rolü (Haberci/Postacı)
-> Scheduler'ın verdiği bu kararı alır ve veritabanına (etcd) yazar. Artık o uygulamanın künyesinde "Node-A'da çalışacak" bilgisi mühürlenmiştir.
 > 1. Scheduler'ın Rolü (Karar Verici)
 > Scheduler, API Server'ı izler. "Henüz bir yere atanmamış bir uygulama (Pod) var mı?" diye bakar. Bulduğunda, uygun Node'u seçer ve API Server'a der ki: "Ben kararımı verdim, bu uygulama Node-A'da çalışmalı." Scheduler'ın işi burada biter. Kubelet'i arayıp "Hadi çalıştır" demez.
 
@@ -1107,15 +1105,7 @@ Burası uygulamanızın (kodunuzun) fiilen elektrik tükettiği, RAM harcadığ�
 
 > 3. Kubelet'in Rolü (İcracı)
 > Her Node üzerindeki Kubelet, sürekli API Server'a sorar: "Benim üzerimde çalışması gereken yeni bir görev var mı?".
-
 > Kubelet, API Server'da kendi adı (Node-A) ile eşleşen bir görev görünce o talimatı çeker (pull eder).
-
-> Talimatı aldıktan sonra kendi üzerindeki konteynırları (Docker/Containerd) çalıştırır.
-> 3. Kubelet'in Rolü (İcracı)
-> Her Node üzerindeki Kubelet, sürekli API Server'a sorar: "Benim üzerimde çalışması gereken yeni bir görev var mı?".
-
-> Kubelet, API Server'da kendi adı (Node-A) ile eşleşen bir görev görünce o talimatı çeker (pull eder).
-
 > Talimatı aldıktan sonra kendi üzerindeki konteynırları (Docker/Containerd) çalıştırır.
 
 * Kube-proxy: Sistemin ağ (network) sorumlusudur. Her Node'un üzerinde sanal bir trafik polisi gibi durur. Gelen internet paketlerini doğru konteynıra yönlendirmek için bilgisayarın ağ kurallarını (iptables veya IPVS) anlık olarak günceller.
