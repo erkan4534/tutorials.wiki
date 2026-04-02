@@ -1108,15 +1108,15 @@ Burası uygulamanızın (kodunuzun) fiilen elektrik tükettiği, RAM harcadığ�
 > 3. Kubelet'in Rolü (İcracı)
 > Her Node üzerindeki Kubelet, sürekli API Server'a sorar: "Benim üzerimde çalışması gereken yeni bir görev var mı?".
 
-Kubelet, API Server'da kendi adı (Node-A) ile eşleşen bir görev görünce o talimatı çeker (pull eder).
+> Kubelet, API Server'da kendi adı (Node-A) ile eşleşen bir görev görünce o talimatı çeker (pull eder).
 
-Talimatı aldıktan sonra kendi üzerindeki konteynırları (Docker/Containerd) çalıştırır.
-3. Kubelet'in Rolü (İcracı)
-Her Node üzerindeki Kubelet, sürekli API Server'a sorar: "Benim üzerimde çalışması gereken yeni bir görev var mı?".
+> Talimatı aldıktan sonra kendi üzerindeki konteynırları (Docker/Containerd) çalıştırır.
+> 3. Kubelet'in Rolü (İcracı)
+> Her Node üzerindeki Kubelet, sürekli API Server'a sorar: "Benim üzerimde çalışması gereken yeni bir görev var mı?".
 
-Kubelet, API Server'da kendi adı (Node-A) ile eşleşen bir görev görünce o talimatı çeker (pull eder).
+> Kubelet, API Server'da kendi adı (Node-A) ile eşleşen bir görev görünce o talimatı çeker (pull eder).
 
-Talimatı aldıktan sonra kendi üzerindeki konteynırları (Docker/Containerd) çalıştırır.
+> Talimatı aldıktan sonra kendi üzerindeki konteynırları (Docker/Containerd) çalıştırır.
 
 * Kube-proxy: Sistemin ağ (network) sorumlusudur. Her Node'un üzerinde sanal bir trafik polisi gibi durur. Gelen internet paketlerini doğru konteynıra yönlendirmek için bilgisayarın ağ kurallarını (iptables veya IPVS) anlık olarak günceller.
 
