@@ -1159,6 +1159,8 @@ nodes:
 - role: worker
 ```
 
+<p><b>cluster.yaml</b> isimli dosya yukarıdaki yaml config kopyalanır ve aşağıdaki komut çalıştırılınca 1 master node ve 3 worker node create edilir.</p>
+
 ```command
 kind create cluster --config=cluster.yaml --name=backendguru
 ```
