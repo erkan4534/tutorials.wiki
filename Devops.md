@@ -1176,8 +1176,12 @@ kind create cluster --config=cluster.yaml --name=backendguru
 https://github.com/ahmetb/kubectx
 
 Normalde farklı Kubernetes cluster'ları arasında geçiş yapmak için uzun bir komut yazmanız gerekir.
+
 <b>kubectl config use-context <context-adı></b>
+
 <b>kubectx</b> ile sadece kubectx yazarak mevcut cluster listesini görebilirsiniz.
+
 <b>kubectx <context-adı></b> yazarak anında o cluster'a geçiş yapabilirsiniz.
+
 <b>kubectx</b> - komutuyla bir önceki cluster'ınıza geri dönebilirsiniz (terminaldeki cd - gibi).
 
