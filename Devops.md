@@ -1141,3 +1141,28 @@ Süreci bir "istek" üzerinden teknik adımlarla takip edelim:
 5. Uygulama: Kubelet, konteynır motoruna (Container Runtime) komut verir ve uygulama ayağa kalkar.
 
 6. Erişim: Kube-proxy, dışarıdan gelen birinin bu Nginx'e ulaşabilmesi için ağ yollarını açar.
+
+## kind
+
+<p>Kind ile kubernatesi cluster'2 yaratılabilir.Aşağıdaki siteden kind'ın işletim sistemine kurulum komutları ve create cluster komutları bulunuyor.</p>
+
+https://kind.sigs.k8s.io/
+
+```yaml
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+# One control-plane node and three worker nodes
+nodes:
+- role: control-plane
+- role: worker
+- role: worker
+- role: worker
+```
+
+```command
+kind create cluster --config=cluster.yaml --name=backendguru
+```
+
+
+
+
