@@ -1218,25 +1218,25 @@ CoreDns kubernates'in internal dns'dir.Bunu şöyle düşünebilirsin İnternett
 
 <b>1. kube-dns İsmi</b>
 
-Burada kafa karıştırıcı bir durum olabilir: "Biz CoreDNS konuşuyorduk, neden kube-dns yazıyor?"
-Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Geriye dönük uyumluluk bozulmasın diye (birçok uygulama bu ismi aradığı için), CoreDNS yüklü olsa bile servis ismi halen kube-dns olarak kalır.
+<p>Burada kafa karıştırıcı bir durum olabilir: "Biz CoreDNS konuşuyorduk, neden kube-dns yazıyor?"
+Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Geriye dönük uyumluluk bozulmasın diye (birçok uygulama bu ismi aradığı için), CoreDNS yüklü olsa bile servis ismi halen kube-dns olarak kalır.</p>
 
 <b>2. PORT(S) Sütunu (Kritik Nokta)</b>
 
 Burada üç tane port görüyorsun:
 
-53/UDP: Standart, hızlı DNS sorguları için.<br/>
-53/TCP: Büyük verili DNS yanıtları için.<br/>
-9153/TCP: Bu port Prometheus içindir. CoreDNS'in sağlık durumunu ve performans metriklerini (kaç sorgu geldi, kaçı hata verdi vb.) izlemek için kullanılır.
+<p>53/UDP: Standart, hızlı DNS sorguları için.</p><br/>
+<p>53/TCP: Büyük verili DNS yanıtları için.</p><br/>
+<p>9153/TCP: Bu port Prometheus içindir. CoreDNS'in sağlık durumunu ve performans metriklerini (kaç sorgu geldi, kaçı hata verdi vb.) izlemek için kullanılır.</p>
 
 <b>3. CLUSTER-IP: 10.96.0.10</b>
 
-Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.<br/>
-Bu IP bir "sanal IP"dir (ClusterIP).<br/>
-Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.<br/>
+<p>Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.</p><br/>
+<p>Bu IP bir "sanal IP"dir (ClusterIP).</p><br/>
+<p>Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.</p><br/>
 
-Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.<br/>
+<p>Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.</p><br/>
 
-Bu sistemin düzgün çalıştığını teyit etmek istersen, rastgele bir podun içine girip cat /etc/resolv.conf yazabilirsin. Orada nameserver 10.96.0.10 satırını görmen gerekir.
+<p>Bu sistemin düzgün çalıştığını teyit etmek istersen, rastgele bir podun içine girip cat /etc/resolv.conf yazabilirsin. Orada nameserver 10.96.0.10 satırını görmen gerekir.</p>
 
 
