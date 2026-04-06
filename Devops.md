@@ -1223,8 +1223,7 @@ Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Ger
 
 <b>2. PORT(S) Sütunu (Kritik Nokta)</b>
 
-Burada üç tane port görüyorsun:
-
+<p>Burada üç tane port görüyorsun:</p>
 <p>53/UDP: Standart, hızlı DNS sorguları için.</p><br/>
 <p>53/TCP: Büyük verili DNS yanıtları için.</p><br/>
 <p>9153/TCP: Bu port Prometheus içindir. CoreDNS'in sağlık durumunu ve performans metriklerini (kaç sorgu geldi, kaçı hata verdi vb.) izlemek için kullanılır.</p>
