@@ -1165,6 +1165,11 @@ nodes:
 kind create cluster --config=cluster.yaml --name=backendguru
 ```
 
+## kube-system
+
+<img width="331" height="109" alt="image" src="https://github.com/user-attachments/assets/1b694c83-2413-4351-bb01-4422bd347f81" />
+
+<p><b>kube-system</b> içerisinde kubernates bileşenleri bulunmaktadır.</p>
 
 
 
