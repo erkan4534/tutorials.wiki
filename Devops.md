@@ -1185,3 +1185,11 @@ Normalde farklı Kubernetes cluster'ları arasında geçiş yapmak için uzun bi
 
 <b>kubectx</b> - komutuyla bir önceki cluster'ınıza geri dönebilirsiniz (terminaldeki cd - gibi).
 
+## K9s
+
+https://github.com/derailed/k9s
+
+<p>K9s, Kubernetes cluster'larını yönetmek ve izlemek için kullanılan, terminal tabanlı (TUI - Terminal User Interface) oldukça popüler ve güçlü bir açık kaynaklı araçtır.K9s size terminal içinde görsel bir "dashboard" sunar.</p>
+
+
+
