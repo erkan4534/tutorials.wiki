@@ -1199,5 +1199,18 @@ https://github.com/derailed/k9s
 
 <p>K9s, Kubernetes cluster'larını yönetmek ve izlemek için kullanılan, terminal tabanlı (TUI - Terminal User Interface) oldukça popüler ve güçlü bir açık kaynaklı araçtır.K9s size terminal içinde görsel bir "dashboard" sunar.</p>
 
+## CoreDns
 
+<img width="425" height="44" alt="image" src="https://github.com/user-attachments/assets/7c0fcfce-f96f-44a4-a2ff-88f3047865db" />
+
+CoreDns kubernates'in internal dns'dir.Bunu şöyle düşünebilirsin İnternette bir web sitesine girmek için google.com yazarsın ve arkadaki DNS sunucusu bunu bir IP adresine çevirir. Kubernetes içinde de Pod'lar ve Servisler birbirine bağlanırken IP adreslerini ezberlemek yerine isimleri kullanır.
+
+
+<b>Neden "Internal" (İç) DNS Deniyor?</b>
+
+* Sadece Cluster İçinde Geçerlidir.my-api-service şeklindeki bir isim, senin bilgisayarındaki tarayıcıda çalışmaz. Sadece cluster içindeki bir Pod'un terminalinde çalışır.
+
+* Sen yeni bir Service oluşturduğun an, CoreDNS bunu fark eder ve ona otomatik bir iç domain adı atar. Örneğin: servis-adi.namespace-adi.svc.cluster.local
+
+* Kubernetes'te Pod'lar ölür ve yeni IP'lerle yeniden doğar. CoreDNS, bu IP değişimlerini anlık olarak takip eder. Sen hala aynı ismi (örneğin backend-db) kullanarak bağlanmaya devam edersin, CoreDNS seni yeni IP'ye yönlendirir.
 
