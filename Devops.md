@@ -1231,11 +1231,11 @@ Burada üç tane port görüyorsun:
 
 <b>3. CLUSTER-IP: 10.96.0.10</b>
 
-<p>Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.</p><br/>
-<p>Bu IP bir "sanal IP"dir (ClusterIP).</p><br/>
-<p>Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.</p><br/>
+<p>Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.</p>
+<p>Bu IP bir "sanal IP"dir (ClusterIP).</p>
+<p>Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.</p>
 
-<p>Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.</p><br/>
+<p>Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.</p>
 
 <p>Bu sistemin düzgün çalıştığını teyit etmek istersen, rastgele bir podun içine girip cat /etc/resolv.conf yazabilirsin. Orada nameserver 10.96.0.10 satırını görmen gerekir.</p>
 
