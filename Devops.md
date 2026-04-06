@@ -9,7 +9,7 @@
 
 **kubectl get pods -A**
 
-<p>kubectl get pods: Sadece içinde bulunduğunuz (varsayılan olarak default) namespace'deki Pod'ları getirir. -A Cluster içerisindeki "her şeyi" getirir.</p>
+<p>_kubectl get pods_, Sadece içinde bulunduğunuz (varsayılan olarak default) namespace'deki Pod'ları getirir. -A Cluster içerisindeki "her şeyi" getirir.</p>
 
 **kubectl get pods -o wide**
 
