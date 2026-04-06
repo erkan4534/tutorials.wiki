@@ -1217,24 +1217,23 @@ CoreDns kubernates'in internal dns'dir.Bunu şöyle düşünebilirsin İnternett
 <img width="569" height="51" alt="image" src="https://github.com/user-attachments/assets/08b62c74-6488-460b-b0c9-397d000248e5" />
 
 <b>1. kube-dns İsmi</b>
+
 Burada kafa karıştırıcı bir durum olabilir: "Biz CoreDNS konuşuyorduk, neden kube-dns yazıyor?"
 Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Geriye dönük uyumluluk bozulmasın diye (birçok uygulama bu ismi aradığı için), CoreDNS yüklü olsa bile servis ismi halen kube-dns olarak kalır.
 
 <b>2. PORT(S) Sütunu (Kritik Nokta)</b>
+
 Burada üç tane port görüyorsun:
 
-53/UDP: Standart, hızlı DNS sorguları için.
-
-53/TCP: Büyük verili DNS yanıtları için.
-
+53/UDP: Standart, hızlı DNS sorguları için.</b>
+53/TCP: Büyük verili DNS yanıtları için.</b>
 9153/TCP: Bu port Prometheus içindir. CoreDNS'in sağlık durumunu ve performans metriklerini (kaç sorgu geldi, kaçı hata verdi vb.) izlemek için kullanılır.
 
 <b>3. CLUSTER-IP: 10.96.0.10</b>
-Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.
 
-Bu IP bir "sanal IP"dir (ClusterIP).
-
-Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.
+Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.</b>
+Bu IP bir "sanal IP"dir (ClusterIP).</b>
+Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.</b>
 
 Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.
 
