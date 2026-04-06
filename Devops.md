@@ -1175,9 +1175,9 @@ kind create cluster --config=cluster.yaml --name=backendguru
 
 <p><b>kube-system</b> içerisinde kubernates bileşenleri bulunmaktadır.</p>
 
-<b>kubectl get pods -A -o wide</b> komutu ile tüm namespace'lerdeki pod'lar listelenir ve etcd pod'u bulunur ve aşağıdaki komut ile etcd logları listelenebilir, burada <b>-n kube-system</b> parametresi eklenmezse default namespace de arama yapar ve log listelenmez mutlaka <b>-n kube-system</b> parametresi eklenmesi gerekir.
+<p><b>kubectl get pods -A -o wide</b> komutu ile tüm namespace'lerdeki pod'lar listelenir ve etcd pod'u bulunur ve aşağıdaki komut ile etcd logları listelenebilir, burada <b>-n kube-system</b> parametresi eklenmezse default namespace de arama yapar ve log listelenmez mutlaka <b>-n kube-system</b> parametresi eklenmesi gerekir.</p>
 
-kubectl logs -f etcd-backendguru-control-plane -n kube-system
+<b>kubectl logs -f etcd-backendguru-control-plane -n kube-system</b>
 
 ## kubectx
 
