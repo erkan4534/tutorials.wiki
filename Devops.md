@@ -1225,17 +1225,17 @@ Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Ger
 
 Burada üç tane port görüyorsun:
 
-53/UDP: Standart, hızlı DNS sorguları için.</b>
-53/TCP: Büyük verili DNS yanıtları için.</b>
+53/UDP: Standart, hızlı DNS sorguları için.<br/>
+53/TCP: Büyük verili DNS yanıtları için.<br/>
 9153/TCP: Bu port Prometheus içindir. CoreDNS'in sağlık durumunu ve performans metriklerini (kaç sorgu geldi, kaçı hata verdi vb.) izlemek için kullanılır.
 
 <b>3. CLUSTER-IP: 10.96.0.10</b>
 
-Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.</b>
-Bu IP bir "sanal IP"dir (ClusterIP).</b>
-Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.</b>
+Bu IP adresi çok özeldir. Cluster içindeki her Pod, /etc/resolv.conf dosyasında DNS sunucusu olarak bu IP'yi görür.<br/>
+Bu IP bir "sanal IP"dir (ClusterIP).<br/>
+Bu IP'ye gelen her istek, arkadaki CoreDNS podlarına (genelde 2 adet olur) dağıtılır.<br/>
 
-Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.
+Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.<br/>
 
 Bu sistemin düzgün çalıştığını teyit etmek istersen, rastgele bir podun içine girip cat /etc/resolv.conf yazabilirsin. Orada nameserver 10.96.0.10 satırını görmen gerekir.
 
