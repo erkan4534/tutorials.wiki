@@ -7,6 +7,10 @@
  
 **kubectl get pods**
 
+**kubectl get pods -A**
+
+<p>kubectl get pods: Sadece içinde bulunduğunuz (varsayılan olarak default) namespace'deki Pod'ları getirir. -A Cluster içerisindeki "her şeyi" getirir.</p>
+
 **kubectl get pods -o wide**
 
 **kubectl describe deployment nginx**
