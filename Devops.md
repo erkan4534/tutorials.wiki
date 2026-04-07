@@ -1277,3 +1277,16 @@ kubectl describe pod nginx
 ```
 
 <img width="956" height="565" alt="image" src="https://github.com/user-attachments/assets/e47641d4-2305-4578-aefe-2e8aaee197e3" />
+
+3. Sonra expose komutu ile port verilerek dışarı açılır ve servis yaratılmış olur.
+
+```command
+kubectl expose pod nginx --port=32457
+```
+
+<img width="626" height="160" alt="image" src="https://github.com/user-attachments/assets/4d849e73-33e1-41b9-a256-f6d171a60b0a" />
+
+
+
+
+
