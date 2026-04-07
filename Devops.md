@@ -1263,3 +1263,17 @@ Görseldeki Verileri Çözelim:
 
 <p>Ne Anlama Geliyor? Bu senin API Server'ının (Kubernetes'in beyni) gerçek IP adresidir. Pod'lar Kubernetes API'siyle konuşmak istediklerinde aslında bu endpoint'e giderler.</p>
 
+## Events
+
+1. nginx isimli bir pod yaratılır.
+
+```command
+kubectl run nginx --image=nginx   
+```
+2. nginx isimli pod'un tanımlarına bakılır.Aşağıda events de kırmızı olan yerde events'in oluşma adımlarını görebilirsiniz.
+
+```command
+kubectl describe pod nginx   
+```
+
+<img width="956" height="565" alt="image" src="https://github.com/user-attachments/assets/e47641d4-2305-4578-aefe-2e8aaee197e3" />
