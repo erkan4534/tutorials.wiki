@@ -1286,7 +1286,11 @@ kubectl expose pod nginx --port=32457
 
 <img width="626" height="160" alt="image" src="https://github.com/user-attachments/assets/4d849e73-33e1-41b9-a256-f6d171a60b0a" />
 
+4. wget veya curl ile ardık domain adı ile pod'a erişilebilir.
 
+```command
+wget -c http://nginx:32457
+```
 
 
 
