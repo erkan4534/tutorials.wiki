@@ -1236,4 +1236,10 @@ Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Ger
 <p>Şu an cluster içindeki tüm trafik bu 10.96.0.10 adresine gidip "Bana veritabanının IP'sini ver" veya "https://www.google.com/search?q=google.com nerede?" diye soruyor. Servis de bu talebi 53 numaralı port üzerinden CoreDNS podlarına iletiyor.</p>
 <p>Bu sistemin düzgün çalıştığını teyit etmek istersen, rastgele bir podun içine girip cat /etc/resolv.conf yazabilirsin. Orada nameserver 10.96.0.10 satırını görmen gerekir.</p>
 
+## endpoints
 
+<img width="686" height="83" alt="image" src="https://github.com/user-attachments/assets/d8d50aa8-2f2f-4bb0-92bf-2901a7e98710" />
+
+```command
+kubectl get endpoints -A
+```
