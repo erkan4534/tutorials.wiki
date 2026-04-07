@@ -1238,8 +1238,28 @@ Kubernetes, CoreDNS'e geçmeden önce eski DNS sisteminin adı kube-dns idi. Ger
 
 ## endpoints
 
-<img width="686" height="83" alt="image" src="https://github.com/user-attachments/assets/d8d50aa8-2f2f-4bb0-92bf-2901a7e98710" />
-
 ```command
 kubectl get endpoints -A
 ```
+
+<img width="686" height="83" alt="image" src="https://github.com/user-attachments/assets/d8d50aa8-2f2f-4bb0-92bf-2901a7e98710" />
+
+
+Endpoints, bir Service'in (kube-dns gibi) arkasında aslında hangi gerçek IP'lerin ve Pod'ların olduğunu gösteren listedir.
+
+Görseldeki Verileri Çözelim:
+
+1. kube-dns Satırı
+
+<p>ENDPOINTS Sütunu: Burada birden fazla IP görüyorsun (10.244.0.2, 10.244.0.4 vb.).</p>
+
+<p>Ne Anlama Geliyor? Bu, senin DNS servisin için arkada iki farklı CoreDNS Pod'unun çalıştığını kanıtlıyor. Kubernetes, yüksek erişilebilirlik (high availability) sağlamak için DNS'i genelde 2 kopya (replica) olarak çalıştırır. Biri çökerse diğeri talepleri karşılamaya devam eder.</p>
+
+<p>Portlar: Her bir IP için hem 53 hem de 9153 portlarının açık olduğunu görüyorsun.</p>
+
+2. kubernetes Satırı (default Namespace)
+
+<p>Endpoint: 172.21.0.6:6443</p>
+
+<p>Ne Anlama Geliyor? Bu senin API Server'ının (Kubernetes'in beyni) gerçek IP adresidir. Pod'lar Kubernetes API'siyle konuşmak istediklerinde aslında bu endpoint'e giderler.</p>
+
