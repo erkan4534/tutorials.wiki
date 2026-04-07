@@ -1148,7 +1148,7 @@ Süreci bir "istek" üzerinden teknik adımlarla takip edelim:
 
 ## kind
 
-<p>Kind ile kubernatesi cluster'2 yaratılabilir.Aşağıdaki siteden kind'ın işletim sistemine kurulum komutları ve create cluster komutları bulunuyor.</p>
+<p>Kind ile kubernatesi cluster'ı yaratılabilir.Aşağıdaki siteden kind'ın işletim sistemine kurulum komutları ve create cluster komutları bulunuyor.</p>
 
 https://kind.sigs.k8s.io/
 
