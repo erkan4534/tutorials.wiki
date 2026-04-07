@@ -1249,7 +1249,7 @@ Endpoints, bir Service'in (kube-dns gibi) arkasında aslında hangi gerçek IP'l
 
 Görseldeki Verileri Çözelim:
 
-1. kube-dns Satırı
+<b>1. kube-dns Satırı</b>
 
 <p>ENDPOINTS Sütunu: Burada birden fazla IP görüyorsun (10.244.0.2, 10.244.0.4 vb.).</p>
 
@@ -1257,7 +1257,7 @@ Görseldeki Verileri Çözelim:
 
 <p>Portlar: Her bir IP için hem 53 hem de 9153 portlarının açık olduğunu görüyorsun.</p>
 
-2. kubernetes Satırı (default Namespace)
+<b>2. kubernetes Satırı (default Namespace)</b>
 
 <p>Endpoint: 172.21.0.6:6443</p>
 
