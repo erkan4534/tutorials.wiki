@@ -1318,34 +1318,23 @@ Neden Deployment?
 <p>ReplicaSet, belirtilen sayıda Pod'un her zaman çalışmasını garantiler.</p>
 
 ```yaml
-
-apiVersion:
-apps/v1
-kind:
-ReplicaSet
+apiVersion: apps/v1
+kind: ReplicaSet
 metadata:
-name:
-nginx-replicaset
+  name: nginx-replicaset
 spec:
-replicas:
-3
-selector:
-matchLabels:
-app:
-nginx
-template:
-metadata:
-labels:
-app:
-nginx
-spec:
-containers:
--
-name:
-nginx
-image:
-nginx:1.21
-
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.21
 ```
 
 
