@@ -1349,7 +1349,7 @@ kubectl get pods
 
 <b>Scaling</b>
 
-```command
+```cmd
 kubectl scale replicaset nginx-replicaset --replicas=5kubectl get pods -w
 ```
 
