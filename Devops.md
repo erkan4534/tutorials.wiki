@@ -1451,5 +1451,13 @@ spec:
 
 ### Rolling Update Demo
 
-
-
+```bash
+# Deployment oluştur
+kubectl create deployment nginx --image=nginx:1.20
+# Rolling update başlat
+kubectl set image deployment/nginx nginx=nginx:1.21
+# Update sürecini izle
+kubectl rollout status deployment/nginx
+# Rollout history
+kubectl rollout history deployment/nginx
+```
