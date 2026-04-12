@@ -1304,7 +1304,7 @@ wget -c http://nginx:32457
 
 <p>Pod'ları doğrudan değil, onları yöneten kontrolcüler aracılığıyla oluşturmalıyız:</p>
 
-Pod (Raw) ❌  →  ReplicaSet + Deployment ✅
+<b>Pod (Raw) ❌  →  ReplicaSet + Deployment ✅</b>
 
 Neden Deployment?
 
