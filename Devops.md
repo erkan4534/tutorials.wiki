@@ -1369,8 +1369,7 @@ kubectl scale replicaset nginx-replicaset --replicas=5kubectl get pods -w
 
 <p>Deployment, ReplicaSet'lerin üstünde bir abstraction katmanıdır.</p>
 
-
-```ymal
+```yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
