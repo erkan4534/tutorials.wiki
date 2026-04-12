@@ -1538,7 +1538,56 @@ Daha önce konuştuğumuz Liveness Probe uygulamanın "yaşayıp yaşamadığın
 
 <p><b>Etkisi:</b> Eğer bu kontrol başarısız olursa, Kubernetes Pod'u öldürmez. Sadece o Pod'un bağlı olduğu Service üzerinden ona giden trafiği keser.</p>
 
+### Kubernetes Probe Yöntemleri (Probe Types)
 
+<p>Kubernetes bir konteynerın sağlıklı olup olmadığını anlamak için şu üç yoldan birini kullanabilir:</p>
 
+1. HTTP Probe (httpGet)
 
+<p>En yaygın yöntemdir. Kubernetes, konteyner içindeki bir web adresine (endpoint) istek atar.</p>
+
+<p><b>Mantık:</b> Eğer dönen HTTP kodu 200-399 arasındaysa sonuç "Başarılı" sayılır.</p>
+
+```yaml
+livenessProbe:
+  httpGet:
+    path: /health
+    port: 8080
+    httpHeaders:
+    - name: Custom-Header
+      value: Awesome
+```
+Not: Görseldeki gibi özel bir httpHeaders ekleyerek isteği özelleştirebilirsin.
+
+2. TCP Probe (tcpSocket)
+
+<p>Uygulaman bir web sunucusu değilse (örneğin bir veritabanı veya cache servisi), sadece belirli bir portun açık olup olmadığını kontrol eder.</p>
+
+<p><b>Mantık:</b> Belirtilen porta bir TCP bağlantısı kurabilirse sonuç "Başarılı" sayılır.</p>
+
+```yaml
+livenessProbe:
+  tcpSocket:
+    port: 8080
+```
+
+3. Command Probe (exec)
+
+<p>Konteynerın içinde doğrudan bir komut çalıştırır.</p>
+
+<p><b>Mantık:</b> Komut çalıştıktan sonra çıkış kodu (exit code) 0 ise sonuç "Başarılı" sayılır. 0 dışındaki her şey hata kabul edilir.</p>
+
+```yaml
+livenessProbe:
+  exec:
+    command:
+    - cat
+    - /tmp/healthy
+```
+
+<p><b>Hangisini Seçmelisin?</b></p>
+
+* Uygulaman bir Web API ise: httpGet en iyisidir.
+* Uygulaman Redis, MySQL gibi bir servis ise: tcpSocket tercih edilir.
+* Çok özel bir kontrol (örneğin dosya kontrolü veya script çalıştırma) gerekiyorsa: exec kullanılır.
 
