@@ -1425,4 +1425,24 @@ spec:
 
 <p>Bu şekilde döngü, tüm Pod'lar güncellenene kadar devam eder.</p>
 
+<b>2-)Recreate Strategy</b>
+
+```yaml
+spec:
+  strategy:
+    type: Recreate  # Önce tüm pod'ları sil, sonra yenilerini oluştur
+```
+
+<p>Bu strateji, RollingUpdate'in tam tersi şekilde çalışır. "Hep ya da hiç" mantığına sahiptir.</p>
+
+<p><b>Nasıl Çalışır?:</b> Bir güncelleme başlattığında Kubernetes önce mevcut olan tüm eski Pod'ları aynı anda siler (Terminate eder). Sistemde hiç Pod kalmadığından emin olduktan sonra yeni versiyon Pod'ları ayağa kaldırır.</p>
+
+<p><b>Kesinti (Downtime):</b> Eski Pod'lar silindiği ve yenileri henüz hazır olmadığı için bu işlem sırasında uygulaman bir süre erişilemez olur.</p>
+
+<p><b>Neden Kullanılır?:</b></p>
+
+<p>Uygulamanın aynı anda iki farklı versiyonunun (v1 ve v2) çalışmasına izin verilmeyen durumlar (örneğin veritabanı şeması değişiklikleri).</p>
+
+<p>Eski versiyon tamamen kapanmadan yenisinin açılması kilitlenmelere (lock) sebep oluyorsa.</p>
+
 
