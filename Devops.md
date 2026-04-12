@@ -1391,3 +1391,9 @@ spec:
         - containerPort: 80
 ```
 
+<p>Deployment, doğrudan Pod'ları yönetmez.Deployment, bir ReplicaSet oluşturur.ReplicaSet ise Pod'ları oluşturur ve yönetir.</p>
+
+<p><b>Neden Deployment kullanıyoruz?</b></p>
+
+<p>Çünkü görseldeki bu YAML dosyasında image: nginx:1.21 kısmını 1.22 yapıp güncellediğinde; Deployment yeni bir ReplicaSet oluşturur ve Pod'ları sırayla (hiç kesinti olmadan) yeni versiyona taşır. ReplicaSet bunu tek başına yapamazdı.</p>
+
