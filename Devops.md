@@ -1337,5 +1337,20 @@ spec:
         image: nginx:1.21
 ```
 
+### ReplicaSet Özellikler
+
+<b>Self-Healing</b>
+
+```command
+kubectl delete pod nginx-replicaset-abc123
+# Yeni pod otomatik oluşur!
+kubectl get pods
+```
+
+<b>Scaling</b>
+
+```command
+kubectl scale replicaset nginx-replicaset --replicas=5kubectl get pods -w
+```
 
 
