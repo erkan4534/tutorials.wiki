@@ -1397,3 +1397,32 @@ spec:
 
 <p>Çünkü görseldeki bu YAML dosyasında image: nginx:1.21 kısmını 1.22 yapıp güncellediğinde; Deployment yeni bir ReplicaSet oluşturur ve Pod'ları sırayla (hiç kesinti olmadan) yeni versiyona taşır. ReplicaSet bunu tek başına yapamazdı.</p>
 
+### Rolling Update Strategy
+
+<b>1-)Default Strategy: RollingUpdate</b>
+
+```yaml
+spec:
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 25%  # En fazla %25 pod down
+      maxSurge: 25%        # En fazla %25 extra pod
+```
+
+<b>Bu Ayarlar Ne İşe Yarar?</b>
+
+<p>Bu iki parametre, Deployment güncellenirken (örneğin imaj versiyonu değiştiğinde) Kubernetes'in ne kadar "agresif" veya "güvenli" davranacağını belirler:</p>
+
+<p><b>maxUnavailable: 25%:</b> Güncelleme sırasında toplam Pod sayısının en fazla ne kadarının hizmet dışı kalabileceğini söyler. Yani sistemin her zaman en az %75 kapasiteyle ayakta kalmasını garanti eder.</p>
+
+<p><b>maxSurge: 25%:</b> Güncelleme sırasında hedeflenen Pod sayısının en fazla ne kadar üzerine çıkılabileceğini belirler. Yeni versiyon Pod'lar ayağa kalkarken geçici olarak %25 daha fazla kaynak (CPU/RAM) kullanılmasına izin verir.</p>
+
+<b>Örnek:</b> Eğer 4 Pod'un varsa;
+
+* maxSurge sayesinde 1 tane yeni (5. Pod) oluşturulur.
+* maxUnavailable sayesinde 1 tane eski Pod silinebilir.
+
+<p>Bu şekilde döngü, tüm Pod'lar güncellenene kadar devam eder.</p>
+
+
