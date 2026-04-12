@@ -1296,8 +1296,8 @@ wget -c http://nginx:32457
 
 <p>
 Yalın bir Pod (Raw Pod), Kubernetes tarafından yönetilmeyen, "kendi başına" bırakılmış en küçük birimdir. Bu şekilde kullanım şu sorunlara yol açar:
-Manuel Yönetim: Her bir Pod'u tek tek oluşturmak ve takip etmek zahmetlidir.
-Dayanıksızlık (No Self-healing): Eğer bir Pod çökerse veya bulunduğu düğüm (node) kapanırsa, sistem yeni bir Pod'u otomatik olarak oluşturmaz.
-Ölçekleme Sorunu (No Scaling): Artan trafik karşısında yeni kopyalar oluşturmak manuel müdahale gerektirir.
-Güncelleme Zorluğu: Uygulamanın yeni versiyonuna geçerken kesintisiz bir geçiş (Rolling Update) yapmak imkansızdır.
+* Manuel Yönetim: Her bir Pod'u tek tek oluşturmak ve takip etmek zahmetlidir.
+* Dayanıksızlık (No Self-healing): Eğer bir Pod çökerse veya bulunduğu düğüm (node) kapanırsa, sistem yeni bir Pod'u otomatik olarak oluşturmaz.
+* Ölçekleme Sorunu (No Scaling): Artan trafik karşısında yeni kopyalar oluşturmak manuel müdahale gerektirir.
+* Güncelleme Zorluğu: Uygulamanın yeni versiyonuna geçerken kesintisiz bir geçiş (Rolling Update) yapmak imkansızdır.
 </p>
