@@ -1445,4 +1445,4 @@ spec:
 
 <p>Eski versiyon tamamen kapanmadan yenisinin açılması kilitlenmelere (lock) sebep oluyorsa.</p>
 
-
+<b>NOT:Production'da RollingUpdate kullanın!</b>
