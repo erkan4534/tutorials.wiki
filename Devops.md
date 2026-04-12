@@ -1353,4 +1353,15 @@ kubectl get pods
 kubectl scale replicaset nginx-replicaset --replicas=5kubectl get pods -w
 ```
 
+<b>Label Selector</b>
+
+<p>Kubernetes'te ReplicaSet, Pod'ları isimlerine göre değil, sahip oldukları Etiketlere (Labels) göre tanır ve yönetir.</p>
+
+<p><b>Takip Mekanizması:</b> ReplicaSet, <b>spec.selector</b> kısmında tanımlanan etiketleri tarar. Bu etiketlere sahip olan her Pod'u "kendi ekibinden" sayar.</p>
+
+<p><b>Kontrol Kaybı:</b> Eğer bir Pod'un etiketi çalışma anında değiştirilirse (örneğin app: nginx olan etiket app: test yapılırsa), ReplicaSet o Pod'u artık tanıyamaz.</p>
+
+<p><b>Sonuç:</b> Kontrolü kaybeden ReplicaSet, "eksik Pod var" diye düşünerek hemen yeni bir Pod oluşturur. Etiketi değişen eski Pod ise artık hiçbir yere bağlı olmayan, bağımsız bir Pod (Orphaned Pod) olarak kalmaya devam eder.</p>
+
+
 
