@@ -1463,7 +1463,7 @@ kubectl rollout history deployment/nginx
 ```
 
 <b>Update Süreci:</b>
-1.Yeni ReplicaSet oluştur
-2.Yeni Pod'ları kademeli olarak başlat
-3.Eski Pod'ları kademeli olarak sil
-4.Eski ReplicaSet'i scale down yap
+1. Yeni ReplicaSet oluştur.
+2. Yeni Pod'ları kademeli olarak başlat.
+3. Eski Pod'ları kademeli olarak sil.
+4. Eski ReplicaSet'i scale down yap.
