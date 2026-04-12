@@ -1530,3 +1530,15 @@ readinessProbe:
   initialDelaySeconds: 5
   periodSeconds: 5
 ```
+
+<p><b>Readiness Probe:</b> "Hazır mısın?" Kontrolü
+Daha önce konuştuğumuz Liveness Probe uygulamanın "yaşayıp yaşamadığına" bakarken, bu Readiness Probe uygulamanın "trafik almaya hazır olup olmadığına" bakar.</p>
+
+<p><b>Felsefesi:</b> Uygulama ayağa kalkmış olabilir (Running) ancak veritabanına bağlanması, büyük bir önbelleği (cache) yüklemesi veya konfigürasyonları okuması 10-20 saniye sürebilir.</p>
+
+<p><b>Etkisi:</b> Eğer bu kontrol başarısız olursa, Kubernetes Pod'u öldürmez. Sadece o Pod'un bağlı olduğu Service üzerinden ona giden trafiği keser.</p>
+
+
+
+
+
