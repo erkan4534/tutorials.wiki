@@ -1490,7 +1490,7 @@ kubectl rollout history deployment/nginx --revision=2
 
 ### Health Checks ve Probes
 
-<b>Liveness Probe - Container yaşıyor mu?</b>
+<b>A-) Liveness Probe - Container yaşıyor mu?</b>
 
 ```yaml
 livenessProbe:
@@ -1520,5 +1520,13 @@ livenessProbe:
 3. Liveness Probe Devreye Girer: Belirlediğin /health yoluna istek atar. Uygulama cevap veremediği veya hata kodu (örneğin 500) döndüğü an Kubernetes durumu anlar.
 4. Müdahale: Kubernetes, "Bu Pod yaşıyor ama işe yaramıyor" der ve konteynerı kill edip yeniden başlatır (restart).
 
+<b>B-) Readiness Probe - Traffic almaya hazır mı?</b>
 
-
+```yaml
+readinessProbe:
+  httpGet:
+    path: /ready
+    port: 8080
+  initialDelaySeconds: 5
+  periodSeconds: 5
+```
