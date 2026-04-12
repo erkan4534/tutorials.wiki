@@ -1341,7 +1341,7 @@ spec:
 
 <b>Self-Healing</b>
 
-```command
+```bash
 kubectl delete pod nginx-replicaset-abc123
 # Yeni pod otomatik oluşur!
 kubectl get pods
@@ -1448,3 +1448,8 @@ spec:
 <b>NOT:Production'da RollingUpdate kullanın!</b>
 
 <p>Update Strategy, Deployment'ın en güçlü ve onu ReplicaSet'ten ayıran temel özelliklerinden biridir.ReplicaSet'in görevi sadece "sayı saymak" iken, Deployment "yönetim ve versiyonlama" katmanıdır. Bu stratejiler sayesinde uygulamanın yeni bir sürüme nasıl geçeceğine sen karar verirsin.</p>
+
+### Rolling Update Demo
+
+
+
