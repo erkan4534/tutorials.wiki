@@ -1302,3 +1302,13 @@ wget -c http://nginx:32457
 * Ölçekleme Sorunu (No Scaling): Artan trafik karşısında yeni kopyalar oluşturmak manuel müdahale gerektirir.
 * Güncelleme Zorluğu: Uygulamanın yeni versiyonuna geçerken kesintisiz bir geçiş (Rolling Update) yapmak imkansızdır.
 
+<p>Pod'ları doğrudan değil, onları yöneten kontrolcüler aracılığıyla oluşturmalıyız:</p>
+
+Pod (Raw) ❌  →  ReplicaSet + Deployment ✅
+
+Neden Deployment?
+
+* Self-healing: Pod çökerse Deployment onu hemen yeniden ayağa kaldırır.
+* Auto-scaling: İhtiyaca göre Pod sayısını otomatik artırıp azaltabilir.
+* Rolling Updates: Uygulamayı sıfır kesinti (zero-downtime) ile güncelleyebilir.
+* Rollback: Bir hata durumunda eski versiyona kolayca geri dönebilir.
