@@ -1312,3 +1312,41 @@ Neden Deployment?
 * Auto-scaling: İhtiyaca göre Pod sayısını otomatik artırıp azaltabilir.
 * Rolling Updates: Uygulamayı sıfır kesinti (zero-downtime) ile güncelleyebilir.
 * Rollback: Bir hata durumunda eski versiyona kolayca geri dönebilir.
+
+## ReplicaSet Nedir?
+
+<p>ReplicaSet, belirtilen sayıda Pod'un her zaman çalışmasını garantiler.</p>
+
+```yaml
+
+apiVersion:
+apps/v1
+kind:
+ReplicaSet
+metadata:
+name:
+nginx-replicaset
+spec:
+replicas:
+3
+selector:
+matchLabels:
+app:
+nginx
+template:
+metadata:
+labels:
+app:
+nginx
+spec:
+containers:
+-
+name:
+nginx
+image:
+nginx:1.21
+
+```
+
+
+
