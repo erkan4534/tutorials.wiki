@@ -1467,3 +1467,23 @@ kubectl rollout history deployment/nginx
 2. Yeni Pod'ları kademeli olarak başlat.
 3. Eski Pod'ları kademeli olarak sil.
 4. Eski ReplicaSet'i scale down yap.
+
+### Rollback İşlemleri
+
+<b>Rollback Commands</b>
+
+```bash
+# Önceki versiyona dön
+kubectl rollout undo deployment/nginx
+# Belirli revision'a dön
+kubectl rollout undo deployment/nginx --to-revision=1
+# Revision geçmişi
+kubectl rollout history deployment/nginx
+# Belirli revision detayı
+kubectl rollout history deployment/nginx --revision=2
+```
+
+<b>Rollback Senaryoları:</b>
+1. Yeni image'da bug var
+2. Performance degradation
+3. Security vulnerability
