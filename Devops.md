@@ -1364,3 +1364,31 @@ kubectl scale replicaset nginx-replicaset --replicas=5kubectl get pods -w
 <p><b>3-)Sonuç:</b> Kontrolü kaybeden ReplicaSet, "eksik Pod var" diye düşünerek hemen yeni bir Pod oluşturur. Etiketi değişen eski Pod ise artık hiçbir yere bağlı olmayan, bağımsız bir Pod (Orphaned Pod) olarak kalmaya devam eder.</p>
 
 <p>ReplicaSet'in çalışabilmesi için selector kısmındaki etiketin, template içindeki etiketle birebir aynı olması gerekir.</p>
+
+## Deployment - Production Ready
+
+<p>Deployment, ReplicaSet'lerin üstünde bir abstraction katmanıdır.</p>
+
+
+```ymal
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.21
+        ports:
+        - containerPort: 80
+```
+
