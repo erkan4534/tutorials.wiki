@@ -1487,3 +1487,28 @@ kubectl rollout history deployment/nginx --revision=2
 1. Yeni image'da bug var
 2. Performance degradation
 3. Security vulnerability
+
+### Health Checks ve Probes
+
+<b>Liveness Probe - Container yaşıyor mu?</b>
+
+```yaml
+livenessProbe:
+  httpGet:
+    path: /health
+    port: 8080
+  initialDelaySeconds: 30
+  periodSeconds: 10
+```
+
+<p>Bu ayar, Kubernetes'in kendi kendini iyileştirme (self-healing) özelliğinin kalbidir. Pod'un sadece "çalışıyor" (running) görünmesi yetmez; içerideki uygulamanın gerçekten sağlıklı olup olmadığını kontrol eder.</p>
+
+<p><b>httpGet:</b> Kubernetes, belirtilen /health yoluna (path) ve 8080 portuna düzenli olarak HTTP istekleri gönderir. Eğer 200-399 arası bir kod dönerse her şey yolunda demektir.</p>
+
+<p><b>initialDelaySeconds: 30:</b> Uygulamanın ayağa kalkması zaman alabilir. Kubernetes'e "Pod başladıktan sonra kontrol etmek için 30 saniye bekle, hemen hata verme" der.</p>
+
+<p><b>periodSeconds: 10:</b> Kontrolün ne sıklıkla yapılacağını belirler. Bu örnekte her 10 saniyede bir kontrol yapılır.</p>
+
+<b>Ne zaman devreye girer?</b>
+
+<p>Eğer uygulama kilitlenirse (deadlock) veya /health adresi hata döndürmeye başlarsa, Kubernetes bu Pod'un "öldüğüne" karar verir ve onu otomatik olarak yeniden başlatır (restart).</p>
