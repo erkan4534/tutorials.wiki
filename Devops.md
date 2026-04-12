@@ -1512,3 +1512,13 @@ livenessProbe:
 <b>Ne zaman devreye girer?</b>
 
 <p>Eğer uygulama kilitlenirse (deadlock) veya /health adresi hata döndürmeye başlarsa, Kubernetes bu Pod'un "öldüğüne" karar verir ve onu otomatik olarak yeniden başlatır (restart).</p>
+
+<p><b>Pod Ayaklandı Ama Uygulama Hata Veriyor Senaryosu</b></p>
+
+1. Görünürde Sorun Yok: kubectl get pods yazdığında Pod'un durumunu Running olarak görürsün. Çünkü konteyner teknik olarak başlamıştır.
+2. İçeride Felaket: Uygulama içeride kilitlenmiş (deadlock), veritabanına bağlanamadığı için hata veriyor veya sonsuz döngüye girmiş olabilir.
+3. Liveness Probe Devreye Girer: Belirlediğin /health yoluna istek atar. Uygulama cevap veremediği veya hata kodu (örneğin 500) döndüğü an Kubernetes durumu anlar.
+4. Müdahale: Kubernetes, "Bu Pod yaşıyor ama işe yaramıyor" der ve konteynerı kill edip yeniden başlatır (restart).
+
+
+
