@@ -1808,6 +1808,8 @@ spec:
 <b>Neden Kullanılır?</b>
 <p>Güvenlik nedeniyle internete açılması gerekmeyen veritabanları, yetkilendirme servisleri (auth) veya backend API'lar için idealdir. Sadece aynı kümedeki uygulamalar (örneğin senin frontend podun) bu servisi kullanarak veriye ulaşabilir.</p>
 
+### NodePort Service
+
 
 
 
