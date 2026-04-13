@@ -1696,10 +1696,10 @@ kubectl describe pod order-service-b6965c78d-hckm8
 
 <b>Sorunlar:</b>
 
-Pod IP'leri değişken (restart'ta yeni IP)
-Pod discovery nasıl yapılacak?
-Load balancing manuel
-External erişim mümkün değil
+* Pod IP'leri değişken (restart'ta yeni IP)
+* Pod discovery nasıl yapılacak?
+* Load balancing manuel
+* External erişim mümkün değil
 
 <b>Çözüm: Service Abstraction</b>
 
