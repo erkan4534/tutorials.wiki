@@ -1878,6 +1878,47 @@ spec:
 
 <p>Ingress, HTTP/HTTPS routing'i yönetir ve cluster'a gelen external traffic'i yönlendirir.</p>
 
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ecommerce-ingress
+spec:
+  rules:
+  - host: api.ecommerce.com
+    http:
+      paths:
+      - path: /users
+        pathType: Prefix
+        backend:
+          service:
+            name: user-service
+            port:
+              number: 80
+      - path: /products
+        pathType: Prefix
+        backend:
+          service:
+            name: product-service
+            port:
+              number: 80
+```
+
+<p>Kubernetes dünyasında dış trafiği yönetmenin en zeki yolu olan <b>Ingress</b> kavramını açıklıyor. Önceki adımlarda gördüğümüz Servis tipleri (NodePort, LoadBalancer) port bazlı çalışırken, Ingress <b>URL ve yol (path)</b> bazlı yönlendirme yapar.</p>
+
+<b>Ingress: Gelişmiş Yönlendirme (Routing)</b>
+
+<p>Ingress, kümenin kapısında duran bir "trafik polisi" veya "resepsiyonist" gibidir. Gelen isteğin hangi alan adına (host) veya hangi klasöre (path) gitmek istediğine bakar ve onu içerideki doğru Servis'e iletir.</p>
+
+
+* <b>Host (https://www.google.com/url?sa=E&source=gmail&q=api.ecommerce.com):</b> Ingress, gelen isteğin hangi domain üzerinden geldiğine bakar. Aynı IP üzerinde onlarca farklı web sitesini bu sayede barındırabilirsiniz.
+
+* <b>Path Routing (Yol Bazlı Yönlendirme):</b> * api.ecommerce.com/users adresine gelenleri user-service'e gönderir.
+
+ * api.ecommerce.com/products adresine gelenleri product-service'e gönderir.
+
+* <b>Tek Bir Giriş Noktası:</b> Her mikroservis için ayrı bir LoadBalancer (ve ayrı bir ücret/IP) kullanmak yerine, tek bir IP üzerinden tüm trafiği yönetmenizi sağlar.
+
 
 
 
