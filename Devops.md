@@ -1924,6 +1924,37 @@ spec:
 
 ### Ingress Features
 
+#### 1. SSL/TLS Termination (Sertifika Sonlandırma)
 
+<p>Ingress kaynağında güvenli bağlantı (HTTPS) sağlamak için kullanılan YAML yapılandırmasıdır.</p>
 
+```yaml
+spec:
+  tls:
+  - hosts:
+    - api.ecommerce.com
+    secretName: ecommerce-tls
+```
 
+<p><b>Açıklama:</b> Bu bölüm, trafiğin <b>api.ecommerce.com</b> üzerinden gelmesi durumunda trafiğin şifresini çözmek için <b>ecommerce-tls</b> isimli Kubernetes "Secret" objesinin kullanılacağını belirtir. Böylece trafik Ingress seviyesinde çözülür ve arka uçtaki servislerle normal HTTP üzerinden haberleşebilir.</p>
+
+#### Path-based Routing (Yol Tabanlı Yönlendirme)
+
+<p>Bu yöntem, aynı ana alan adı (domain) altındaki farklı URL uzantılarını (path) farklı servislere yönlendirir.</p>
+
+api.ecommerce.com/users → user-service
+api.ecommerce.com/products → product-service
+api.ecommerce.com/orders → order-service 
+
+<b>Neden kullanılır?</b>
+
+<p>Tek bir IP adresi ve alan adı üzerinden mikro servis mimarisini yönetmek için idealdir. Kullanıcılar sadece tek bir domain bilir, ancak arka planda her istek ilgili servise gider.</p>
+
+<p>Bu yöntem, gelen isteğin başlığındaki (HTTP header) "Host" değerine bakarak trafiği yönlendirir. Her servis için farklı bir alt alan adı (subdomain) kullanılır.</p>
+
+* users.ecommerce.com → user-service
+* products.ecommerce.com → product-service
+* orders.ecommerce.com → order-service
+
+<b>Neden kullanılır?</b>
+<p>Farklı departmanların veya servislerin tamamen bağımsız adreslere sahip olması istendiğinde tercih edilir.</p>
