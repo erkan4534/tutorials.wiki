@@ -1771,3 +1771,43 @@ spec:
 4. ExternalName
 * <b>DNS CNAME</b> mapping
 * <b>Kullanım:</b> External service'leri cluster'a dahil etme
+
+### ClusterIP Service
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: user-service-clusterip
+spec:
+  type: ClusterIP  # Varsayılan (Default) türdür
+  selector:
+    app: user-service
+  ports:
+    - port: 80
+      targetPort: 8080
+      protocol: TCP
+```
+
+<b>Özellikler:</b>
+
+* Sadece cluster içi erişim
+* Default service type
+* Service discovery için kullanılır
+* DNS name: service-name.namespace.svc.cluster.local
+
+<b>Temel Özellikler</b>
+* <b>Sadece Cluster İçi Erişim:</b> Bu servis tipine dış dünyadan (internet üzerinden) doğrudan ulaşılamaz. Sadece küme (cluster) içindeki podlar birbirine ulaşabilir.
+
+* <b>Varsayılan Tür (Default):</b> Bir servis oluştururken type belirtmezseniz Kubernetes bunu otomatik olarak ClusterIP yapar.
+
+* <b>Service Discovery:</b> Mikroservislerin birbirini bulmasını sağlar. Frontend podu, backend podunun IP'sini bilmek zorunda değildir; servisin ismini bilmesi yeterlidir.
+
+* <b>DNS Yapısı:</b> Kubernetes içerisinde her servise bir DNS adı atanır. Tam formatı şöyledir: service-name.namespace.svc.cluster.local
+
+<b>Neden Kullanılır?</b>
+<p>Güvenlik nedeniyle internete açılması gerekmeyen veritabanları, yetkilendirme servisleri (auth) veya backend API'lar için idealdir. Sadece aynı kümedeki uygulamalar (örneğin senin frontend podun) bu servisi kullanarak veriye ulaşabilir.</p>
+
+
+
+
