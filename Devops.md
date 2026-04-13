@@ -1660,4 +1660,15 @@ kubectl get pods nginx-657fc959f7-7pvbc -o yaml
 kubect delete deploy nginx
 ```
 
+## kubectl apply -f
+
+```bash
+kubectl apply -f user-service-deployment.yaml
+```
+
+<p>
+<b>kubectl apply</b> komutuyla birlikte kullanıldığında, belirttiğin YAML veya JSON dosyasındaki yapılandırmayı (konfigürasyonu) Kubernetes kümesine iletir.Eğer dosyadaki kaynak (deployment, service vb.) kümede yoksa oluşturulur.Eğer zaten varsa, dosyadaki güncel bilgilerle mevcut olan güncellenir.-f "file" dosyasının kısaltmasıdır.
+</p>
+
+
 
