@@ -1675,6 +1675,9 @@ kubectl apply -f user-service-deployment.yaml
 ```bash
 kubectl describe pod order-service-b6965c78d-hckm8
 ```
-<p>
-<b>kubectl describe pod</b> komutu, Kubernetes'te bir Pod'un detaylı röntgenini çekmek gibidir. Bu komut, bir podun neden çalışmadığını, hangi aşamalardan geçtiğini veya o anki sağlık durumunu anlamak için kullanılan en temel sorun giderme aracıdır.
-</p>
+<p><b>kubectl describe pod</b> komutu, Kubernetes'te bir Pod'un detaylı röntgenini çekmek gibidir. Bu komut, bir podun neden çalışmadığını, hangi aşamalardan geçtiğini veya o anki sağlık durumunu anlamak için kullanılan en temel sorun giderme aracıdır.</p>
+
+## CrashLoopBackOff
+
+<p>Podun sürekli çöküp yeniden başladığını gösteren bir durumdur.Kubernetes denemeyi bırakmaz; ancak sistemi yormamak için her deneme arasındaki süreyi (bekleme süresini) kademeli olarak artırır.Süre 5 dakikaya kadar çıkabilir ama döngü hep devam eder.</p>
+
