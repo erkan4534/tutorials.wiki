@@ -1754,3 +1754,20 @@ spec:
 * <b>targetPort (8080):</b> Trafiğin Pod'un içindeki konteynere hangi porttan teslim edileceğini belirler. Uygulamanız muhtemelen 8080 portunda dinleme yapıyordur.
 
 * <b>type: ClusterIP:</b> Bu servisin sadece küme içerisinden (internal) erişilebilir olduğunu, dış dünyaya kapalı olduğunu belirtir.
+
+## Service Types
+
+1. ClusterIP (Default)
+* <b>Internal cluster</b> erişimi
+* <b>Port:</b> Cluster içi IP
+* <b>Kullanım:</b> Microservices arası iletişim
+2. NodePort
+* <b>External</b> erişim
+* <b>Port:</b> 30000-32767 arası
+* <b>Kullanım:</b> Development/testing
+3. LoadBalancer
+* <b>Cloud provider</b> load balancer
+* <b>Kullanım:</b> Production external erişim
+4. ExternalName
+* <b>DNS CNAME</b> mapping
+* <b>Kullanım:</b> External service'leri cluster'a dahil etme
