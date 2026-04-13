@@ -1831,8 +1831,11 @@ spec:
 * <b>Cluster Dışından Erişim:</b> Kümenizin herhangi bir düğümünün (Node) IP adresini ve belirlediğiniz nodePort'u kullanarak servise ulaşabilirsiniz.
 * <b>Port Aralığı:</b> Varsayılan olarak sadece 30000-32767 arasındaki portları kullanmanıza izin verir.
 * <b>Çalışma Mantığı:</b> Bir istek <Node-IP>:30080 adresine geldiğinde, Kubernetes bu isteği otomatik olarak ilgili Pod'un targetPort'una yönlendirir.
-* <b>Erişim Komutu:</b> curl http://<node-ip>:30080   ->Cluster dışından erişim
-
+* <b>Erişim Komutu:</b> 
+```yaml
+# Cluster dışından erişim
+curl http://<node-ip>:30080  
+```
 <b>Dikkat Edilmesi Gerekenler</b>
 * <b>Production'da Önerilmez:</b> Güvenlik açıklarına yol açabileceği, port yönetimi zor olduğu ve Node IP'leri değişebileceği için canlı ortamlarda (Production) genellikle tercih edilmez.
 * <b>Alternatif:</b> Canlı sistemlerde bunun yerine genellikle LoadBalancer tipi servisler veya Ingress kullanılır.
