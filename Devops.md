@@ -2002,6 +2002,6 @@ spec:
 
 * <p><b>ingress (Gelen Trafik Kuralı):</b></p>
 
-  * <b>from:</b> Sadece app: frontend etiketine sahip Pod'lardan gelen isteklere izin verilir. Diğer tüm Pod'lardan gelen trafik reddedilir.
+  * <b>from:</b> Sadece <b>app: frontend</b> etiketine sahip Pod'lardan gelen isteklere izin verilir. Diğer tüm Pod'lardan gelen trafik reddedilir.
 
   * <b>ports:</b> Bu trafiğin sadece <b>TCP</b> protokolü üzerinden ve <b>8080</b> portuna gelmesine izin verilir.
