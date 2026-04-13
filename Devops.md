@@ -1480,8 +1480,11 @@ kubectl rollout history deployment/nginx
 3. Eski Pod'ları kademeli olarak sil.
 4. Eski ReplicaSet'i scale down yap.
 
+```bash
+kubectl set image deployment/nginx nginx=nginx:1.21
+```
 
-<p><b>1. deployment/nginx Nedir?</b></p>
+<p><b><u>1. deployment/nginx Nedir?</u></b></p>
 
 <p>Bu ifade, hangi kaynağı (resource) hedeflediğini belirtir.</p>
 
@@ -1491,7 +1494,7 @@ kubectl rollout history deployment/nginx
 
 <p>Özetle: "Türü 'deployment' olan ve adı 'nginx' olan kaynağı seç" demiş oluyorsun.</p>
 
-<p><b>2. nginx=nginx:1.21 Nedir?</b></p>
+<p><b><u>2. nginx=nginx:1.21 Nedir?</u></b></p>
 
 <p>Bu kısım, yapılacak değişikliğin içeriğidir:</p>
 
