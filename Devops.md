@@ -1707,3 +1707,20 @@ kubectl describe pod order-service-b6965c78d-hckm8
 
 Service, Pod'lara <b>stable network identity</b> sağlar
 
+
+<b><u>1. Temel Sorun: Podlar "Ölümlüdür" (Ephemeral)</b></u>
+
+<p>Kubernetes'te Pod'lar geçicidir. Bir Pod çöktüğünde veya yeniden başlatıldığında IP adresi değişir. Eğer uygulamanızın diğer parçaları (örneğin bir frontend) doğrudan bu dinamik IP'lere bağlanmaya çalışırsa, her restart işleminde bağlantı kopar.</p>
+<p>Problem: Sürekli değişen IP'leri takip etmek imkansızdır.</p>
+
+<b><u>2. Service Abstraction (Servis Soyutlaması) Çözümü</b></u>
+
+<p>Görseldeki formül her şeyi özetliyor: Pod (Geğişken) + Service (Sabit) = ✅</p>
+<p>Kubernetes Service objesi, bir grup Pod'un önüne koyulan "sabit bir kapı" gibidir.</p>
+<p>Stable Network Identity: Servis'in kendine ait, hiç değişmeyen sabit bir IP adresi ve DNS adı vardır.</p>
+<p>Discovery: Uygulamalar artık Pod IP'lerini değil, sadece Servis ismini bilirler.</p>
+<p>Load Balancing: Gelen istekleri arkadaki canlı Pod'lara otomatik olarak dağıtır.</p>
+
+<b><u>Özetle Görselin Mesajı:</b></u>
+<p>Pod'lar gelir geçer, ölür ve yeni IP ile doğar. Service ise o Pod'lara ulaşmak için kullanılan, asla değişmeyen, güvenilir ve sabit bir iletişim noktası (abstraction) sağlar. Bu sayede sistem içindeki trafik kesintiye uğramaz.</p>
+
