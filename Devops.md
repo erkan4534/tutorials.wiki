@@ -1652,7 +1652,7 @@ kubectl get pods nginx-657fc959f7-7pvbc -o yaml
 ```
 <img width="503" height="452" alt="image" src="https://github.com/user-attachments/assets/39a092d6-72e4-43ad-aa24-0b722e699408" />
 
-## delete
+## kubect delete
 
 <p>nginx isimli deployment aşağıdaki komut ile silinir.</p>
 
@@ -1670,5 +1670,11 @@ kubectl apply -f user-service-deployment.yaml
 <b>kubectl apply</b> komutuyla birlikte kullanıldığında, belirttiğin YAML veya JSON dosyasındaki yapılandırmayı (konfigürasyonu) Kubernetes kümesine iletir.Eğer dosyadaki kaynak (deployment, service vb.) kümede yoksa oluşturulur.Eğer zaten varsa, dosyadaki güncel bilgilerle mevcut olan güncellenir.-f "file" dosyasının kısaltmasıdır.
 </p>
 
+## kubectl describe
 
-
+```bash
+kubectl describe pod order-service-b6965c78d-hckm8
+```
+<p>
+<b>kubectl describe pod</b> komutu, Kubernetes'te bir Pod'un detaylı röntgenini çekmek gibidir. Bu komut, bir podun neden çalışmadığını, hangi aşamalardan geçtiğini veya o anki sağlık durumunu anlamak için kullanılan en temel sorun giderme (troubleshooting) aracıdır.
+</p>
