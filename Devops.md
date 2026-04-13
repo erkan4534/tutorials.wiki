@@ -1480,7 +1480,8 @@ kubectl rollout history deployment/nginx
 3. Eski Pod'ları kademeli olarak sil.
 4. Eski ReplicaSet'i scale down yap.
 
-1. deployment/nginx Nedir?
+
+<p><b>1. deployment/nginx Nedir?</b></p>
 
 <p>Bu ifade, hangi kaynağı (resource) hedeflediğini belirtir.</p>
 
@@ -1490,7 +1491,7 @@ kubectl rollout history deployment/nginx
 
 <p>Özetle: "Türü 'deployment' olan ve adı 'nginx' olan kaynağı seç" demiş oluyorsun.</p>
 
-2. nginx=nginx:1.21 Nedir?
+<p><b>2. nginx=nginx:1.21 Nedir?</b></p>
 
 <p>Bu kısım, yapılacak değişikliğin içeriğidir:</p>
 
@@ -1500,7 +1501,7 @@ kubectl rollout history deployment/nginx
 
 <p>Özetle: "Konteynerın imajını nginx'in 1.21 versiyonuyla değiştir" demiş oluyorsun.</p>
 
-Komutun Tam Mantığı
+<p><b>Komutun Tam Mantığı</b></p>
 
 <p>Bu komutu çalıştırdığında Kubernetes şunları yapar:</p>
 
