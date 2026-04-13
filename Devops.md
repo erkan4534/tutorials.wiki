@@ -1746,3 +1746,11 @@ spec:
 <b>Service → Label Selector → Pod'lar</b>
 
 
+<b>Bu YAML Dosyasındaki Kritik Alanlar:</b>
+* <b>selector (app: user-service):</b> Bu servis, etiketinde (label) app: user-service yazan tüm Pod'ları bulur ve trafiği onlara yönlendirir.
+
+* <b>port (80):</b> Servisin kendi portudur. Küme içindeki diğer uygulamalar bu servise 80 portundan ulaşır.
+
+* <b>targetPort (8080):</b> Trafiğin Pod'un içindeki konteynere hangi porttan teslim edileceğini belirler. Uygulamanız muhtemelen 8080 portunda dinleme yapıyordur.
+
+* <b>type: ClusterIP:</b> Bu servisin sadece küme içerisinden (internal) erişilebilir olduğunu, dış dünyaya kapalı olduğunu belirtir.
