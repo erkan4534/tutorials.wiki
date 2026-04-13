@@ -1480,6 +1480,36 @@ kubectl rollout history deployment/nginx
 3. Eski Pod'ları kademeli olarak sil.
 4. Eski ReplicaSet'i scale down yap.
 
+1. deployment/nginx Nedir?
+
+<p>Bu ifade, hangi kaynağı (resource) hedeflediğini belirtir.</p>
+
+<p>deployment: Kubernetes'te uygulamanızın "nasıl" çalışacağını (kaç kopya olacağı, hangi imajın kullanılacağı gibi) yöneten nesne türüdür.</p>
+
+<p>nginx: Senin bu deployment'a verdiğin özel isimdir.</p>
+
+<p>Özetle: "Türü 'deployment' olan ve adı 'nginx' olan kaynağı seç" demiş oluyorsun.</p>
+
+2. nginx=nginx:1.21 Nedir?
+
+<p>Bu kısım, yapılacak değişikliğin içeriğidir:</p>
+
+<p>Soldaki nginx: Deployment'ın içindeki konteynerın adıdır. Bir deployment içinde birden fazla konteyner olabilir, bu yüzden hangisini güncellediğini belirtmen gerekir.</p>
+
+<p>Sağdaki nginx:1.21: Bu konteynerın kullanacağı yeni imaj ve versiyondur (Docker image tag).</p>
+
+<p>Özetle: "Konteynerın imajını nginx'in 1.21 versiyonuyla değiştir" demiş oluyorsun.</p>
+
+Komutun Tam Mantığı
+
+<p>Bu komutu çalıştırdığında Kubernetes şunları yapar:</p>
+
+<p>Mevcut nginx isimli deployment'ı bulur.</p>
+
+<p>İçindeki konteynerın imaj sürümünü 1.21 olarak günceller.</p>
+
+<p>Rolling Update (Kademeli Güncelleme) başlatır: Eski versiyonu kullanan pod'ları tek tek kapatıp, yeni versiyonu kullanan yeni pod'ları ayağa kaldırır. Böylece uygulaman hiç kesintiye uğramadan güncellenmiş olur.</p>
+
 ### Rollback İşlemleri
 
 <b>Rollback Commands</b>
