@@ -1942,9 +1942,9 @@ spec:
 
 <p>Bu yöntem, aynı ana alan adı (domain) altındaki farklı URL uzantılarını (path) farklı servislere yönlendirir.</p>
 
-api.ecommerce.com/users → user-service
-api.ecommerce.com/products → product-service
-api.ecommerce.com/orders → order-service 
+* api.ecommerce.com/users → user-service
+* api.ecommerce.com/products → product-service
+* api.ecommerce.com/orders → order-service 
 
 <b>Neden kullanılır?</b>
 
