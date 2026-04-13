@@ -1913,10 +1913,9 @@ spec:
 
 * <b>Host (https://www.google.com/url?sa=E&source=gmail&q=api.ecommerce.com):</b> Ingress, gelen isteğin hangi domain üzerinden geldiğine bakar. Aynı IP üzerinde onlarca farklı web sitesini bu sayede barındırabilirsiniz.
 
-* <b>Path Routing (Yol Bazlı Yönlendirme):</b> <b>api.ecommerce.com/users</b> adresine gelenleri <b>user-service</b>'e gönderir.
-
-  * api.ecommerce.com/products adresine gelenleri <b>product-service</b>'e gönderir.
-
+* <b>Path Routing (Yol Bazlı Yönlendirme):</b> 
+  * <b>api.ecommerce.com/users</b> adresine gelenleri <b>user-service</b>'e gönderir.
+  * <b>api.ecommerce.com/products</b> adresine gelenleri <b>product-service</b>'e gönderir.
 * <b>Tek Bir Giriş Noktası:</b> Her mikroservis için ayrı bir LoadBalancer (ve ayrı bir ücret/IP) kullanmak yerine, tek bir IP üzerinden tüm trafiği yönetmenizi sağlar.
 
 
