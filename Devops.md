@@ -1652,6 +1652,12 @@ kubectl get pods nginx-657fc959f7-7pvbc -o yaml
 ```
 <img width="503" height="452" alt="image" src="https://github.com/user-attachments/assets/39a092d6-72e4-43ad-aa24-0b722e699408" />
 
+## delete
 
+<p>nginx isimli deployment aşağıdaki komut ile silinir.</p>
+
+```bash
+kubect delete deploy nginx
+```
 
 
