@@ -1922,3 +1922,8 @@ spec:
 <p><b>Ingress Controller Gerekir:</b> Sadece bu YAML dosyasını apply etmek yetmez. Kümenizde bu kuralları okuyup uygulayacak bir "Ingress Controller" (Nginx, Traefik veya Istio gibi) kurulu olmalıdır.</p>
 <p><b>Lokal Ortam (kind):</b> kind üzerinde Ingress kullanabilmek için kümeyi oluştururken özel bir konfigürasyon (port mapping) yapmalı ve Nginx Ingress Controller'ı ayrıca yüklemelisin.</p>
 
+### Ingress Features
+
+
+
+
