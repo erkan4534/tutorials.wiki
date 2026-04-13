@@ -1681,3 +1681,4 @@ kubectl describe pod order-service-b6965c78d-hckm8
 
 <p>Podun sürekli çöküp yeniden başladığını gösteren bir durumdur.Kubernetes denemeyi bırakmaz; ancak sistemi yormamak için her deneme arasındaki süreyi (bekleme süresini) kademeli olarak artırır.Süre 5 dakikaya kadar çıkabilir ama döngü hep devam eder.</p>
 
+# Kubernetes Networking Model
