@@ -1874,4 +1874,10 @@ spec:
 <b>Hangi Durumda Kullanılır?</b>
 <p>Gerçek dünya projelerinde (Production), kullanıcıların web sitenize veya API'nıza ulaşması için kullanılan ana yöntemdir.</p>
 
+### Ingress - Advanced Routing
+
+<p>Ingress, HTTP/HTTPS routing'i yönetir ve cluster'a gelen external traffic'i yönlendirir.</p>
+
+
+
 
