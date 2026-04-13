@@ -1915,7 +1915,7 @@ spec:
 
 * <b>Path Routing (Yol Bazlı Yönlendirme):</b> * api.ecommerce.com/users adresine gelenleri user-service'e gönderir.
 
- * api.ecommerce.com/products adresine gelenleri product-service'e gönderir.
+  * api.ecommerce.com/products adresine gelenleri <b>product-service</b>'e gönderir.
 
 * <b>Tek Bir Giriş Noktası:</b> Her mikroservis için ayrı bir LoadBalancer (ve ayrı bir ücret/IP) kullanmak yerine, tek bir IP üzerinden tüm trafiği yönetmenizi sağlar.
 
