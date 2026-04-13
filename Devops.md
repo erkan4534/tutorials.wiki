@@ -1810,6 +1810,32 @@ spec:
 
 ### NodePort Service
 
+<p>NodePort, ClusterIP'nin üzerine inşa edilen bir servis tipidir. Sadece küme içinden değil, kümenin dışından (internet veya yerel ağ) servislerinize ulaşmanızı sağlar.</p>
 
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: user-service-nodeport
+spec:
+  type: NodePort
+  selector:
+    app: user-service
+  ports:
+    - port: 80         # Servis portu (Cluster içi)
+      targetPort: 8080 # Pod içindeki uygulamanın portu
+      nodePort: 30080  # Dış dünyadan erişim portu (30000-32767 arası)
+```
+
+<b>Temel Özellikler</b>
+* <b>Cluster Dışından Erişim:</b> Kümenizin herhangi bir düğümünün (Node) IP adresini ve belirlediğiniz nodePort'u kullanarak servise ulaşabilirsiniz.
+* <b>Port Aralığı:</b> Varsayılan olarak sadece 30000-32767 arasındaki portları kullanmanıza izin verir.
+* <b>Çalışma Mantığı:</b> Bir istek <Node-IP>:30080 adresine geldiğinde, Kubernetes bu isteği otomatik olarak ilgili Pod'un targetPort'una yönlendirir.
+* <b>Erişim Komutu:</b> curl http://<node-ip>:30080
+
+<b>Dikkat Edilmesi Gerekenler</b>
+* <b>Production'da Önerilmez:</b> Güvenlik açıklarına yol açabileceği, port yönetimi zor olduğu ve Node IP'leri değişebileceği için canlı ortamlarda (Production) genellikle tercih edilmez.
+* <b>Alternatif:</b> Canlı sistemlerde bunun yerine genellikle LoadBalancer tipi servisler veya Ingress kullanılır.
+* <b>Sınırlama:</b> Her port sadece bir servis tarafından kullanılabilir (çakışma riski).
 
 
