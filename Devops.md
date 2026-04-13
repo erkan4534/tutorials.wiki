@@ -13,6 +13,8 @@
 
 **kubectl get pods -o wide**
 
+**kubectl get replicaset**
+
 **kubectl describe deployment nginx**
 
 **kubectl get nodes** --->node ları listeler
