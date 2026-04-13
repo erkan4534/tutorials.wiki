@@ -1603,3 +1603,13 @@ livenessProbe:
 * Uygulaman Redis, MySQL gibi bir servis ise: tcpSocket tercih edilir.
 * Çok özel bir kontrol (örneğin dosya kontrolü veya script çalıştırma) gerekiyorsa: exec kullanılır.
 
+## yaml
+
+<p>Deployment veya pod'ın yaml bilgisi aşağıdaki komutlar commandline da gösterilir.</p>
+
+```bash
+kubectl get deploy nginx -o yaml
+```
+
+<img width="400" height="608" alt="image" src="https://github.com/user-attachments/assets/32c43fc2-be49-49d8-b0e3-3cb4030e98a8" />
+
