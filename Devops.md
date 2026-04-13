@@ -1747,7 +1747,7 @@ spec:
 
 
 <b>Bu YAML Dosyasındaki Kritik Alanlar:</b>
-* <b>selector (app: user-service):</b> Bu servis, etiketinde (label) app: user-service yazan tüm Pod'ları bulur ve trafiği onlara yönlendirir.
+* <b>selector (app: user-service):</b> Bu servis, etiketinde (label) <b>app: user-service</b> yazan tüm Pod'ları bulur ve trafiği onlara yönlendirir.
 
 * <b>port (80):</b> Servisin kendi portudur. Küme içindeki diğer uygulamalar bu servise 80 portundan ulaşır.
 
