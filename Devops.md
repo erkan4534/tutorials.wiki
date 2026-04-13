@@ -1692,7 +1692,18 @@ kubectl describe pod order-service-b6965c78d-hckm8
 
 <img width="383" height="163" alt="image" src="https://github.com/user-attachments/assets/2c81947a-2987-4c48-b770-ccf2b66c2fbf" />
 
+## Pod IP'lerinin Problemleri
 
+<b>Sorunlar:</b>
 
+Pod IP'leri değişken (restart'ta yeni IP)
+Pod discovery nasıl yapılacak?
+Load balancing manuel
+External erişim mümkün değil
 
+<b>Çözüm: Service Abstraction</b>
+
+<b>Pod'lar (Ephemeral) + Service (Stable)</b>
+
+Service, Pod'lara <b>stable network identity</b> sağlar
 
