@@ -1965,7 +1965,7 @@ spec:
 
 <p>Network Policy, Pod'lar arası network traffic'i kontrol eden güvenlik kurallarıdır.</p>
 <b>Network Policy Nedir?</b>
-<p>Görseldeki tanımda da belirtildiği gibi; Network Policy, Pod'lar arasındaki ağ trafiğinin (kimin kiminle konuşabileceği) hangi kurallara göre gerçekleşeceğini belirleyen bir güvenlik katmanıdır. Varsayılan olarak Kubernetes'te tüm Pod'lar birbirine ulaşabilir; bu politika ile bu erişimi kısıtlayarak "sıfır güven" (zero-trust) yaklaşımı uygulanır.</p>
+<p>Görseldeki tanımda da belirtildiği gibi; Network Policy, Pod'lar arasındaki ağ trafiğinin (kimin kiminle konuşabileceği) hangi kurallara göre gerçekleşeceğini belirleyen bir güvenlik katmanıdır. Varsayılan olarak Kubernetes'te tüm Pod'lar birbirine ulaşabilir; bu politika ile bu erişimi kısıtlayarak "sıfır güven" <b>(zero-trust)</b> yaklaşımı uygulanır.</p>
 
 ```yaml
 apiVersion: networking.k8s.io/v1
