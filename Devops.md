@@ -1960,3 +1960,34 @@ spec:
 
 <b>Neden kullanılır?</b>
 <p>Farklı departmanların veya servislerin tamamen bağımsız adreslere sahip olması istendiğinde tercih edilir.</p>
+
+### Network Policies
+
+<p>Network Policy, Pod'lar arası network traffic'i kontrol eden güvenlik kurallarıdır.</p>
+<b>Network Policy Nedir?</b>
+<p>Görseldeki tanımda da belirtildiği gibi; Network Policy, Pod'lar arasındaki ağ trafiğinin (kimin kiminle konuşabileceği) hangi kurallara göre gerçekleşeceğini belirleyen bir güvenlik katmanıdır. Varsayılan olarak Kubernetes'te tüm Pod'lar birbirine ulaşabilir; bu politika ile bu erişimi kısıtlayarak "sıfır güven" (zero-trust) yaklaşımı uygulanır.</p>
+
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: user-service-netpol
+spec:
+  podSelector:
+    matchLabels:
+      app: user-service
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          app: frontend
+    ports:
+    - protocol: TCP
+      port: 8080
+```
+
+
+
