@@ -1724,3 +1724,25 @@ Service, Pod'lara <b>stable network identity</b> sağlar
 <b><u>Özetle Görselin Mesajı:</b></u>
 <p>Pod'lar gelir geçer, ölür ve yeni IP ile doğar. Service ise o Pod'lara ulaşmak için kullanılan, asla değişmeyen, güvenilir ve sabit bir iletişim noktası (abstraction) sağlar. Bu sayede sistem içindeki trafik kesintiye uğramaz.</p>
 
+## Service Nedir?
+
+<p>Service, Pod'ların önünde duran ve onlara stable network endpoint sağlayan bir abstraction'dır.</p>
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: user-service
+spec:
+  selector:
+    app: user-service
+  ports:
+    - protocol: TCP
+      port: 80         # Service port
+      targetPort: 8080 # Pod port
+  type: ClusterIP
+```
+
+<b>Service → Label Selector → Pod'lar</b>
+
+
