@@ -1405,7 +1405,7 @@ spec:
 ```bash
 kubectl get deploy,replicaset,pod
 ```
-<img width="476" height="148" alt="image" src="https://github.com/user-attachments/assets/fa8fc944-efb0-4bb7-b0d9-362d59171fe0" />
+<img width="472" height="193" alt="image" src="https://github.com/user-attachments/assets/8ecdc986-92dd-459b-a2c3-41992928fe88" />
 
 <p>Deployment replicaset'i yönetiyor, replicaset de pod'u yönetiyor.</p>
 
