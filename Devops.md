@@ -1990,4 +1990,8 @@ spec:
 ```
 
 
+<b>Açıklama</b>
 
+* <p><b>podSelector:</b> Bu politikanın hangi Pod'lara uygulanacağını seçer. Burada <b>app: user-service</b> etiketine (label) sahip olan tüm Pod'lar bu kurala tabi tutulur. Yani bu kural "user-service" Pod'unu korumaya alır.</p>
+
+* <p><b>policyTypes:</b> Politikanın yönünü belirler.</p>
