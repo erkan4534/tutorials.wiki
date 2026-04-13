@@ -1938,7 +1938,7 @@ spec:
 
 <p><b>Açıklama:</b> Bu bölüm, trafiğin <b>api.ecommerce.com</b> üzerinden gelmesi durumunda trafiğin şifresini çözmek için <b>ecommerce-tls</b> isimli Kubernetes "Secret" objesinin kullanılacağını belirtir. Böylece trafik Ingress seviyesinde çözülür ve arka uçtaki servislerle normal HTTP üzerinden haberleşebilir.</p>
 
-#### Path-based Routing (Yol Tabanlı Yönlendirme)
+#### 2. Path-based Routing (Yol Tabanlı Yönlendirme)
 
 <p>Bu yöntem, aynı ana alan adı (domain) altındaki farklı URL uzantılarını (path) farklı servislere yönlendirir.</p>
 
@@ -1955,6 +1955,8 @@ api.ecommerce.com/orders → order-service
 * users.ecommerce.com → user-service
 * products.ecommerce.com → product-service
 * orders.ecommerce.com → order-service
+
+#### 3. Host-based Routing
 
 <b>Neden kullanılır?</b>
 <p>Farklı departmanların veya servislerin tamamen bağımsız adreslere sahip olması istendiğinde tercih edilir.</p>
