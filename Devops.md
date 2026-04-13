@@ -1682,3 +1682,17 @@ kubectl describe pod order-service-b6965c78d-hckm8
 <p>Podun sürekli çöküp yeniden başladığını gösteren bir durumdur.Kubernetes denemeyi bırakmaz; ancak sistemi yormamak için her deneme arasındaki süreyi (bekleme süresini) kademeli olarak artırır.Süre 5 dakikaya kadar çıkabilir ama döngü hep devam eder.</p>
 
 # Kubernetes Networking Model
+
+## Temel Prensipler:
+
+1. Her Pod'un unique IP'si vardır
+2. Pod'lar birbirleriyle doğrudan iletişim kurabilir
+3. Node'lar Pod'larla NAT olmadan iletişim kurar
+4. Pod içindeki container'lar localhost üzerinden iletişim kurar
+
+<img width="383" height="163" alt="image" src="https://github.com/user-attachments/assets/2c81947a-2987-4c48-b770-ccf2b66c2fbf" />
+
+
+
+
+
