@@ -1780,12 +1780,12 @@ kind: Service
 metadata:
   name: user-service-clusterip
 spec:
-  type: ClusterIP  # Varsayılan (Default) türdür
+  type: ClusterIP  # Belirtilmezse varsayılan olarak budur
   selector:
     app: user-service
   ports:
-    - port: 80
-      targetPort: 8080
+    - port: 80         # Diğer servislerin ulaştığı port
+      targetPort: 8080 # Pod içindeki uygulamanın dinlediği port
       protocol: TCP
 ```
 
