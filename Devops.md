@@ -1803,7 +1803,7 @@ spec:
 
 * <b>Service Discovery:</b> Mikroservislerin birbirini bulmasını sağlar. Frontend podu, backend podunun IP'sini bilmek zorunda değildir; servisin ismini bilmesi yeterlidir.
 
-* <b>DNS Yapısı:</b> Kubernetes içerisinde her servise bir DNS adı atanır. Tam formatı şöyledir: service-name.namespace.svc.cluster.local
+* <b>DNS Yapısı:</b> Kubernetes içerisinde her servise bir DNS adı atanır. Tam formatı şöyledir: <b>service-name.namespace.svc.cluster.local</b>
 
 <b>Neden Kullanılır?</b>
 <p>Güvenlik nedeniyle internete açılması gerekmeyen veritabanları, yetkilendirme servisleri (auth) veya backend API'lar için idealdir. Sadece aynı kümedeki uygulamalar (örneğin senin frontend podun) bu servisi kullanarak veriye ulaşabilir.</p>
