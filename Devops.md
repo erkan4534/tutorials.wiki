@@ -1399,6 +1399,13 @@ spec:
 
 <p>Çünkü görseldeki bu YAML dosyasında image: nginx:1.21 kısmını 1.22 yapıp güncellediğinde; Deployment yeni bir ReplicaSet oluşturur ve Pod'ları sırayla (hiç kesinti olmadan) yeni versiyona taşır. ReplicaSet bunu tek başına yapamazdı.</p>
 
+```bash
+kubectl get deploy,replicaset,pod
+```
+<img width="476" height="148" alt="image" src="https://github.com/user-attachments/assets/fa8fc944-efb0-4bb7-b0d9-362d59171fe0" />
+
+<p>Deployment replicaset'i yönetiyor, replicaset de pod'u yönetiyor.</p>
+
 ### Rolling Update Strategy
 
 <b>1-)Default Strategy: RollingUpdate</b>
