@@ -1,7 +1,7 @@
 
 **kubectl create deployment web --image=nginx**
 
-**kubectl get deployment**
+**kubectl get deployment**   =  **kubectl get deploy**
 
 **kubectl logs nginx-bf5d5cf98-fz57g**
  
