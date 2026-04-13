@@ -1352,7 +1352,8 @@ kubectl get pods
 <b>Scaling</b>
 
 ```cmd
-kubectl scale replicaset nginx-replicaset --replicas=5kubectl get pods -w
+kubectl scale replicaset nginx-replicaset --replicas=5
+kubectl get pods -w
 ```
 
 <b>Label Selector</b>
