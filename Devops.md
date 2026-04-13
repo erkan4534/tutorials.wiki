@@ -1841,4 +1841,38 @@ curl http://<node-ip>:30080
 * <b>Alternatif:</b> Canlı sistemlerde bunun yerine genellikle LoadBalancer tipi servisler veya Ingress kullanılır.
 * <b>Sınırlama:</b> Her port sadece bir servis tarafından kullanılabilir (çakışma riski).
 
+### LoadBalancer Service
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: user-service-lb
+spec:
+  type: LoadBalancer
+  selector:
+    app: user-service
+  ports:
+    - port: 80         # Dış dünyadan gelen isteklerin portu
+      targetPort: 8080 # Pod içindeki uygulamanın portu
+```
+
+<p>Kubernetes'te uygulamaları dış dünyaya açmanın en profesyonel ve standart yolu olan LoadBalancer Service tipidir. Bulut sağlayıcıları (AWS, GCP, Azure) ile tam entegre çalışır.</p>
+
+<b>LoadBalancer Service Nedir?</b>
+<p>NodePort'un bir adım ötesidir. Kubernetes, bu servis tipini kullandığınızda bulut sağlayıcınızdan otomatik olarak gerçek bir dış IP (External IP) ve bir yük dengeleyici (Load Balancer) talep eder.</p>
+
+<b>Temel Özellikler</b>
+
+* <b>Cloud Provider Integration:</b> Bulut platformlarıyla doğrudan konuşur.
+  * <b>AWS:</b> Network/Application Load Balancer oluşturur.
+  * <b>GCP:</b> Google Cloud Load Balancer oluşturur.
+  * <b>Azure:</b> Azure Load Balancer oluşturur.
+* <b>Tek Bir Dış IP:</b> NodePort gibi her node'un IP'sini bilmenize gerek kalmaz; size tek bir sabit dış IP sağlar.
+* </b>Otomatik Yük Dengeleme:</b> Gelen trafik, bulut sağlayıcısının altyapısı üzerinden podlarınıza sağlıklı bir şekilde dağıtılır.
+
+
+
+
+
 
