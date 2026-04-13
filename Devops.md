@@ -1676,5 +1676,5 @@ kubectl apply -f user-service-deployment.yaml
 kubectl describe pod order-service-b6965c78d-hckm8
 ```
 <p>
-<b>kubectl describe pod</b> komutu, Kubernetes'te bir Pod'un detaylı röntgenini çekmek gibidir. Bu komut, bir podun neden çalışmadığını, hangi aşamalardan geçtiğini veya o anki sağlık durumunu anlamak için kullanılan en temel sorun giderme (troubleshooting) aracıdır.
+<b>kubectl describe pod</b> komutu, Kubernetes'te bir Pod'un detaylı röntgenini çekmek gibidir. Bu komut, bir podun neden çalışmadığını, hangi aşamalardan geçtiğini veya o anki sağlık durumunu anlamak için kullanılan en temel sorun giderme aracıdır.
 </p>
