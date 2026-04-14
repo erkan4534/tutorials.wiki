@@ -1886,6 +1886,9 @@ spec:
 <b>Hangi Durumda Kullanılır?</b>
 <p>Gerçek dünya projelerinde (Production), kullanıcıların web sitenize veya API'nıza ulaşması için kullanılan ana yöntemdir.</p>
 
+<p>Kubernetes'te bir Service bileşeni yaratıldığında, otomatik olarak bir DNS adı (hostname) oluşturulur ve Kubernetes'in iç DNS yapısına (CoreDNS) kaydedilir. Böylece Pod'lar birbirlerine IP adresleri yerine bu DNS adları üzerinden erişebilirler.Bu işleme <b>service descovery</b> denir.</p>
+<p>Pod'un ip si değişince service yeni pod bind oluyor.</p>
+
 ### Ingress - Advanced Routing
 
 <p>Ingress, HTTP/HTTPS routing'i yönetir ve cluster'a gelen external traffic'i yönlendirir.</p>
