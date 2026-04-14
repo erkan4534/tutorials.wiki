@@ -2060,6 +2060,6 @@ spec:
 <b>Komutu parçalarına ayırırsak:</b>
 
 * <b>journalctl:</b> Linux'ta systemd tarafından yönetilen servislerin loglarını tutan "Journal" sistemine erişim sağlayan ana komuttur.
-* -u k3s-agent: "Unit" (birim) filtresidir. Sadece adı k3s-agent olan servise ait logları gösterir.
-* -f: "Follow" (takip et) anlamına gelir. Komut bittikten sonra seni terminale geri atmaz, yeni bir log satırı düştüğünde anında ekrana yazdırır (Linux'taki tail -f komutu gibi).
+* <b>-u k3s-agent:</b> "Unit" (birim) filtresidir. Sadece adı <b>k3s-agent</b> olan servise ait logları gösterir.
+* <b>-f:</b> "Follow" (takip et) anlamına gelir. Komut bittikten sonra seni terminale geri atmaz, yeni bir log satırı düştüğünde anında ekrana yazdırır (Linux'taki <b>tail -f</b> komutu gibi).
 
