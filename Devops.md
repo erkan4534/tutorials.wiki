@@ -2055,6 +2055,10 @@ spec:
 <p>Liste çok uzunsa, içinde arama yapmak için komutu grep ile birleştirebilirsin:</p>
 <p><b>systemctl list-units --type=service | grep nginx</b> (Bu sadece içinde "nginx" geçen servisleri gösterir.)</p>
 
+```bash
+journalctl -u k3s-agent -f
+```
+
 <p><b>journalctl -u k3s-agent -f</b> komutu agent servisinin sistem günlüklerini (loglarını) canlı olarak izlemek için kullanılır. Özellikle bir sorun olduğunda hatayı anlık olarak yakalamak için başvurulan temel "troubleshooting" (sorun giderme) komutudur.</p>
 
 <b>Komutu parçalarına ayırırsak:</b>
@@ -2063,6 +2067,9 @@ spec:
 * <b>-u k3s-agent:</b> "Unit" (birim) filtresidir. Sadece adı <b>k3s-agent</b> olan servise ait logları gösterir.
 * <b>-f:</b> "Follow" (takip et) anlamına gelir. Komut bittikten sonra seni terminale geri atmaz, yeni bir log satırı düştüğünde anında ekrana yazdırır (Linux'taki <b>tail -f</b> komutu gibi).
 
-<b>systemctl --failed</b>
-<p>Görseldeki <b>systemctl --failed</b> komutu, Linux sisteminde çalışması beklenen ancak bir hata nedeniyle başlatılamamış veya çökmüş tüm birimleri (units) listelemek için kullanılır.</p>
+```bash
+systemctl --failed
+```
+
+<p><b>systemctl --failed</b> komutu, Linux sisteminde çalışması beklenen ancak bir hata nedeniyle başlatılamamış veya çökmüş tüm birimleri (units) listelemek için kullanılır.</p>
 <p>Sistemde ters giden bir şeyler olduğunda, yüzlerce servis arasından sadece sorunlu olanları hızlıca ayıklamak için en pratik yöntem budur.</p>
