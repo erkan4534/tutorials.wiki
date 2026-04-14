@@ -2043,6 +2043,10 @@ spec:
 
 ### systemctl list-units --type=service
 
+```bash
+systemctl list-units --type=service
+```
+
 <p><b>systemctl list-units --type=service</b> komutu, Linux işletim sistemlerinde (özellikle systemd kullanan dağıtımlarda) arka planda çalışan servisleri listelemek için kullanılır.</p>
 
 <p>İşte bu komutun ne işe yaradığı ve çıktısını nasıl okuman gerektiğine dair kısa bir rehber.</p>
@@ -2053,6 +2057,11 @@ spec:
 
 <b><u>Küçük Bir İpucu</u></b>
 <p>Liste çok uzunsa, içinde arama yapmak için komutu grep ile birleştirebilirsin:</p>
+
+```bash
+systemctl list-units --type=service | grep nginx
+```
+
 <p><b>systemctl list-units --type=service | grep nginx</b> (Bu sadece içinde "nginx" geçen servisleri gösterir.)</p>
 
 ```bash
