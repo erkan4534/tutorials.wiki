@@ -1989,7 +1989,6 @@ spec:
       port: 8080
 ```
 
-
 <b>Açıklama</b>
 * <p><b>podSelector:</b> Bu politikanın hangi Pod'lara uygulanacağını seçer. Burada <b>app: user-service</b> etiketine (label) sahip olan tüm Pod'lar bu kurala tabi tutulur. Yani bu kural "user-service" Pod'unu korumaya alır.</p>
 
@@ -2007,3 +2006,40 @@ spec:
 
 <b>Özetle Bu Politika Ne Yapar?</b>
 <p>Sadece <b>frontend</b> uygulaması bana <b>8080</b> portundan ulaşabilsin, bunun dışındaki hiçbir Pod veya dış kaynak bana erişemesin diyerek <b>user-service</b> Pod'unu izole eder.</p>
+
+### Network Policy Senaryoları
+
+#### Database Isolation
+
+```yaml
+# Sadece backend service'ler DB'ye erişebilsin
+ingress:
+- from:
+  - podSelector:
+      matchLabels:
+        tier: backend
+```
+
+#### Namespace Isolation
+
+```yaml
+# Sadece aynı namespace'ten erişim
+ingress:
+- from:
+  - namespaceSelector:
+      matchLabels:
+        name: production
+```
+
+#### Default Deny All
+
+```yaml
+# Tüm traffic'i reddet (whitelist yaklaşımı)
+spec:
+  podSelector: {}  # Tüm pod'lar
+  policyTypes:
+  - Ingress
+```
+
+
+
