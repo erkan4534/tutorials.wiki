@@ -1881,6 +1881,8 @@ spec:
 * <b>Tek Bir Dış IP:</b> NodePort gibi her node'un IP'sini bilmenize gerek kalmaz; size tek bir sabit dış IP sağlar.
 * <b>Otomatik Yük Dengeleme:</b> Gelen trafik, bulut sağlayıcısının altyapısı üzerinden podlarınıza sağlıklı bir şekilde dağıtılır.
 
+<p>Kubernetes'te bir servis yaratınca bulut sağlayıcılar (AWS gibi), fiziksel olarak bir Load Balancer makinesi/servisi ayarlar ve Kubernetes pod'larını birer 'listener' olarak bu Load Balancer'a bağlar.</p>
+
 <b>Hangi Durumda Kullanılır?</b>
 <p>Gerçek dünya projelerinde (Production), kullanıcıların web sitenize veya API'nıza ulaşması için kullanılan ana yöntemdir.</p>
 
