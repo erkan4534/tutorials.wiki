@@ -2051,4 +2051,6 @@ spec:
 
 <p>Bu komut, sistemindeki tüm aktif servislerin durumunu bir tablo halinde dökmenizi sağlar. Eğer bir servisin çalışıp çalışmadığını, hata verip vermediğini veya adını tam olarak öğrenmek istiyorsan bu komutu kullanırsın.</p>
 
-
+<b>Küçük Bir İpucu</b>
+<p>Liste çok uzunsa, içinde arama yapmak için komutu grep ile birleştirebilirsin:</p>
+<p><b>systemctl list-units --type=service | grep nginx</b> (Bu sadece içinde "nginx" geçen servisleri gösterir.)</p>
