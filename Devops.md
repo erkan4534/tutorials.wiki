@@ -1933,6 +1933,8 @@ spec:
   * <b>api.ecommerce.com/products</b> adresine gelenleri <b>product-service</b>'e gönderir.
 * <b>Tek Bir Giriş Noktası:</b> Her mikroservis için ayrı bir LoadBalancer (ve ayrı bir ücret/IP) kullanmak yerine, tek bir IP üzerinden tüm trafiği yönetmenizi sağlar.
 
+<img width="470" height="380" alt="image" src="https://github.com/user-attachments/assets/da3ca080-30f2-46a5-be4f-54b1b69755e7" />
+
 <b>Not:</b>
 <p><b>Ingress Controller Gerekir:</b> Sadece bu YAML dosyasını apply etmek yetmez. Kümenizde bu kuralları okuyup uygulayacak bir "Ingress Controller" (Nginx, Traefik veya Istio gibi) kurulu olmalıdır.</p>
 <p><b>Lokal Ortam (kind):</b> kind üzerinde Ingress kullanabilmek için kümeyi oluştururken özel bir konfigürasyon (port mapping) yapmalı ve Nginx Ingress Controller'ı ayrıca yüklemelisin.</p>
