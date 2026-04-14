@@ -2047,10 +2047,10 @@ spec:
 
 <p>İşte bu komutun ne işe yaradığı ve çıktısını nasıl okuman gerektiğine dair kısa bir rehber.</p>
 
-<b>Komutun Amacı</b>
+<b><u>Komutun Amacı</u></b>
 
 <p>Bu komut, sistemindeki tüm aktif servislerin durumunu bir tablo halinde dökmenizi sağlar. Eğer bir servisin çalışıp çalışmadığını, hata verip vermediğini veya adını tam olarak öğrenmek istiyorsan bu komutu kullanırsın.</p>
 
-<b>Küçük Bir İpucu</b>
+<b><u>Küçük Bir İpucu</u></b>
 <p>Liste çok uzunsa, içinde arama yapmak için komutu grep ile birleştirebilirsin:</p>
 <p><b>systemctl list-units --type=service | grep nginx</b> (Bu sadece içinde "nginx" geçen servisleri gösterir.)</p>
