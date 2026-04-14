@@ -2006,4 +2006,4 @@ spec:
   * <b>ports:</b> Bu trafiğin sadece <b>TCP</b> protokolü üzerinden ve <b>8080</b> portuna gelmesine izin verilir.
 
 <b>Özetle Bu Politika Ne Yapar?</b>
-<p>"Sadece <b>frontend</b> uygulaması bana <b>8080</b> portundan ulaşabilsin, bunun dışındaki hiçbir Pod veya dış kaynak bana erişemesin" diyerek <b>user-service</b> Pod'unu izole eder.</p>
+<p>Sadece <b>frontend</b> uygulaması bana <b>8080</b> portundan ulaşabilsin, bunun dışındaki hiçbir Pod veya dış kaynak bana erişemesin diyerek <b>user-service</b> Pod'unu izole eder.</p>
