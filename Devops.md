@@ -2054,3 +2054,12 @@ spec:
 <b><u>Küçük Bir İpucu</u></b>
 <p>Liste çok uzunsa, içinde arama yapmak için komutu grep ile birleştirebilirsin:</p>
 <p><b>systemctl list-units --type=service | grep nginx</b> (Bu sadece içinde "nginx" geçen servisleri gösterir.)</p>
+
+<p><b>journalctl -u k3s-agent -f</b> komutu agent servisinin sistem günlüklerini (loglarını) canlı olarak izlemek için kullanılır. Özellikle bir sorun olduğunda hatayı anlık olarak yakalamak için başvurulan temel "troubleshooting" (sorun giderme) komutudur.</p>
+
+<b>Komutu parçalarına ayırırsak:</b>
+
+* <b>journalctl:</b> Linux'ta systemd tarafından yönetilen servislerin loglarını tutan "Journal" sistemine erişim sağlayan ana komuttur.
+* -u k3s-agent: "Unit" (birim) filtresidir. Sadece adı k3s-agent olan servise ait logları gösterir.
+* -f: "Follow" (takip et) anlamına gelir. Komut bittikten sonra seni terminale geri atmaz, yeni bir log satırı düştüğünde anında ekrana yazdırır (Linux'taki tail -f komutu gibi).
+
