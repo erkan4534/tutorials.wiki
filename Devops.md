@@ -2101,5 +2101,21 @@ systemctl status k3s-agent
 <p><b>systemctl status k3s-agent komutu</b>, K3s worker node'unun (ajanının) o anki sağlık durumunu ve çalışma detaylarını görmek için kullanılır.</p>
 
 
+## CNI (Container Network Interface)
+
+<p><b>CNI (Container Network Interface)</b>, Kubernetes dünyasında "podlar birbirleriyle nasıl konuşacak?" sorusunun cevabını veren standart bir arayüzdür.</p>
+
+<p>Kubernetes kendi içinde bir ağ çözümüyle gelmez; bunun yerine ağ kurma işini CNI standartlarına uyan harici yazılımlara (Flannel, Calico, Cilium vb.) bırakır.</p>
+
+<b>Kubernetes'te CNI'ın Temel Görevleri</b>
+* Bir Pod oluşturulduğunda, CNI eklentisi otomatik olarak devreye girer ve şunları yapar:
+* IP Adresi Atama: Her Pod'a cluster içinde benzersiz bir IP adresi verir (IPAM - IP Address Management).
+* Ağ Arayüzü Oluşturma: Pod'un içine sanal bir ağ kartı (veth pair) yerleştirir.
+* Namespace Bağlantısı: Pod'u, ana makinenin (Node) ağ köprüsüne bağlayarak trafiğin dışarı çıkmasını sağlar.
+* Temizlik: Pod silindiğinde, ona atanan IP'yi geri alır ve ağ arayüzlerini temizler.
+
+
+
+
 
 
