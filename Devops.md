@@ -2082,3 +2082,12 @@ systemctl --failed
 
 <p><b>systemctl --failed</b> komutu, Linux sisteminde çalışması beklenen ancak bir hata nedeniyle başlatılamamış veya çökmüş tüm birimleri (units) listelemek için kullanılır.</p>
 <p>Sistemde ters giden bir şeyler olduğunda, yüzlerce servis arasından sadece sorunlu olanları hızlıca ayıklamak için en pratik yöntem budur.</p>
+
+```bash
+systemctl status k3s-agent
+```
+<p><b>systemctl status k3s-agent komutu</b>, K3s worker node'unun (ajanının) o anki sağlık durumunu ve çalışma detaylarını görmek için kullanılır.</p>
+
+
+
+
