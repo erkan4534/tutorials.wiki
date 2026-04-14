@@ -1991,7 +1991,6 @@ spec:
 
 
 <b>Açıklama</b>
-
 * <p><b>podSelector:</b> Bu politikanın hangi Pod'lara uygulanacağını seçer. Burada <b>app: user-service</b> etiketine (label) sahip olan tüm Pod'lar bu kurala tabi tutulur. Yani bu kural "user-service" Pod'unu korumaya alır.</p>
 
 * <p><b>policyTypes:</b> Politikanın yönünü belirler.</p>
@@ -2005,3 +2004,6 @@ spec:
   * <b>from:</b> Sadece <b>app: frontend</b> etiketine sahip Pod'lardan gelen isteklere izin verilir. Diğer tüm Pod'lardan gelen trafik reddedilir.
 
   * <b>ports:</b> Bu trafiğin sadece <b>TCP</b> protokolü üzerinden ve <b>8080</b> portuna gelmesine izin verilir.
+
+<b>Özetle Bu Politika Ne Yapar?</b>
+<p>"Sadece <b>frontend</b> uygulaması bana <b>8080</b> portundan ulaşabilsin, bunun dışındaki hiçbir Pod veya dış kaynak bana erişemesin" diyerek <b>user-service</b> Pod'unu izole eder.</p>
