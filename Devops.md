@@ -1845,10 +1845,9 @@ curl http://<node-ip>:30080
 
 * <b>Erişim: type:</b> NodePort servisi açıldığında, belirlenen port (örn: 30001) cluster'daki tüm Node'larda rezerve edilir.
 * <b>IP Mantığı:</b> Herhangi bir Node'un fiziksel IP'si ve bu port ile (10.0.0.1:30001) servise ulaşılabilir.
-* <b>Kube-Proxy Rolü:</b> * Trafik polisi gibi çalışır.
+* <b>Kube-Proxy Rolü:</b> Trafik polisi gibi çalışır.
   * İsteği karşılar ve arka planda uygun bir Pod'a yönlendirir.
 * <b>IP Forwarding:</b> Eğer istek attığın Node'da o Pod yoksa, kube-proxy isteği ağ üzerinden (IP forwarding/NAT kullanarak) Pod'un yaşadığı diğer Node'a yönlendirir.
-
 
 ### LoadBalancer Service
 
