@@ -1849,6 +1849,8 @@ curl http://<node-ip>:30080
   * İsteği karşılar ve arka planda uygun bir Pod'a yönlendirir.
 * <b>IP Forwarding:</b> Eğer istek attığın Node'da o Pod yoksa, kube-proxy isteği ağ üzerinden (IP forwarding/NAT kullanarak) Pod'un yaşadığı diğer Node'a yönlendirir.
 
+<p>30001 port'u rezerve edilmişse ve sen tüm node'ların ip'sini biliyorsan ve 30001 portu ile hangi makinaya gidersen git seni uygun node yönledirecektir.Yönlendirme işlemini kube-poxy deki ip forwarding yardımı ile yapılmaktadır.<p>
+
 ### LoadBalancer Service
 
 ```yaml
