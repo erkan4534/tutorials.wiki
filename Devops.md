@@ -2041,5 +2041,14 @@ spec:
   - Ingress
 ```
 
+### systemctl list-units --type=service
+
+<p><b>systemctl list-units --type=service</b> komutu, Linux işletim sistemlerinde (özellikle systemd kullanan dağıtımlarda) arka planda çalışan servisleri listelemek için kullanılır.</p>
+
+<p>İşte bu komutun ne işe yaradığı ve çıktısını nasıl okuman gerektiğine dair kısa bir rehber.</p>
+
+<b>Komutun Amacı</b>
+
+<p>Bu komut, sistemindeki tüm aktif servislerin durumunu bir tablo halinde dökmenizi sağlar. Eğer bir servisin çalışıp çalışmadığını, hata verip vermediğini veya adını tam olarak öğrenmek istiyorsan bu komutu kullanırsın.</p>
 
 
