@@ -2119,8 +2119,7 @@ systemctl status k3s-agent
 * Namespace Bağlantısı: Pod'u, ana makinenin (Node) ağ köprüsüne bağlayarak trafiğin dışarı çıkmasını sağlar.
 * Temizlik: Pod silindiğinde, ona atanan IP'yi geri alır ve ağ arayüzlerini temizler.
 
-
-
+## Storage
 
 
 
