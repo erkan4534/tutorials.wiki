@@ -2124,7 +2124,7 @@ systemctl status k3s-agent
 ### Kubernetes Volume Tipleri Genel Bakış
 <p><b>emptyDir (Geçici Alan):</b> Pod ile birlikte oluşturulur, Pod silindiğinde içindeki veriler de silinir. Geçici dosyalar ve önbellekleme (cache) için idealdir.</p>
 
-<p><b>hostPath (Node Erişimi):</b> Pod'un üzerinde çalıştığı fiziksel makinenin (Node) dosya sistemini kullanır. Genellikle sistem seviyesindeki araçlar için tercih edilir.</p>
+<p><b>hostPath (Node Erişimi):</b> Pod'un üzerinde çalıştığı fiziksel makinenin (Node) dosya sistemini kullanır. Genellikle sistem seviyesindeki araçlar için tercih edilir.Örneğin loglama araçları.</p>
 
 <p><b>persistentVolume (Kalıcı Depolama):</b> Cluster seviyesinde tanımlanan ve Pod'un ömründen bağımsız olan gerçek kalıcı depolama alanıdır. Veritabanları için kullanılır.</p>
 
