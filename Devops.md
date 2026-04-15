@@ -2121,5 +2121,15 @@ systemctl status k3s-agent
 
 ## Storage
 
+### Kubernetes Volume Tipleri Genel Bakış
+<p><b>emptyDir (Geçici Alan):</b> Pod ile birlikte oluşturulur, Pod silindiğinde içindeki veriler de silinir. Geçici dosyalar ve önbellekleme (cache) için idealdir.</p>
 
+<p><b>hostPath (Node Erişimi):</b> Pod'un üzerinde çalıştığı fiziksel makinenin (Node) dosya sistemini kullanır. Genellikle sistem seviyesindeki araçlar için tercih edilir.</p>
 
+<p><b>persistentVolume (Kalıcı Depolama):</b> Cluster seviyesinde tanımlanan ve Pod'un ömründen bağımsız olan gerçek kalıcı depolama alanıdır. Veritabanları için kullanılır.</p>
+
+<p><b>configMap (Yapılandırma):</b> Uygulama ayarlarını ve konfigürasyon dosyalarını bir dosya gibi mount etmek için kullanılır.</p>
+
+<p><b>secret (Hassas Veri):</b> Şifre, API anahtarı ve sertifika gibi gizli tutulması gereken verileri güvenli bir şekilde saklar.</p>
+
+<p><b>nfs (Ağ Dosya Sistemi):</b> Ağ üzerinden erişilen ortak bir alandır. Aynı veriye birden fazla Pod'un aynı anda erişmesi gereken durumlarda (Shared Storage) kullanılır.</p>
