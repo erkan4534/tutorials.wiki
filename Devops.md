@@ -2133,3 +2133,8 @@ systemctl status k3s-agent
 <p><b>secret (Hassas Veri):</b> Şifre, API anahtarı ve sertifika gibi gizli tutulması gereken verileri güvenli bir şekilde saklar.</p>
 
 <p><b>nfs (Ağ Dosya Sistemi):</b> Ağ üzerinden erişilen ortak bir alandır. Aynı veriye birden fazla Pod'un aynı anda erişmesi gereken durumlarda (Shared Storage) kullanılır.</p>
+
+<b>Aşağıdaki tobloda volume type'ların genel bakışını görebilirsiniz:</b>
+
+<img width="601" height="302" alt="image" src="https://github.com/user-attachments/assets/3f59da2d-c6c8-462b-9aaa-0d6da53147db" />
+
