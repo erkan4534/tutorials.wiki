@@ -2138,3 +2138,31 @@ systemctl status k3s-agent
 
 <img width="601" height="302" alt="image" src="https://github.com/user-attachments/assets/3f59da2d-c6c8-462b-9aaa-0d6da53147db" />
 
+#### emptyDir Volume
+
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-pod
+spec:
+  containers:
+  - name: app
+    image: nginx
+    volumeMounts:
+    - mountPath: /cache
+      name: cache-volume
+  volumes:
+  - name: cache-volume
+    emptyDir: {}  # Pod restart'ta silinir
+```
+
+#### hostPath Volume
+
+```yaml
+volumes:
+- name: host-volume
+  hostPath:
+    path: /data/app  # Node'un path'i
+    type: DirectoryOrCreate
+```
