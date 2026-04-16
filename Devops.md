@@ -2231,13 +2231,27 @@ spec:
   storageClassName: manual
   hostPath:
     path: /mnt/data/mysql
-
 ```
 <p><b>Nedir:</b> Sistemin elinde bulunan gerçek, fiziksel depolama alanıdır. (Örn: Bir sunucudaki 100GB'lık SSD veya buluttaki bir disk).</p>
 <p><b>Kim hazırlar:</b> Sistem yöneticisi (Admin) hazırlar.</p>
 <p>Benzetme: Bir emlakçının elindeki boş kiralık daireler gibidir. Daire (disk) orada hazır bekler.</p>
 
 <p><b>2. PVC (Persistent Volume Claim) - "İstek Belgesi"</b></p>
+
+```yaml
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mysql-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 5Gi     # PV'den 5Gi claim et
+  storageClassName: manual
+```
+
 <p><b>Nedir:</b> Yazılımcının (senin) Kubernetes'ten disk istemek için doldurduğu talep formudur. * İçeriği: "Bana 10GB alan lazım ve bu alan okuma/yazma yapılabilir olsun" dersin.</p>
 <p><b>Benzetme:</b> Emlakçıya gidip "Bana 2+1, merkezi ısıtmalı bir daire lazım" dediğin istek listen gibidir.</p>
 
