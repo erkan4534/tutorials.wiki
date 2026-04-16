@@ -2206,4 +2206,30 @@ volumes:
 * <b>emptyDir:</b> Sunucu diskinde geçici bir yer ayırır. İş bitince (Pod silinince) o yeri boşaltır.
 * <b>hostPath:</b> Sunucu diskinde kalıcı bir yeri kullanır. İş bitse de o veriler diskte yer kaplamaya devam eder.
 
+#### persistentVolume
+
+<p><b>Kubernetes PV ve PVC Mantığı</b></p>
+<p>Bu sistemde roller ikiye ayrılır:</p>
+
+<p><b>1. PV (Persistent Volume) - "Gerçek Disk"</b></p>
+<p><b>Nedir:</b> Sistemin elinde bulunan gerçek, fiziksel depolama alanıdır. (Örn: Bir sunucudaki 100GB'lık SSD veya buluttaki bir disk).</p>
+<p><b>Kim hazırlar:</b> Sistem yöneticisi (Admin) hazırlar.</p>
+<p>Benzetme: Bir emlakçının elindeki boş kiralık daireler gibidir. Daire (disk) orada hazır bekler.</p>
+
+<p><b>2. PVC (Persistent Volume Claim) - "İstek Belgesi"</b></p>
+<p><b>Nedir:</b> Yazılımcının (senin) Kubernetes'ten disk istemek için doldurduğu talep formudur. * İçeriği: "Bana 10GB alan lazım ve bu alan okuma/yazma yapılabilir olsun" dersin.</p>
+<p><b>Benzetme:</b> Emlakçıya gidip "Bana 2+1, merkezi ısıtmalı bir daire lazım" dediğin istek listen gibidir.</p>
+
+<p><b>Süreç Nasıl İşler? (Binding)</b></p>
+<p>Sen bir PVC (istek) oluşturduğunda, Kubernetes gidip eldeki PV'lere (gerçek diskler) bakar. Senin isteğine (boyut ve özellik) en uygun olan diski bulur ve ikisini birbirine bağlar (Binding). Artık o disk sadece senin Pod'un içindir.</p>
+
+<p><b>Neden Bu Yapıyı Kullanıyoruz? (En Önemli Kısım)</b></p>
+<p><b>Pod'dan Bağımsızdır:</b> Pod hata verip kapansa bile disk (PV) dışarıda kalmaya devam eder. Yeni bir Pod geldiğinde aynı PVC'yi kullanarak kaldığı yerden devam eder. Veri asla kaybolmaz.</p>
+
+<p><b>Özgürlük:</b> Sen yazılımcı olarak arkada hangi marka disk var, NFS mi kullanılıyor, AWS mi bilmezsin. Sen sadece "bana şu kadar yer lazım" dersin (PVC), gerisini Kubernetes halleder.</p>
+
+* PV: Gerçek fiziksel disk (Daire).
+* PVC: Diski kullanmak için yazılan talep formu (Kiralama isteği).
+* Binding: İsteğin diskle eşleşmesi.
+* Pod ölse de veri PV içinde güvendedir ve başka bir Node'a taşınsa bile diski yanına gelir.
 
