@@ -2254,8 +2254,7 @@ spec:
 * Binding: İsteğin diskle eşleşmesi.
 * Pod ölse de veri PV içinde güvendedir ve başka bir Node'a taşınsa bile diski yanına gelir.
 
-
-<p><b>PV Erişim Modları (Access Modes)</b></p>
+<p><b><u>PV Erişim Modları (Access Modes)</u></b></p>
 <p>Bu modlar, gerçek diskin (PV) aynı anda kaç kişi tarafından ve ne şekilde kullanılabileceğini belirler.</p>
 
 * <b>ReadWriteOnce (RWO):</b> "Sadece Tek Bir Kişi." Diski aynı anda sadece tek bir Node (makine) kullanabilir. Hem okur hem yazar. En yaygın ve en güvenli moddur.
