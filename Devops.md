@@ -2279,3 +2279,20 @@ spec:
 * <b>ReadWriteOnce (RWO):</b> "Sadece Tek Bir Kişi." Diski aynı anda sadece tek bir Node (makine) kullanabilir. Hem okur hem yazar. En yaygın ve en güvenli moddur.
 * <b>ReadOnlyMany (ROX):</b> "Herkes Okuyabilir." Birçok Node aynı anda bağlanıp içindeki veriyi görebilir ama kimse yeni bir şey yazamaz. (Örn: Ortak kütüphane).
 * <b>ReadWriteMany (RWX):</b> "Herkes Okur ve Yazar." Birçok Node aynı anda bağlanıp hem okuma hem yazma yapabilir. (Örn: Ortak çalışma klasörü).
+
+***
+#### Storage Classes - Dynamic Provisioning
+
+```yaml
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: fast-ssd
+provisioner: kubernetes.io/aws-ebs
+parameters:
+  type: gp3
+  replication-type: none
+  zones: us-west-2a
+allowVolumeExpansion: true
+reclaimPolicy: Delete
+```
