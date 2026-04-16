@@ -2206,6 +2206,8 @@ volumes:
 * <b>emptyDir:</b> Sunucu diskinde geçici bir yer ayırır. İş bitince (Pod silinince) o yeri boşaltır.
 * <b>hostPath:</b> Sunucu diskinde kalıcı bir yeri kullanır. İş bitse de o veriler diskte yer kaplamaya devam eder.
 
+***
+
 #### persistentVolume
 
 <p><b>Kubernetes PV ve PVC Mantığı</b></p>
