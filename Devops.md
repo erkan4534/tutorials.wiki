@@ -2216,6 +2216,23 @@ volumes:
 <p>Bu sistemde roller ikiye ayrılır:</p>
 
 <p><b>1. PV (Persistent Volume) - "Gerçek Disk"</b></p>
+
+```yaml
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: mysql-pv
+spec:
+  capacity:
+    storage: 10Gi
+  accessModes:
+    - ReadWriteOnce    # Single node R/W
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: manual
+  hostPath:
+    path: /mnt/data/mysql
+
+```
 <p><b>Nedir:</b> Sistemin elinde bulunan gerçek, fiziksel depolama alanıdır. (Örn: Bir sunucudaki 100GB'lık SSD veya buluttaki bir disk).</p>
 <p><b>Kim hazırlar:</b> Sistem yöneticisi (Admin) hazırlar.</p>
 <p>Benzetme: Bir emlakçının elindeki boş kiralık daireler gibidir. Daire (disk) orada hazır bekler.</p>
