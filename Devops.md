@@ -2166,3 +2166,28 @@ volumes:
     path: /data/app  # Node'un path'i
     type: DirectoryOrCreate
 ```
+
+<b>Kubernetes Volume: En Basit Anlatım</b>
+<b>1. Temel Mantık:</b> "Hortum ve Depo"
+Konteynerin içini bir oda gibi düşün. Uygulama bu odanın içinde çalışır. Normalde bu oda silindiğinde içindeki her şey yok olur. Veriyi kurtarmak için odanın duvarına bir delik açıp dışarıdaki bir depoya hortum bağlarız.
+
+<b>2. YAML'daki İki Adım (Eşleşme)</b>
+
+<b>volumes (Dışarıdaki Depo):</b> "Binanın dışında bir depo alanı ayır." (Örn: emptyDir, hostPath). Bu depoya bir isim veriyoruz (Örn: isim: verikutusu).
+
+<b>volumeMounts (Odadaki Delik):</b> "Odanın duvarında bir delik aç ve adını /cache koy."
+
+<b>İsim Köprüsü:</b> volumeMounts kısmına da isim: verikutusu yazıyoruz ki; Kubernetes hangi hortumu hangi depoya bağlayacağını bilsin.
+
+<b>3. Önemli Terimlerin Sözlüğü</b>
+
+<b>mountPath:</b> Odanın içindeki deliğin (klasörün) adıdır. Uygulama sadece burayı görür.
+
+<b>name:</b> Hortumun iki ucundaki etikettir. İki tarafta da aynı olmak zorundadır.
+
+<b>emptyDir:</b> "Geçici depo". Oda (Pod) yıkılırsa bu depo da yıkılır.
+
+<b>hostPath:</b> "Binanın kendi kileri". Doğrudan üzerinde durulan bilgisayarın dosyalarına erişir (Genelde log toplama araçları kullanır).
+
+<b>Özetle:</b> volumes ile depoyu tanımlarsın, volumeMounts ile o depoyu konteynerin içine bir klasör olarak bağlarsın. İsimler aynıysa köprü kurulmuş demektir.
+
