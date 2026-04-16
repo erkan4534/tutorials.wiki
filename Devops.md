@@ -2191,3 +2191,18 @@ volumes:
 
 <p><b>Özetle:</b> volumes ile depoyu tanımlarsın, volumeMounts ile o depoyu konteynerin içine bir klasör olarak bağlarsın. İsimler aynıysa köprü kurulmuş demektir.</p>
 
+
+<u><b>a. emptyDir (Geçici Oda)</b></u>
+* Kubernetes, sunucunun diskinde boş ve geçici bir klasör oluşturur.
+* Yer açma mantığı: Sen emptyDir: {} dediğinde, Kubernetes sunucunun diskinde o anlık bir alan rezerve eder.
+* Ne zaman silinir? Pod silindiği anda Kubernetes o klasörü ve içindeki verileri diskten tamamen temizler. Yani diskte kalıcı bir yer kaplamaz.
+
+<u><b>b. hostPath (Var Olan Odaya Giriş)</b></u>
+* Bu yöntem genellikle diskte yeni bir yer açmaz; zaten var olan bir klasöre "hortum" bağlar.
+* <b>Yer açma mantığı:</b> Eğer belirttiğin yol <b>(path: /data/logs)</b>  sunucuda zaten varsa, orayı kullanır. Eğer yoksa ve sen <b>DirectoryOrCreate</b> dediysen, sunucunun diskinde kalıcı bir klasör açar.
+* Ne zaman silinir? Pod silinse bile hostPath ile açılan veya kullanılan klasör diskte kalmaya devam eder. Kubernetes buna dokunmaz.
+* <b>En Basit Özet Notun:</b>
+* <b>emptyDir:</b> Sunucu diskinde geçici bir yer ayırır. İş bitince (Pod silinince) o yeri boşaltır.
+* <b>hostPath:</b> Sunucu diskinde kalıcı bir yeri kullanır. İş bitse de o veriler diskte yer kaplamaya devam eder.
+
+
