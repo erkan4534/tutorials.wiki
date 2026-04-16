@@ -2310,7 +2310,7 @@ reclaimPolicy: Delete
 <b>allowVolumeExpansion: true:</b>  "Eğer ileride disk yetmezse, içindeki veriyi silmeden kapasiteyi büyütebilirsin" izni veriyor.
 
 <b>Dinamik Tedarikin (Dynamic Provisioning) Avantajları</b>
-Görseldeki maddeleri şöyle açıklayabiliriz:
+<p>Görseldeki maddeleri şöyle açıklayabiliriz:</p>
 
 * <b>Otomatik PV Oluşturma:</b> Sen sadece bir "İstek Belgesi" (PVC) yazarsın. Sistem yöneticisinin (Admin) gidip elle disk oluşturmasına gerek kalmaz; StorageClass senin için o an gerçek bir disk (PV) imal eder.
 * <b>Cloud Provider Integration:</b> Bulut sağlayıcılarıyla (AWS, Google, Azure) tam entegre çalışır. Sen Kubernetes'ten istersin, o gider bulut panelinden diski kiralar.
