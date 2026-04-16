@@ -2201,7 +2201,8 @@ volumes:
 * Bu yöntem genellikle diskte yeni bir yer açmaz; zaten var olan bir klasöre "hortum" bağlar.
 * <b>Yer açma mantığı:</b> Eğer belirttiğin yol <b>(path: /data/logs)</b>  sunucuda zaten varsa, orayı kullanır. Eğer yoksa ve sen <b>DirectoryOrCreate</b> dediysen, sunucunun diskinde kalıcı bir klasör açar.
 * Ne zaman silinir? Pod silinse bile hostPath ile açılan veya kullanılan klasör diskte kalmaya devam eder. Kubernetes buna dokunmaz.
-* <b>En Basit Özet Notun:</b>
+
+<u><b>En Basit Özet Notun:</b></u>
 * <b>emptyDir:</b> Sunucu diskinde geçici bir yer ayırır. İş bitince (Pod silinince) o yeri boşaltır.
 * <b>hostPath:</b> Sunucu diskinde kalıcı bir yeri kullanır. İş bitse de o veriler diskte yer kaplamaya devam eder.
 
