@@ -2253,9 +2253,9 @@ spec:
 ```
 
 <b>Hayat Döngüsü (Lifecycle)</b>
-1. Pending: Formu (PVC) verdin ama emlakçıda uygun ev (PV) yok, bekliyorsun.
-2. Bound: Uygun ev bulundu, form ile ev birbirine "mühürlendi". Artık evi kullanabilirsin.
-3. Released: Sözleşmeyi (PVC) iptal ettin, ev boşaldı ama henüz temizlenmedi (Veriler hâlâ içinde duruyor olabilir).
+1. <b>Pending:</b> Formu (PVC) verdin ama emlakçıda uygun ev (PV) yok, bekliyorsun.
+2. <b>Bound:</b> Uygun ev bulundu, form ile ev birbirine "mühürlendi". Artık evi kullanabilirsin.
+3. <b>Released:</b> Sözleşmeyi (PVC) iptal ettin, ev boşaldı ama henüz temizlenmedi (Veriler hâlâ içinde duruyor olabilir).
 
 <p><b>Nedir:</b> Yazılımcının (senin) Kubernetes'ten disk istemek için doldurduğu talep formudur. * İçeriği: "Bana 10GB alan lazım ve bu alan okuma/yazma yapılabilir olsun" dersin.</p>
 <p><b>Benzetme:</b> Emlakçıya gidip "Bana 2+1, merkezi ısıtmalı bir daire lazım" dediğin istek listen gibidir.</p>
