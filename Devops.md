@@ -2210,6 +2210,8 @@ volumes:
 
 #### persistentVolume
 
+<img width="494" height="267" alt="image" src="https://github.com/user-attachments/assets/ae6ed51e-1858-40fe-9e4a-b888477f4430" />
+
 <p><b>Kubernetes PV ve PVC Mantığı</b></p>
 <p>Bu sistemde roller ikiye ayrılır:</p>
 
