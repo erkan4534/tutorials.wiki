@@ -2296,3 +2296,22 @@ parameters:
 allowVolumeExpansion: true
 reclaimPolicy: Delete
 ```
+
+<b>StorageClass: "Otomatik Disk Fabrikası"</b>
+<b>1. Nedir?</b>
+<p>StorageClass, Kubernetes'e "Eğer biri disk isterse, şu bulut sağlayıcısına git ve ona şu özelliklerde bir disk satın al/oluştur" dediğimiz talimat listesidir.</p>
+
+<b>2. Görseldeki YAML Detayı:</b>
+
+<b>provisioner:kubernetes.io/aws-ebs:</b>  Bu disk fabrikasının AWS (Amazon) üzerinde çalışacağını söylüyor.
+
+<b>type: gp3:</b> Diskin tipinin hızlı bir SSD (gp3) olacağını belirtiyor.
+
+<b>allowVolumeExpansion: true:</b>  "Eğer ileride disk yetmezse, içindeki veriyi silmeden kapasiteyi büyütebilirsin" izni veriyor.
+
+<b>Dinamik Tedarikin (Dynamic Provisioning) Avantajları</b>
+Görseldeki maddeleri şöyle açıklayabiliriz:
+
+* <b>Otomatik PV Oluşturma:</b> Sen sadece bir "İstek Belgesi" (PVC) yazarsın. Sistem yöneticisinin (Admin) gidip elle disk oluşturmasına gerek kalmaz; StorageClass senin için o an gerçek bir disk (PV) imal eder.
+* <b>Cloud Provider Integration:</b> Bulut sağlayıcılarıyla (AWS, Google, Azure) tam entegre çalışır. Sen Kubernetes'ten istersin, o gider bulut panelinden diski kiralar.
+* <b>Scalable Storage Management:</b> Yüzlerce disk ihtiyacı olduğunda hepsini tek tek elle yönetmek imkansızdır. Bu sistem, binlerce diski saniyeler içinde otomatik yönetmeni sağlar.
