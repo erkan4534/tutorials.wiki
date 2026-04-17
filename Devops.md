@@ -2308,6 +2308,28 @@ spec:
 
 <img width="512" height="242" alt="image" src="https://github.com/user-attachments/assets/349ae35f-b712-402f-9da6-aae8cba1ca77" />
 
+<b><u>ReadWriteMany pv örneği</u></b>
+
+```yaml
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nfs-pv
+spec:
+  capacity:
+    storage: 10Gi
+  accessModes:
+    - ReadWriteMany  # Artık birçok Node aynı anda yazabilir
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: nfs # Manuel olarak belirlediğimiz isim
+  nfs:
+    path: /mnt/nfs_share/data  # NFS sunucusundaki klasör yolu
+    server: 192.168.1.100      # NFS sunucunun IP adresi
+```
+
+<p>Standart Diskler (ReadWriteOnce): Bir diski fiziksel olarak aynı anda iki farklı bilgisayara takamazsın. Bu yüzden sadece tek bir Node'a bağlanabilirler.</p>
+<p>NFS (ReadWriteMany): Dosyalar bir sunucuda durur ve diğer tüm Node'lar bu sunucuya ağ üzerinden bağlanır. Böylece 10 farklı Pod, 10 farklı makinede olsa bile aynı klasöre aynı anda yazabilir.</p>
+<p>ReadWriteMany bir yapı kurmak istiyorsan ya bir NFS Server kurup cluster'a bağlamalısın.Ya da bulut sağlayıcının sunduğu "File Storage" hizmetini (AWS EFS, Azure Files vb.) kullanmalısın.</p>
 
 ***
 #### Storage Classes - Dynamic Provisioning
