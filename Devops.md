@@ -2208,7 +2208,8 @@ volumes:
 
 
 <b>hostPath'in genel yapısı</b>
-<img width="343" height="232" alt="image" src="https://github.com/user-attachments/assets/317bc492-6349-4983-8613-298f182d7ffc" />
+
+<img width="235" height="202" alt="image" src="https://github.com/user-attachments/assets/e686d628-c6b2-4246-9e59-34595f8b998d" />
 
 <p>Bir pod'a hostpath volume bağlanmışsa o pod yok olsa bile aynı node da yine oluşur çünkü orada volume'ü vardır.</p>
 
