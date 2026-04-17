@@ -2303,6 +2303,12 @@ spec:
 * <b>Cloud Provider Tarafı (Dışarıda):</b> CSI Driver'ın içinde, o bulut sağlayıcının (AWS, Hetzner, Google Cloud vb.) API anahtarları (credentials) yüklüdür.
    * Kubernetes'ten emri alınca, dışarıdaki bulut sağlayıcının API'sine bağlanır ve "Git şu bölgede 10GB disk oluştur" komutunu verir.
 
+
+<b>PV eklenmiş bir sistemin örnek görüntüsü aşağıdaki gibidir.</b>
+
+<img width="512" height="242" alt="image" src="https://github.com/user-attachments/assets/349ae35f-b712-402f-9da6-aae8cba1ca77" />
+
+
 ***
 #### Storage Classes - Dynamic Provisioning
 
