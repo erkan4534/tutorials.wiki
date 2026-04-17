@@ -2280,6 +2280,12 @@ spec:
 * <b>ReadOnlyMany (ROX):</b> "Herkes Okuyabilir." Birçok Node aynı anda bağlanıp içindeki veriyi görebilir ama kimse yeni bir şey yazamaz. (Örn: Ortak kütüphane).
 * <b>ReadWriteMany (RWX):</b> "Herkes Okur ve Yazar." Birçok Node aynı anda bağlanıp hem okuma hem yazma yapabilir. (Örn: Ortak çalışma klasörü).
 
+
+<b>Depolama (CSI & PVC)</b>
+* <b>PVC (İstek):</b> Kullanıcının "Bana şu kadar disk lazım" dediği dilekçedir.
+* <b>CSI Driver (Aracı):</b> Kubernetes içinde çalışan, bulut sağlayıcının API'siyle konuşan bir "tercüman" yazılımdır.
+* <b>PV (Gerçek Disk):</b> CSI'ın bulutta oluşturduğu fiziksel disktir. Bu disk Pod'a mount edilir (bağlanır), böylece Pod silinse de veri silinmez.
+
 ***
 #### Storage Classes - Dynamic Provisioning
 
