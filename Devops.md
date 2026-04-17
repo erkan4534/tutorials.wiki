@@ -2327,6 +2327,22 @@ spec:
     server: 192.168.1.100      # NFS sunucunun IP adresi
 ```
 
+<p>ReadWriteMany  için bir pvc örneğin aşağıdaki gibidir.</p>
+
+```yaml
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: nfs-pvc
+spec:
+  storageClassName: nfs
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 10Gi
+```
+
 <p>Standart Diskler (ReadWriteOnce): Bir diski fiziksel olarak aynı anda iki farklı bilgisayara takamazsın. Bu yüzden sadece tek bir Node'a bağlanabilirler.</p>
 <p>NFS (ReadWriteMany): Dosyalar bir sunucuda durur ve diğer tüm Node'lar bu sunucuya ağ üzerinden bağlanır. Böylece 10 farklı Pod, 10 farklı makinede olsa bile aynı klasöre aynı anda yazabilir.</p>
 <p>ReadWriteMany bir yapı kurmak istiyorsan ya bir NFS Server kurup cluster'a bağlamalısın.Ya da bulut sağlayıcının sunduğu "File Storage" hizmetini (AWS EFS, Azure Files vb.) kullanmalısın.</p>
