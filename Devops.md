@@ -2206,6 +2206,12 @@ volumes:
 * <b>emptyDir:</b> Sunucu diskinde geçici bir yer ayırır. İş bitince (Pod silinince) o yeri boşaltır.
 * <b>hostPath:</b> Sunucu diskinde kalıcı bir yeri kullanır. İş bitse de o veriler diskte yer kaplamaya devam eder.
 
+
+<b>hostPath'in genel yapısı</b>
+<img width="343" height="232" alt="image" src="https://github.com/user-attachments/assets/317bc492-6349-4983-8613-298f182d7ffc" />
+
+<p>Bir pod'a hostpath volume bağlanmışsa o pod yok olsa bile aynı node da yine oluşur çünkü orada volume'ü vardır.</p>
+
 ***
 
 #### persistentVolume
