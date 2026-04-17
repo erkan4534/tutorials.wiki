@@ -2207,7 +2207,7 @@ volumes:
 * <b>hostPath:</b> Sunucu diskinde kalıcı bir yeri kullanır. İş bitse de o veriler diskte yer kaplamaya devam eder.
 
 
-<b>hostPath'in genel yapısı</b>
+<b><u>hostPath'in genel yapısı</u></b>
 
 <img width="235" height="202" alt="image" src="https://github.com/user-attachments/assets/e686d628-c6b2-4246-9e59-34595f8b998d" />
 
