@@ -2286,6 +2286,17 @@ spec:
 * <b>CSI Driver (Aracı):</b> Kubernetes içinde çalışan, bulut sağlayıcının API'siyle konuşan bir "tercüman" yazılımdır.
 * <b>PV (Gerçek Disk):</b> CSI'ın bulutta oluşturduğu fiziksel disktir. Bu disk Pod'a mount edilir (bağlanır), böylece Pod silinse de veri silinmez.
 
+
+<b>CSI Driver Nerededir?</b>
+<p>CSI (Container Storage Interface) Driver aslında iki parçalı bir yazılımdır ve genellikle bir Deployment veya DaemonSet olarak senin Kubernetes cluster'ının içinde çalışır.</p>
+
+* <b>Kubernetes Tarafı (İçeride):</b> Bir pod (konteyner) olarak cluster içinde yaşar.
+* Kubernetes'ten gelen "Bana disk lazım" (PVC) emirlerini dinler.
+* Bu parça, Kubernetes API'si ile konuşur.
+* <b>Cloud Provider Tarafı (Dışarıda):</b> CSI Driver'ın içinde, o bulut sağlayıcının (AWS, Hetzner, Google Cloud vb.) API anahtarları (credentials) yüklüdür.
+* Kubernetes'ten emri alınca, dışarıdaki bulut sağlayıcının API'sine bağlanır ve "Git şu bölgede 10GB disk oluştur" komutunu verir.
+
+
 ***
 #### Storage Classes - Dynamic Provisioning
 
