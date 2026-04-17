@@ -2291,11 +2291,10 @@ spec:
 <p>CSI (Container Storage Interface) Driver aslında iki parçalı bir yazılımdır ve genellikle bir Deployment veya DaemonSet olarak senin Kubernetes cluster'ının içinde çalışır.</p>
 
 * <b>Kubernetes Tarafı (İçeride):</b> Bir pod (konteyner) olarak cluster içinde yaşar.
-* Kubernetes'ten gelen "Bana disk lazım" (PVC) emirlerini dinler.
-* Bu parça, Kubernetes API'si ile konuşur.
+   * Kubernetes'ten gelen "Bana disk lazım" (PVC) emirlerini dinler.
+   * Bu parça, Kubernetes API'si ile konuşur.
 * <b>Cloud Provider Tarafı (Dışarıda):</b> CSI Driver'ın içinde, o bulut sağlayıcının (AWS, Hetzner, Google Cloud vb.) API anahtarları (credentials) yüklüdür.
-* Kubernetes'ten emri alınca, dışarıdaki bulut sağlayıcının API'sine bağlanır ve "Git şu bölgede 10GB disk oluştur" komutunu verir.
-
+   * Kubernetes'ten emri alınca, dışarıdaki bulut sağlayıcının API'sine bağlanır ve "Git şu bölgede 10GB disk oluştur" komutunu verir.
 
 ***
 #### Storage Classes - Dynamic Provisioning
