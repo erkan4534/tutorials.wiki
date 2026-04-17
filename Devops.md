@@ -2260,9 +2260,16 @@ spec:
 ```
 
 <b>Hayat Döngüsü (Lifecycle)</b>
-1. <b>Pending:</b> Formu (PVC) verdin ama emlakçıda uygun ev (PV) yok, bekliyorsun.
-2. <b>Bound:</b> Uygun ev bulundu, form ile ev birbirine "mühürlendi". Artık evi kullanabilirsin.
-3. <b>Released:</b> Sözleşmeyi (PVC) iptal ettin, ev boşaldı ama henüz temizlenmedi (Veriler hâlâ içinde duruyor olabilir).
+1. <b>Pending:</b> Uygun PV aranıyor.
+2. <b>Bound:</b> Pod uygun PV ile bağlandı.
+3. <b>Released:</b> PVC silindi,PVC clean up bekliyor.
+
+<p>Released PVC silinmesi demek artık pod'ın diske ihtiyacı yok demektir.Bu durumda PVC clean up olur.Cleanup, PVC silindiğinde "Diski komple çöpe mi atalım, yoksa içindekileri silip birine mi devredelim?" sorusunun cevabıdır. iki tane durumu vardır:</p>
+
+* Retain: Veri ve PV silinmez, yönetici manuel temizler.
+* Delete: Fiziksel disk ve veri otomatik olarak yok edilir.
+
+<p>Hem Retain hem de Delete PV'nin yaml'ı üzerindeki <b>persistentVolumeReclaimPolicy</b> (Geri Kazanım Politikası) alanında belirtilir.</p>
 
 <p><b>Nedir:</b> Yazılımcının (senin) Kubernetes'ten disk istemek için doldurduğu talep formudur. * İçeriği: "Bana 10GB alan lazım ve bu alan okuma/yazma yapılabilir olsun" dersin.</p>
 <p><b>Benzetme:</b> Emlakçıya gidip "Bana 2+1, merkezi ısıtmalı bir daire lazım" dediğin istek listen gibidir.</p>
