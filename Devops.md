@@ -2386,7 +2386,7 @@ reclaimPolicy: Delete
 <b>Dinamik Tedarikin (Dynamic Provisioning) Avantajları</b>
 <p>Görseldeki maddeleri şöyle açıklayabiliriz:</p>
 
-* <b>Otomatik PV Oluşturma:</b> Sen sadece bir "İstek Belgesi" (PVC) yazarsın. Sistem yöneticisinin (Admin) gidip elle disk oluşturmasına gerek kalmaz; StorageClass senin için o an gerçek bir disk (PV) imal eder.
+* <b>Otomatik PV Oluşturma:</b> Sen sadece bir "İstek Belgesi" (PVC) yazarsın. Kubernetes bu PVC'yi görünce, manuel bir PV var mı diye bakmaz. Hemen ilgili bulut sağlayıcıya (Provisioner) gider, gerçek diski oluşturur ve bu diski temsil eden PV'yi kendi kendine yaratır.
 * <b>Cloud Provider Integration:</b> Bulut sağlayıcılarıyla (AWS, Google, Azure) tam entegre çalışır. Sen Kubernetes'ten istersin, o gider bulut panelinden diski kiralar.
 * <b>Scalable Storage Management:</b> Yüzlerce disk ihtiyacı olduğunda hepsini tek tek elle yönetmek imkansızdır. Bu sistem, binlerce diski saniyeler içinde otomatik yönetmeni sağlar.
 
