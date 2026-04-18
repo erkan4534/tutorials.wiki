@@ -2383,6 +2383,8 @@ reclaimPolicy: Delete
 
 <b>allowVolumeExpansion: true:</b>  "Eğer ileride disk yetmezse, içindeki veriyi silmeden kapasiteyi büyütebilirsin" izni veriyor.
 
+<b>reclaimPolicy: Delete</b> PVC'yi Sildin İşte o zaman "kıyamet" kopar. <b>reclaimPolicy: Delete</b> olduğu için Kubernetes şunu der: "Kullanıcı artık bu alanı rezerve etmekten vazgeçti, o zaman ben de arkadaki PV'yi ve Cloud Provider'daki (AWS/Hetzner) gerçek diski siliyorum."
+
 <b>Dinamik Tedarikin (Dynamic Provisioning) Avantajları</b>
 <p>Görseldeki maddeleri şöyle açıklayabiliriz:</p>
 
