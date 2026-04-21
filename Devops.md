@@ -2449,3 +2449,7 @@ reclaimPolicy: Delete
 <p>Özetle: * CRD = "Yeni bir nesne türünün" kurallarını belirleyen ana kalıptır.</p>
 
 <p>Hazır Şablon = Genellikle Helm Chart'tır; yani CRD'yi ve diğer her şeyi senin için otomatik kuran pakettir.</p>
+
+```bash
+kubectl get crds
+```
