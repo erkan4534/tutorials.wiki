@@ -2441,3 +2441,11 @@ reclaimPolicy: Delete
  * Paylaşılabilirlik: Başkalarının hazırladığı hazır paketleri (örneğin bir komutla Nginx Ingress Controller veya MongoDB kurmak gibi) saniyeler içinde kümelene ekleyebilirsin
 
 <p>Özetle Helm, Kubernetes üzerindeki uygulamalarını "kur, güncelle ve yönet" sürecini otomatize eden bir yardımcıdır.</p>
+
+<b>CRD</b>
+
+<p>Genellikle Helm ile bir şeyler kurduğunda (örneğin Prometheus), o paket hem CRD'yi (yeni form türünü) hem de o formdan üretilmiş örnekleri beraber kurar. Bu yüzden kullanıcıya "hazır paket" gibi gelir.</p>
+
+<p>Özetle: * CRD = "Yeni bir nesne türünün" kurallarını belirleyen ana kalıptır.</p>
+
+<p>Hazır Şablon = Genellikle Helm Chart'tır; yani CRD'yi ve diğer her şeyi senin için otomatik kuran pakettir.</p>
