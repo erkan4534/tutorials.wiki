@@ -2410,8 +2410,7 @@ reclaimPolicy: Delete
 2. Otomatik Oluşturma: StatefulSet'i ayağa kaldırdığınızda, Kubernetes her bir Pod için (örneğin app-0, app-1) otomatik olarak benzersiz bir PVC oluşturur.
 3. Kalıcılık: Pod silinip tekrar oluşsa bile, aynı isimle (app-0) geri geldiği için Kubernetes onu eski PVC'si ile otomatik olarak tekrar eşleştirir. Veri kaybı yaşanmaz.
 
-
-## Kubernetes: Deployment vs. StatefulSet Karşılaştırması
+### Kubernetes: Deployment vs. StatefulSet Karşılaştırması
 
 | Özellik | Deployment (Stateless) | StatefulSet (Stateful) |
 | :--- | :--- | :--- |
