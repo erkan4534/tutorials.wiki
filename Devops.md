@@ -2419,6 +2419,5 @@ reclaimPolicy: Delete
 | **Ölçekleme** | Pod'lar aynı anda (**paralel**) başlar veya kapanır. | Pod'lar **sırayla** (0'dan başlayarak) açılır; kapanırken tersten (N'den 0'a) kapanır. |
 | **Kullanım Alanı** | Web sunucuları, API'lar. | Veritabanları (PostgreSQL, MongoDB), Kafka, Elasticsearch. |
 
-
-
-
+<p>StatefulSet bir Pod'u sildiğinizde, Kubernetes veri güvenliği için PVC'yi otomatik olarak silmez. Eğer veriyi tamamen temizlemek isterseniz, PVC'leri manuel olarak kubectl delete pvc ... komutuyla silmeniz gerekir.</p>
+<p>Kendi kümeni kurduğunda veritabanı gibi yapılar için StatefulSet, web arayüzleri için Deployment kullanman en sağlıklı yol olacaktır.</p>
