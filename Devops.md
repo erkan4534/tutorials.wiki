@@ -2442,7 +2442,7 @@ reclaimPolicy: Delete
 
 <p>Özetle Helm, Kubernetes üzerindeki uygulamalarını "kur, güncelle ve yönet" sürecini otomatize eden bir yardımcıdır.</p>
 
-<b>CRD</b>
+#### CRD
 
 <p>Genellikle Helm ile bir şeyler kurduğunda (örneğin Prometheus), o paket hem CRD'yi (yeni form türünü) hem de o formdan üretilmiş örnekleri beraber kurar. Bu yüzden kullanıcıya "hazır paket" gibi gelir.</p>
 
