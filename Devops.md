@@ -2421,3 +2421,18 @@ reclaimPolicy: Delete
 
 <p>StatefulSet bir Pod'u sildiğinizde, Kubernetes veri güvenliği için PVC'yi otomatik olarak silmez. Eğer veriyi tamamen temizlemek isterseniz, PVC'leri manuel olarak kubectl delete pvc ... komutuyla silmeniz gerekir.</p>
 <p>Kendi kümeni kurduğunda veritabanı gibi yapılar için StatefulSet, web arayüzleri için Deployment kullanman en sağlıklı yol olacaktır.</p>
+
+###
+
+<p>Windows'ta Chocolatey, Linux'ta apt veya yum varsa; Kubernetes için de uygulamaları tek tek YAML dosyalarıyla uğraşmadan kurmanı sağlayan araç Helm'dir.</p>
+
+<b>Neden Kullanılır?</b>
+ * Karmaşıklığı Azaltır: Bir uygulamayı kurmak için gereken Deployment, Service, Ingress gibi onlarca YAML dosyasını tek bir paket (Chart) haline getirir.
+
+ * Değişken Desteği: Aynı YAML dosyasını farklı ortamlar (Dev, Test, Prod) için özelleştirebilirsin.
+
+ * Versiyon Kontrolü: Uygulamayı güncellediğinde sorun çıkarsa tek bir komutla (helm rollback) eski sürüme geri dönebilirsin.
+
+ * Paylaşılabilirlik: Başkalarının hazırladığı hazır paketleri (örneğin bir komutla Nginx Ingress Controller veya MongoDB kurmak gibi) saniyeler içinde kümelene ekleyebilirsin
+
+<p>Özetle Helm, Kubernetes üzerindeki uygulamalarını "kur, güncelle ve yönet" sürecini otomatize eden bir yardımcıdır.</p>
