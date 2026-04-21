@@ -2422,6 +2422,11 @@ reclaimPolicy: Delete
 <p>StatefulSet bir Pod'u sildiğinizde, Kubernetes veri güvenliği için PVC'yi otomatik olarak silmez. Eğer veriyi tamamen temizlemek isterseniz, PVC'leri manuel olarak kubectl delete pvc ... komutuyla silmeniz gerekir.</p>
 <p>Kendi kümeni kurduğunda veritabanı gibi yapılar için StatefulSet, web arayüzleri için Deployment kullanman en sağlıklı yol olacaktır.</p>
 
+<b>StatefulSet Kullanım Alanları:</b>
+* Databases (MySQL, PostgreSQL, MongoDB)
+* Message queues (Kafka, RabbitMQ)
+* Distributed systems (Elasticsearch, Cassandra)
+
 ### Helm
 
 <p>Windows'ta Chocolatey, Linux'ta apt veya yum varsa; Kubernetes için de uygulamaları tek tek YAML dosyalarıyla uğraşmadan kurmanı sağlayan araç Helm'dir.</p>
