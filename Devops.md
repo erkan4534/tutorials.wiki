@@ -2400,7 +2400,25 @@ reclaimPolicy: Delete
 
 ## StatefulSets vs Deployments
 
+<p>StatefulSet'ler her bir Pod için otomatik olarak PVC (PersistentVolumeClaim) oluşturur.Bunu sağlayan mekanizmaya volumeClaimTemplates denir.</p>
 
+<b>StatefulSet ve Otomatik PVC Süreci</b>
+
+<p>Deployment'larda genellikle tüm Pod'lar aynı veriyi paylaştığı için tek bir PVC kullanılır. Ancak StatefulSet'lerde her Pod'un "kendine ait" bir verisi olması gerekir (örneğin bir veritabanının farklı node'ları gibi).</p>
+
+1. volumeClaimTemplates: StatefulSet YAML dosyasının içine bu bölümü eklersiniz.
+2. Otomatik Oluşturma: StatefulSet'i ayağa kaldırdığınızda, Kubernetes her bir Pod için (örneğin app-0, app-1) otomatik olarak benzersiz bir PVC oluşturur.
+3. Kalıcılık: Pod silinip tekrar oluşsa bile, aynı isimle (app-0) geri geldiği için Kubernetes onu eski PVC'si ile otomatik olarak tekrar eşleştirir. Veri kaybı yaşanmaz.
+
+
+## Kubernetes: Deployment vs. StatefulSet Karşılaştırması
+
+| Özellik | Deployment (Stateless) | StatefulSet (Stateful) |
+| :--- | :--- | :--- |
+| **Pod Kimliği** | `web-ax24j` gibi rastgele isimler. | `db-0`, `db-1` gibi sıralı ve kalıcı isimler. |
+| **PVC Davranışı** | Genellikle manuel oluşturulan tek bir PVC'yi tüm Pod'lar ortak kullanır. | **`volumeClaimTemplates`** ile her Pod'a özel PVC otomatik oluşturulur. |
+| **Ölçekleme** | Pod'lar aynı anda (**paralel**) başlar veya kapanır. | Pod'lar **sırayla** (0'dan başlayarak) açılır; kapanırken tersten (N'den 0'a) kapanır. |
+| **Kullanım Alanı** | Web sunucuları, API'lar. | Veritabanları (PostgreSQL, MongoDB), Kafka, Elasticsearch. |
 
 
 
