@@ -2397,3 +2397,11 @@ reclaimPolicy: Delete
 * Scalable storage management
 * Cloud provider integration
 * Per-application storage requirements
+
+## StatefulSets vs Deployments
+
+
+
+
+
+
