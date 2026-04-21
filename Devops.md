@@ -2453,3 +2453,7 @@ reclaimPolicy: Delete
 ```bash
 kubectl get crds
 ```
+
+```bash
+helm ls
+```
