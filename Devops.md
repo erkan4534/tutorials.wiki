@@ -2460,3 +2460,4 @@ helm ls
 
 https://artifacthub.io/
 
+https://hub.docker.com/u/bitnami
