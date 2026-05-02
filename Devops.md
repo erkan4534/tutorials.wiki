@@ -2461,3 +2461,7 @@ helm ls
 https://artifacthub.io/
 
 https://hub.docker.com/u/bitnami
+
+<b>Neovim (nvim)</b>
+
+https://neovim.io/doc/install/
