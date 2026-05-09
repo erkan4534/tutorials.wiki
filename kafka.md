@@ -30,3 +30,6 @@
 
 <img width="866" height="539" alt="image" src="https://github.com/user-attachments/assets/0f678dff-32bf-4ee9-8f9f-f99b3f52e343" />
 
+## Replication
+
+<img width="650" height="522" alt="image" src="https://github.com/user-attachments/assets/a1f65c80-ba38-4fa6-9a11-2d70866ba420" />
