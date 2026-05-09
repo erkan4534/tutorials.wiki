@@ -1,3 +1,3 @@
 
-<img width="2446" height="1186" alt="image" src="https://github.com/user-attachments/assets/e8d12a7e-e6ed-4d18-9554-2e035c2f0937" />
 
+<img width="2446" height="1186" alt="kafka_cluster" src="https://github.com/user-attachments/assets/1fff9815-852c-4c92-ab92-e46d05fef888" />
