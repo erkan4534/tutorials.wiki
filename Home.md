@@ -26,3 +26,5 @@
 
 [Python](https://github.com/erkan4534/tutorials/wiki/Python)
 
+[Kafka](https://github.com/erkan4534/tutorials/wiki/kafka)
+
