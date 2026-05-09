@@ -6,6 +6,10 @@
 
 <img width="1133" height="593" alt="image" src="https://github.com/user-attachments/assets/ea8fdd7f-a648-4bae-af37-fef89de81b6b" />
 
-## Topic
+## Topics
 
 <img width="872" height="386" alt="image" src="https://github.com/user-attachments/assets/9541368e-8048-4a8e-8acb-4b3943c99f39" />
+
+## Topics,Partitions and Segments
+
+<img width="1061" height="480" alt="image" src="https://github.com/user-attachments/assets/c0abe7c4-63f8-4411-8f03-a4fd4d8f9169" />
