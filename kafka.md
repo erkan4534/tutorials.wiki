@@ -37,3 +37,66 @@
 ## Replication
 
 <img width="650" height="522" alt="image" src="https://github.com/user-attachments/assets/a1f65c80-ba38-4fa6-9a11-2d70866ba420" />
+
+## single-node single-broker
+
+<img width="491" height="203" alt="image" src="https://github.com/user-attachments/assets/6acde79d-0434-464b-84c7-0c2e456642fc" />
+
+
+```yaml
+version: '3.1' # Docker Compose dosya formatı versiyonu.
+
+networks:
+  app-tier:    # Konteynerların birbirini görebilmesi için oluşturulan sanal ağın adı.
+    driver: bridge # Standart köprü sürücüsü (aynı makinedeki konteynerları bağlar).
+
+services:
+  kafka-0-s: # Kafka servisinin adı. Diğer konteynerlar buna bu isimle ulaşır.
+    image: public.ecr.aws/bitnami/kafka:3.7 # Kullanılan hazır yazılım paketi (AWS ECR üzerinden).
+    networks:
+      - app-tier # Bu servisi yukarıda tanımladığımız ağa dahil eder.
+    ports:
+      - "9092:9092" # [Bilgisayarın Portu] : [Konteyner İçindeki Port]. Dışarıdan erişim sağlar.
+    environment:
+      # KRaft Ayarları (Zookeeper gerektirmeyen modern Kafka modu)
+      - KAFKA_CFG_NODE_ID=0 # Küme içindeki benzersiz kimlik numarası.
+      - KAFKA_CFG_PROCESS_ROLES=controller,broker # Bu node hem yönetici (controller) hem veri taşıyıcı (broker).
+      - KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=0@kafka-0-s:9093 # Seçimlerde oy kullanacak yönetici adresi.
+      - KAFKA_KRAFT_CLUSTER_ID=abcdefghijklmnopqrstuv # Kümenin ortak benzersiz kimliği.
+      
+      # Listeners (Dinleyiciler)
+      - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093 # Kafka'nın hangi portları dinleyeceği.
+      # KRİTİK: Kafka'nın istemcilere (UI gibi) "bana şu adresten ulaş" dediği adres:
+      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka-0-s:9092 
+      
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT # Portların hangi güvenlik protokolünü (şifresiz) kullanacağı.
+      - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER # Yönetim trafiği için kullanılacak kanalın adı.
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=PLAINTEXT # Broker'ların kendi aralarındaki iletişim kanalı.
+      - ALLOW_PLAINTEXT_LISTENER=yes # Şifresiz bağlantıya izin ver (Geliştirme ortamı için).
+
+    volumes:
+      - kafka_0_data_s:/bitnami/kafka # Verilerin konteyner silinse bile kaybolmaması için bilgisayara kaydedildiği yer.
+
+  kafka-ui-s: # Kafka'yı görsel olarak yönetebileceğin web arayüzü servisi.
+    image: "provectuslabs/kafka-ui:latest"
+    networks:
+      - app-tier
+    container_name: "kafka-ui-s"
+    ports:
+      - "8080:8080" # Tarayıcıdan http://localhost:8080 ile girmemizi sağlar.
+    restart: "always" # Hata alıp kapanırsa otomatik olarak yeniden başlatır.
+    environment:
+      - DYNAMIC_CONFIG_ENABLED=true # Arayüz üzerinden bazı ayarların değiştirilmesine izin verir.
+      - KAFKA_CLUSTERS_0_NAME=wizard_test # Arayüzde görünecek küme ismi.
+      # KRİTİK: UI'ın Kafka'ya gitmek için kullanacağı adres (Docker ağındaki isim):
+      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=192.168.1.2:9092 
+    depends_on:
+      - kafka-0-s # Kafka açılmadan UI açılmaya çalışmasın (sıralama belirler).
+
+volumes:
+  kafka_0_data_s: # Kalıcı veriler için oluşturulan disk alanı tanımı.
+    driver: local
+```
+
+
+
