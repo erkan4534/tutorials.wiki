@@ -8,6 +8,8 @@
 
 ## Topics
 
+<p>Topic bir görevdir.</p>
+
 <img width="872" height="386" alt="image" src="https://github.com/user-attachments/assets/9541368e-8048-4a8e-8acb-4b3943c99f39" />
 
 ## Topics,Partitions and Segments
