@@ -26,5 +26,7 @@
 
 ## Data Elements
 
+<p>Topic yapısı aşağıdaki gibidir:</p>
+
 <img width="866" height="539" alt="image" src="https://github.com/user-attachments/assets/0f678dff-32bf-4ee9-8f9f-f99b3f52e343" />
 
