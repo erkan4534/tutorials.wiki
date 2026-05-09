@@ -14,4 +14,6 @@
 
 ## Topics,Partitions and Segments
 
+<p>Broker'lar dan biri göçse bile topic'lerin partition'larının replica'ları diğer broker'lar var.Dolayısıylar bir broker göçse bile veri kaybı olmaz.</p>
+
 <img width="1061" height="480" alt="image" src="https://github.com/user-attachments/assets/c0abe7c4-63f8-4411-8f03-a4fd4d8f9169" />
