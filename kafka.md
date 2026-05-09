@@ -20,7 +20,7 @@
 
 ## How write the log
 
-<p>Bir topic gönderilince topic kafka stream de sıraya koyulur.Görseldeki events dediğimiz yapı bir event'dir.</p>
+<p>Bir topic gönderilince topic kafka stream de sıraya koyulur.Görseldeki events dediğimiz yapı topic'dir.</p>
 
 <img width="1059" height="263" alt="image" src="https://github.com/user-attachments/assets/2d2736d2-b6db-4b7d-b70d-b839b59e2256" />
 
