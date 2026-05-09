@@ -89,7 +89,7 @@ services:
       - DYNAMIC_CONFIG_ENABLED=true # Arayüz üzerinden bazı ayarların değiştirilmesine izin verir.
       - KAFKA_CLUSTERS_0_NAME=wizard_test # Arayüzde görünecek küme ismi.
       # KRİTİK: UI'ın Kafka'ya gitmek için kullanacağı adres (Docker ağındaki isim):
-      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=192.168.1.2:9092 
+      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=kafka-0-s:9092 
     depends_on:
       - kafka-0-s # Kafka açılmadan UI açılmaya çalışmasın (sıralama belirler).
 
