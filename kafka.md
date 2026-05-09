@@ -17,3 +17,8 @@
 <p>Broker'lar dan biri göçse bile topic'lerin partition'larının replica'ları diğer broker'lar var.Dolayısıylar bir broker göçse bile veri kaybı olmaz.</p>
 
 <img width="1061" height="480" alt="image" src="https://github.com/user-attachments/assets/c0abe7c4-63f8-4411-8f03-a4fd4d8f9169" />
+
+## How write the log
+
+<img width="1059" height="263" alt="image" src="https://github.com/user-attachments/assets/2d2736d2-b6db-4b7d-b70d-b839b59e2256" />
+
