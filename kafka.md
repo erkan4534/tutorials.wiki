@@ -98,5 +98,8 @@ volumes:
     driver: local
 ```
 
+## Multi Node Zookeeper
+
+<img width="500" height="214" alt="image" src="https://github.com/user-attachments/assets/1b8eab22-1803-4941-aa53-e8e70905a93c" />
 
 
