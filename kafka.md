@@ -214,7 +214,7 @@ volumes:
 
 ### Multi Node yaml açıklaması aşağıdaki gibidir:
 
-1. Ağ ve Zookeeper Yapılandırması
+<b>1. Ağ ve Zookeeper Yapılandırması</b>
 
 ```yaml
 networks:
@@ -233,7 +233,7 @@ services:
       - ALLOW_ANONYMOUS_LOGIN=yes # Şifresiz bağlantıya izin ver (Geliştirme için)
 ```
 
-2. Kafka Broker Yapılandırması (Örnek: kafka-0-z)
+<b>2. Kafka Broker Yapılandırması (Örnek: kafka-0-z)</b>
 
 <p>İki broker da (1 ve 2) aynı mantıkla çalışır, sadece portları ve ID'leri farklıdır.</p>
 
@@ -261,7 +261,7 @@ kafka-0-z:
       - kafka_0_data_z:/bitnami/kafka # Verilerin kalıcı olması için bilgisayara bağlanan klasör
 ```
 
-3. Yönetim Arayüzü (Kafka UI)
+<b>3. Yönetim Arayüzü (Kafka UI)</b>
 
 ```yaml
 kafka-ui-z:
@@ -283,7 +283,7 @@ kafka-ui-z:
       - kafka-2-z
 ```
 
-4. Veri Saklama Alanları (Volumes)
+<b>4. Veri Saklama Alanları (Volumes)</b>
 
 ```yaml
 volumes:
