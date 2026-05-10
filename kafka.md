@@ -558,3 +558,7 @@ volumes:
 * Broker 104, ya ağ sorunları nedeniyle çok yavaşlamıştır ya da tamamen çökmüştür.
 * <b>Kritik Bilgi:</b> acks=all modunda Leader, sadece ISR listesindeki (yani sağlıklı ve güncel) takipçileri bekler. Broker 104 senkronizasyon dışı kaldığı için sistem onun onayını beklemeden süreci tamamlar.
 
+## Delivery Guarantees
+
+
+
