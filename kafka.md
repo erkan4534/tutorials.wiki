@@ -551,5 +551,10 @@ volumes:
 
 <p>Leader, tüm In-Sync Replicas (ISR) yani sağlıklı kopyalardan onay geldikten sonra Producer A'ya işlemin tamamen başarılı olduğuna dair son ack (onay) mesajını döner. Artık mesaj kalıcı olarak sisteme işlenmiş sayılır.</p>
 
+<b>Özel Durum: Out of Sync Replica (Broker 104)</b>
 
+Şemanın en altında görülen Broker 104, "out of sync" (senkronizasyon dışı) olarak işaretlenmiştir. Bunun anlamı şudur:
+
+* Broker 104, ya ağ sorunları nedeniyle çok yavaşlamıştır ya da tamamen çökmüştür.
+* <b>Kritik Bilgi:</b> acks=all modunda Leader, sadece ISR listesindeki (yani sağlıklı ve güncel) takipçileri bekler. Broker 104 senkronizasyon dışı kaldığı için sistem onun onayını beklemeden süreci tamamlar.
 
