@@ -40,8 +40,7 @@
 
 ## single-node single-broker
 
-<img width="491" height="203" alt="image" src="https://github.com/user-attachments/assets/6acde79d-0434-464b-84c7-0c2e456642fc" />
-
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/94d93f0e-70de-4b1a-a5f9-b63d4dbcfa8a" />
 
 ```yaml
 version: '3.1' # Docker Compose dosya formatı versiyonu.
