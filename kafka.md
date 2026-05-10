@@ -511,3 +511,6 @@ volumes:
    * Başarılı: Onay (ACK) alınır.
    * Başarısız: Hata geçiciyse yeniden deneme (Retry) yapılır, kalıcıysa istisna (Exception) fırlatılır.
 
+## Producer Guarantees
+
+<img width="896" height="425" alt="image" src="https://github.com/user-attachments/assets/605d2425-932b-4276-8948-ed369857fef5" />
