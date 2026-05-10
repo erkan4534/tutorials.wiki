@@ -212,7 +212,7 @@ volumes:
     driver: local
 ```
 
-### Multi Node yaml açıklaması aşağıdaki gibidir:
+### Multi Node Zookeeper yaml açıklaması aşağıdaki gibidir:
 
 <b>1. Ağ ve Zookeeper Yapılandırması</b>
 
@@ -400,4 +400,4 @@ volumes:
   kafka_2_data:
     driver: local
 ```
-
+### Multi Node KRaft yaml açıklaması aşağıdaki gibidir:
