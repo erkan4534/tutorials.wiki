@@ -406,8 +406,8 @@ volumes:
 
 ```yaml
 networks:
-  app-tier:          # Servislerin birbirini DNS isimleriyle (kafka-0 vb.) bulmasını sağlar.
-    driver: bridge   # Docker'ın standart sanal ağ sürücüsü.
+  app-tier:    # Servislerin birbiriyle konuşabilmesi için oluşturulan özel sanal ağ
+    driver: bridge
 ```
 
 <b>2. Kafka Broker Servisleri (Örnek: kafka-0)</b>
@@ -416,63 +416,62 @@ networks:
 
 ```yaml
 kafka-0:
-    image: public.ecr.aws/bitnami/kafka:3.7
+    image: public.ecr.aws/bitnami/kafka:3.7 # Bitnami tarafından sağlanan güncel Kafka imajı
     networks:
-      - app-tier
+      - app-tier # Bu servisi oluşturduğumuz sanal ağa dahil et
     ports:
-      - "9092:9092"   # BİLGİSAYARININ 9092 portunu bu konteynerin 9092'sine bağlar.             
+      - "9092:9092" # Dış Dünya Portu : Konteyner İç Portu (Host üzerinden erişim için)
     environment:
-      # --- KRaft Ayarları (Zookeeper Yerine Geçen Kısım) ---
-      - KAFKA_CFG_NODE_ID=0                          # Broker'ın küme içindeki benzersiz ID'si.
-      - KAFKA_CFG_PROCESS_ROLES=controller,broker    # Bu cihaz hem veri taşır (broker) hem de yönetir (controller).
-      - KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=0@kafka-0:9093,1@kafka-1:9093,2@kafka-2:9093 
-                                                     # Yönetici oylamasına katılacak tüm broker'ların listesi.
-      - KAFKA_KRAFT_CLUSTER_ID=abcdefghijklmnopqrstuv # Kümenin kimliği (Tüm brokerlarda aynı olmalı).
-
-      # --- Dinleyiciler ve Adresleme ---
-      - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093 # Hangi portlardan hangi tip trafik dinlenecek.
-      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://192.168.1.2:9092 
-                      # İstemciye (koduna) verilen "Bana buradan ulaş" kartviziti.
-
-      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT # Güvenlik protokol eşlemesi.
-      - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER # Yönetim trafiği için hangi dinleyici ismi kullanılacak.
-      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=PLAINTEXT # Broker'lar kendi aralarında hangi kanaldan konuşacak.
-
-      # --- Kümeleme Veri Güvenliği ---
-      - KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR=3 # Veri kopyasının kaç farklı broker'da saklanacağı.
-      - KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=3 # İşlem kayıtlarının yedek sayısı.
-      - KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR=2  # Sağlıklı çalışma için en az kaç broker hayatta olmalı.
+      # --- KRaft (Yönetim) Ayarları ---
+      - KAFKA_CFG_NODE_ID=0 # Bu broker'ın cluster içindeki benzersiz numarası
+      - KAFKA_CFG_PROCESS_ROLES=controller,broker # Bu düğüm hem veri taşır (broker) hem de yönetici (controller) adayıdır
+      - KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=0@kafka-0:9093,1@kafka-1:9093,2@kafka-2:9093 # Yönetici seçimi için oy verecek tüm düğümlerin listesi
+      - KAFKA_KRAFT_CLUSTER_ID=abcdefghijklmnopqrstuv # Cluster'ın kimlik kartı (tüm brokerlarda aynı olmalı)
+      
+      # --- Bağlantı ve Listener Ayarları ---
+      - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093 # Kafka'nın içeride hangi portları dinleyeceği (9092 veri, 9093 yönetim)
+      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka-0:9092 # Diğer istemcilere (UI vb.) kendini tanıttığı adres
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT # Protokollerin güvenlik eşleşmesi (Şifresiz bağlantı)
+      - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER # Yönetim trafiği için hangi listener'ın kullanılacağı
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=PLAINTEXT # Brokerların kendi arasında veri alışverişi yapacağı kanal
+      
+      # --- Cluster Sağlığı ve Veri Güvenliği ---
+      - KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR=3 # Tüketici ofsetlerinin kaç kopyasının tutulacağı (3 node olduğu için 3 ideal)
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=3 # İşlem loglarının yedekleme sayısı
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR=2 # Bir verinin güvenli sayılması için en az 2 broker'ın onayı şart
     volumes:
-      - kafka_0_data:/bitnami/kafka # Verilerin konteyner silinse bile kalması için diske bağlama.
+      - kafka_0_data:/bitnami/kafka # Verilerin kalıcı olması için diske bağlanan bölüm
 ```
 
 <b>3. Yönetim Paneli (Kafka UI)</b>
 
 ```yaml
 kafka-ui:
-    image: "provectuslabs/kafka-ui:latest"
+    image: "provectuslabs/kafka-ui:latest" # Kafka cluster'ını izlemek için görsel arayüz
     networks:
       - app-tier
     container_name: "kafka-ui"
     ports:
-      - "8080:8080"  # Tarayıcıdan http://localhost:8080 ile erişim sağlar.
-    restart: "always"
+      - "8080:8080" # Tarayıcıdan http://localhost:8080 ile erişim sağlar
+    restart: "always" # Hata olursa konteyneri otomatik yeniden başlat
     environment:
-      - DYNAMIC_CONFIG_ENABLED=true
-      - KAFKA_CLUSTERS_0_NAME=wizard_test
-      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=kafka-0:9092 # UI'ın kümeye giriş yapacağı ilk adres.
-    depends_on:      # Kafka'lar açılmadan UI'ı başlatma.
+      - DYNAMIC_CONFIG_ENABLED=true # Arayüz üzerinden dinamik ayar yapabilmeyi açar
+      - KAFKA_CLUSTERS_0_NAME=wizard_test # UI üzerinde görünecek cluster ismi
+      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=kafka-0:9092,kafka-1:9092,kafka-2:9092 # UI'ın bağlanacağı broker listesi
+    depends_on:
       - kafka-0
       - kafka-1
-      - kafka-2
+      - kafka-2 # Kafka brokerları hazır olmadan UI'ı başlatma
 ```
 
 <b>4. Veri Depolama Alanları (Volumes)</b>
 
 ```yaml
 volumes:
-  kafka_0_data: # Bilgisayarında oluşturulan sanal disk alanlarıdır.
-  kafka_1_data: # Mesajların fiziksel olarak burada saklanır.
-  kafka_2_data:
+  kafka_0_data: # kafka-0 için ayrılmış fiziksel disk alanı
+    driver: local
+  kafka_1_data: # kafka-1 için ayrılmış fiziksel disk alanı
+    driver: local
+  kafka_2_data: # kafka-2 için ayrılmış fiziksel disk alanı
     driver: local
 ```
