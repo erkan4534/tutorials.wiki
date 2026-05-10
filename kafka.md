@@ -482,37 +482,32 @@ volumes:
 
 <b>Kafka Producer Gönderim Süreci</b>
 
-1.  Producer Record (Mesaj Oluşturma)
+<b>1.  Producer Record (Mesaj Oluşturma)</b>
 
     Mesaj; Topic, Partition (opsiyonel), Key (opsiyonel) ve Value bileşenlerinden oluşur.
 
-2.  Serializer (Serileştirme)
+<b>2.  Serializer (Serileştirme)</b>
 
-    Mesajın içeriği (Key ve Value), ağ üzerinden taşınabilmesi için Byte dizilerine dönüştürülür.
+   * Mesajın içeriği (Key ve Value), ağ üzerinden taşınabilmesi için Byte dizilerine dönüştürülür.
 
-3.  Partitioner (Bölümlendirme)
+<b>3.  Partitioner (Bölümlendirme)</b>
 
-    Partition belirtilmişse: Mesaj doğrudan o bölüme gider.
+   * Partition belirtilmişse: Mesaj doğrudan o bölüme gider.
+   * Key varsa: Key hash'lenerek ilgili bölüme yönlendirilir.
+   * Hiçbiri yoksa: Yük dengeleme (Sticky Partitioning) ile otomatik seçilir.
+   * Not: Partition belirtilmişse Key zorunlu değildir.
 
-    Key varsa: Key hash'lenerek ilgili bölüme yönlendirilir.
+<b>4.  Record Accumulator & Batching (Gruplama)</b>
 
-    Hiçbiri yoksa: Yük dengeleme (Sticky Partitioning) ile otomatik seçilir.
+    * Mesajlar hemen gönderilmez; Topic ve Partition bazlı kuyruklarda bekletilir.
+    * Yüksek performans için mesajlar Batch (grup) haline getirilir.
 
-    Not: Partition belirtilmişse Key zorunlu değildir.
+<b>5.  Sender Thread & Broker</b>
 
-4.  Record Accumulator & Batching (Gruplama)
+    * Hazır olan gruplar arka planda çalışan bir thread ile Kafka Broker'larına iletilir.
 
-    Mesajlar hemen gönderilmez; Topic ve Partition bazlı kuyruklarda bekletilir.
+<b>6.  Sonuç ve Hata Yönetimi</b>
 
-    Yüksek performans için mesajlar Batch (grup) haline getirilir.
-
-5.  Sender Thread & Broker
-
-    Hazır olan gruplar arka planda çalışan bir thread ile Kafka Broker'larına iletilir.
-
-6.  Sonuç ve Hata Yönetimi
-
-    Başarılı: Onay (ACK) alınır.
-
-    Başarısız: Hata geçiciyse yeniden deneme (Retry) yapılır, kalıcıysa istisna (Exception) fırlatılır.
+   * Başarılı: Onay (ACK) alınır.
+   * Başarısız: Hata geçiciyse yeniden deneme (Retry) yapılır, kalıcıysa istisna (Exception) fırlatılır.
 
