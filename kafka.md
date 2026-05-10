@@ -478,4 +478,5 @@ volumes:
 
 ## Producer Design
 
+<img width="874" height="440" alt="image" src="https://github.com/user-attachments/assets/5e1b03d4-d816-46cb-a6f1-6e2e7c360fb3" />
 
