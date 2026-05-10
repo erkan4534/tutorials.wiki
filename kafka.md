@@ -488,8 +488,8 @@ volumes:
 
 3. <b>Partitioner (Bölümlendirme):</b> Eğer Partition manuel verilmişse mesaj direkt oraya gider.
 
-  *  Verilmemiş ama Key varsa, hash algoritmasıyla bölüm seçilir.
-  *  Hiçbiri yoksa otomatik yük dengeleme yapılır.
+   *  Verilmemiş ama Key varsa, hash algoritmasıyla bölüm seçilir.
+   *  Hiçbiri yoksa otomatik yük dengeleme yapılır.
 
 4. <b>Record Accumulator & Batching (Gruplama):</b> Mesajlar hemen gönderilmek yerine performans için belirli bir boyuta ulaşana kadar kuyruklarda gruplanır.
 
