@@ -331,7 +331,7 @@ services:
     networks:
       - app-tier
     ports:
-      - "9092"
+      - "9094:9092"
     environment:
       # KRaft settings
       - KAFKA_CFG_NODE_ID=1
@@ -355,7 +355,7 @@ services:
     networks:
       - app-tier
     ports:
-      - "9092"
+      - "9095:9092"
     environment:
       # KRaft settings
       - KAFKA_CFG_NODE_ID=2
