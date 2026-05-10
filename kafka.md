@@ -531,7 +531,25 @@ volumes:
 
 <img width="569" height="179" alt="image" src="https://github.com/user-attachments/assets/6979fe3f-4545-4973-b004-e2505e2d9346" />
 
+<p>Kafka'nın en yüksek veri güvenliği seviyesi olan acks=all (veya -1) modunun çalışma mantığını adım adım gösterir. Bu ayar, verinin kaybolmamasını garanti altına almak için tasarlanmıştır.</p>
 
+<b><u>İşte numaralandırılmış adımlara göre açıklama:</u></b>
+
+<b>1. Mesajın Gönderilmesi (Adım 1)</b>
+
+<p>Producer A, mesajı partition'ın Leader'ı olan Broker 101'e gönderir. Leader veriyi teslim alır ve kendi yerel diskine yazar. Ancak bu aşamada henüz iş bitmemiştir; Producer'a onay gönderilmez.</p>
+
+<b>2. Verinin Çoğaltılması (Adım 2)</b>
+
+<p>Leader (Broker 101), kendisine gelen bu veriyi senkronize durumda olan Follower (takipçi) broker'lara (Broker 102 ve Broker 103) iletir. Onların da bu veriyi kendi disklerine yazması beklenir.</p>
+
+<b>3. Follower Onayı (Adım 3)</b>
+
+<p>Broker 102 ve Broker 103, veriyi başarıyla kopyalayıp kaydettikten sonra Leader'a "Veriyi aldım ve sakladım" onayı gönderirler.</p>
+
+<b>4. Nihai Onay (Adım 4)</b>
+
+<p>Leader, tüm In-Sync Replicas (ISR) yani sağlıklı kopyalardan onay geldikten sonra Producer A'ya işlemin tamamen başarılı olduğuna dair son ack (onay) mesajını döner. Artık mesaj kalıcı olarak sisteme işlenmiş sayılır.</p>
 
 
 
