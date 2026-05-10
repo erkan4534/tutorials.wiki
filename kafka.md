@@ -562,5 +562,26 @@ volumes:
 
 <img width="1085" height="375" alt="image" src="https://github.com/user-attachments/assets/932e72a9-daa4-466a-a44f-ad777c19e399" />
 
+<b>1. At Most Once (En Fazla Bir Kere)</b>
 
+<p>Şemada görüldüğü gibi, girişten 1, 2, 3 ve 4 numaralı mesajlar giriyor ancak çıktı kısmında 3 numara kaybolmuş.</p>
 
+* Mantık: Mesaj gönderilir ve "ulaştı mı?" diye bakılmaz. Hata olursa tekrar denenmez.
+* Sonuç: Veri kaybı yaşanabilir (Data Loss), ancak verinin asla mükerrer (duplicate) gelmeyeceği garantidir.
+* Kullanım Alanı: Verinin çok hızlı akması gereken ve bazı parçaların kaybının kritik olmadığı durumlar (Örn: Canlı video yayını, saniyelik sensör verileri).
+
+<b>2. At Least Once (En Az Bir Kere)</b>
+
+<p>Şemada 2 ve 4 numaralı mesajların ikişer kez (mükerrer) geldiği görülüyor.</p>
+
+* Mantık: Mesaj gönderilir, eğer onay (ack) gelmezse sistem mesajı tekrar gönderir. Mesaj aslında karşıya ulaşmış olsa bile onay mesajı yolda kaybolursa, sistem mesajı bir kez daha gönderir.
+* Sonuç: Veri kaybı olmaz ancak kopya veri (Duplicate Data) oluşabilir. Tüketici (Consumer) tarafında bu durumun yönetilmesi (idempotency) gerekir.
+* Kullanım Alanı: En yaygın modeldir. Veri kaybının kabul edilemediği çoğu iş uygulamasında kullanılır.
+
+<b>3. Exactly Once (Tam Olarak Bir Kere)</b>
+
+<p>Şemada görüldüğü gibi, giriş neyse çıkış da odur; eksik yok, fazla yok.</p>
+
+* Mantık: En zor ve gelişmiş olanıdır. Kafka'nın "Transaction" (İşlem) özelliğini kullanarak hem mesajın kaybolmamasını hem de hata anında tekrarların temizlenerek sisteme sadece tek bir kopyanın işlenmesini sağlar.
+* Sonuç: Veri kaybı yok, mükerrer veri yok. Sistem sanki tek bir makineymiş gibi kusursuz çalışır.
+* Kullanım Alanı: Bankacılık sistemleri, finansal raporlama ve hata payının sıfır olması gereken kritik veri işleme süreçleri.
