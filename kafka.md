@@ -475,3 +475,7 @@ volumes:
   kafka_2_data: # kafka-2 için ayrılmış fiziksel disk alanı
     driver: local
 ```
+
+## Producer Design
+
+
