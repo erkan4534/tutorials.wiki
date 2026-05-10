@@ -482,18 +482,26 @@ volumes:
 
 <b>Kafka Producer Gönderim Süreci</b>
 
-1. <b>Producer Record (Mesaj Oluşturma):</b> Süreç; Topic, Partition (isteğe bağlı), Key (isteğe bağlı) ve Value (veri) içeren bir kayıt oluşturulmasıyla başlar.
+1.  Producer Record (Mesaj Oluşturma)
+    Mesaj; Topic, Partition (opsiyonel), Key (opsiyonel) ve Value bileşenlerinden oluşur.
 
-2. <b>Serializer (Serileştirme):</b> Veriler ağ üzerinden iletilebilmesi için byte dizilerine dönüştürülür.
+2.  Serializer (Serileştirme)
+    Mesajın içeriği (Key ve Value), ağ üzerinden taşınabilmesi için Byte dizilerine dönüştürülür.
 
-3. <b>Partitioner (Bölümlendirme):</b> Eğer Partition manuel verilmişse mesaj direkt oraya gider.
+3.  Partitioner (Bölümlendirme)
+    Partition belirtilmişse: Mesaj doğrudan o bölüme gider.
+    Key varsa: Key hash'lenerek ilgili bölüme yönlendirilir.
+    Hiçbiri yoksa: Yük dengeleme (Sticky Partitioning) ile otomatik seçilir.
+    Not: Partition belirtilmişse Key zorunlu değildir.
 
-   *  Verilmemiş ama Key varsa, hash algoritmasıyla bölüm seçilir.
-   *  Hiçbiri yoksa otomatik yük dengeleme yapılır.
+4.  Record Accumulator & Batching (Gruplama)
+    Mesajlar hemen gönderilmez; Topic ve Partition bazlı kuyruklarda bekletilir.
+    Yüksek performans için mesajlar Batch (grup) haline getirilir.
 
-4. <b>Record Accumulator & Batching (Gruplama):</b> Mesajlar hemen gönderilmek yerine performans için belirli bir boyuta ulaşana kadar kuyruklarda gruplanır.
+5.  Sender Thread & Broker
+    Hazır olan gruplar arka planda çalışan bir thread ile Kafka Broker'larına iletilir.
 
-5. <b>Sender Thread & Broker:</b> Arka plandaki bir iş parçacığı (thread), hazırlanan bu paketleri Kafka Broker'larına iletir.
-
-6. <b>Hata Yönetimi:</b> Gönderim başarılıysa onay alınır; başarısızsa geçici hatalar için otomatik yeniden deneme (Retry) yapılır.
+6.  Sonuç ve Hata Yönetimi
+    Başarılı: Onay (ACK) alınır.
+    Başarısız: Hata geçiciyse yeniden deneme (Retry) yapılır, kalıcıysa istisna (Exception) fırlatılır.
 
