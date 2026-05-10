@@ -483,25 +483,36 @@ volumes:
 <b>Kafka Producer Gönderim Süreci</b>
 
 1.  Producer Record (Mesaj Oluşturma)
+
     Mesaj; Topic, Partition (opsiyonel), Key (opsiyonel) ve Value bileşenlerinden oluşur.
 
 2.  Serializer (Serileştirme)
+
     Mesajın içeriği (Key ve Value), ağ üzerinden taşınabilmesi için Byte dizilerine dönüştürülür.
 
 3.  Partitioner (Bölümlendirme)
+
     Partition belirtilmişse: Mesaj doğrudan o bölüme gider.
+
     Key varsa: Key hash'lenerek ilgili bölüme yönlendirilir.
+
     Hiçbiri yoksa: Yük dengeleme (Sticky Partitioning) ile otomatik seçilir.
+
     Not: Partition belirtilmişse Key zorunlu değildir.
 
 4.  Record Accumulator & Batching (Gruplama)
+
     Mesajlar hemen gönderilmez; Topic ve Partition bazlı kuyruklarda bekletilir.
+
     Yüksek performans için mesajlar Batch (grup) haline getirilir.
 
 5.  Sender Thread & Broker
+
     Hazır olan gruplar arka planda çalışan bir thread ile Kafka Broker'larına iletilir.
 
 6.  Sonuç ve Hata Yönetimi
+
     Başarılı: Onay (ACK) alınır.
+
     Başarısız: Hata geçiciyse yeniden deneme (Retry) yapılır, kalıcıysa istisna (Exception) fırlatılır.
 
