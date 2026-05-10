@@ -480,7 +480,7 @@ volumes:
 
 <img width="874" height="440" alt="image" src="https://github.com/user-attachments/assets/5e1b03d4-d816-46cb-a6f1-6e2e7c360fb3" />
 
-<b>Kafka Producer Gönderim Süreci</b>
+<b><u>Kafka Producer Gönderim Süreci</u></b>
 
 <b>1.Producer Record (Mesaj Oluşturma)</b>
 
@@ -499,12 +499,12 @@ volumes:
 
 <b>4.Record Accumulator & Batching (Gruplama)</b>
 
-    * Mesajlar hemen gönderilmez; Topic ve Partition bazlı kuyruklarda bekletilir.
-    * Yüksek performans için mesajlar Batch (grup) haline getirilir.
+   * Mesajlar hemen gönderilmez; Topic ve Partition bazlı kuyruklarda bekletilir.
+   * Yüksek performans için mesajlar Batch (grup) haline getirilir.
 
 <b>5.Sender Thread & Broker</b>
 
-    * Hazır olan gruplar arka planda çalışan bir thread ile Kafka Broker'larına iletilir.
+   * Hazır olan gruplar arka planda çalışan bir thread ile Kafka Broker'larına iletilir.
 
 <b>6.Sonuç ve Hata Yönetimi</b>
 
