@@ -515,17 +515,22 @@ volumes:
 
 <img width="896" height="425" alt="image" src="https://github.com/user-attachments/assets/605d2425-932b-4276-8948-ed369857fef5" />
 
-<b>1. Üst Panel: acks=0 (NONE)</b>
+<b>1. Senaryo: acks=0 (NONE)</b>
 
 * İşlem: Producer mesajı yazar ve Broker'dan (Leader) hiçbir yanıt beklemez.
 * Hız: En hızlı yöntemdir çünkü onay mekanizması için zaman kaybedilmez.
 * Güvenlik: En riskli yöntemdir. Eğer mesaj yolda kaybolursa veya Broker o anda çökerse, Producer'ın bundan haberi olmaz ve veri kaybı yaşanır.
 
-<b>2. Alt Panel: acks=1 (LEADER)</b>
+<b>2. Senaryo: acks=1 (LEADER)</b>
 
 * İşlem: Producer mesajı yazar (1). Mesaj, Leader Broker tarafından teslim alındığında ve diske yazıldığında Producer'a bir "ack" (onay) döner (2).
 * Hız: Orta seviyededir. Sadece tek bir Broker'ın yazma işlemini tamamlaması beklenir.
 * Güvenlik: acks=0'dan daha güvenlidir ancak tam garanti sunmaz. Eğer Leader onay verdikten hemen sonra ama veriyi follower (takipçi) broker'lara kopyalayamadan çökerse, veri yine kaybolabilir.
+
+<b>3. Senaryo: acks=all (veya -1)</b>
+
+<img width="569" height="179" alt="image" src="https://github.com/user-attachments/assets/6979fe3f-4545-4973-b004-e2505e2d9346" />
+
 
 
 
