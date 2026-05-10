@@ -101,4 +101,196 @@ volumes:
 
 <img width="500" height="214" alt="image" src="https://github.com/user-attachments/assets/1b8eab22-1803-4941-aa53-e8e70905a93c" />
 
+```yaml
+version: '3.1'
+
+networks:
+  app-tier:
+    driver: bridge
+
+services:
+  zookeeper:
+    domainname: "zookeeper"
+    container_name: "zookeeper"
+    image: dhi.io/zookeeper:3-jre23
+    networks:
+      - app-tier
+    ports:
+      - "2181:2181"
+    environment:
+      - ALLOW_ANONYMOUS_LOGIN=yes
+
+  kafka-0-z:
+    image: public.ecr.aws/bitnami/kafka:3.7
+    networks:
+      - app-tier
+    ports:
+      - "9092:9092"
+      - "9093:9093"
+    environment:
+      - KAFKA_BROKER_ID=0
+      - KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_CFG_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_CFG_LISTENERS=INSIDE://:9092,OUTSIDE://:9093
+      - KAFKA_CFG_ADVERTISED_LISTENERS=INSIDE://kafka-0-z:9092,OUTSIDE://192.168.1.2:9093
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=INSIDE:PLAINTEXT,OUTSIDE:PLAINTEXT
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=INSIDE
+      - ALLOW_PLAINTEXT_LISTENER=yes
+      - KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR=3
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=3
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR=2
+    volumes:
+      - kafka_0_data_z:/bitnami/kafka
+
+  kafka-1-z:
+    image: public.ecr.aws/bitnami/kafka:3.7
+    networks:
+      - app-tier
+    ports:
+      - "9094:9092"
+      - "9095:9093"
+    environment:
+      - KAFKA_BROKER_ID=1
+      - KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_CFG_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_CFG_LISTENERS=INSIDE://:9092,OUTSIDE://:9093
+      - KAFKA_CFG_ADVERTISED_LISTENERS=INSIDE://kafka-1-z:9092,OUTSIDE://192.168.1.2:9095
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=INSIDE:PLAINTEXT,OUTSIDE:PLAINTEXT
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=INSIDE
+      - ALLOW_PLAINTEXT_LISTENER=yes
+      - KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR=3
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=3
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR=2
+    volumes:
+      - kafka_1_data_z:/bitnami/kafka
+
+  kafka-2-z:
+    image: public.ecr.aws/bitnami/kafka:3.7
+    networks:
+      - app-tier
+    ports:
+      - "9096:9092"
+      - "9097:9093"
+    environment:
+      - KAFKA_BROKER_ID=2
+      - KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_CFG_ZOOKEEPER_CONNECT=zookeeper:2181
+      - KAFKA_CFG_LISTENERS=INSIDE://:9092,OUTSIDE://:9093
+      - KAFKA_CFG_ADVERTISED_LISTENERS=INSIDE://kafka-2-z:9092,OUTSIDE://192.168.1.2:9097
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=INSIDE:PLAINTEXT,OUTSIDE:PLAINTEXT
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=INSIDE
+      - ALLOW_PLAINTEXT_LISTENER=yes
+      - KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR=3
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=3
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR=2
+    volumes:
+      - kafka_2_data_z:/bitnami/kafka
+
+  kafka-ui-z:
+    image: "provectuslabs/kafka-ui:latest"
+    networks:
+      - app-tier
+    container_name: "kafka-ui-z"
+    ports:
+      - "8080:8080"
+    restart: "always"
+    environment:
+      - DYNAMIC_CONFIG_ENABLED=true
+      - KAFKA_CLUSTERS_0_NAME=wizard_test
+      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=kafka-0-z:9092,kafka-1-z:9092,kafka-2-z:9092
+    depends_on:
+      - kafka-0-z
+      - kafka-1-z
+      - kafka-2-z
+
+volumes:
+  kafka_0_data_z:
+    driver: local
+  kafka_1_data_z:
+    driver: local
+  kafka_2_data_z:
+    driver: local
+```
+
+### Multi Node yaml açıklaması aşağıdaki gibidir:
+
+1. Ağ ve Zookeeper Yapılandırması
+
+```yaml
+networks:
+  app-tier:             # Tüm servislerin birbirini görebileceği sanal ağ adı
+    driver: bridge      # Docker'ın standart köprü ağ sürücüsü
+
+services:
+  zookeeper:
+    container_name: "zookeeper"
+    image: dhi.io/zookeeper:3-jre23
+    networks:
+      - app-tier        # Zookeeper bu ağa dahil edildi
+    ports:
+      - "2181:2181"     # Dış dünyadan Zookeeper'a erişim portu
+    environment:
+      - ALLOW_ANONYMOUS_LOGIN=yes # Şifresiz bağlantıya izin ver (Geliştirme için)
+```
+
+2. Kafka Broker Yapılandırması (Örnek: kafka-0-z)
+
+<p>İki broker da (1 ve 2) aynı mantıkla çalışır, sadece portları ve ID'leri farklıdır.</p>
+
+```yaml
+kafka-0-z:
+    image: public.ecr.aws/bitnami/kafka:3.7
+    networks:
+      - app-tier
+    ports:
+      - "9092:9092"     # Docker içi haberleşme portu eşlemesi
+      - "9093:9093"     # Docker dışı (host) haberleşme portu eşlemesi
+    environment:
+      - KAFKA_BROKER_ID=0                         # Küme içindeki benzersiz kimlik numarası
+      - KAFKA_CFG_ZOOKEEPER_CONNECT=zookeeper:2181 # Kafka'nın yönetim için bağlanacağı yer
+      - KAFKA_CFG_LISTENERS=INSIDE://:9092,OUTSIDE://:9093 # Hangi kanallardan dinleme yapacağı
+      # ADVERTISED_LISTENERS: İstemciye (client) "bana şu adresten ulaş" dediği adres kartviziti:
+      - KAFKA_CFG_ADVERTISED_LISTENERS=INSIDE://kafka-0-z:9092,OUTSIDE://192.168.1.2:9093
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=INSIDE:PLAINTEXT,OUTSIDE:PLAINTEXT # Şifreleme tipi
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=INSIDE # Broker'lar kendi aralarında INSIDE'ı kullansın
+      - ALLOW_PLAINTEXT_LISTENER=yes               # Şifresiz (güvensiz) bağlantıya izin ver
+      - KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR=3 # Veri kopyasının kaç broker'da saklanacağı
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=3 # İşlem loglarının yedek sayısı
+      - KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR=2  # En az kaç broker veriyi onaylamalı (güvenlik)
+    volumes:
+      - kafka_0_data_z:/bitnami/kafka # Verilerin kalıcı olması için bilgisayara bağlanan klasör
+```
+
+3. Yönetim Arayüzü (Kafka UI)
+
+```yaml
+kafka-ui-z:
+    image: "provectuslabs/kafka-ui:latest"
+    networks:
+      - app-tier
+    container_name: "kafka-ui-z"
+    ports:
+      - "8080:8080"      # Tarayıcıdan erişeceğiniz adres (localhost:8080)
+    restart: "always"    # Hata olursa otomatik yeniden başlat
+    environment:
+      - DYNAMIC_CONFIG_ENABLED=true # Arayüz üzerinden ayar değiştirmeye izin ver
+      - KAFKA_CLUSTERS_0_NAME=wizard_test # UI'da görünecek cluster ismi
+      # UI, Docker ağının içinde olduğu için brokerlara INSIDE (9092) adreslerinden bağlanır:
+      - KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=kafka-0-z:9092,kafka-1-z:9092,kafka-2-z:9092
+    depends_on:          # Kafka servisleri hazır olmadan UI'ı başlatma
+      - kafka-0-z
+      - kafka-1-z
+      - kafka-2-z
+```
+
+4. Veri Saklama Alanları (Volumes)
+
+```yaml
+volumes:
+  kafka_0_data_z: # Docker kapsayıcısı silinse bile mesajların silinmemesini sağlayan 
+  kafka_1_data_z: # bilgisayarınızdaki fiziksel depolama alanları.
+  kafka_2_data_z:
+    driver: local
+```
+
 
