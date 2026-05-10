@@ -560,5 +560,7 @@ volumes:
 
 ## Delivery Guarantees
 
+<img width="1085" height="375" alt="image" src="https://github.com/user-attachments/assets/932e72a9-daa4-466a-a44f-ad777c19e399" />
+
 
 
