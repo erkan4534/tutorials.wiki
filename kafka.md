@@ -420,9 +420,7 @@ kafka-0:
     networks:
       - app-tier
     ports:
-      - "9092:9092"   # BİLGİSAYARININ 9092 portunu bu konteynerin 9092'sine bağlar.
-                      # HATA: kafka-1 ve kafka-2'de de "9092" yazmışsın. 
-                      # Çakışmaması için 9094:9092 ve 9096:9092 yapmalısın.
+      - "9092:9092"   # BİLGİSAYARININ 9092 portunu bu konteynerin 9092'sine bağlar.             
     environment:
       # --- KRaft Ayarları (Zookeeper Yerine Geçen Kısım) ---
       - KAFKA_CFG_NODE_ID=0                          # Broker'ın küme içindeki benzersiz ID'si.
@@ -434,8 +432,7 @@ kafka-0:
       # --- Dinleyiciler ve Adresleme ---
       - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093 # Hangi portlardan hangi tip trafik dinlenecek.
       - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://192.168.1.2:9092 
-                      # HATA: İstemciye (koduna) verilen "Bana buradan ulaş" kartviziti.
-                      # Her broker'ın dış portu farklı olmalı (9092, 9094, 9096 gibi).
+                      # İstemciye (koduna) verilen "Bana buradan ulaş" kartviziti.
 
       - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT # Güvenlik protokol eşlemesi.
       - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER # Yönetim trafiği için hangi dinleyici ismi kullanılacak.
