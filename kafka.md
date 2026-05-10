@@ -480,3 +480,20 @@ volumes:
 
 <img width="874" height="440" alt="image" src="https://github.com/user-attachments/assets/5e1b03d4-d816-46cb-a6f1-6e2e7c360fb3" />
 
+<b>Kafka Producer Gönderim Süreci</b>
+
+1. <b>Producer Record (Mesaj Oluşturma):</b> Süreç; Topic, Partition (isteğe bağlı), Key (isteğe bağlı) ve Value (veri) içeren bir kayıt oluşturulmasıyla başlar.
+
+2. <b>Serializer (Serileştirme):</b> Veriler ağ üzerinden iletilebilmesi için byte dizilerine dönüştürülür.
+
+3. <b>Partitioner (Bölümlendirme):</b> Eğer Partition manuel verilmişse mesaj direkt oraya gider.
+
+  *  Verilmemiş ama Key varsa, hash algoritmasıyla bölüm seçilir.
+  *  Hiçbiri yoksa otomatik yük dengeleme yapılır.
+
+4. <b>Record Accumulator & Batching (Gruplama):</b> Mesajlar hemen gönderilmek yerine performans için belirli bir boyuta ulaşana kadar kuyruklarda gruplanır.
+
+5. <b>Sender Thread & Broker:</b> Arka plandaki bir iş parçacığı (thread), hazırlanan bu paketleri Kafka Broker'larına iletir.
+
+6. <b>Hata Yönetimi:</b> Gönderim başarılıysa onay alınır; başarısızsa geçici hatalar için otomatik yeniden deneme (Retry) yapılır.
+
