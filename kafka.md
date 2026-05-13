@@ -55,20 +55,23 @@ services:
     networks:
       - app-tier # Bu servisi yukarıda tanımladığımız ağa dahil eder.
     ports:
-      - "9092:9092" # [Bilgisayarın Portu] : [Konteyner İçindeki Port]. Dışarıdan erişim sağlar.
+      - "9094:9094" # [Bilgisayarın Portu] : [Konteyner İçindeki Port]. Dışarıdan erişim sağlar. Dışarıdaki uygulamanın (IDE) bağlanacağı port
     environment:
       # KRaft Ayarları (Zookeeper gerektirmeyen modern Kafka modu)
       - KAFKA_CFG_NODE_ID=0 # Küme içindeki benzersiz kimlik numarası.
       - KAFKA_CFG_PROCESS_ROLES=controller,broker # Bu node hem yönetici (controller) hem veri taşıyıcı (broker).
       - KAFKA_CFG_CONTROLLER_QUORUM_VOTERS=0@kafka-0-s:9093 # Seçimlerde oy kullanacak yönetici adresi.
       - KAFKA_KRAFT_CLUSTER_ID=abcdefghijklmnopqrstuv # Kümenin ortak benzersiz kimliği.
-      
-      # Listeners (Dinleyiciler)
-      - KAFKA_CFG_LISTENERS=PLAINTEXT://:9092,CONTROLLER://:9093 # Kafka'nın hangi portları dinleyeceği.
+
+      # 1. Kapı isimlerini tanımla,Listeners (Dinleyiciler)
+      - KAFKA_CFG_LISTENERS=INTERNAL://:9092,EXTERNAL://:9094,CONTROLLER://:9093
+
       # KRİTİK: Kafka'nın istemcilere (UI gibi) "bana şu adresten ulaş" dediği adres:
-      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka-0-s:9092 
+      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka-0-s:9092,EXTERNAL://localhost:9094 
       
-      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT # Portların hangi güvenlik protokolünü (şifresiz) kullanacağı.
+      # Bu isimlerin aslında şifresiz (PLAINTEXT) olduğunu Kafka'ya söyle (Hata burada)
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+
       - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER # Yönetim trafiği için kullanılacak kanalın adı.
       - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=PLAINTEXT # Broker'ların kendi aralarındaki iletişim kanalı.
       - ALLOW_PLAINTEXT_LISTENER=yes # Şifresiz bağlantıya izin ver (Geliştirme ortamı için).
