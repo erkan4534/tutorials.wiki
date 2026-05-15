@@ -42,7 +42,6 @@ list.parallelStream().forEach(i ->
     System.out.println(Thread.currentThread().getName() + " - " + i)
 );
 ```
-
 <p><b>Sonuç:</b> Concurrency, işlerin nasıl <b>düzenlendiğiyle</b> (yapı) ilgilenirken, Parallelism işlerin nasıl <b>yürütüldüğüyle</b> (fiziksel hız) ilgilenir. Her paralel kod concurrency içerir, ancak her concurrent kod paralel değildir.</p>
 
 
