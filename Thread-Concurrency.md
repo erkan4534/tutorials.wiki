@@ -20,6 +20,13 @@
 * <b>Örnek:</b> Tek çekirdekli bir bilgisayarda aynı anda müzik dinlerken yazı yazmak. CPU, yazı yazma ve müzik çalma komutları arasında o kadar hızlı geçiş yapar ki, her ikisi de aynı anda çalışıyormuş gibi görünür.
 * <b>Java'da:</b> Thread, Runnable, ExecutorService kullanılarak I/O bekleyen (I/O-bound) işlerde verimlilik sağlanır.
 
+```java
+// Birden fazla görev tek bir havuzda yönetilir, sırayla işlenir.
+ExecutorService executor = Executors.newFixedThreadPool(2);
+executor.submit(() -> System.out.println("Görev 1"));
+executor.submit(() -> System.out.println("Görev 2"));
+```
+
 <b>Parallelism (Paralellik)</b>
 
 * <b>Tanım:</b> Birden fazla görevin veya bir görevin parçalarının, birden fazla işlemci çekirdeği üzerinde gerçekten aynı anda (simultaneously) çalıştırılmasıdır.
@@ -27,3 +34,12 @@
 * <b>Amaç:</b> İşlem gücünü (throughput) ve hızı artırmak.
 * <b>Örnek:</b> Çok çekirdekli (quad-core) bir işlemcide, büyük bir veri setinin 4 farklı parçaya bölünerek her birinin ayrı bir çekirdekte aynı anda işlenmesi.
 * <b>Java'da:</b> Parallel Streams (.parallelStream()), Fork/Join Framework, ExecutorService ile çok çekirdekli yapıların kullanılması. 
+
+```java
+// Liste parçalara bölünür ve CPU çekirdekleri üzerinde aynı anda çalışır.
+List<Integer> list = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8);
+list.parallelStream().forEach(i -> 
+    System.out.println(Thread.currentThread().getName() + " - " + i)
+);
+
+```
