@@ -9,3 +9,21 @@
 ### Concurrency vs Parallelism
 
 ![alt](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*FICc3oPLwLwvkF251UYXig.png)
+
+<p><b>Concurrency (Eşzamanlılık)</b> ve <b>Parallelism (Paralellik)</b> , aynı anda birden fazla işin yönetilmesiyle ilgili olsa da, teknik olarak farklı kavramlardır. Temel fark, işlerin <b>aynı anda</b> (true simultaneous) mı yoksa <b>sırayla ve çok hızlı geçişlerle</b> (interleaving) mi yapıldığıdır.</p>
+
+<b>Concurrency (Eşzamanlılık)</b>
+
+* <b>Tanım:</b> Birden fazla görevin, belirli bir zaman diliminde aynı işlemci (CPU) üzerinde, aralarında çok hızlı geçişler (context switching) yaparak ilerlemesi durumudur.
+* <b>Özellik:</b> Görevler aynı anda değil, çakışan zaman aralıklarında çalışır.
+* <b>Amaç:</b> Sistem yanıt verebilirliğini (responsiveness) artırmak.
+* <b>Örnek:</b> Tek çekirdekli bir bilgisayarda aynı anda müzik dinlerken yazı yazmak. CPU, yazı yazma ve müzik çalma komutları arasında o kadar hızlı geçiş yapar ki, her ikisi de aynı anda çalışıyormuş gibi görünür.
+* <b>Java'da:</b> Thread, Runnable, ExecutorService kullanılarak I/O bekleyen (I/O-bound) işlerde verimlilik sağlanır.
+
+<b>Parallelism (Paralellik)</b>
+
+* <b>Tanım:</b> Birden fazla görevin veya bir görevin parçalarının, birden fazla işlemci çekirdeği üzerinde gerçekten aynı anda (simultaneously) çalıştırılmasıdır.
+* <b>Özellik:</b> Görevler fiziksel olarak aynı zaman diliminde farklı kaynakları kullanır.
+* <b>Amaç:</b> İşlem gücünü (throughput) ve hızı artırmak.
+* <b>Örnek:</b> Çok çekirdekli (quad-core) bir işlemcide, büyük bir veri setinin 4 farklı parçaya bölünerek her birinin ayrı bir çekirdekte aynı anda işlenmesi.
+* <b>Java'da:</b> Parallel Streams (.parallelStream()), Fork/Join Framework, ExecutorService ile çok çekirdekli yapıların kullanılması. 
