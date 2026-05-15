@@ -6,4 +6,4 @@
 
 <p>Thread bir araç, Concurrency ise bu araçları kullanarak elde edilen bir yetenektir. Birden fazla thread kullanmak (multithreading), eşzamanlı (concurrent) çalışma sağlamanın bir yoludur.</p>
 
-https://miro.medium.com/v2/resize:fit:4800/format:webp/1*YksEYN1_BFqXbvuKwOl7Ng.png
+![alt](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*YksEYN1_BFqXbvuKwOl7Ng.png)
