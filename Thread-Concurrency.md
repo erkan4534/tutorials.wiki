@@ -14,6 +14,8 @@
 
 <b>Concurrency (Eşzamanlılık)</b>
 
+<p>Bilgisayarında tek bir CPU çekirdeği varsa, bu thread'ler sırayla, çok hızlı bir şekilde yer değiştirerek (context switching) çalışır. Kullanıcıya sanki aynı anda çalışıyorlarmış gibi hissettirir. İşte bu tam olarak Concurrency (aynı anda birden fazla işi idare etme sanatı) durumudur.</p>
+
 * <b>Tanım:</b> Birden fazla görevin, belirli bir zaman diliminde aynı işlemci (CPU) üzerinde, aralarında çok hızlı geçişler (context switching) yaparak ilerlemesi durumudur.
 * <b>Özellik:</b> Görevler aynı anda değil, çakışan zaman aralıklarında çalışır.
 * <b>Amaç:</b> Sistem yanıt verebilirliğini (responsiveness) artırmak.
@@ -28,6 +30,8 @@ executor.submit(() -> System.out.println("Görev 2"));
 ```
 
 <b>Parallelism (Paralellik)</b>
+
+<p>Çoklu CPU çekirdeğin (Multi-core) varsa, bu thread'ler farklı çekirdeklere dağılarak gerçek anlamda aynı anda (Parallelism) çalışabilirler.</p>
 
 * <b>Tanım:</b> Birden fazla görevin veya bir görevin parçalarının, birden fazla işlemci çekirdeği üzerinde gerçekten aynı anda (simultaneously) çalıştırılmasıdır.
 * <b>Özellik:</b> Görevler fiziksel olarak aynı zaman diliminde farklı kaynakları kullanır.
