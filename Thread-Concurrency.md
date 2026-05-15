@@ -5,3 +5,5 @@
 <p><b>Thread (İş Parçacığı):</b> Concurrency'i gerçekleştirmek için kullanılan temel birimdir. İşletim sisteminde bir işlem (process) içindeki en küçük yürütme birimidir.</p>
 
 <p>Thread bir araç, Concurrency ise bu araçları kullanarak elde edilen bir yetenektir. Birden fazla thread kullanmak (multithreading), eşzamanlı (concurrent) çalışma sağlamanın bir yoludur.</p>
+
+
