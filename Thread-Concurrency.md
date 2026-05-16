@@ -48,5 +48,38 @@ list.parallelStream().forEach(i ->
 ```
 <p><b>Sonuç:</b> Concurrency, işlerin nasıl <b>düzenlendiğiyle</b> (yapı) ilgilenirken, Parallelism işlerin nasıl <b>yürütüldüğüyle</b> (fiziksel hız) ilgilenir. Her paralel kod concurrency içerir, ancak her concurrent kod paralel değildir.</p>
 
+## Java Memory Model
+
+<img width="634" height="302" alt="image" src="https://github.com/user-attachments/assets/bf284495-b3e4-47ae-86cf-f0347caf78fa" />
+
+<b>1. JVM Bellek Yapısı (Mantıksal Katman)</b>
+
+<b>Thread Stack (Yığın):</b>
+
+* Her thread'e özeldir (private). Thread'ler birbirinin stack'ine erişemez.
+* İçinde ne tutulur?: Metot çağrı sırası (execution path), metot içindeki ilkel yerel değişkenler (int, boolean vb. hem tipi hem değeri) ve nesnelerin adresleri (referansları).
+* Metot çalışması bittiğinde ilgili alan (Stack Frame) bellekten anında silinir.
+
+<b>Heap (Ortak Yığın):</b>
+
+* Uygulamadaki tüm thread'ler için ortaktır (shared).
+* İçinde ne tutulur?: new anahtar kelimesiyle oluşturulan tüm nesneler (buna new Thread() nesnesinin kendisi de dahil) ve nesnelere ait sınıf değişkenleri (instance variables).
+* Yönetimi Garbage Collector (Çöp Toplayıcı) tarafından yapılır.
+
+<b>2. Donanım Mimarisi (Fiziksel Katman)</b>
+
+* İşlem hızı sırasıyla: CPU Registers (En hızlı) > CPU Cache (L1, L2, L3 Önbellek) > RAM (Ana Bellek - En yavaş) şeklindedir.
+* Donanım seviyesinde "Stack" veya "Heap" ayrımı yoktur. JVM'deki veriler duruma göre RAM'de, CPU Cache'de veya Register'da bulunabilir.
+
+<b>3. Eşzamanlılık (Concurrency) ve Temel Problemler</b>
+* Görünürlük Sorunu (Visibility): İki farklı CPU'da çalışan thread'ler, Heap'teki ortak bir nesneyi kendi CPU Cache'lerine kopyalayabilir. Birinin yaptığı değişiklik RAM'e yazılana kadar diğeri bunu göremez (Veri tutarsızlığı).
+
+<b>Çözümler:</b>
+
+* <b>volatile:</b> Değişkenin CPU Cache'e yazılmasını engeller, okuma ve yazmayı doğrudan RAM üzerinden zorunlu kılar (Görünürlüğü sağlar).
+
+* <b>synchronized / Lock:</b> Aynı anda sadece tek bir thread'in ilgili kod bloğuna veya nesneye erişmesini sağlayarak yarış durumlarını (Race Condition) engeller.
+
+
 
 
