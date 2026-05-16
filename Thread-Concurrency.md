@@ -81,5 +81,30 @@ list.parallelStream().forEach(i ->
 * <b>synchronized / Lock:</b> Aynı anda sadece tek bir thread'in ilgili kod bloğuna veya nesneye erişmesini sağlayarak yarış durumlarını (Race Condition) engeller.
 
 
+<p>JVM’deki bir verinin RAM’de mi, CPU Cache’de mi yoksa Register’da mı duracağına JVM tek başına karar vermez. Bu durum, JVM (ve onun JIT Derleyicisi) ile İşletim Sistemi ve Fiziksel CPU’nun ortaklaşa yürüttüğü, tamamen "performans optimizasyonu" odaklı bir süreçtir.</p>
 
+Süreç temel olarak şu 3 mekanizmayla işler:
 
+<b>1. JIT Derleyicisi (Just-In-Time) ve Register Tahsisi</b>
+
+<p>Java kodun çalışırken, JVM içindeki JIT derleyicisi kodu sürekli analiz eder.</p>
+
+* Eğer bir metot içinde bir yerel değişkene (örneğin bir döngü sayacına: for(int i=0;...)) çok sık erişildiğini fark ederse, bu değişkeni RAM'e hiç yazmaz.
+* Doğrudan işlemcinin en hızlı noktası olan CPU Register alanına yerleştirir. Buna bilgisayar biliminde Register Allocation (Yazmaç Tahsisi) denir.
+
+<b>2. Donanımın Önbellek Stratejisi (CPU Cache Policy)</b>
+
+<p>Bir veri RAM’den okunduğu zaman, CPU "Bu program bu veriyi az sonra tekrar okur" (Zamansal Yakınlık) veya "Bu verinin hemen yanındaki verilere de ihtiyacı olur" (Mekansal Yakınlık) mantığıyla hareket eder.</p>
+
+* Sen Heap'teki bir nesneye eriştiğinde, CPU o nesneyi ve etrafındaki bir grup veriyi RAM'den çekip CPU Cache (L1, L2 veya L3) üzerine kopyalar.
+* JVM kodun çalıştığı sürece CPU bu cacheleme işlemini tamamen otomatik ve donanımsal olarak yönetir.
+
+<b>3. Java Kodunun Donanıma Müdahalesi (volatile ve synchronized)</b>
+
+<p>İşte zurnanın zırt dediği yer burası: CPU ve JIT kafasına göre verileri Cache'e veya Register'a taşıdığında, thread'ler arasında veri senkronizasyonu bozulabiliyor (görseldeki görünürlük sorunu).</p>
+
+<p>Java geliştiricisi olarak sen yazdığın kodla bu alt katmana şu mesajları gönderirsin:</p>
+
+* volatile kullandığında: JVM donanıma der ki: "Bu değişkeni sakın CPU Cache'inde veya Register'da tutma/bırakma! Her yazma işleminde doğrudan RAM'e (Main Memory) bas, her okuma işleminde de doğrudan RAM'den çek."
+
+* synchronized kullandığında: Thread ilgili bloğa girdiğinde CPU Cache'indeki veriler sıfırlanır ve RAM'deki güncel veriler çekilir. Thread bloktan çıkarken de güncellenen tüm veriler zorunlu olarak RAM'e geri yazılır (Flush edilir).
