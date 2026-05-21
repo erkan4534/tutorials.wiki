@@ -243,7 +243,7 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 
 <b>Altın Kural (Özetin Özeti)</b>
 
-Bir nesnenin Heap'te (ortak bellekte) olması, onun her thread tarafından her an en güncel haliyle okunabileceği anlamına gelmez. Donanımdaki CPU Önbellekleri yüzünden thread'ler verinin eski kopyalarında takılı kalabilir. Bu soruna Visibility (Görünürlük) Sorunu denir ve çözümü volatile veya synchronized kullanmaktır.
+<p>Bir nesnenin Heap'te (ortak bellekte) olması, onun her thread tarafından her an en güncel haliyle okunabileceği anlamına gelmez. Donanımdaki CPU Önbellekleri yüzünden thread'ler verinin eski kopyalarında takılı kalabilir. Bu soruna Visibility (Görünürlük) Sorunu denir ve çözümü volatile veya synchronized kullanmaktır.Tam olarak concurrency de sorun bu dur işte onun için dikkatli olmak gerekir ve ona göre kodu yazmak gerekir.</p>
 
 
 
