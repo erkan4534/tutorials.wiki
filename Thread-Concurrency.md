@@ -283,7 +283,7 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 * <b>Geçiş:</b> Thread'in içindeki görev (run() metodunun içi) başarıyla tamamlandığında (run() -> completed) veya metot içinde ölümcül bir hata/exception fırlatıldığında bu son aşamaya gelinir.
 * <b>Durum:</b> Yürütülen görev sonlanmıştır. Bir thread TERMINATED durumuna geldikten sonra asla yeniden başlatılamaz (.start() tekrar çağrılırsa IllegalThreadStateException fırlatır).
 
-#### Durum Geçişleri Özet Tablosu
+### Durum Geçişleri Özet Tablosu
 
 | Başlangıç Durumu | Çağrılan Metot / Olay | Hedef Durum |
 | :--- | :--- | :--- |
@@ -294,3 +294,5 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 | **BLOCKED / WAITING** | Kilit açılması / `notify()` | **RUNNABLE** |
 | **TIMED_WAITING** | Sürenin dolması | **RUNNABLE** |
 | **RUNNABLE** | `run()` metodunun bitmesi | **TERMINATED** |
+
+### Interrupting a Thread
