@@ -296,3 +296,39 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 | **RUNNABLE** | `run()` metodunun bitmesi | **TERMINATED** |
 
 ## Interrupting a Thread
+
+<p>Thread in işini bitirmesi için bekliyoruz, bekleme süremiz 1 saniye olsun fakat thread işini 0.5 saniye de bitiriyor diyelim, böyle bir durumda yapmış olduğumuz bekleme işlemi bize pahalıya patlayacaktır. Neyse ki bunun çözümü var. İlgili thread in bekleme işlemini kesmek ve kodun devam etmesini sağlamak.</p>
+
+```java
+public class Runner_LifeCycle_Interrupting {
+    private static int counter = 0;
+    public static void main(String[] a) {
+        final var mainThread :Thread = Thread.currentThread();
+        new Thread(() ->
+        {
+            for (int i = 0; i < 1_000_000; i++) counter++;
+            mainThread.interrupt();
+        }).start();
+        while (counter < 1_000_000) {
+            System.out.println("Not reached yet");
+            try {
+                Thread.sleep(1_000); // 1 SECOND
+            } catch (InterruptedException e) {
+                System.out.println("Interrupted!");
+            }
+        }
+        System.out.println("Reached: " + counter);
+    }
+}
+```
+
+<b>Konsol / Terminal Çıktısı</b>
+
+```plaintext
+.Runner_LifeCycle_Interrupting
+Not reached yet
+Interrupted!
+Reached: 1000000
+
+Process finished with exit code 0
+```
