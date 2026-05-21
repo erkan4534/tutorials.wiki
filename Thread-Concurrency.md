@@ -113,7 +113,7 @@ Süreç temel olarak şu 3 mekanizmayla işler:
 
 <img width="776" height="409" alt="image" src="https://github.com/user-attachments/assets/b4b26832-4b57-46e4-aa8e-bb354070c8d6" />
 
-<h3>Java Bellek Modeli (Heap vs. Stack)</h3>
+<b><ul>Java Bellek Modeli (Heap vs. Stack)</ul></b>
 
 <b>1. Heap Alanı (Heap Memory)</b>
 
