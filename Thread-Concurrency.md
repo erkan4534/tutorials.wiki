@@ -369,6 +369,7 @@ public class Runner_ExecutorService {
     }
 }
 ```
+<p>Burada ExecutorService'e üçtane görev verilmiştir.Bu görevlerde herhangi biri bittiği anda ExecutorService shutdown olur diğer görevler sonlanmış olur</p>
 
 <img width="731" height="167" alt="image" src="https://github.com/user-attachments/assets/e7ac5a8c-dca6-480c-9d32-4f59284dcf01" />
 
