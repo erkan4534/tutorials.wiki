@@ -125,13 +125,50 @@ Java Bellek Modeli (Heap vs. Stack)
 
 2. Stack Alanı (Thread Stack)
 
-* Thread'e Özeldir: Her iş parçacığının (thread) kendi stack alanı vardır. Görseldeki şemada iki ayrı Thread Stack ve içlerinde çağrılan metotlar (methodOne(), methodTwo()) bunu göstermektedir.
+* <b>Thread'e Özeldir:</b> Her iş parçacığının (thread) kendi stack alanı vardır. Görseldeki şemada iki ayrı Thread Stack ve içlerinde çağrılan metotlar (methodOne(), methodTwo()) bunu göstermektedir.
 
-* Yerel Değişkenler (Local Variables): Metotlar içindeki yerel değişkenler stack'te depolanır.
+* <b>Yerel Değişkenler (Local Variables):</b> Metotlar içindeki yerel değişkenler stack'te depolanır.
 
-* Referans Mantığı: Eğer yerel bir değişken bir nesneye işaret ediyorsa; değişkenin kendisi (yani nesnenin bellekteki adresi/referansı) stack alanında, referans verdiği asıl nesne ise heap alanında yer alır.
+* <b>Referans Mantığı:</b> Eğer yerel bir değişken bir nesneye işaret ediyorsa; değişkenin kendisi (yani nesnenin bellekteki adresi/referansı) stack alanında, referans verdiği asıl nesne ise heap alanında yer alır.
 
 <b>Özetle:</b> Referanslar ve yerel değişkenler Stack'te; nesnelerin kendileri, nesne içi değişkenler ve static unsurlar Heap'te tutulur.
 
+<b>1. Metotların İçindeki Değişkenler Neden Stack'tedir?</b>
 
+methodOne() metodunu sınıfın içine yazarsın, doğru. Ancak bu metot, program çalışırken sadece çağrıldığı an (çalıştırıldığı an) geçici olarak bir bellek alanına ihtiyaç duyar.
 
+* methodOne() çağrıldığı an, o thread'in Stack alanında bu metoda özel geçici bir kutu (buna Stack Frame denir) açılır.
+
+* int x = 10; değişkeni işte bu geçici kutunun içinde yaratılır.
+
+* Metodun çalışması bittiği anda (yani metottan çıkıldığında) Stack'teki o kutu tamamen silinir ve x yok olur.
+
+* Yani x, nesnenin kalıcı bir parçası değildir; sadece o metodun çalışması esnasında var olan geçici (yerel) bir değişkendir.
+
+<b>2. Sınıf Seviyesindeki Değişkenler (Üye Değişkenler) Neden Heap'tedir?</b>
+
+Bir de doğrudan sınıfın içine, ama hiçbir metodun içine almadan yazdığın değişkenler vardır (Instance Variables):
+
+```java
+public class Hesaplayici {
+    int kaliciSayi = 50; // Bu doğrudan sınıfın/nesnenin üyesidir (Heap'tedir)
+
+    public void methodOne() {
+        int geciciSayi = 10; // Bu metodun içindedir (Stack'tedir)
+    }
+}
+```
+
+Eğer birisi <b>new Hesaplayici()</b> diyerek bellekten bir yer ayırırsa:
+
+* Belleğin Heap alanında kocaman bir Hesaplayici nesnesi yaratılır.
+
+* Bu nesne kalıcıdır (sen silene ya da Garbage Collector temizleyene kadar bellekte kalır).
+
+* Nesne kalıcı olduğu için, onun içindeki kaliciSayi = 50 değeri de o nesneyle birlikte Heap alanında yaşamak zorundadır.
+
+<b>Özetle:</b>
+
+* <b>Metot içi (geciciSayi):</b> Metot bittiğinde öleceği için Stack'te geçici olarak tutulur.
+
+* <b>Sınıf seviyesi (kaliciSayi):</b> Nesne var olduğu sürece yaşayacağı için Heap'te, nesnenin gövdesinde tutulur.
