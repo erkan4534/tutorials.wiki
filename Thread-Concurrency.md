@@ -172,3 +172,6 @@ Eğer birisi <b>new Hesaplayici()</b> diyerek bellekten bir yer ayırırsa:
 * <b>Metot içi (geciciSayi):</b> Metot bittiğinde öleceği için Stack'te geçici olarak tutulur.
 
 * <b>Sınıf seviyesi (kaliciSayi):</b> Nesne var olduğu sürece yaşayacağı için Heap'te, nesnenin gövdesinde tutulur.
+
+<img width="1165" height="484" alt="image" src="https://github.com/user-attachments/assets/58918b34-0428-430e-bee2-0ae016abf0dd" />
+
