@@ -247,7 +247,7 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 
 <img width="1166" height="539" alt="image" src="https://github.com/user-attachments/assets/b20582aa-7a37-43f1-81bb-b057f9009d88" />
 
-### Threadlerin Yaşam Döngüsü
+## Threadlerin Yaşam Döngüsü
 
 <img width="1047" height="571" alt="image" src="https://github.com/user-attachments/assets/17fd4cea-08ce-4657-bfc1-82df81e22b90" />
 
@@ -295,4 +295,4 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 | **TIMED_WAITING** | Sürenin dolması | **RUNNABLE** |
 | **RUNNABLE** | `run()` metodunun bitmesi | **TERMINATED** |
 
-### Interrupting a Thread
+## Interrupting a Thread
