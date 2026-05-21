@@ -373,3 +373,42 @@ public class Runner_ExecutorService {
 
 <img width="731" height="167" alt="image" src="https://github.com/user-attachments/assets/e7ac5a8c-dca6-480c-9d32-4f59284dcf01" />
 
+## Waiting For Results
+
+<p>Buraya kadar yaptığımız işlemlerde threadler kendi başına işini yürütür ve biter şeklinde idi. Ancak, biz bu görevlerin ne yaptığı hakkında bilgi sahibi değildik, aslında execute() metodu void olduğu için bir bilgimiz yoktu. Bu kısmın eksikliğini gidermek için java geliştiricileri submit() işlevini eklediler. Bu method bize Future nesnesi döndürmektedir.</p>
+
+<p>future çalışmakta olan thread için bir bekleme zamanı belirler ve bu zaman diliminde cevap alamaz görev tamamlanamaz ise, concurrent TimeoutException fırlatır.</p>
+
+```java
+public class Runner_Send {
+    public static long whatisloop = 0;
+    public static void main(String[] args) {
+        ExecutorService executorService = Executors.newSingleThreadExecutor();
+        try{
+            Future<?> future = executorService.submit(()->{
+                for(long i=0;i<20_000_000_000L;i++){
+                    whatisloop++;
+                }
+                System.out.println("whatisloop = " + whatisloop);
+            });
+            future.get(1, TimeUnit.SECONDS);
+            System.out.println("Reached!");
+        }catch (Exception e) {
+            System.out.println("Not reached in time");
+        }finally{
+            executorService.shutdown();
+        }
+    }
+}
+```
+
+<b>Konsol Çıktısı</b>
+
+```plaintext
+Not reached in time
+whatisloop = 2000000000
+
+Process finished with exit code 0
+```
+
+
