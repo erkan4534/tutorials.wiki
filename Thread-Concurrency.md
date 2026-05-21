@@ -411,4 +411,36 @@ whatisloop = 2000000000
 Process finished with exit code 0
 ```
 
+```java
+public class Runner_Send {
+    public static long whatisloop = 0;
+    public static void main(String[] args) {
+        ExecutorService executorService = Executors.newSingleThreadExecutor();
+        try{
+            Future<?> future = executorService.submit(()->{
+                for(long i=0;i<2_000_000_000L;i++){
+                    whatisloop++;
+                }
+                System.out.println("whatisloop = " + whatisloop);
+            });
+            future.get(10, TimeUnit.SECONDS);
+            System.out.println("Reached!");
+        }catch (Exception e) {
+            System.out.println("Not reached in time");
+        }finally{
+            executorService.shutdown();
+        }
+    }
+}
+```
+
+<b>Konsol Çıktısı</b>
+
+```plaintext
+whatisloop = 2000000000
+Reached!
+
+Process finished with exit code 0
+```
+
 
