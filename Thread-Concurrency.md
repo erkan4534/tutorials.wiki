@@ -108,3 +108,30 @@ Süreç temel olarak şu 3 mekanizmayla işler:
 * volatile kullandığında: JVM donanıma der ki: "Bu değişkeni sakın CPU Cache'inde veya Register'da tutma/bırakma! Her yazma işleminde doğrudan RAM'e (Main Memory) bas, her okuma işleminde de doğrudan RAM'den çek."
 
 * synchronized kullandığında: Thread ilgili bloğa girdiğinde CPU Cache'indeki veriler sıfırlanır ve RAM'deki güncel veriler çekilir. Thread bloktan çıkarken de güncellenen tüm veriler zorunlu olarak RAM'e geri yazılır (Flush edilir).
+
+## Java Bellek Modeli (Heap vs. Stack)
+
+<img width="776" height="409" alt="image" src="https://github.com/user-attachments/assets/b4b26832-4b57-46e4-aa8e-bb354070c8d6" />
+
+Java Bellek Modeli (Heap vs. Stack)
+
+1. Heap Alanı (Heap Memory)
+
+* Tüm Nesneler (Objects) Buradadır: Uygulamada oluşturulan (instantiated) tüm nesneler, nerede veya nasıl oluşturulduğuna bakılmaksızın (yerel değişken ya da üye değişken fark etmeksizin) Heap alanında depolanır.
+
+* Nesne İçeriği: Bir nesnenin içindeki ilkel (primitive) değişkenler ve diğer nesnelere olan referanslar da nesneyle birlikte heap alanında tutulur.
+
+* Static Değişkenler: static olarak tanımlanan değişkenler, sınıf tanımı (class definition) ile birlikte heap alanında konumlanır.
+
+2. Stack Alanı (Thread Stack)
+
+* Thread'e Özeldir: Her iş parçacığının (thread) kendi stack alanı vardır. Görseldeki şemada iki ayrı Thread Stack ve içlerinde çağrılan metotlar (methodOne(), methodTwo()) bunu göstermektedir.
+
+* Yerel Değişkenler (Local Variables): Metotlar içindeki yerel değişkenler stack'te depolanır.
+
+* Referans Mantığı: Eğer yerel bir değişken bir nesneye işaret ediyorsa; değişkenin kendisi (yani nesnenin bellekteki adresi/referansı) stack alanında, referans verdiği asıl nesne ise heap alanında yer alır.
+
+<b>Özetle:</b> Referanslar ve yerel değişkenler Stack'te; nesnelerin kendileri, nesne içi değişkenler ve static unsurlar Heap'te tutulur.
+
+
+
