@@ -175,3 +175,14 @@ Eğer birisi <b>new Hesaplayici()</b> diyerek bellekten bir yer ayırırsa:
 
 <img width="1165" height="484" alt="image" src="https://github.com/user-attachments/assets/58918b34-0428-430e-bee2-0ae016abf0dd" />
 
+<b>1. Heap Alanı Ortaktır (Paylaşılan Bellek)</b>
+
+* <b>Herkes Erişebilir:</b> Heap üzerindeki bir nesneye, o nesnenin referansına (adresine) sahip olan tüm iş parçacıkları (thread'ler) erişebilir.
+
+* <b>Üye Değişken Tehlikesi:</b> Bir thread bir nesneye eriştiğinde, o nesnenin içindeki tüm üye değişkenleri de (instance variables) okuyabilir veya değiştirebilir. Eğer birden fazla thread aynı anda bu değişkeni değiştirmeye çalışırsa Race Condition (Yarış Durumu) dediğimiz veri tutarsızlıkları oluşur.
+
+<b>2. Stack Alanı İzoledir (Thread-Safe / Güvenli)</b>
+
+* <b>Kişiye Özel Kopyalar:</b> İki farklı thread aynı anda, aynı nesne üzerindeki aynı metodu çağırsa bile, her thread'in kendi Stack alanı (Thread Stack) tamamen bağımsızdır.
+
+* <b>Yerel Değişkenlerin Bağımsızlığı:</b> Metodun içindeki yerel değişkenler (local variables) her thread'in kendi stack frame'inde ayrı birer kopya olarak oluşturulur. Bir thread'in yerel değişkeni, diğer thread tarafından asla görülemez ve değiştirilemez.
