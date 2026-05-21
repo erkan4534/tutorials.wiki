@@ -186,3 +186,27 @@ Eğer birisi <b>new Hesaplayici()</b> diyerek bellekten bir yer ayırırsa:
 * <b>Kişiye Özel Kopyalar:</b> İki farklı thread aynı anda, aynı nesne üzerindeki aynı metodu çağırsa bile, her thread'in kendi Stack alanı (Thread Stack) tamamen bağımsızdır.
 
 * <b>Yerel Değişkenlerin Bağımsızlığı:</b> Metodun içindeki yerel değişkenler (local variables) her thread'in kendi stack frame'inde ayrı birer kopya olarak oluşturulur. Bir thread'in yerel değişkeni, diğer thread tarafından asla görülemez ve değiştirilemez.
+
+<b>Kod Üzerinde Görelim (Mülakat Örneği)</b>
+
+```java
+public class Sayac {
+    // 1. ÜYE DEĞİŞKEN (HEAP) -> Thread-Safe DEĞİLDİR!
+    // Birden fazla thread bu nesneye erişirse 'ortakSayac'ı birbirlerinin üzerine yazabilirler.
+    int ortakSayac = 0; 
+
+    public void say() {
+        // 2. YEREL DEĞİŞKEN (STACK) -> Thread-Safe'dir (GÜVENLİ)!
+        // Her thread'in kendi stack'inde bağımsız bir 'yerelSayac' kopyası oluşur.
+        int yerelSayac = 0; 
+        
+        ortakSayac++; // Tehlikeli bölge (Shared state)
+        yerelSayac++; // Güvenli bölge (Local state)
+    }
+}
+```
+
+
+<b>Altın Kural (Özetin Özeti)</b>
+
+<p>Yerel değişkenler (Stack) doğası gereği her thread'e özel (Thread-Safe) olduğundan thread'ler arası yarışa sebep olmaz. Ancak Nesneler ve Üye Değişkenler (Heap) ortak erişime açık olduğundan, çoklu iş parçacığı kullanılan projelerde eşzamanlılık (Concurrency) kontrolleri (örneğin synchronized, Lock mekanizmaları veya Atomic sınıflar) gerektirir.</p>
