@@ -113,9 +113,9 @@ Süreç temel olarak şu 3 mekanizmayla işler:
 
 <img width="776" height="409" alt="image" src="https://github.com/user-attachments/assets/b4b26832-4b57-46e4-aa8e-bb354070c8d6" />
 
-Java Bellek Modeli (Heap vs. Stack)
+<h3>Java Bellek Modeli (Heap vs. Stack)</h3>
 
-1. Heap Alanı (Heap Memory)
+<b>1. Heap Alanı (Heap Memory)</b>
 
 * Tüm Nesneler (Objects) Buradadır: Uygulamada oluşturulan (instantiated) tüm nesneler, nerede veya nasıl oluşturulduğuna bakılmaksızın (yerel değişken ya da üye değişken fark etmeksizin) Heap alanında depolanır.
 
@@ -123,7 +123,7 @@ Java Bellek Modeli (Heap vs. Stack)
 
 * Static Değişkenler: static olarak tanımlanan değişkenler, sınıf tanımı (class definition) ile birlikte heap alanında konumlanır.
 
-2. Stack Alanı (Thread Stack)
+<b>2. Stack Alanı (Thread Stack)</b>
 
 * <b>Thread'e Özeldir:</b> Her iş parçacığının (thread) kendi stack alanı vardır. Görseldeki şemada iki ayrı Thread Stack ve içlerinde çağrılan metotlar (methodOne(), methodTwo()) bunu göstermektedir.
 
