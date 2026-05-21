@@ -210,3 +210,6 @@ public class Sayac {
 <b>Altın Kural (Özetin Özeti)</b>
 
 <p>Yerel değişkenler (Stack) doğası gereği her thread'e özel (Thread-Safe) olduğundan thread'ler arası yarışa sebep olmaz. Ancak Nesneler ve Üye Değişkenler (Heap) ortak erişime açık olduğundan, çoklu iş parçacığı kullanılan projelerde eşzamanlılık (Concurrency) kontrolleri (örneğin synchronized, Lock mekanizmaları veya Atomic sınıflar) gerektirir.</p>
+
+<img width="1183" height="492" alt="image" src="https://github.com/user-attachments/assets/bea941a9-fcf1-41ad-903d-0afa5fcff9db" />
+
