@@ -213,3 +213,38 @@ public class Sayac {
 
 <img width="1183" height="492" alt="image" src="https://github.com/user-attachments/assets/bea941a9-fcf1-41ad-903d-0afa5fcff9db" />
 
+<b>Bellek Görünürlüğü Sorunu (Memory Visibility)</b>
+
+<p>Java'da yazdığımız kodlar doğrudan ana bellekte (RAM) çalışmaz; donanım seviyesinde CPU önbellekleri (L1, L2, L3 Cache) ve CPU kaydedicileri (Registers) işin içine girer. Bu durum, çoklu iş parçacığı (multithreading) ortamlarında ciddi bir senkronizasyon problemine yol açar.</p>
+
+<b>Temel Sorun Nedir? (Görünürlük Problemi)</b>
+
+<p>Birden fazla CPU çekirdeğinde çalışan iş parçacıkları (thread'ler) ortak bir nesneyi paylaştığında, yapılan güncellemeler doğru mekanizmalar kullanılmazsa diğer thread'ler tarafından anında görülmeyebilir.</p>
+
+<b>Donanım Seviyesinde Adım Adım Nasıl Gerçekleşir? (Slayt Senaryosu)</b>
+
+1. <b>Ana Bellek (RAM) Durumu:</b> Paylaşılan bir nesne ve bunun içinde bir değişken olsun: obj.count = 1. Bu veri başlangıçta ana bellekte (RAM) durur.
+
+2. <b>CPU Önbelleğine Okuma (Cache):</b> CPU 1 ve CPU 2 üzerinde çalışan iki farklı thread, bu nesneyle işlem yapmak için veriyi kendi yerel CPU Cache (Önbellek) alanlarına kopyalar.
+
+3. <b>Önbellekte Güncelleme:</b> CPU 1 üzerindeki thread, değeri 2 olarak günceller (obj.count = 2). Ancak bu değişiklik sadece o CPU'nun kendi önbelleğinde gerçekleşir.
+
+4. <b>Tutarsızlık (Görünmezlik):</b> CPU 1'deki önbellek veriyi ana belleğe (RAM) geri yazmadığı (flush etmediği) sürece, CPU 2'de çalışan diğer thread bu değişiklikten haberdar olamaz. CPU 2 hâlâ kendi önbelleğindeki eski veriyi veya RAM'deki eski 1 değerini görmeye devam eder.
+
+<b>Sonuç:</b> Her iş parçacığı, paylaşılan nesnenin farklı bir CPU önbelleğinde bulunan kendi yerel kopyasıyla çalışır ve veri tutarsızlığı (stale data) oluşur.
+
+<b>Java'da Bu Sorun Nasıl Çözülür? (Çözüm Yolları)</b>
+
+Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahtar kelime sunar:
+
+<b>volatile Anahtar Kelimesi:</b> Bir değişkeni volatile olarak tanımlarsanız, o değişkenin okunması ve yazılması doğrudan ana bellek (RAM) üzerinden yapılır. CPU önbelleklemesi devre dışı bırakılır. Böylece bir thread'in yaptığı değişiklik, diğer thread'ler tarafından anında görünür olur.
+
+<b>synchronized Blokları / Lock Yapıları:</b> Sadece görünürlüğü (visibility) sağlamakla kalmaz, aynı zamanda atomikliği (atomicity) de sağlar. Bir thread synchronized bloğuna girdiğinde güncel veriyi RAM'den okur, çıkarken de değiştirdiği tüm veriyi RAM'e geri yazar.
+
+<b>Altın Kural (Özetin Özeti)</b>
+
+Bir nesnenin Heap'te (ortak bellekte) olması, onun her thread tarafından her an en güncel haliyle okunabileceği anlamına gelmez. Donanımdaki CPU Önbellekleri yüzünden thread'ler verinin eski kopyalarında takılı kalabilir. Bu soruna Visibility (Görünürlük) Sorunu denir ve çözümü volatile veya synchronized kullanmaktır.
+
+
+
+
