@@ -332,3 +332,43 @@ Reached: 1000000
 
 Process finished with exit code 0
 ```
+## Single Executor
+
+<p>Bir ya da daha çok Thread farketmez bu işlemleri yönetmek ve kodlamak karmaşık olabilir, yaptığınız işe bağlı olarak ta karmaşıklık sizi çileden çıkartabilir. Bu nedenle, iş parçacığı havuzun yönetimi ve zamanlaması gibi işlemleri sizin adınıza yönetmek ve elinizi güçlendirmek adına Concurrency Api yi kullanmak uygun olacaktır.</p>
+
+<p>ExecutorService size bu yönetimi sunun araçlardan biridir.</p>
+
+<b>DİKKAT!!!!!!</b>
+
+<p>Burada, shutdown() methodunu çağırmak önemlidir. Çünkü Executor iş parçacıklarını yürütürken işlerini bitirdikçe diğer iş parçacıklarına izin verir. Eğer bir sonlandırıcı çağırılmaz ise arkaplanda uygulamanız açık kalır ve diğer işlere isTerminated false döndüğü için <b>RejectedExecutionException</b> hatasını fırlatır.</p>
+
+
+```java
+public class Runner_ExecutorService {
+
+    public static void main(String[] args) {
+        Runnable gorev = () -> System.out.println("Görev çalıştı");
+
+        Runnable gorev2 = () -> {
+            for (int i = 0; i < 3; i++) {
+                System.out.println("Görev 2 çalıştı");
+            }
+        };
+
+        ExecutorService executorService = Executors.newSingleThreadExecutor();
+        try {
+            System.out.println("Başladı");
+            executorService.execute(gorev);
+            executorService.execute(gorev2);
+            executorService.execute(gorev);
+            executorService.execute(gorev);
+            System.out.println("Bitti");
+        } finally {
+            executorService.shutdown();
+        }
+    }
+}
+```
+
+<img width="731" height="167" alt="image" src="https://github.com/user-attachments/assets/e7ac5a8c-dca6-480c-9d32-4f59284dcf01" />
+
