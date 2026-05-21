@@ -247,5 +247,40 @@ Java bu donanımsal görünürlük sorununu çözmek için bize iki temel anahta
 
 <img width="1166" height="539" alt="image" src="https://github.com/user-attachments/assets/b20582aa-7a37-43f1-81bb-b057f9009d88" />
 
+### Threadlerin Yaşam Döngüsü
+
+<img width="1047" height="571" alt="image" src="https://github.com/user-attachments/assets/17fd4cea-08ce-4657-bfc1-82df81e22b90" />
+
+<p>Java'da bir thread (Thread sınıfı veya Runnable arayüzü ile oluşturulan iş parçacığı), doğuşundan ölümüne kadar 6 farklı durumda (state) bulunabilir.</p>
+
+<b>1. NEW (Yeni)</b>
+
+* <b>Açıklama:</b> Thread t = new Thread(); şeklinde thread nesnesinin bellekte ilk oluşturulduğu andır.
+* <b>Durum:</b> Nesne vardır ancak henüz işe koyulmamıştır, çalıştırılmamıştır.
+
+<b>2. RUNNABLE (Çalıştırılabilir / Çalışıyor)</b>
+
+* <b>Geçiş:</b> NEW durumundaki thread üzerinde .start() metodu çağrıldığında bu aşamaya geçilir.
+* <b>Durum:</b> Thread şu anda ya aktif olarak CPU üzerinde çalışıyordur ya da işlemci sırası bekliyordur (çalıştırılabilir durumdadır). Java, işletim sistemi seviyesindeki "çalışıyor" ve "hazır" durumlarını tek bir RUNNABLE çatısı altında toplar.
+
+<b>3. BLOCKED (Engellenmiş / Bloklanmış)</b>
+
+* <b>Tetikleyici:</b> Senkronize edilmiş bir kod bloğuna (synchronized metod veya blok) girmek istediğinde, eğer o blok başka bir thread tarafından kilitlenmişse (lock) thread buraya düşer.
+* <b>Durum:</b> İhtiyaç duyduğu kaynak/kilit serbest kalana kadar bekler (Resource requested). Kilit açılıp kaynak sağlandığında (Resource granted) tekrar RUNNABLE durumuna geri döner.
+
+<b>4. WAITING (Bekleme)</b>
+
+* <b>Tetikleyici:</b> RUNNABLE durumundayken kod içinden koşulsuz bir şekilde .wait() veya .join() gibi metotlar çağrıldığında tetiklenir.
+* <b>Durum:</b> Thread süresiz olarak askıya alınır. Kendisine başka bir thread tarafından bildirim gelinceye kadar (notify() veya notifyAll()) hiçbir şey yapmadan süresiz bekler. Bildirim gelince tekrar RUNNABLE olur.
+
+<b>5. TIMED_WAITING (Süreli Bekleme)</b>
+
+* <b>Tetikleyici:</b> Thread'in belirli bir süre boyunca bekletilmesi istendiğinde tetiklenir. En yaygın tetikleyicisi .sleep(mil saniye) metodudur. (Ayrıca süreli wait(timeout) veya join(timeout) ile de tetiklenir).
+* <b>Durum:</b> Belirli bir zaman dilimi bitene kadar (time elapsed) askıda kalır. Süre dolduğunda otomatik olarak tekrar RUNNABLE durumuna geri döner.
+
+<b>6. TERMINATED (Sonlanmış / Ölü)</b>
+
+* <b>Geçiş:</b> Thread'in içindeki görev (run() metodunun içi) başarıyla tamamlandığında (run() -> completed) veya metot içinde ölümcül bir hata/exception fırlatıldığında bu son aşamaya gelinir.
+* <b>Durum:</b> Yürütülen görev sonlanmıştır. Bir thread TERMINATED durumuna geldikten sonra asla yeniden başlatılamaz (.start() tekrar çağrılırsa IllegalThreadStateException fırlatır).
 
 
