@@ -632,5 +632,41 @@ public class Runner_Synchronized {
 }
 ```
 
+## Using Concurrent Collections
+
+<p>Concurrent API ile Collention ları rahatlıkla kullanabiliriz. Burada dikkat etmemiz gereken ilk şey, bellek tutarlılık hatalarını ortadan kaldırmaktır.</p>
+
+<p>İki iş parçacığının aynı verinin ne olması gerektiğine dair tutarsızlık yaşadığında sorun oluşur. Burada asıl amacımız bir iş parçacığı yazma işlemi gerçekleştiriyorken diğerinin bu yazma işleminden haberdar olmasını sağlamaktır.</p>
+
+<p>Concurrent API, bünyesinde barındırdığı eş zamanlı sınıflar ile bir den çok iş parçacığının aynı koleksiyona nesne ekleyip çıkardığı anda oluşan yaygın hatalardan kurtulmamızı sağlar.</p>
+
+<p>Ayrıca, Herhangi bir durumda tüm iş parçacıkları koleksiyonun yapısının aynı tutarlı görünüme sahip olmasını sağlar.</p>
+
+<p>Yazdığınız koda güveniyor olsanız da, çok iş parçacıklı işlemlerde istisna fırlatması kaçınılmaz olabilir, ayrıca daha kötüsü datalarınızı farkına varmadan bozabilirsiniz.</p>
+
+<p>Concurrent Koleksiyonları kullanırken, tavsiye edilen tanımlama yöntemi, interface kullanarak tanımlama şeklindedir.</p>
+
+<p>Tabiki çoklu işlemlerden bahsediyoruz, kolesiyonlar içinse senkronize bileşenler olmazsa olmazımızdır.</p>
+
+* synchronizedCollection(Collection<T> c)
+* synchronizedList(List<T> list) gibi.
+
+```java
+import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.CopyOnWriteArrayList;
+
+public class Runner_CuncurrentCollections {
+    public static void main(String[] args) {
+        Map<Integer, String> map = new ConcurrentHashMap<>();
+        List<String> listem = new CopyOnWriteArrayList<>(List.of("Bugün", "Yarın"));
+        
+        map.put(1, "Bugün");
+    }
+}
+```
+
+
 
 
