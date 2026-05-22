@@ -502,3 +502,40 @@ public class Runner_Scheduling {
 
 * <b>service.scheduleWithFixedDelay(task1, 0, 2, TimeUnit.MINUTES);</b> çok kullanışlı olabilir. Zira ne zamana tamamlanacağı belli olmayan fakat biri bittiğinde diğeri belli bir zaman diliminde başlaması gereken görevlerde işe yarayacaktır.
 
+## Increasing Concurrency with Pools
+
+```java
+public class Runner_ThredSafety {
+    private int The_number_of_participants = 0;
+    
+    private void incrementAndReport() {
+        System.out.print((++The_number_of_participants)+" ");
+    }
+    
+    public static void main(String[] args) {
+        ExecutorService service = Executors.newFixedThreadPool(20);
+        try {
+            Runner_ThredSafety manager = new Runner_ThredSafety();
+            for(int i = 0; i < 10; i++) {
+                service.submit(() -> 
+                    manager.incrementAndReport());
+            }
+        } finally {
+            // Görselde bu kısım kesilmiş fakat try-finally bloğunun devamıdır.
+        }
+    }
+}
+```
+
+<p>Çok parçacıklı iş sisteminde, görevleri havuzda bulunan iş parçacığı yürütücüler ile eş zamanlı olarak işleten sistemdir. Daha öncesinde gördüğümüz tüm nesneleri geri döndüren metodlara sahiptir. Burada havuzdan kasıt bir iş parçacığı kümesinin olması ve bu kümenin aynı zamanda bir den fazla işi yürütebiliyor olmasıdır.</p>
+
+<p>İşler burada ilginç bir hal almaya başlamaktadır. Çünkü farklı iş blokları aynı bellek alanını tükettikleri için beklenmedik durumlar yaşamamak olanaksızdır. Verilerin tutarlılığı kaybolabilir.</p>
+
+<p>Yanda gördüğünüz şey aynı bellek alanına ulaşan yapının döndüğü cevaptır. Burada aynı rakamı iki defa görebiliriz.</p>
+<p>Kodun eş zamanlı (concurrent) çalışması sırasında oluşan yarış durumundan (race condition) kaynaklı iki farklı çıktı örneği yer almaktadır:</p>
+
+<img width="239" height="79" alt="image" src="https://github.com/user-attachments/assets/ecf58d8b-c002-4311-a196-15fa6dfd8904" />
+
+
+
+
