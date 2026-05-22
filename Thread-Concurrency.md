@@ -536,7 +536,7 @@ public class Runner_ThredSafety {
 
 <img width="367" height="77" alt="image" src="https://github.com/user-attachments/assets/9d84905d-f8a3-454e-91e1-222013e37d5a" />
 
-### volatile 
+### Volatile 
 
 <p>Verilerin güvenliğini sağlamak için, volatile anahtar kelimesini kullanırız. Çünkü geçersiz erişim nedeniyle beklenmeyen bir değer döner. Volatile özelliği, aynı anda sadece bir iş parçacığının bir değişkeni değiştirmesini ve birden çok iş parçacığı arasında okunan verilerin tutarlı olmasını sağlar./p>
 
