@@ -521,7 +521,7 @@ public class Runner_ThredSafety {
                     manager.incrementAndReport());
             }
         } finally {
-            // Görselde bu kısım kesilmiş fakat try-finally bloğunun devamıdır.
+            service.shutdown();
         }
     }
 }
@@ -536,7 +536,36 @@ public class Runner_ThredSafety {
 
 <img width="367" height="77" alt="image" src="https://github.com/user-attachments/assets/9d84905d-f8a3-454e-91e1-222013e37d5a" />
 
+### volatile 
+
+<p>Verilerin güvenliğini sağlamak için, volatile anahtar kelimesini kullanırız. Çünkü geçersiz erişim nedeniyle beklenmeyen bir değer döner. Volatile özelliği, aynı anda sadece bir iş parçacığının bir değişkeni değiştirmesini ve birden çok iş parçacığı arasında okunan verilerin tutarlı olmasını sağlar./p>
 
 
+```java
+public class Runner_ThredSafety {
+    private volatile int The_number_of_participants = 0;
+    
+    private void incrementAndReport() {
+        System.out.print((++The_number_of_participants)+" ");
+    }
+    
+    public static void main(String[] args) {
+        ExecutorService service = Executors.newFixedThreadPool(20);
+        try {
+            Runner_ThredSafety manager = new Runner_ThredSafety();
+            for(int i = 0; i < 10; i++) {
+                service.submit(() -> 
+                    manager.incrementAndReport());
+            }
+        } finally {
+            service.shutdown();
+        }
+    }
+}
+```
+
+<p><b>volatile</b> kullanımı sonrası (değerlerin tekrarlanmadığı fakat sıranın değişken olabildiği) çıktı.</p>
+
+<img width="348" height="51" alt="image" src="https://github.com/user-attachments/assets/cabc8fa8-c62d-423d-907b-304bad6b9ba1" />
 
 
