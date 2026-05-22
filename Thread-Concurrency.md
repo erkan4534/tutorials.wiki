@@ -601,4 +601,36 @@ public class Runner_ThredSafety {
 
 <p>Atomik, başka bir iş parçacığından herhangi bir müdahale olmaksızın tek bir yürütme birimi olarak gerçekleştirilecek bir işlemin özelliğidir.</p>
 
+## Synchronized Blocks
+
+<p>Atom sınıfları tek bir değişkeni korumada harika olsa da, bir dizi komutu yürütmeniz veya bir yöntemi çağırmanız gerektiğinde özellikle yararlı değildirler. Örneğin, aynı anda iki atomik değişkeni güncellemek için bunları kullanamayız.</p>
+
+<p>En yaygın teknik, erişimi senkronize etmektir. Kilit olarak da adlandırılır.</p>
+
+<p>Senkron yapılar, aynı belleğe erişimi olan görevlerin aynı anda erişimini kesmek için işe yararlar. Eğer erişim sağlanan nesne kilitli değil ise ona erişim sağlar ve bloklar, diğer görevler kilitli nesneye erişim sağlamazlar. İlgili görev sonlanınca kilidi kaldırır ve diğer görevler sırayla işlemeye devam eder.</p>
+
+```java
+public class Runner_Synchronized {
+    private int count = 0;
+    private void increment() {
+        synchronized (this) {
+            System.out.print((++count)+" ");
+        }
+    }
+    
+    public static void main(String[] args) {
+        ExecutorService service = Executors.newFixedThreadPool(20);
+        try{
+            var manager = new Runner_Synchronized();
+            for (int i = 0; i < 10; i++) {
+                service.submit(manager::increment);
+            }
+        }finally {
+            service.shutdown();
+        }
+    }
+}
+```
+
+
 
