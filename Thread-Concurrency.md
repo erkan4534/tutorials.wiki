@@ -500,5 +500,5 @@ public class Runner_Scheduling {
 
 * Kısaca zamanlanmış, planlanmış işiniz varsa bu tam size göre.
 
-* service.scheduleWithFixedDelay(task1, 0, 2, TimeUnit.MINUTES); çok kullanışlı olabilir. Zira ne zamana tamamlanacağı belli olmayan fakat biri bittiğinde diğeri belli bir zaman diliminde başlaması gereken görevlerde işe yarayacaktır.
+* <b>service.scheduleWithFixedDelay(task1, 0, 2, TimeUnit.MINUTES);</b> çok kullanışlı olabilir. Zira ne zamana tamamlanacağı belli olmayan fakat biri bittiğinde diğeri belli bir zaman diliminde başlaması gereken görevlerde işe yarayacaktır.
 
