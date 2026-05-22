@@ -475,4 +475,30 @@ public interface Callable<V> {
 
 <p>Yazımı ve anlaşılması daha temiz olduğu için; kesmeler, thread(ip) ler kullanılarak yazılabilecek kodların yerine kullanılırlar.</p>
 
+## Scheduling Tasks
+
+```java
+public class Runner_Scheduling {
+    public static void main(String[] args) {
+        ScheduledExecutorService service = Executors.newSingleThreadScheduledExecutor();
+        Runnable task1 = () ->      System.out.println("Hello Zoo");
+        Callable<String> task2 = () -> "Monkey";
+        ScheduledFuture<?> r1 = service.schedule(task1, 8, TimeUnit.SECONDS);
+        ScheduledFuture<?> r2 = service.schedule(task2, 4, TimeUnit.SECONDS);
+        /**
+         * DİKKAT!!!
+         * Gerçek ortamda planlanan tasklar görev almaya bilir böyle bir durumda
+         * iş parçacığı kuyrukta bekler.
+         * Ayrıca, ExecutorService zamanından önce kapatılırsa, tüm görevler
+         * iptal olur.
+         */
+    }
+}
+```
+
+* Özellikle benim şuan üzerinde çalıştığım uygulamada gün sonunda yapılması gereken o kadar çok görev var ki, hepsini elle yapmak kendime işkence etmek gibi bir şey. Mesela, uygulamada ödül kazananlara bildirim atmak, geçersiz hesaplarla kendine puan verenleri ayıklamak, günlük istatistiklerin ortaklara mail atılması v.s.
+
+* Kısaca zamanlanmış, planlanmış işiniz varsa bu tam size göre.
+
+* service.scheduleWithFixedDelay(task1, 0, 2, TimeUnit.MINUTES); çok kullanışlı olabilir. Zira ne zamana tamamlanacağı belli olmayan fakat biri bittiğinde diğeri belli bir zaman diliminde başlaması gereken görevlerde işe yarayacaktır.
 
