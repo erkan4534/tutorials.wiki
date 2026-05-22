@@ -443,4 +443,36 @@ Reached!
 Process finished with exit code 0
 ```
 
+## Introducing Callable
+
+```java
+public static void main(String[] args) throws ExecutionException, InterruptedException {
+    var service : ExecutorService = Executors.newSingleThreadExecutor();
+    try {
+        Future<String> result = service.submit(() -> "Merhaba Dünyalı, Ben Java gezegeninden geliyorum.");
+        System.out.println(result.get());
+    } finally {
+        service.shutdown();
+    }
+}
+```
+
+```java
+Type parameters: <V> - the result type of method call
+
+@FunctionalInterface
+public interface Callable<V> {
+    /**
+     * Computes a result, or throws an exception if unable to do so.
+     * * Returns: computed result
+     * Throws: Exception - if unable to compute a result
+     */
+    V call() throws Exception;
+}
+```
+
+<p>Functional bir interface olan callable sınıfı runnable sınıfına benzer, birkaç küçük farklılığı vardır. Yukarıda yapısını görebiliriz. Callable interface'i tamamlandıktan sonra Runabble sınıfına göre daha fazla detay döndüğü için genellikle öncelikli tercih edilir.</p>
+
+<p>Yazımı ve anlaşılması daha temiz olduğu için; kesmeler, thread(ip) ler kullanılarak yazılabilecek kodların yerine kullanılırlar.</p>
+
 
