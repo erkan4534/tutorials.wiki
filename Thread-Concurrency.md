@@ -534,7 +534,8 @@ public class Runner_ThredSafety {
 <p>Yanda gördüğünüz şey aynı bellek alanına ulaşan yapının döndüğü cevaptır. Burada aynı rakamı iki defa görebiliriz.</p>
 <p>Kodun eş zamanlı (concurrent) çalışması sırasında oluşan yarış durumundan (race condition) kaynaklı iki farklı çıktı örneği yer almaktadır:</p>
 
-<img width="239" height="79" alt="image" src="https://github.com/user-attachments/assets/ecf58d8b-c002-4311-a196-15fa6dfd8904" />
+<img width="367" height="77" alt="image" src="https://github.com/user-attachments/assets/9d84905d-f8a3-454e-91e1-222013e37d5a" />
+
 
 
 
