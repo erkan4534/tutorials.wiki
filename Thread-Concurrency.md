@@ -538,7 +538,7 @@ public class Runner_ThredSafety {
 
 ### Volatile 
 
-<p>Verilerin güvenliğini sağlamak için, volatile anahtar kelimesini kullanırız. Çünkü geçersiz erişim nedeniyle beklenmeyen bir değer döner. Volatile özelliği, aynı anda sadece bir iş parçacığının bir değişkeni değiştirmesini ve birden çok iş parçacığı arasında okunan verilerin tutarlı olmasını sağlar./p>
+<p>Verilerin güvenliğini sağlamak için, volatile anahtar kelimesini kullanırız. Çünkü geçersiz erişim nedeniyle beklenmeyen bir değer döner. Volatile özelliği, aynı anda sadece bir iş parçacığının bir değişkeni değiştirmesini ve birden çok iş parçacığı arasında okunan verilerin tutarlı olmasını sağlar.</p>
 
 
 ```java
