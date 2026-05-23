@@ -589,6 +589,6 @@ volumes:
 * Sonuç: Veri kaybı yok, mükerrer veri yok. Sistem sanki tek bir makineymiş gibi kusursuz çalışır.
 * Kullanım Alanı: Bankacılık sistemleri, finansal raporlama ve hata payının sıfır olması gereken kritik veri işleme süreçleri.
 
-<b>Örnek Proje</b>
+## Örnek Proje (ApacheKafkaEgitim)
 
 https://github.com/erkan4534/ApacheKafkaEgitim
