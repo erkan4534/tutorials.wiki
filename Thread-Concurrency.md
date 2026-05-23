@@ -667,6 +667,82 @@ public class Runner_CuncurrentCollections {
 }
 ```
 
+## Lambda Thread Using
 
+```java
+package com.sample;
 
+public class LambdaThreadUsing {
+    public static void main(String[] args) {
+        System.out.println("Program Started");
 
+        /**
+         * Using 1. Lambda Expression
+         * */
+        new Thread(()-> System.out.println("Hello I am a thread")).start();
+
+        /**
+         * Using 2
+         * */
+
+        new Thread(()->{
+            System.out.println("2. working code");
+            for (int i = 0; i < 5; i++) {
+                System.out.println("sayac....."+i);
+            }
+        }).start();
+
+         /**
+         * Using 3
+         * */
+         Runnable runnable1 = ()-> System.out.println("3. working code");
+         Runnable runnable2 = ()-> {
+             System.out.println("4. working code");
+             for (int i = 0; i < 14; i++) {
+                 System.out.println("sayac....."+i++);
+             }
+         };
+
+         new Thread(runnable1).start();
+         new Thread(runnable2).start();
+         System.out.println("Program Ended");
+    }
+}
+
+```
+
+## Thread Sleep
+
+```java
+package com.sample;
+
+public class RunnerSleep {
+    private static long counter=0;
+    public static void main(String[] args) throws InterruptedException {
+        new Thread(()->{
+            for (int i = 0; i < 5; i++) {
+                try {
+                    Thread.sleep(1000L);
+                } catch (InterruptedException e) {
+                    throw new RuntimeException(e);
+                }
+                counter++;
+            }
+        }).start();
+        Thread.sleep(3000L);
+        while(counter<5){
+            Thread.sleep(1000L);
+            System.out.println("Loop is not yet finished");
+            //counter++;
+        }
+    }
+}
+
+/**
+ * Bu kodun CPU önbelleklerine takılmadan, her ortamda kesin ve kararlı çalışması isteniyorsa,
+ * counter değişkeninin tanımı volatile yapılmalıdır:
+ * */
+
+```
+
+https://github.com/erkan4534/ThreadSample
