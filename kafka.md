@@ -588,3 +588,7 @@ volumes:
 * Mantık: En zor ve gelişmiş olanıdır. Kafka'nın "Transaction" (İşlem) özelliğini kullanarak hem mesajın kaybolmamasını hem de hata anında tekrarların temizlenerek sisteme sadece tek bir kopyanın işlenmesini sağlar.
 * Sonuç: Veri kaybı yok, mükerrer veri yok. Sistem sanki tek bir makineymiş gibi kusursuz çalışır.
 * Kullanım Alanı: Bankacılık sistemleri, finansal raporlama ve hata payının sıfır olması gereken kritik veri işleme süreçleri.
+
+<b>Örnek Proje</b>
+
+https://github.com/erkan4534/ApacheKafkaEgitim
