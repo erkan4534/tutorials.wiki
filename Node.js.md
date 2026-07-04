@@ -460,6 +460,25 @@ console.log(sum2);
 })("Hi");
 
 ```
+
+<p>Bir ana modül (örneğin index.js), diğer modülleri require fonksiyonu kullanarak içe aktarabilir. Bu durumda, her bir modülün içindeki kodlar kendi kapsamında çalıştırılır. Örneğin, index.js içerisinde batman.js ve superman.js modüllerini içe aktardığımızda, her iki modülde tanımlanan superhero değişkeni kendi modüllerinde geçerli olur ve bir çakışma meydana gelmez.</p>
+
+```node.js
+// batman.js
+const superhero = "Batman";
+console.log(superhero);
+
+// superman.js
+const superhero = "Superman";
+console.log(superhero);
+```
+
+```node.js
+// index.js
+require('./batman');
+require('./superman');
+```
+
 <p>Node js modülü ile birlikte aşağıdaki beş parametere otomatik olarak gelmektedir.</p>
 
 ```node.js
