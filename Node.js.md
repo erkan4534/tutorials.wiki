@@ -830,7 +830,7 @@ console.log(path.basename(__dirname));  // node.js
 console.log(path.extname(__filename)); // .js
 ```
 
-3. parse Metodu
+<b>3. parse Metodu</b>
 
 <p>Bu metod, yolun ayrıntılı parçalarını içeren bir nesne döndürür.</p>
 
@@ -839,7 +839,7 @@ let parsedPath = path.parse(__filename);
 console.log(parsedPath);
 ```
 
-4. format Metodu
+<b>4. format Metodu</b>
 
 <p>Bu metod, parse metoduyla elde edilen nesneyi tekrar bir yol stringine dönüştürür.</p>
 
@@ -847,8 +847,7 @@ console.log(parsedPath);
 console.log(path.format(parsedPath)); // __filename ile aynı yol
 ```
 
-
-5. isAbsolute Metodu
+<b>5.isAbsolute Metodu</b>
 
 <p>Bu metod, yolun mutlak (absolute) olup olmadığını kontrol eder.</p>
 
@@ -857,7 +856,7 @@ console.log(path.isAbsolute(__filename)); // true
 console.log(path.isAbsolute('./data.json')); // false
 ```
 
-6. join Metodu
+<b>6. join Metodu</b>
 
 <p>Bu metod, verilen yol segmentlerini birleştirir ve normalize eder.</p>
 
@@ -865,7 +864,7 @@ console.log(path.isAbsolute('./data.json')); // false
 console.log(path.join('folder1', 'folder2', 'index.html')); // 'folder1/folder2/index.html'
 ```
 
-7. resolve Metodu
+<b>7. resolve Metodu</b>
 
 <p>Bu metod, verilen yol segmentlerini birleştirerek mutlak bir yol oluşturur.</p>
 
