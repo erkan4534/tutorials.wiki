@@ -592,7 +592,9 @@ module.exports = function add(a, b) {
     return a + b;
 };
 
-// index.js aynı kalır
+// index.js
+const add = require('./math');
+console.log(add(2, 3)); // 5
 ```
 
 #### 3. Desen: Birden Fazla Değişken veya Fonksiyon Dışa Aktarma
