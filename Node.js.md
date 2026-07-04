@@ -52,6 +52,16 @@ Amacı: İşletim sistemiyle konuşmak, dosya işlemleri yapmak ve sunucu (backe
 
 <img width="482" height="379" alt="image" src="https://github.com/user-attachments/assets/88cf52b5-da53-4764-8e40-81193197b3dd" />
 
+
+<b>Node.js'in yapısını oluşturan üç ana klasör ve içerikleri şöyledir:</b>
+
+1. Dependencies (Bağımlılıklar) Klasörü: Node.js'in işlevselliği için gerekli olan dış kodları barındırır. Bunlardan en önemlisi, Chrome tarayıcısında da kullanılan V8 JavaScript motorudur. Bir diğeri ise dosya sistemi ve ağ gibi işletim sistemi özelliklerine erişimi sağlayan, açık kaynaklı "libuv" kütüphanesidir.
+
+2. Source (Kaynak) Klasörü: Node.js'in C++ kaynak kodlarını içerir. JavaScript dilinin düşük seviyeli işlevlerle başa çıkma kapasitesi bulunmadığından, bu tür işlevler C++ ile yazılmıştır.
+
+3. Lib (Kütüphane) Klasörü: JavaScript geliştiricilerinin C++ özelliklerine erişimini kolaylaştıran JavaScript kodlarını barındırır. Örneğin, dosya sistemiyle etkileşim için kullanılan fs.js dosyası bu klasörde yer alır.
+
+
 ### JavaScript ES6+ Array Metotları
 
 ```node.js
