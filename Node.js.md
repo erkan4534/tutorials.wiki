@@ -563,6 +563,102 @@ const superman = new SuperHero("Superman");
 console.log(superman.getName()); //Superman
 
 ```
+
+### Import Export Patterns
+
+#### 1. Desen: Tek Değişken veya Fonksiyon Dışa Aktarma
+
+<p>Bu desende, tek bir değişken veya fonksiyon module.exports aracılığıyla dışa aktarılır. Örneğin, math.js içinde bir add fonksiyonu tanımlayıp, bu fonksiyonu dışa aktarabiliriz.</p>
+
+```node.js
+// math.js
+function add(a, b) {
+    return a + b;
+}
+module.exports = add;
+
+// index.js
+const add = require('./math');
+console.log(add(2, 3)); // 5
+```
+
+#### 2. Desen: Fonksiyonu Direkt module.exports Olarak Tanımlama
+
+<p>Bu desende, fonksiyon doğrudan module.exports olarak tanımlanır. Bu, bir önceki desenin daha kısa bir versiyonudur.</p>
+
+```node.js
+// math.js
+module.exports = function add(a, b) {
+    return a + b;
+};
+
+// index.js aynı kalır
+```
+
+#### 3. Desen: Birden Fazla Değişken veya Fonksiyon Dışa Aktarma
+
+<p>Birden fazla değişken veya fonksiyon dışa aktarmak için bir nesne kullanılır. Bu nesne, dışa aktarılacak öğeleri içerir.</p>
+
+```node.js
+// math.js
+function add(a, b) {
+    return a + b;
+}
+function subtract(a, b) {
+    return a - b;
+}
+module.exports = { add, subtract };
+
+// index.js
+const math = require('./math');
+console.log(math.add(2, 3)); // 5
+console.log(math.subtract(2, 3)); // -1
+```
+
+#### 4. Desen: Fonksiyonları Direkt module.exports Nesnesine Tanımlama
+
+<p>Her fonksiyon, module.exports nesnesine doğrudan atanır. Bu, üçüncü desenin alternatif bir yaklaşımıdır.</p>
+
+```node.js
+// math.js
+module.exports.add = function add(a, b) {
+    return a + b;
+};
+module.exports.subtract = function subtract(a, b) {
+    return a - b;
+};
+
+// index.js
+const math = require('./math');
+console.log(math.add(2, 3)); // 5
+console.log(math.subtract(2, 3)); // -1
+```
+
+#### 5. Desen: exports Kullanımı
+
+<p>exports değişkeni, module.exports'a kısayol olarak kullanılır. Ancak bu kullanım, bazı durumlarda kafa karışıklığına yol açabilir.</p>
+
+```node.js
+// math.js
+exports.add = function add(a, b) {
+    return a + b;
+};
+exports.subtract = function subtract(a, b) {
+    return a - b;
+};
+
+// index.js
+const math = require('./math');
+console.log(math.add(2, 3)); // 5
+console.log(math.subtract(2, 3)); // -1
+```
+
+
+
+
+<p>Her fonksiyon, module.exports nesnesine doğrudan atanır. Bu, üçüncü desenin alternatif bir yaklaşımıdır.</p>
+
+
 ### import JSON ve watch mode
 
 ```node.js
