@@ -879,24 +879,36 @@ console.log(path.resolve('folder1', 'folder2', 'index.html')); // Mutlak yol
 const path = require("node:path");
 
 console.log(path.basename(__filename)); //index.js
-console.log(path.basename(__dirname));  //2024-2-nodejs-bootcamp
+console.log(path.basename(__dirname));  //emin_basbayan_2026
 
 console.log(path.extname(__filename)); //.js
 console.log(path.extname(__dirname));
 
-console.log(path.parse(__filename)); 
-console.log(path.format(path.parse(__filename))); //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp\index.js
+console.log(path.parse(__filename));
 
-console.log(__filename); //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp\index.js
-console.log(__dirname);  //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp
+/*
+{
+  root: 'D:\\',
+  dir: 'D:\\project\\nodejs\\emin_basbayan_2026',
+  base: 'index.js',
+  ext: '.js',
+  name: 'index'
+}
+*/
+
+
+console.log(path.format(path.parse(__filename))); // D:\project\nodejs\emin_basbayan_2026\index.js
+
+console.log(__filename); //D:\project\nodejs\emin_basbayan_2026\index.js
+console.log(__dirname);  //D:\project\nodejs\emin_basbayan_2026
 
 console.log(
-  path.join(__dirname, "folder1", "folder2", "folder3", "index.html") //D:\project\nodejs\New folder\2024-2-nodejs-bootcamp\folder1\folder2\folder3\index.html
+  path.join(__dirname, "folder1", "folder2", "folder3", "index.html") // D:\project\nodejs\emin_basbayan_2026\folder1\folder2\folder3\index.html
 );
 
-console.log(path.join("/folder1", "folder2", "folder3", "index.html")); //\folder1\folder2\folder3\index.html
-console.log(path.join("/folder1", "//folder2", "folder3", "index.html")); //\folder1\folder2\folder3\index.html
-console.log(path.join("/folder1", "//folder2", "folder3", "../index.html")); //\folder1\folder2\index.html
+console.log(path.join("/folder1", "folder2", "folder3", "index.html")); // \folder1\folder2\folder3\index.html
+console.log(path.join("/folder1", "//folder2", "folder3", "index.html")); // \folder1\folder2\folder3\index.html
+console.log(path.join("/folder1", "//folder2", "folder3", "../index.html")); // \folder1\folder2\index.html
 
 ```
 ### EventEmitter
