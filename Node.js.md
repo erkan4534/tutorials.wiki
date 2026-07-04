@@ -775,6 +775,10 @@ console.log(subtract(5, 5)); // 0
 
 ### import JSON ve watch mode
 
+
+<p>JSON, JavaScript Object Notation'ın kısaltmasıdır ve web sunucuları ile sıkça kullanılan bir veri alışverişi formatıdır. Node.js'de, .json uzantılı bir dosyayı bir modül gibi içe aktarabiliriz. Bunun için require fonksiyonunu kullanırız. Örneğin, data.json adında bir dosya oluşturup içine bir JavaScript nesnesi yerleştirebilir ve sonra bu dosyayı içeri aktarabiliriz.</p>
+
+
 ```node.js
 
 //data.json
@@ -786,9 +790,10 @@ console.log(subtract(5, 5)); // 0
     "city": "İstanbul"
   }
 }
-
-
 ```
+
+<p>JSON verileri, Node.js tarafından otomatik olarak bir JavaScript nesnesine dönüştürülür. JSON dosyalarını içe aktarırken .json uzantısını belirtmek zorunda değilsiniz, ancak aynı adla bir .js dosyası varsa, Node.js önce .js dosyasını arayacaktır. Bu nedenle, hataları önlemek için uzantıyı belirtmek genellikle daha iyidir.</p>
+
 
 ```node.js
 
@@ -801,6 +806,9 @@ console.log(data);
 // node --watch index.js
 
 ```
+
+<p>Node.js 18 sürümü ile tanıtılan bir diğer önemli özellik ise 'watch mode' veya 'gözetleme modu'dur. Bu mod, kodunuzda bir değişiklik yapıldığında Node.js sürecini otomatik olarak yeniden başlatır. Bu, özellikle sürekli olarak kod değişiklikleri yapıp çıktıyı kontrol etmeniz gereken durumlarda oldukça kullanışlıdır.</p>
+
 <p>node --watch index.js medotu ile dosyalarda değişiklik olunca sistem otomatik olarak algılar ve update edilir,bu metot ile programdaki değişikliği görmek için restart'a gerek duyulmaz.</p>
 
 ### Path Module
