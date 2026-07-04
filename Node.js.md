@@ -655,10 +655,22 @@ console.log(math.add(2, 3)); // 5
 console.log(math.subtract(2, 3)); // -1
 ```
 
-
-
-
 <p>Her fonksiyon, module.exports nesnesine doğrudan atanır. Bu, üçüncü desenin alternatif bir yaklaşımıdır.</p>
+
+### Module.exports ve exports Arasındaki Farklar
+
+<p>exports kullanırken, sadece mevcut nesneye özellik ekleyebilirsiniz. Eğer exports'a yeni bir değer atarsanız, bu module.exports ile olan referans bağını koparır ve beklenmeyen sonuçlara yol açabilir. Bu durumu JavaScript'teki nesne referansları ile açıklamak mümkündür.</p>
+
+```node.js
+let obj1 = { name: "Bruce Wayne" };
+let obj2 = obj1;
+obj2.name = "Clark Kent";
+console.log(obj1.name); // "Clark Kent"
+
+obj2 = { name: "Clark Kent" };
+console.log(obj1.name); // "Bruce Wayne"
+```
+
 
 
 ### import JSON ve watch mode
