@@ -14,7 +14,6 @@
 
 * <b>Sürümler (ES6, ES2022, vb.):</b> Her yıl yayınlanan güncellemeler, dilin kapasitesini artıran yeni özelliklerin (örneğin; class yapısı, arrow functions, modules) kural kitabına eklenmiş halidir.
 
-
 ### JavaScript ve Çalışma Ortamları (Runtime)
 
 <p>JavaScript'in kendisi sadece bir dildir (ECMAScript standardı); tek başına diske erişemez veya web sayfası çizemez. Yeteneklerini çalıştığı ortamdan alır.</p>
