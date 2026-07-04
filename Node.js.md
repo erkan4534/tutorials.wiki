@@ -1081,6 +1081,8 @@ pizzaShop.displayOrderNumber();
 
 ```
 
+<p>EventEmitter sınıfını genişleterek kendi özel modüllerimizi oluşturabiliriz.Bu yaklaşım, event tabanlı mimariyi kullanarak modüler ve bakımı kolay uygulamalar geliştirmemize olanak tanır.Kendi eventlerimizi yayabilir ve bu olaylara çeşitli şekillerde yanıt verebiliriz.</p>
+
 ### fs module
 
 ```node.js
