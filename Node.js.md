@@ -917,8 +917,55 @@ console.log(path.resolve("/folder1", "//folder2", "folder3", "index.html")); // 
 console.log(path.resolve("/folder1", "//folder2", "folder3", "../index.html")); // D:\folder2\index.html
 console.log(path.resolve("folder1", "//folder2", "folder3", "../index.html")); // D:\folder2\index.html
 
-
 ```
+
+### Callback Pattern
+
+<p>Node.js'de geri çağırma deseni, asenkron programlamada yaygın olarak kullanılır. JavaScript'te fonksiyonlar, birinci sınıf nesnelerdir, yani bir fonksiyon başka bir fonksiyona argüman olarak geçirilebilir ya da bir fonksiyondan değer olarak dönebilir.</p>
+
+<p>Bu kavramı anlamak için basit bir örnek üzerinden gidelim:</p>
+
+```node.js
+function hello(name) {
+    console.log(`Hello, ${name}`);
+}
+
+function helloName(helloFn) {
+    const name = 'Emin';
+    helloFn(name);
+}
+
+helloName(hello);
+```
+
+<p>Yukarıdaki örnekte, helloNamefonksiyonu, başka bir fonksiyonu (hello) argüman olarak alıp çağırır. Burada hello fonksiyonu bir geri çağırma fonksiyonu olup helloNameise bir yüksek mertebe fonksiyondur.</p>
+
+<b>Senkron ve Asenkron Geri Çağırma</b>
+
+Geri çağırma fonksiyonları iki ana kategoriye ayrılır: senkron ve asenkron.
+
+* Senkron Geri Çağırma: Bu tip geri çağırma, yüksek mertebe fonksiyon içinde hemen çalıştırılır. Örneğin, Array metodlarında kullanılan geri çağırma fonksiyonları (map, filter, sort gibi) senkron geri çağırma örnekleridir.
+
+* Asenkron Geri Çağırma: Asenkron operasyonlar tamamlandıktan sonra kodun devam etmesi ya da resume edilmesi için kullanılır. Node.js'de dosya okuma, veritabanı sorguları ve ağ istekleri gibi işlemler genellikle asenkron gerçekleştirilir.
+
+<b>Asenkron Geri Çağırmanın Önemi</b>
+
+<p>Node.js'in asenkron yapısı, uygulamanın engellenmesini önler. Örneğin, dosya okuma işlemi ya da ağ isteği gerçekleştirilirken, bu işlemler tamamlanana kadar Node.js uygulamasının diğer bölümleri engellenmez. Böylece, uygulamanın performansı ve yanıt süresi artar.</p>
+
+<b>Özet</b>
+
+<p>Node.js'de geri çağırma deseni, platformun temel özelliklerinden biridir ve asenkron programlamanın anlaşılmasında kritik bir rol oynar. Özetle:/p>
+
+1. JavaScript'te fonksiyonlar birinci sınıf nesnelerdir ve diğer fonksiyonlara argüman olarak geçilebilirler.
+2. Geri çağırma fonksiyonları, başka bir fonksiyona argüman olarak geçirilen fonksiyonlardır.
+3. Geri çağırma fonksiyonları senkron ve asenkron olmak üzere ikiye ayrılır.
+4. Asenkron geri çağırma, Node.js'in asenkron doğasında önemli bir rol oynar ve uygulamanın engellenmesini önler.
+
+Geri çağırma deseni, Node.js programlamada performans ve verimliliği artıran önemli bir konsepttir. Bu desenin etkin kullanımı, uygulamaların daha hızlı ve etkili olmasını sağlar.
+
+
+
+
 ### EventEmitter
 
 <b>Example</b>
