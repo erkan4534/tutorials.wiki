@@ -50,6 +50,8 @@ Amacı: İşletim sistemiyle konuşmak, dosya işlemleri yapmak ve sunucu (backe
 
 <p>Bu not, hem front-end hem de back-end tarafındaki farkı anlaman için yeterli olacaktır. Başka bir teknik konuda not almana yardımcı olmamı ister misin?</p>
 
+<img width="482" height="379" alt="image" src="https://github.com/user-attachments/assets/88cf52b5-da53-4764-8e40-81193197b3dd" />
+
 ### JavaScript ES6+ Array Metotları
 
 ```node.js
