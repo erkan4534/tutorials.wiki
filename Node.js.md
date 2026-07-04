@@ -1,3 +1,33 @@
+### JavaScript ve Çalışma Ortamları (Runtime)
+
+<p>JavaScript'in kendisi sadece bir dildir (ECMAScript standardı); tek başına diske erişemez veya web sayfası çizemez. Yeteneklerini çalıştığı ortamdan alır.</p>
+
+<b>1. Ortak Çekirdek (Motor)</b>
+
+<p>V8 (Google): Hem Tarayıcı hem de Node.js'in "beyni"dir. Sadece saf JavaScript kodunu (ES standartlarını) çalıştırır.</p>
+
+<b>2. Farklı Ortamlar (API'ler)</b>
+
+<p>Motorun üzerine binen "ekstra yetenekler" ortamdan ortama değişir:</p>
+
+<b>Tarayıcı (Browser):</b>
+
+Eklenen API'ler: DOM (document), BOM (window), Fetch, Canvas.
+
+Amacı: Kullanıcı arayüzü oluşturmak ve görsel etkileşim sağlamak.
+
+<b>Node.js:</b>
+
+Eklenen API'ler: fs (dosya sistemi), http (ağ), path, os, crypto.
+
+Amacı: İşletim sistemiyle konuşmak, dosya işlemleri yapmak ve sunucu (backend) yönetmek.
+
+<b>Özet Formül</b>
+
+<b>Uygulama = V8 (Dil/Mantık) + Ortam API'leri (Kütüphaneler/Araçlar)</b>
+
+<p>Bu not, hem front-end hem de back-end tarafındaki farkı anlaman için yeterli olacaktır. Başka bir teknik konuda not almana yardımcı olmamı ister misin?</p>
+
 ### JavaScript ES6+ Array Metotları
 
 ```node.js
