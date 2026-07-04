@@ -413,7 +413,7 @@ Node.js'teki modüller üç ana kategoriye ayrılır:
 * <b>Dahili (Built-in) Modüller:</b> Node.js'in içerisinde önceden tanımlı olarak gelen; http, fs ve path gibi ekstra kuruluma gerek kalmadan doğrudan kullanılabilen modüllerdir.
 * <b>Üçüncü Taraf (Third party) Modüller:</b> Diğer geliştiriciler tarafından yazılmış ve genellikle npm (Node Package Manager) aracılığıyla erişilebilen, genişletilebilirlik ve yeniden kullanılabilirlik sağlayan modüllerdir.
 
-### Module exports
+### Local Module ve Module exports
 
 <p>Node js de her dosya bir modul'dür.</p>
 
