@@ -1,3 +1,20 @@
+### ECMAScript Nedir?
+
+* <b>ECMAScript,</b> JavaScript programlama dilinin <b>resmi standartıdır.</b>
+
+* <b>Tanım:</b> ECMA International adlı kuruluş tarafından geliştirilen, bir dilin sahip olması gereken temel sözdizimini (syntax), veri tiplerini, nesnelerini ve mantıksal kurallarını tanımlayan teknik şartnamedir (spesifikasyon).
+
+* <b>Amacı:</b> Farklı tarayıcıların ve çalışma ortamlarının (Node.js, Chrome, Firefox vb.) aynı dili "aynı şekilde" yorumlamasını sağlamaktır. Böylece yazdığınız bir kod, her ortamda tutarlı çalışır.
+
+* <b>İlişki:</b>
+
+ * <b>ECMAScript:</b> "Kural kitabı" (Draft).
+
+ * <b>JavaScript:</b> Bu kural kitabına göre hayata geçirilmiş, çalışan "dil".
+
+* <b>Sürümler (ES6, ES2022, vb.):</b> Her yıl yayınlanan güncellemeler, dilin kapasitesini artıran yeni özelliklerin (örneğin; class yapısı, arrow functions, modules) kural kitabına eklenmiş halidir.
+
+
 ### JavaScript ve Çalışma Ortamları (Runtime)
 
 <p>JavaScript'in kendisi sadece bir dildir (ECMAScript standardı); tek başına diske erişemez veya web sayfası çizemez. Yeteneklerini çalıştığı ortamdan alır.</p>
