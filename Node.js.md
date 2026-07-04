@@ -1,18 +1,20 @@
 ### ECMAScript Nedir?
 
-* <b>ECMAScript,</b> JavaScript programlama dilinin <b>resmi standartıdır.</b>
+* <b>Tanım:</b> ECMAScript, JavaScript programlama dilinin resmi standartıdır. Teknik literatürde ECMA-262 olarak adlandırılan bu standart, ECMA International adlı kuruluş tarafından yönetilir.
 
-* <b>Tanım:</b> ECMA International adlı kuruluş tarafından geliştirilen, bir dilin sahip olması gereken temel sözdizimini (syntax), veri tiplerini, nesnelerini ve mantıksal kurallarını tanımlayan teknik şartnamedir (spesifikasyon).
+* <b>İsimlendirme ve Ticari Haklar:</b> JavaScript terimi üzerindeki ticari haklar nedeniyle, dilin resmi standartlaştırılmasında "ECMAScript" ismi tercih edilmiştir.
 
-* <b>Amacı:</b> Farklı tarayıcıların ve çalışma ortamlarının (Node.js, Chrome, Firefox vb.) aynı dili "aynı şekilde" yorumlamasını sağlamaktır. Böylece yazdığınız bir kod, her ortamda tutarlı çalışır.
+* <b>Teknik Kapsam:</b> ECMA International, bilgi ve iletişim sistemlerinin standartlaştırılmasına adanmış bir endüstri derneğidir. Bu standart; dilin sahip olması gereken temel sözdizimini (syntax), veri tiplerini, nesnelerini ve mantıksal kuralları tanımlayan teknik bir şartnamedir (spesifikasyon).
 
-* <b>İlişki:</b>
+* <b>Amacı:</b> Farklı tarayıcıların ve çalışma ortamlarının (Node.js, Chrome, Firefox vb.) aynı dili "aynı şekilde" yorumlamasını sağlamaktır; böylece yazdığınız kod her ortamda tutarlı çalışır.
 
-    * <b>ECMAScript:</b> "Kural kitabı" (Draft).
+* <b>İlişki Modeli:</b>
 
-    * <b>JavaScript:</b> Bu kural kitabına göre hayata geçirilmiş, çalışan "dil".
+   * <b>ECMAScript (ECMA-262):</b> Kural kitabı (spesifikasyon).
 
-* <b>Sürümler (ES6, ES2022, vb.):</b> Her yıl yayınlanan güncellemeler, dilin kapasitesini artıran yeni özelliklerin (örneğin; class yapısı, arrow functions, modules) kural kitabına eklenmiş halidir.
+   * <b>JavaScript:</b> Bu kural kitabına göre hayata geçirilmiş, çalışan dil.
+
+* <b>Sürümler (ES6, ES2022, vb.):</b> Her yıl yayınlanan güncellemeler, dilin kapasitesini artıran yeni özelliklerin (örneğin; class yapısı, arrow functions, modules) ECMA-262 kural kitabına eklenmiş halidir.
 
 ### JavaScript ve Çalışma Ortamları (Runtime)
 
