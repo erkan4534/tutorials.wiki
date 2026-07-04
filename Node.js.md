@@ -2,11 +2,11 @@
 
 <p>JavaScript'in kendisi sadece bir dildir (ECMAScript standardı); tek başına diske erişemez veya web sayfası çizemez. Yeteneklerini çalıştığı ortamdan alır.</p>
 
-<b>1. Ortak Çekirdek (Motor)</b>
+<u><b>1. Ortak Çekirdek (Motor)</b></u>
 
 <p>V8 (Google): Hem Tarayıcı hem de Node.js'in "beyni"dir. Sadece saf JavaScript kodunu (ES standartlarını) çalıştırır.</p>
 
-<b>2. Farklı Ortamlar (API'ler)</b>
+<u><b>2. Farklı Ortamlar (API'ler)</b></u>
 
 <p>Motorun üzerine binen "ekstra yetenekler" ortamdan ortama değişir:</p>
 
