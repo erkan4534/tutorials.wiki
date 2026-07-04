@@ -401,6 +401,18 @@ myFunction();
 */
 ```
 
+## Modül Nedir?
+
+Node.js'te modüller, kendi bağlamına sahip, yeniden kullanılabilir ve kapsüllenmiş kod bloklarıdır. Node.js'te her dosya ayrı bir modül olarak ele alınır ve bu durum kodun daha düzenli ve yönetilebilir olmasını sağlar.
+
+### Node.js Modül Türleri
+
+Node.js'teki modüller üç ana kategoriye ayrılır:
+
+* <b>Yerel (Local) Modüller:</b> Kendi uygulamamız içinde oluşturduğumuz, özelleştirilebilir ve uygulamanın belirli ihtiyaçlarına göre şekillendirilebilen modüllerdir.
+* <b>Dahili (Built-in) Modüller:</b> Node.js'in içerisinde önceden tanımlı olarak gelen; http, fs ve path gibi ekstra kuruluma gerek kalmadan doğrudan kullanılabilen modüllerdir.
+* <b>Üçüncü Taraf (Third party) Modüller:</b> Diğer geliştiriciler tarafından yazılmış ve genellikle npm (Node Package Manager) aracılığıyla erişilebilen, genişletilebilirlik ve yeniden kullanılabilirlik sağlayan modüllerdir.
+
 ### Module exports
 
 <p>Node js de her dosya bir modul'dür.</p>
