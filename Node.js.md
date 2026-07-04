@@ -1008,6 +1008,11 @@ eventEmitter.on("orderPizza", (size)=>{
 
 eventEmitter.emit("orderPizza", "large", "mantar, sucuk, sosis, mısır", 5);
 
+/*
+5 adet large boyutunda pizza pişiriliyor. İçindekiler: mantar, sucuk, sosis, mısır
+Ücretsiz içecek servisi kazandınız.
+*/
+
 ```
 <b>Example</b>
 
