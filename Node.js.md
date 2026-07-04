@@ -16,6 +16,10 @@
 
 * <b>Sürümler (ES6, ES2022, vb.):</b> Her yıl yayınlanan güncellemeler, dilin kapasitesini artıran yeni özelliklerin (örneğin; class yapısı, arrow functions, modules) ECMA-262 kural kitabına eklenmiş halidir.
 
+<p>ECMA-262, JavaScript programlama dilinin resmi standartı olan ECMAScript'in teknik doküman numarasıdır. ECMA International, geliştirdiği her standarda benzersiz bir sayı kodu atar; "262" numarası da bu dil standardı için belirlenmiş teknik tanımlayıcıdır.
+Bu belge, bir dilin sahip olması gereken temel sözdizimini (syntax), veri tiplerini ve mantıksal kuralları tanımlayan teknik şartnamedir (spesifikasyon).
+"ECMAScript" dilin resmi adı veya markası iken, "ECMA-262" bu dilin tüm kurallarının yazılı olduğu resmi teknik belgeye verilen isimdir.</p>
+
 ### JavaScript ve Çalışma Ortamları (Runtime)
 
 <p>JavaScript'in kendisi sadece bir dildir (ECMAScript standardı); tek başına diske erişemez veya web sayfası çizemez. Yeteneklerini çalıştığı ortamdan alır.</p>
