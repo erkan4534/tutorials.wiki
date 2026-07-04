@@ -8,9 +8,9 @@
 
 * <b>İlişki:</b>
 
- * <b>ECMAScript:</b> "Kural kitabı" (Draft).
+    * <b>ECMAScript:</b> "Kural kitabı" (Draft).
 
- * <b>JavaScript:</b> Bu kural kitabına göre hayata geçirilmiş, çalışan "dil".
+    * <b>JavaScript:</b> Bu kural kitabına göre hayata geçirilmiş, çalışan "dil".
 
 * <b>Sürümler (ES6, ES2022, vb.):</b> Her yıl yayınlanan güncellemeler, dilin kapasitesini artıran yeni özelliklerin (örneğin; class yapısı, arrow functions, modules) kural kitabına eklenmiş halidir.
 
