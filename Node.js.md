@@ -706,6 +706,73 @@ Cannot find module 'D:\project\nodejs\emin_basbayan_2026\index.jsü'
 
 <p><b>module.exports</b> ve <b>exports</b> arasındaki temel fark, <b>exports</b>'un <b>module.exports</b> ile olan referans ilişkisidir. <b>exports</b>'a yeni bir değer atamak bu ilişkiyi bozar ve <b>module.exports</b> ile olan bağı koparır. <b>module.exports</b>, modül dışa aktarmada daha esnek ve güvenilir bir yöntemdir ve genellikle tercih edilir. Modül dışa aktarma işlemlerinde bu farkın bilinmesi, beklenmeyen hataların önlenmesi açısından önemlidir.<p>
 
+### ES Module
+
+<p>Node.js'de geleneksel olarak CommonJS modül formatı kullanılmıştır. Ancak, ES2015 (ECMAScript 2015) ile JavaScript diline resmi bir modül sistemi eklenmiştir.</p>
+
+<p>ES Modülleri, JavaScript'in standart modül sistemidir. Bu sistem, modül tanımlamalarını ve içe aktarmalarını <b>export</b> ve <b>import</b> anahtar kelimeleri ile yapar. ES Modülleri, kodun daha düzenli ve modüler bir şekilde organize edilmesini sağlar.</p>
+
+#### Tek Değişken veya Fonksiyon Dışa Aktarma (Default Export)
+
+```node.js
+// math-esm.mjs
+export default function add(a, b) {
+    return a + b;
+}
+
+// main.mjs
+import add from './math-esm.mjs';
+console.log(add(5, 5)); // 10
+```
+
+#### Birden Fazla Değişken veya Fonksiyon Dışa Aktarma (Named Export)
+
+```node.js
+// math-esm.mjs
+export const add = (a, b) => a + b;
+export const subtract = (a, b) => a - b;
+
+// main.mjs - Tüm İçe Aktarımları Bir Objede Toplama
+import * as math from './math-esm.mjs';
+console.log(math.add(5, 5)); // 10
+console.log(math.subtract(5, 5)); // 0
+
+// main.mjs - Belirli İçe Aktarımları Seçme
+import { add, subtract } from './math-esm.mjs';
+console.log(add(5, 5)); // 10
+console.log(subtract(5, 5)); // 0
+
+//ES Modüllerinde de destructuring kullanarak sadece ihtiyaç duyulan fonksiyonları veya değişkenleri içe aktarabiliriz.
+```
+
+```node.js
+// math-esm.mjs
+const add = (a, b) => a + b;
+const subtract = (a, b) => a - b;
+
+export default {
+ add,
+ subtract 
+}
+
+import {add,substract} from './math-esm.mjs';
+
+console.log(add(5, 5)); // 10
+console.log(subtract(5, 5)); // 0
+```
+
+
+
+<b>ES Modülleri ve CommonJS Arasındaki Farklar</b>
+
+* Dosya Uzantısı: ES Modülleri için .mjs, CommonJS için .js kullanılır.
+* Dışa Aktarma: ES Modülleri export anahtar kelimesini kullanırken, CommonJS module.exports kullanır.
+* İçe Aktarma: ES Modülleri import anahtar kelimesini, CommonJS require() fonksiyonunu kullanır.
+
+
+<p>ES Modülleri, Node.js ve modern JavaScript uygulamalarında giderek daha fazla kullanılmaktadır. Bu modül sistemi, JavaScript'in standartlarla uyumlu, daha modüler ve temiz kod yazımını destekler. Ancak, mevcut projelerde hâlâ yaygın olarak CommonJS kullanılmaktadır. Node.js geliştiricileri için her iki modül sistemini de anlamak önemlidir.</p>
+
+
 ### import JSON ve watch mode
 
 ```node.js
