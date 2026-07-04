@@ -61,6 +61,7 @@ Amacı: İşletim sistemiyle konuşmak, dosya işlemleri yapmak ve sunucu (backe
 
 3. Lib (Kütüphane) Klasörü: JavaScript geliştiricilerinin C++ özelliklerine erişimini kolaylaştıran JavaScript kodlarını barındırır. Örneğin, dosya sistemiyle etkileşim için kullanılan fs.js dosyası bu klasörde yer alır.
 
+<b>Özet:</b>
 
 * Node.js, JavaScript kodlarını tarayıcı dışında çalıştırmayı sağlayan açık kaynaklı ve çapraz platform(linux,windows,mac) bir çalışma ortamıdır.
 * Çeşitli türde uygulamalar geliştirebilmek amacıyla JavaScript'e yeni özellikler ekler.
