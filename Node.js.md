@@ -671,7 +671,40 @@ obj2 = { name: "Clark Kent" };
 console.log(obj1.name); // "Bruce Wayne"
 ```
 
+<b>Örnek Senaryo</b>
 
+```node.js
+//add.js
+function add (a,b){
+    return a+b;
+}
+
+exports  = add
+```
+
+//index.js
+
+```node.js
+const add  =require('./add.js');
+console.log(add(3,5));
+```
+<p>Console çıktısı aşağıdaki gibidir.</p>
+
+```node.js
+Cannot find module 'D:\project\nodejs\emin_basbayan_2026\index.jsü'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+```
+
+<p><b>module.exports</b> ve <b>exports</b> arasındaki temel fark, <b>exports</b>'un <b>module.exports</b> ile olan referans ilişkisidir. <b>exports</b>'a yeni bir değer atamak bu ilişkiyi bozar ve <b>module.exports</b> ile olan bağı koparır. <b>module.exports</b>, modül dışa aktarmada daha esnek ve güvenilir bir yöntemdir ve genellikle tercih edilir. Modül dışa aktarma işlemlerinde bu farkın bilinmesi, beklenmeyen hataların önlenmesi açısından önemlidir.<p>
 
 ### import JSON ve watch mode
 
