@@ -1146,7 +1146,6 @@ fs.unlink("./file3.txt", (err) => {
 <p>fs deki readFile metodunu promises yapısı ile kullanarak catch işleminden yararlanılabiliriz.</p>
 
 ```node.js
-const { error } = require("node:console");
 const fs = require("node:fs/promises");
 
 console.log("first");
@@ -1161,6 +1160,9 @@ console.log("seccond");
 #### async - await ile fs kullanımı
 
 ```node.js
+
+const fs = require("node:fs/promises");
+
 console.log("first");
 
 async function readFile(){
