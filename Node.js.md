@@ -1122,7 +1122,7 @@ const fs = require("node:fs");
    }
  });
 
-//! Dosya içine yazı ekleme (asenkron)
+//! Dosya içine yazıyı asenkron ekleme (append)
  fs.writeFile("./file3.txt", "BilGen Yazılım Akademi", { flag: "a" }, (err) => {
    if (err) {
      console.log("Dosya işleminde bir hata oluştu:", err);
