@@ -1141,6 +1141,20 @@ fs.unlink("./file3.txt", (err) => {
 });
 
 ```
+<p>fs deki readFile metodunu promises yapısı ile kullanarak catch işleminden yararlanılabiliriz.</p>
+
+```node.js
+const { error } = require("node:console");
+const fs = require("node:fs/promises");
+
+console.log("first");
+
+fs.readFile("./file.txt","utf-8")
+.then((data)=>console.log(data))
+.catch((error)=>console.log(error));
+
+console.log("seccond");
+```
 
 ### Buffers
 
