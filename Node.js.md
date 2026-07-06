@@ -1159,6 +1159,25 @@ fs.readFile("./file.txt","utf-8")
 console.log("seccond");
 ```
 
+#### async - await ile fs kullanımı
+
+```node.js
+console.log("first");
+
+async function readFile(){
+    try{
+        const data = await fs.readFile("./file.txt","utf-8");
+         console.log(data);
+    }catch(error){
+        console.log(error);
+    }
+}
+
+readFile();
+
+console.log("seccond");
+```
+
 ### Buffers
 
 <p>Buffer ön bellekte dataları tutar ve parça parça okuma yapar.Buffer default olarak dataları hexa decimal 16 olarak tutmaktadır.</p>
