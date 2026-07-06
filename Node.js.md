@@ -1176,6 +1176,14 @@ async function readFile(){
 readFile();
 
 console.log("seccond");
+
+//console çıktısı aşıdaki gibidir, file içerisinde "çok iyi developer olacağım" yazısı var.
+/*
+first
+seccond
+çok iyi developer olacağım
+*/
+
 ```
 
 ### Buffers
