@@ -1091,6 +1091,11 @@ const fs = require("node:fs");
 
 //! Senkron dosya okuma
  const txtFile = fs.readFileSync("./file.txt", "utf-8");
+ console.log(txtFile);  
+
+//! Senkron dosya okuma
+//uft-8 gibi encoding demezsek eğer txtFile.toString() diyerekte okuma yapabiliriz. toString demezsek buffer olarak decimal sayılar görürüz.
+ const txtFile = fs.readFileSync("./file.txt");
  console.log(txtFile.toString());
 
 //! Asenkron dosya okuma
