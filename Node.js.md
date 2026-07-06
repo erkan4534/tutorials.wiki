@@ -1140,10 +1140,9 @@ fs.unlink("./file3.txt", (err) => {
   console.log("Dosya başarıyla silindi!");
 });
 
-
+```
 #### then - catch ile fs kullanımı
 
-```
 <p>fs deki readFile metodunu promises yapısı ile kullanarak catch işleminden yararlanılabiliriz.</p>
 
 ```node.js
