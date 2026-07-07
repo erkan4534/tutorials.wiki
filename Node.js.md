@@ -1210,6 +1210,20 @@ console.log(buffer.toJSON());
 
 <p>Stream ile datalar parçalı parçalı okuma ve yazma yapılır.Bu işleme chuck teknoloji denmektedir.Böylece performans kazanımı olur.</p>
 
+<p>Büyük dosyaları (video, büyük loglar vb.) belleği (RAM) şişirmeden, parça parça (chunk) okumak ve yazmak.Klasik yöntem (fs.readFile) dosyanın tamamını bir anda RAM'e yükler.Stream yöntemi ise veriyi damla damla işler; işlenen parça RAM'den silinir, sıradaki okunur.
+
+<b>Okuma Akışı (createReadStream):</b>
+
+<p>Veriyi belirlenen boyut kadar (highWaterMark) parçalara (chunk) ayırarak okur.highWaterMark belirtilmezse varsayılan olarak 64 KB kullanılır.</p>
+
+<b>Yazma Akışı (writeableStream.write):</b>
+
+<p>Okuyucudan gelen parça boyutu ne kadarsa hedef dosyaya o boyutta yazar.</p>
+
+<b>Backpressure (Basınç Kontrolü):</b>
+
+Yazma akışındaki highWaterMark bir parça boyutu değil, tampon (buffer) kapasitesidir.Disk yavaş kalıp tampon dolarsa, sistem okuma akışına "biraz yavaşla" sinyali göndererek uygulamanın çökmesini önler.
+
 ```node.js
 
 const fs = require("node:fs");
