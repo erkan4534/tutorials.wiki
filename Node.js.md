@@ -1328,7 +1328,7 @@ server.listen(3000, () => {
 });
 
 ```
-#### JSON response
+#### a) JSON response
 
 ```node.js
 
@@ -1350,7 +1350,7 @@ server.listen(3000, () => {
 
 ```
 
-#### html response 
+#### b) html response 
 
 ```html
 
@@ -1390,7 +1390,7 @@ server.listen(3000, () => {
 });
 
 ```
-#### html template
+#### c) html template
 
 ```html
 
@@ -1427,7 +1427,7 @@ server.listen(3000, () => {
 });
 
 ```
-#### http routing
+#### d) http routing
 
 ```html
 
