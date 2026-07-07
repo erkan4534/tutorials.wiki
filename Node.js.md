@@ -1350,6 +1350,8 @@ server.listen(3000, () => {
 
 ```
 
+<p><b>JSON.stringify(person)</b> ifadesi objeyi json formatına döndürür.</p>
+
 #### b) html response 
 
 ```html
