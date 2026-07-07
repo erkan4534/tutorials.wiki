@@ -1311,7 +1311,7 @@ console.log("Dosya adı:", path.basename(dosyaYolu));
 console.log("Dosya uzantısı:", path.extname(dosyaYolu));
 
 ```
-### node server oluşturma
+### Creating a Node Server
 
 ```node.js
 
@@ -1320,6 +1320,10 @@ const http = require("node:http");
 const server = http.createServer((request, response) => {
   response.writeHead(200, { "Content-Type": "text/plain" });
   response.end("Hello World!");
+
+server.listen(3000, () => {
+  console.log("Server runnig on port 3000");
+});
 
 ```
 #### JSON response
