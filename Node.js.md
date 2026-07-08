@@ -1537,6 +1537,9 @@ server.listen(PORT, () => {
 });
 
 ```
+
+<p><b>request.url</b> özelliği ile gelen URL sorgu dizgisini alabiliyoruz ve gelen url'e göre if ve else ile veya switch ile sayfa yönlendirmesi yapabiliyoruz. Ayrıca, <b>request.method</b> özelliği ile HTTP metodlarına <b>(GET, POST, PUT, DELETE)</b> göre de farklı işlemler yapabiliriz.</p>
+
 ### Express Api and Middlewear
 
 ```node.js
