@@ -1408,6 +1408,43 @@ server.listen(3000, () => {
   console.log("Server runnig on port 3000");
 });
 
+<b>uygulama-3</b>
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Node.js Eğitimi</title>
+  </head>
+  <body>
+    <h1>From index.html</h1>
+  </body>
+</html>
+
+```
+
+```node.js
+
+const http = require("node:http");
+const fs = require("node:fs");
+
+const server = http.createServer((request, response) => {
+  const person = {
+    firstName: "Emin",
+    lastName: "Başbayan",
+  };
+
+  response.writeHead(200, { "Content-Type": "text/html" });
+  fs.createReadStream(__dirname + "/index.html").pipe(response);
+});
+
+server.listen(3000, () => {
+  console.log("Server runnig on port 3000");
+});
+
 ```
 #### c) html template
 
