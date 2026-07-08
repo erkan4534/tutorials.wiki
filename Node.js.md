@@ -1354,6 +1354,8 @@ server.listen(3000, () => {
 
 #### b) html response 
 
+<b>uygulama-1</b>
+
 ```node.js
 const http = require("node:http");
 
@@ -1367,6 +1369,7 @@ server.listen(3000, () => {
 });
 ```
 
+<b>uygulama-2</b>
 
 ```html
 
