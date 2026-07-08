@@ -1407,6 +1407,7 @@ const server = http.createServer((request, response) => {
 server.listen(3000, () => {
   console.log("Server runnig on port 3000");
 });
+```
 
 <b>uygulama-3</b>
 
