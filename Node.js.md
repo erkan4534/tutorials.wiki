@@ -1354,6 +1354,20 @@ server.listen(3000, () => {
 
 #### b) html response 
 
+```node.js
+const http = require("node:http");
+
+const server = http.createServer((request, response) => {
+  response.writeHead(200, { "Content-Type": "text/html" });
+  response.end("<h1>Hello World!</h1>");
+});
+
+server.listen(3000, () => {
+  console.log("Server runnig on port 3000");
+});
+```
+
+
 ```html
 
 <!DOCTYPE html>
