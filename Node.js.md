@@ -1187,6 +1187,8 @@ seccond
 
 ```
 
+<p>await önündeki metot asekron olmalıdır.Örnek await fs.readFile("./file.txt","utf-8");  readFile metodu asekrondur.</p>
+
 ### Buffers
 
 <p>Buffer ön bellekte dataları tutar ve parça parça okuma yapar.Buffer default olarak dataları hexa decimal 16 olarak tutmaktadır.</p>
