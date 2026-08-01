@@ -1727,13 +1727,13 @@ app.listen(port, () => {
 
 <p>Normalde sunucumuzu şu komutla çalıştırabiliriz:</p>
 
-```bash
+```node.js
 node server.js
 ```
 
 <p>Ancak dosyada değişiklik yaptığımızda sunucuyu kapatıp yeniden başlatmamız gerekir.Bu işlemi otomatikleştirmek için nodemon kullanabiliriz:</p>
 
-```bash
+```node.js
 npm install --save-dev nodemon
 ```
 
@@ -1750,7 +1750,7 @@ npm install --save-dev nodemon
 
 <p>Artık geliştirme sunucusunu şu komutla çalıştırabiliriz:</p>
 
-```bash
+```node.js
 npm run dev
 ```
 
