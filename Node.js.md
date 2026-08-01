@@ -1639,6 +1639,33 @@ Bu nesne üzerinden:
 <p>Express örneklerinde bu nesne genellikle <b>app</b> adıyla tanımlanır.</p>
 
 
+### Express 5 Route Sözdizimi Hakkında Önemli Not
+
+<p>Eski Express eğitimlerinde şu tür route tanımları görülebilir:</p>
+
+```node.js
+app.get("/index(.html)?", handler);
+```
+
+veya
+
+```node.js
+app.get("/*", handler);
+```
+
+<p>Ancak Express 5’te string route kalıplarının davranışında önemli değişiklikler yapılmıştır:</p>
+
+* İsimsiz * wildcard kullanımı değiştirilmiştir.
+* ? karakteri artık eski biçimde optional route parçası olarak kullanılamaz.
+* Bazı düzenli ifade karakterleri string route içinde desteklenmez.
+* Wildcard parametrelerine isim verilmesi gerekir.
+
+<p>Express 5 de yapı aşağıdaki gibi değiştirilmiştir:</p>
+
+```node.js
+app.get(["/", "/index", "/index.html"], handler);
+```
+
 ### Express Api and Middlewear
 
 ```node.js
