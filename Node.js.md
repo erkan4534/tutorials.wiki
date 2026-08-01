@@ -1605,6 +1605,40 @@ npm i express
 }
 ```
 
+### İlk Express Uygulamasını Oluşturma
+
+<p>server.js dosyamızı oluşturalım:</p>
+
+```node.js
+const express = require("express");
+
+const app = express();
+const PORT = process.env.PORT || 3500;
+
+app.listen(PORT, () => {
+  console.log(`Sunucu ${PORT} portunda çalışıyor.`);
+});
+```
+
+#### Express uygulaması oluşturma
+
+```node.js
+const app = express();
+```
+
+<p>express() fonksiyonu çağrıldığında bir Express uygulama nesnesi oluşturulur.</p>
+
+Bu nesne üzerinden:
+
+* Route tanımlayabiliriz.
+* Middleware ekleyebiliriz.
+* Sunucuyu başlatabiliriz.
+* Ayarları yönetebiliriz.
+* HTTP isteklerine cevap verebiliriz.
+
+<p>Express örneklerinde bu nesne genellikle <b>app</b> adıyla tanımlanır.</p>
+
+
 ### Express Api and Middlewear
 
 ```node.js
