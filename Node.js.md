@@ -1542,6 +1542,69 @@ server.listen(PORT, () => {
 
 <p><b>request.url</b> özelliği ile gelen URL sorgu dizgisini alabiliyoruz ve gelen url'e göre if ve else ile veya switch ile sayfa yönlendirmesi yapabiliyoruz. Ayrıca, <b>request.method</b> özelliği ile HTTP metodlarına <b>(GET, POST, PUT, DELETE)</b> göre de farklı işlemler yapabiliriz.</p>
 
+### Proje oluşturma
+
+<p>Öncelikle yeni bir proje klasörü oluşturalım:</p>
+
+```javascript
+mkdir express-baslangic
+cd express-baslangic
+```
+
+<p>Ardından bir Node.js projesi başlatalım:</p>
+
+```javascript
+npm init -y
+```
+
+<p>Bu komut proje klasöründe bir package.json dosyası oluşturur.</p>
+
+<p>Örnek başlangıç yapısı:</p>
+
+```javascript
+express-baslangic/
+├── package.json
+└── server.js
+```
+
+<p>Daha sonra HTML sayfalarımızı eklediğimizde proje yapımız şu hâle gelecektir:</p>
+
+```javascript
+express-baslangic/
+├── views/
+│   ├── index.html
+│   ├── new-page.html
+│   └── 404.html
+├── package.json
+└── server.js
+```
+
+### Express Kurulumu
+
+<p>Express’i projeye normal bir bağımlılık olarak eklemek için şu komutu çalıştırırız:</p>
+
+```javascript
+npm install express
+```
+
+<p>Bunun kısa yazımı da kullanılabilir:</p>
+
+```javascript
+npm i express
+```
+
+<p>Express, <b>package.json</b> dosyasındaki <b>dependencies</b> alanına otomatik olarak eklenir. Güncel npm kullanımında ayrıca --save parametresi yazılması gerekmez. Resmî Express kurulum dokümanı da kurulumu <b>npm install express</b> komutuyla göstermektedir.</p>
+
+Örnek:
+
+```javascript
+{
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
+```
+
 ### Express Api and Middlewear
 
 ```node.js
