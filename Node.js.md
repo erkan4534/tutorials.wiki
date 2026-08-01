@@ -1546,14 +1546,14 @@ server.listen(PORT, () => {
 
 <p>Öncelikle yeni bir proje klasörü oluşturalım:</p>
 
-```javascript
+```node.js
 mkdir express-baslangic
 cd express-baslangic
 ```
 
 <p>Ardından bir Node.js projesi başlatalım:</p>
 
-```javascript
+```node.js
 npm init -y
 ```
 
@@ -1561,7 +1561,7 @@ npm init -y
 
 <p>Örnek başlangıç yapısı:</p>
 
-```javascript
+```node.js
 express-baslangic/
 ├── package.json
 └── server.js
@@ -1569,7 +1569,7 @@ express-baslangic/
 
 <p>Daha sonra HTML sayfalarımızı eklediğimizde proje yapımız şu hâle gelecektir:</p>
 
-```javascript
+```node.js
 express-baslangic/
 ├── views/
 │   ├── index.html
@@ -1583,13 +1583,13 @@ express-baslangic/
 
 <p>Express’i projeye normal bir bağımlılık olarak eklemek için şu komutu çalıştırırız:</p>
 
-```javascript
+```node.js
 npm install express
 ```
 
 <p>Bunun kısa yazımı da kullanılabilir:</p>
 
-```javascript
+```node.js
 npm i express
 ```
 
@@ -1597,7 +1597,7 @@ npm i express
 
 Örnek:
 
-```javascript
+```node.js
 {
   "dependencies": {
     "express": "^5.0.0"
