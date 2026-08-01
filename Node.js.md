@@ -1583,13 +1583,13 @@ express-baslangic/
 
 <p>Express’i projeye normal bir bağımlılık olarak eklemek için şu komutu çalıştırırız:</p>
 
-```node.js
+```bash
 npm install express
 ```
 
 <p>Bunun kısa yazımı da kullanılabilir:</p>
 
-```node.js
+```bash
 npm i express
 ```
 
@@ -1723,7 +1723,40 @@ app.listen(port, () => {
 
 
 ```
-### nodemon configuration
+### Geliştirme Ortamı İçin Nodemon Kurulumu
+
+<p>Normalde sunucumuzu şu komutla çalıştırabiliriz:</p>
+
+```bash
+node server.js
+```
+
+<p>Ancak dosyada değişiklik yaptığımızda sunucuyu kapatıp yeniden başlatmamız gerekir.Bu işlemi otomatikleştirmek için nodemon kullanabiliriz:</p>
+
+```bash
+npm install --save-dev nodemon
+```
+
+<p>Ardından package.json dosyasına bir geliştirme komutu ekleyelim:</p>
+
+```json
+{
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  }
+}
+```
+
+<p>Artık geliştirme sunucusunu şu komutla çalıştırabiliriz:</p>
+
+```bash
+npm run dev
+```
+
+<p>server.js dosyasında değişiklik yapıp kaydettiğimizde nodemon sunucuyu otomatik olarak yeniden başlatır.</p>
+
+#### nodemon configuration
 
 ```json
 
