@@ -2,7 +2,7 @@
 
 <img width="1216" height="555" alt="image" src="https://github.com/user-attachments/assets/7de4fe8b-2a46-4ed7-bc80-265c62a0e7a0" />
 
-<p>Zookeper hangi broker'ın master olacağını belirler.Ayrıca zookeper hangi brokerları ayaktamı değilmi onları kontrol eder.Yeni kafka versiyonlarında zookeper yoktur, yerine kraft isminde bir yapı vardır.Craft kafka cluster'ın içerisinde konumlanmıştır.Eğer master broker çökerse zookeper veya kraft ayaktan brokerlar da birini master yapar.</p>
+<p>Zookeper hangi broker'ın master olacağını belirler.Ayrıca zookeper hangi brokerları ayaktamı değilmi onları kontrol eder.Yeni kafka versiyonlarında zookeper yoktur, yerine kraft isminde bir yapı vardır.Craft kafka cluster'ın içerisinde konumlanmıştır.Eğer master broker çökerse zookeper veya kraft ayaktaki brokerlar da birini master yapar.</p>
 
 <p>Partition'ların hangi broker'lara dağıtılacağı ve hangi broker'ın o partition için "Lider" olacağı konusundaki nihai kararı ve yönetimi master broker yapar.</p>
 
